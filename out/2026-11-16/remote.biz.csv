@@ -1,0 +1,869 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Senior Sales Engineer, DACH",fulltime,Samsara,,,remote,Remote - Germany,United States,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif;""><strong>Who we are</strong></span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.</span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term.</span></p></div><p><strong>About the role:</strong></p>
+<p>As a Senior Sales Engineer at Samsara, you’d be part of a diverse group of both technically and business minded folks working together to bring our unique connected operations technology to customers.&nbsp; Our daily customer engagements include conversations around logistics/supply chain management, fleet management and maintenance strategies, global asset management, system integrations, and regulatory compliance. This means a successful Sales Engineer at Samsara will develop a thorough understanding of IoT hardware and sensors, hands-on installation/deployment scenarios, carrier networks, cloud infrastructure, and third-party system integrations (via our open API) to ensure the proper technical solution is presented to our customers.&nbsp;&nbsp;</p>
+<p>This is a unique opportunity to support and grow a key market for Samsara in close collaboration with other areas of the business: Sales, Marketing, Product Management, Technical Support, and Customer Success.</p>
+<p><strong>This role is fully remote in Germany. This role requires travel up to 25% of the time.</strong></p>
+<p><strong>In this role, you will:</strong>&nbsp;</p>
+<ul>
+<li>Become an expert on Samsara products: where the rubber of cutting-edge tech (IoT, AI, computer vision) meets the road of driving digital transformation for physical operations.</li>
+<li>Articulate to prospects how businesses like theirs use Samsara today to solve problems common to their industry.</li>
+<li>Deliver the work products that get deals done. Think discoveries, demonstrations, value assessments, proof of concept implementations, etc.</li>
+<li>Write scripts against our open API that solve real-world problems for companies that deliver essential services (for example), and document them for your fellow SEs to use.</li>
+<li>Open the door for deeper entrenchment into accounts (integration, upsell, cross-sell) by becoming a consultant to your customers.</li>
+<li>Act as a liaison between Samsara’s product and sales teams, translating technical feedback and enrolling the right customers in our beta programs.</li>
+<li>Partner with sales executives to plan, prepare, and execute transactions in rapid sales cycles.</li>
+<li>Work in multiple levels of the technology stack.</li>
+<li>Support sales executives ad-hoc queries and emails.</li>
+<li>Build relationships with third-party partners, such as software providers, systems integrators, and installation partners.</li>
+<li>Champion, role model, and embed Samsara’s cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices.</li>
+</ul>
+<p><strong>Minimum requirements for the role:</strong></p>
+<ul>
+<li>BS in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline.</li>
+<li>4+ years experience working with customers in a pre-sales, customer success, or customer/product support capacity.</li>
+<li>Ability to influence stakeholders based on your technical sales acumen and a solid understanding of business processes and change management.</li>
+<li>Knowledge of MEDDIC/BANT/CoM and/or Value Selling sales concepts.</li>
+<li>Ability to explain complex technical concepts to non-technical audiences.</li>
+<li>Previous experience managing hardware and/or software product evaluations.</li>
+<li>Basic understanding of electronics and electrical systems.</li>
+<li>Experience with the following concepts: technical consulting, cloud software, cloud-connected hardware, computer networking, business systems integration, automation, and control systems.</li>
+<li>Fluent in German and English.</li>
+<li>Great time management and organizational skills to work on multiple accounts and projects at different stages.</li>
+</ul>
+<p><strong>An ideal candidate also has:</strong></p>
+<ul>
+<li>MS in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline.</li>
+<li>Work experience in task automation scripting and transferring data between systems using Bash, Python, JavaScript, or equivalent language.</li>
+<li>Work experience building solutions leveraging open APIs.</li>
+<li>Understanding of vehicle diagnostic systems, including Controller Area Networks (CAN bus) and Power Take Off (PTO) applications.</li>
+<li>Hobbyist interest in working with things driven by electronic systems (car audio installation/classic car restoration, home automation, building things with Raspberry Pi, Arduino, etc.).</li>
+<li>Consistent track record of success selling complex technical solutions through strategic sales cycles.</li>
+<li>Experience working with product teams internally and feature request processes.</li>
+</ul><div class=""content-conclusion""><p><strong>Total Rewards</strong></p>
+<p>At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why <a href=""https://www.samsara.com/company/careers/benefits"">our rewards</a> are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.</p>
+<p>Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here.</p>
+<p><strong>Flexible Working&nbsp;</strong></p>
+<p><span style=""font-weight: 400;"">At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.</span></p>
+<p><strong>Belonging at Samsara</strong></p>
+<p>At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.</p>
+<p><strong>Accommodations&nbsp;</strong></p>
+<p>Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email <a href=""mailto:accessibleinterviewing@samsara.com"">accessibleinterviewing@samsara.com</a> or <a href=""https://forms.gle/DrM6DFQUiSgfPtCVA"">click here</a> if you require any reasonable accommodations throughout the recruiting process.</p>
+<p><strong>Our Commitment to Authenticity</strong></p>
+<p>We use <a href=""https://hiretofu.com/privacyPolicy"">Tofu</a>, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara’s <a href=""https://www.samsara.com/legal/candidate-privacy-notice"">Candidate Privacy Notice</a> for more information.</p>
+<p><strong>Fraudulent Employment Offers</strong></p>
+<p>Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our&nbsp;<a href=""https://samsara.com/blog/avoiding-fake-job-offers"">blog post here</a>.</p></div>",https://www.samsara.com/company/careers/roles/8359152?gh_jid=8359152,,,,,,false,false,30,published,2026-11-16,
+"Senior Sales Engineer, France",fulltime,Samsara,,,remote,Remote - France,United States,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif;""><strong>Who we are</strong></span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.</span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term.</span></p></div><p><strong>About the role:</strong></p>
+<p>As a Senior Sales Engineer at Samsara, you’d be part of a diverse group of both technically and business minded folks working together to bring our unique connected operations technology to customers.&nbsp; Our daily customer engagements include conversations around logistics/supply chain management, fleet management and maintenance strategies, global asset management, system integrations, and regulatory compliance. This means a successful Sales Engineer at Samsara will develop a thorough understanding of IoT hardware and sensors, hands-on installation/deployment scenarios, carrier networks, cloud infrastructure, and third-party system integrations (via our open API) to ensure the proper technical solution is presented to our customers.&nbsp;&nbsp;</p>
+<p>This is a unique opportunity to support and grow a key market for Samsara in close collaboration with other areas of the business: Sales, Marketing, Product Management, Technical Support, and Customer Success.</p>
+<p><strong>This role can be office-based (Paris) or fully remote in France. This role requires travel up to 25% of the time.</strong></p>
+<h4><strong>In this role, you will:</strong><span style=""font-weight: 400;"">&nbsp;</span></h4>
+<ul>
+<li>Become an expert on Samsara products: where the rubber of cutting-edge tech (IoT, AI, computer vision) meets the road of driving digital transformation for physical operations.</li>
+<li>Articulate to prospects how businesses like theirs use Samsara today to solve problems common to their industry.</li>
+<li>Deliver the work products that get deals done. Think discoveries, demonstrations, value assessments, proof of concept implementations, etc.</li>
+<li>Write scripts against our open API that solve real-world problems for companies that deliver essential services (for example), and document them for your fellow SEs to use.</li>
+<li>Open the door for deeper entrenchment into accounts (integration, upsell, cross-sell) by becoming a consultant to your customers.</li>
+<li>Act as a liaison between Samsara’s product and sales teams, translating technical feedback and enrolling the right customers in our beta programs.</li>
+<li>Partner with sales executives to plan, prepare, and execute transactions in rapid sales cycles.</li>
+<li>Work in multiple levels of the technology stack.</li>
+<li>Support sales executives ad-hoc queries and emails.</li>
+<li>Build relationships with third-party partners, such as software providers, systems integrators, and installation partners.</li>
+<li>Champion, role model, and embed Samsara’s cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices.</li>
+</ul>
+<p><strong>Minimum requirements for the role:</strong></p>
+<ul>
+<li>BS in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline.</li>
+<li>4+ years experience working with customers in a pre-sales, customer success, or customer/product support capacity.</li>
+<li>Ability to influence stakeholders based on your technical sales acumen and a solid understanding of business processes and change management.</li>
+<li>Ability to explain complex technical concepts to non-technical audiences.</li>
+<li>Knowledge of MEDDIC/BANT/CoM and/or Value Selling sales concepts.</li>
+<li>Previous experience managing hardware and/or software product evaluations.</li>
+<li>Basic understanding of electronics and electrical systems.</li>
+<li>Experience with the following concepts: technical consulting, cloud software, cloud-connected hardware, computer networking, business systems integration, automation, and control systems.</li>
+<li>Fluent in French and English</li>
+<li>Great time management and organizational skills to work on multiple accounts and projects at different stages.</li>
+</ul>
+<p><strong>An ideal candidate also has:</strong></p>
+<ul>
+<li>MS in Electrical Engineering, Computer Science, Mechanical Engineering, Industrial Engineering, or related discipline.</li>
+<li>Work experience in task automation scripting and transferring data between systems using Bash, Python, JavaScript, or equivalent language.</li>
+<li>Work experience building solutions leveraging open APIs.</li>
+<li>Understanding of vehicle diagnostic systems, including Controller Area Networks (CAN bus) and Power Take Off (PTO) applications.</li>
+<li>Hobbyist interest in working with things driven by electronic systems (car audio installation/classic car restoration, home automation, building things with Raspberry Pi, Arduino, etc.).</li>
+<li>Consistent track record of success selling complex technical solutions through strategic sales cycles.</li>
+<li>Experience working with product teams internally and feature request processes.</li>
+</ul><div class=""content-conclusion""><p><strong>Total Rewards</strong></p>
+<p>At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why <a href=""https://www.samsara.com/company/careers/benefits"">our rewards</a> are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.</p>
+<p>Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here.</p>
+<p><strong>Flexible Working&nbsp;</strong></p>
+<p><span style=""font-weight: 400;"">At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.</span></p>
+<p><strong>Belonging at Samsara</strong></p>
+<p>At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.</p>
+<p><strong>Accommodations&nbsp;</strong></p>
+<p>Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email <a href=""mailto:accessibleinterviewing@samsara.com"">accessibleinterviewing@samsara.com</a> or <a href=""https://forms.gle/DrM6DFQUiSgfPtCVA"">click here</a> if you require any reasonable accommodations throughout the recruiting process.</p>
+<p><strong>Our Commitment to Authenticity</strong></p>
+<p>We use <a href=""https://hiretofu.com/privacyPolicy"">Tofu</a>, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara’s <a href=""https://www.samsara.com/legal/candidate-privacy-notice"">Candidate Privacy Notice</a> for more information.</p>
+<p><strong>Fraudulent Employment Offers</strong></p>
+<p>Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our&nbsp;<a href=""https://samsara.com/blog/avoiding-fake-job-offers"">blog post here</a>.</p></div>",https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746,,,,,,false,false,30,published,2026-11-16,
+"Customer Success Architect, Australia",fulltime,GitLab,,,remote,"Remote, Australia",United States,"<div class=""content-intro""><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>
+<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=""https://www.youtube.com/watch?v=OuZIb5zszQI"">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>
+<p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2>
+<p>As a Customer Success Architect, you'll serve as a strategic technical advisor to some of GitLab's most important enterprise customers across the APJ region. In this role, you'll help customers connect GitLab's intelligent DevSecOps platform to their business goals and achieve meaningful, long-term outcomes. You'll work closely with customers after the sale to turn pre-sales command plans into clear success plans, guide them through their customer journey, and support adoption, utilization, and technical maturity.</p>
+<p>Reporting into the APJ Customer Success organization, you'll own a portfolio of enterprise customers, act as their primary GitLab liaison for questions and escalations, and coordinate with teams across Product Management, Engineering, Sales, Professional Services, and Support. You'll bring technical depth in CI/CD, cloud platforms, and DevSecOps practices to help customers apply best practices, configure GitLab for their environments, and stay current with platform capabilities. In your first year, success will look like building strong relationships with key stakeholders, increasing platform adoption and technical maturity, and supporting retention, growth, and customer satisfaction across your portfolio.</p>
+<p>Some examples of our projects:</p>
+<ul>
+<li>Turning pre-sales command plans into measurable customer success plans that align technical adoption with business outcomes</li>
+<li>Guiding enterprise customers on GitLab best practices across CI/CD, DevSecOps, cloud architecture, and platform consolidation</li>
+</ul>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Partner with enterprise customers to translate pre-sales command plans and desired business outcomes into actionable goals, clear success criteria, and measurable key performance indicators tracked over time.</li>
+<li>Build and maintain Customer Success Plans for assigned accounts, defining critical goals, adoption milestones, and remediation actions that are reviewed regularly with customer stakeholders.</li>
+<li>Guide customers on GitLab platform best practices, including Git workflows, branching strategies, CI/CD pipeline design, DevSecOps adoption patterns, and security scanning configuration.</li>
+<li>Own a portfolio of enterprise customers and drive adoption, retention, expansion, and overall satisfaction through ongoing strategic and technical engagement.</li>
+<li>Act as the primary GitLab liaison for assigned accounts, coordinating follow-up on customer questions, issues, and escalations across Support, Product Management, Sales, and Professional Services.</li>
+<li>Program manage account escalations end to end, ensuring root causes are identified, follow-up actions are owned, timelines are tracked, and stakeholders across multiple teams stay informed.</li>
+<li>Provide hands-on technical enablement and onboarding, including education on GitLab features, releases, and use cases, while identifying training and maturity opportunities aligned to customer goals.</li>
+<li>Advise customers on deployment and architecture choices relevant to their GitLab environment, including self-managed and GitLab Dedicated considerations, runner configuration and autoscaling, secrets management, and network topology.</li>
+</ul>
+<h2><strong>What you’ll bring</strong></h2>
+<ul>
+<li>Hands-on experience building or owning CI/CD pipelines end to end, including pipeline as code, multi-stage design, artifact management, and troubleshooting in real-world environments.</li>
+<li>Working knowledge of DevSecOps practices, including shift-left security and integrating SAST, DAST, SCA, and container scanning into development workflows.</li>
+<li>Practical understanding of Git, merge request workflows, branching strategies such as trunk-based development and GitFlow, and modern software delivery lifecycles.</li>
+<li>Familiarity with infrastructure as code, GitOps principles, and cloud or on-premises environments that support GitLab deployments, including networking, identity and access management, secrets management, and deployment considerations.</li>
+<li>Experience partnering with customers to turn business outcomes into actionable success plans, measurable goals, and executive-ready reporting.</li>
+<li>Strong communication, stakeholder management, and organization skills to manage a portfolio of enterprise customers, balance multiple priorities, guide escalations, and coordinate effectively across customer teams and internal partners.</li>
+</ul>
+<h2><strong>About the team</strong></h2>
+<p>The Customer Success Architect team is part of GitLab's Customer Experience organization. It supports strategic enterprise accounts across the APJ region through hands-on technical guidance, consultative partnership, and practical problem solving.</p>
+<p>We act as a reliable technical advisor and an important link between customers and the broader GitLab ecosystem. We bring platform, cloud, and DevSecOps depth to customer engagements and work closely with Product Management, Engineering, Sales, Support, and Professional Services to address questions, guide customers through technical choices, navigate escalations, and help them realize measurable value from GitLab.</p>
+<p>Composed of team members working remotely across time zones, we operate asynchronously to support a focused set of strategic accounts across the region. It's a team well suited for people who enjoy solving complex customer challenges, building long-term partnerships, and helping enterprise organizations grow their maturity with GitLab in practical, measurable ways.</p><div class=""content-conclusion""><h4><strong>How GitLab Supports Full-Time Employees</strong></h4>
+<ul>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/"">Benefits to support your health, finances, and well-being</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto"">Flexible Paid Time Off&nbsp;</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/"">Team Member Resource Groups</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/total-rewards/stock-options/"">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/"">Growth and Development Fund</a></li>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave"">Parental Leave</a>&nbsp;</li>
+</ul>
+<p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=""https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups"">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p>
+<hr>
+<p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p>
+<p><strong>Privacy Policy: </strong>Please review our <a href=""https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/"" target=""_blank"">Recruitment Privacy Policy.</a> Your privacy is important to us.</p>
+<p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy"" target=""_blank"">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=""https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices"" target=""_blank"">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation"" target=""_blank"">accommodation</a>, please let us know during the&nbsp;<a href=""https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process"" target=""_blank"">recruiting process</a>.</p></div>",https://job-boards.greenhouse.io/gitlab/jobs/8926449002,,,,,,false,false,30,published,2026-11-16,
+Software Engineer (L1),fulltime,Twilio,,,remote,Remote - India,United States,"<div class=""content-intro""><p><strong>Who we are&nbsp;</strong></p>
+<p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=""c-link"" href=""https://customers.twilio.com/"" target=""_blank"" data-stringify-link=""https://customers.twilio.com/"" data-sk=""tooltip_parent"">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p>
+<p>Our dedication to <a class=""c-link"" href=""https://www.twilio.com/en-us/blog/open-work"" target=""_blank"" data-stringify-link=""https://www.twilio.com/en-us/blog/open-work"" data-sk=""tooltip_parent"">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=""color: rgb(255, 255, 255);"">.</span></p>
+<p><strong>Hiring and how we work</strong></p>
+<p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p>
+<p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=""color: rgb(255, 255, 255);"">.</span></p></div><p><strong>See yourself at Twilio</strong></p>
+<p>Join the team as our next Software engineer (L1) on Twilio’s Segment, Data platform</p>
+<p><strong>About the job</strong></p>
+<p>This position is needed to build new features and capabilities in the Twilio Segment Data platform.</p>
+<p>As a Software Engineer on this team, you’ll build and scale systems that process several hundred thousands of data points per second. Helping our customers unlock value of their data from external systems and activate it to various destinations via Segment capabilities. You will work on high-scale ingestion and data processing systems.&nbsp;</p>
+<p>We iterate quickly on these products and features and learn new things daily — all while writing quality code. We work closely with product and design and solve some of the toughest engineering problems to unlock new possibilities for our customers. If you get excited by building products with high customer impact — this is the place for you.</p>
+<p><strong>Responsibilities</strong></p>
+<p>In this role, you’ll:</p>
+<ul>
+<li>Design and deliver robust, high-scale routing experiences for Data Pipelines for Twilio Segment.</li>
+<li>Operate always-available, complex distributed systems in cloud environments.</li>
+<li>Collaborate cross-functionally with design, product, and other engineers to define solutions that balance usability, performance, and long-term architecture.</li>
+<li>Communicate technical decisions clearly - articulating trade-offs, customer impact, and team alignment.</li>
+<li>Participate in an on-call rotation for our managed services. Troubleshoot and improve system reliability, debugging issues and refining operational tooling and processes.</li>
+</ul>
+<p><strong>Qualifications&nbsp;</strong></p>
+<p>Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!</p>
+<p><strong>*Required:</strong></p>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, or related field.</li>
+<li>Hands-on experience with high-scale messaging/streaming systems and processing engines (several thousand events/sec).&nbsp;</li>
+<li>1-2 years experience writing production-grade code in a modern programming language.</li>
+<li>Proficient programming experience in Go, Java, Python or similar object-oriented languages.</li>
+<li>Experience operating large-scale, distributed systems on top of cloud infrastructure.</li>
+<li>Experience shipping services (products) following CI/CD development paradigm.</li>
+<li>Good grasp of software engineering and how to build a system in scalable and extensive manner;</li>
+<li>Leverage best-in-class development productivity practices including AI tooling.</li>
+<li>Excellent communication, problem-solving, and operational excellence skills.&nbsp;</li>
+</ul>
+<p><strong>Desired:</strong></p>
+<ul>
+<li>Have hands-on experience with container orchestration frameworks (e.g. Kubernetes, EKS, ECS)</li>
+<li>Technical depth in distributed systems, high-scale ingestion, and cloud-native architecture.</li>
+<li>Proficiency with datastores, distributed caching, and container technologies (Docker/Kubernetes).&nbsp;</li>
+<li>Experience with modern CI/CD pipelines and observability tools (Datadog, Grafana, Prometheus).</li>
+<li>Familiarity with AI/ML technologies.</li>
+<li>Excellent abilities in high level service design -- modeling interfaces and internals in a properly modular, composable, and extensible way.</li>
+<li>Experience working in a geographically distributed team.&nbsp;&nbsp;</li>
+</ul>
+<p><strong>Location</strong></p>
+<p>This role will be based in any of the permitted 5 India states (Delhi, Karnataka, Maharashtra, Telangana &amp; TamilNadu)</p>
+<p><strong>Travel&nbsp;</strong></p>
+<p>We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.</p>
+<p><strong>What We Offer</strong></p>
+<p>Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.</p><div class=""content-conclusion""><p><strong>Twilio thinks big. Do you?</strong></p>
+<p>We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call <a href=""https://www.twilio.com/company/values"">Twilio Magic</a>. Additionally, we empower employees to build <a href=""https://twilio.org/support-and-resources/impact-fund"">positive change in their communities</a> by supporting their volunteering and donation efforts.</p>
+<p>So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, <a href=""https://www.twilio.com/company/jobs#open-positions"">please consider other open positions.</a></p>
+<p><strong><span style=""color: rgb(255, 255, 255);"">.</span></strong></p>
+<p><strong>Stay alert to recruitment fraud</strong></p>
+<p>We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @<a href=""http://twilio.com"">twilio.com</a> email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.<br><br><span style=""color: rgb(255, 255, 255);"">.</span><strong> </strong></p>
+<p><strong>Twilio is proud to be an equal opportunity employer.</strong> We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.</p></div>",https://job-boards.greenhouse.io/twilio/jobs/8319442,,,,,,false,false,30,published,2026-11-16,
+"Customer Success Engineer, Singapore",fulltime,GitLab,,,remote,"Remote, Singapore",United States,"<div class=""content-intro""><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>
+<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=""https://www.youtube.com/watch?v=OuZIb5zszQI"">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>
+<p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2>
+<p>As a Customer Success Engineer, you'll expand your impact by partnering with customers in GitLab's group across APJ to help them get measurable value from GitLab through hands-on technical guidance and proactive enablement. You'll serve as a trusted technical advisor, partnering with customers over Zoom and email to improve adoption, unblock implementations, and apply DevSecOps best practices across the software delivery lifecycle. Working closely with Account Executives and Renewals Managers, you'll align technical recommendations to customer goals and help support renewals and expansion by demonstrating outcomes. You'll also contribute back to the broader GitLab team by sharing learnings through documentation and enablement content, while mentoring team members and customers through complex technical challenges. This role is a strong fit for someone who enjoys solving complex technical problems, communicates clearly, and thrives in a remote, asynchronous environment. You're eager to grow into customer-facing technical leadership with strong mentorship and support from a collaborative team.</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Provide on-demand technical consultancy and solution guidance through Zoom and written channels, helping customers solve day-to-day issues and design and implement GitLab solutions for their DevSecOps workflows.</li>
+<li>Drive product adoption and measurable customer value across APJ accounts to support renewals and expansion.</li>
+<li>Deliver technical and architectural guidance across source code management, CI/CD, DevSecOps, and Agile planning to unblock implementations and improve adoption.</li>
+<li>Partner with Account Executives and Renewals Managers to align technical recommendations to customer objectives and account plans that support retention and growth.</li>
+<li>Plan and lead customer workshops, demos, and enablement sessions that help teams adopt GitLab confidently and drive measurable adoption and value, supporting renewals and expansion across APJ.</li>
+<li>Maintain and grow your specialty competency in GitLab capabilities and relevant DevSecOps tooling, staying current on new product features and patterns.</li>
+<li>Contribute to scalable enablement by improving documentation, sharing knowledge through internal and external channels (for example, tutorials or technical content), and mentoring team members and customers to build technical competency and adoption.</li>
+<li>Manage multiple customer engagements in parallel, prioritizing effectively and communicating status, risks, and next steps to keep implementations on track.</li>
+</ul>
+<h2><strong>What you’ll bring</strong></h2>
+<ul>
+<li>Experience providing technical consultancy and solution guidance through video calls and written channels, helping users or customers adopt technical solutions successfully.</li>
+<li>Familiarity with DevSecOps workflows and related practices across areas such as source code management, CI/CD, security, and Agile planning, with the ability to grow breadth over time.</li>
+<li>Hands-on technical background in software development, systems engineering, or similar technical environments, or equivalent practical experience.</li>
+<li>Strong communication and collaboration skills, including the ability to explain complex technical topics clearly and work effectively with customers, account teams, and cross-functional partners.</li>
+<li>Ability to lead or support workshops, demos, and enablement sessions that build confidence and drive adoption.</li>
+<li>Ability to manage multiple priorities in a remote, asynchronous environment while communicating status, risks, and next steps clearly.</li>
+<li>Interest in supporting customers across APJ and adapting to different cultures, working styles, and technical maturity levels.</li>
+<li>Must be based in Singapore, with full working rights in Singapore</li>
+</ul>
+<h2><strong>About the team</strong></h2>
+<p>In this role, you'll support our customers across APJ, delivering workshops, demos, and best-practice guidance while contributing back to our shared documentation and enablement resources. For more on how we work, see<a href=""https://about.gitlab.com/handbook/customer-success/customer-success-engineering/""> Customer Success Engineering team handbook page</a>.</p>
+<h2>How GitLab will support you</h2>
+<ul>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/"" target=""_blank"">Benefits to support your health, finances, and well-being</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/paid-time-off/"" target=""_blank"">Flexible Paid Time Off&nbsp;</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/company/culture/inclusion/erg-guide/"" target=""_blank"">Team Member Resource Groups</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/total-rewards/stock-options/"" target=""_blank"">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/"" target=""_blank"">Growth and Development Fund</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave"" target=""_blank"">Parental leave </a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/finance/expenses/#equipment"" target=""_blank"">Home office support</a></li>
+</ul>
+<p><span style=""font-weight: 400;"">Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from </span><a href=""https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups"" target=""_blank""><span style=""font-weight: 400;"">underrepresented groups</span></a><span style=""font-weight: 400;""> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</span></p><div class=""content-conclusion""><h4><strong>How GitLab Supports Full-Time Employees</strong></h4>
+<ul>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/"">Benefits to support your health, finances, and well-being</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto"">Flexible Paid Time Off&nbsp;</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/"">Team Member Resource Groups</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/total-rewards/stock-options/"">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/"">Growth and Development Fund</a></li>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave"">Parental Leave</a>&nbsp;</li>
+</ul>
+<p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=""https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups"">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p>
+<hr>
+<p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p>
+<p><strong>Privacy Policy: </strong>Please review our <a href=""https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/"" target=""_blank"">Recruitment Privacy Policy.</a> Your privacy is important to us.</p>
+<p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy"" target=""_blank"">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=""https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices"" target=""_blank"">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation"" target=""_blank"">accommodation</a>, please let us know during the&nbsp;<a href=""https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process"" target=""_blank"">recruiting process</a>.</p></div>",https://job-boards.greenhouse.io/gitlab/jobs/8926445002,,,,,,false,false,30,published,2026-11-16,
+Licensed Marriage & Family Therapist (LMFT) - Couples & Family Therapy,fulltime,LifeStance Health,,,remote,"Rehoboth Beach, DE",United States,"<div><span style=""font-size: 11pt;"">At LifeStance Health, we believe in a truly healthy society where mental and physical healthcare are unified to make lives better. Our mission is to help people lead healthier, more fulfilling lives by improving access to trusted, affordable, and personalized mental healthcare. Everywhere. Every day. It’s a lofty goal; we know. But we make it happen with the best team in behavioral health.&nbsp;</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">Thank you for taking the time to explore a career with us. As the fastest growing behavioral health practice group in the country, now is the perfect time to join our clinical team! </span></div>
+<div>&nbsp;</div><div><br></div><div><span style=""font-size: 11pt;"">We are actively looking to hire talented Delaware licensed therapists in Rehoboth Beach, DE who are passionate about patient care and committed to clinical excellence.</span></div>
+<div>&nbsp;</div>
+<div><strong>Please apply now or contact me directly: </strong></div>
+<div>Tom Kingsley</div>
+<div>Director, Practice Development</div>
+<div>(e) Tom.Kingsley@LifeStance.com</div><h3>What we offer licensed therapists:</h3><ul>
+<li><strong>Competitive compensation $85,000+<strong>, <span data-olk-copy-source=""MessageBody"">compensation model based on productivity</span></strong></strong></li>
+<li><strong>Signing bonus</strong></li>
+<li>Generous ‘above market’ compensation with unlimited/uncapped earnings</li>
+<li>Flexible work schedule</li>
+<li>Outpatient only</li>
+<li>Full-time and part-time available</li>
+<li>No nights, no hospital calls, no weekends</li>
+<li>Full benefits package: health, dental, vision, life, 401k (with match), paid parental leave, EAP and more</li>
+<li>Additional compensation for collaboration with mid-levels (optional)</li>
+<li>Collegial work environment</li>
+<li>Newly designed and modern offices</li>
+<li>Full administrative support</li>
+<li>Latest in digital technology</li>
+<li>Strong work/life balance</li>
+</ul><h3>Licensed therapists are a critical part of our clinical team. We’re seeking licensed therapists that are:</h3><ul>
+<li>Fully licensed and credentialed in Delaware</li>
+<li>Experienced in working with adult, and/or child and adolescent populations</li>
+</ul><div><strong style=""font-size: 11pt;"">About LifeStance Health&nbsp;</strong></div>
+<div><span style=""font-size: 12pt;"">LifeStance is a national provider of mental healthcare services focused on evidenced-based, medically driven treatment services for children, adolescents and adults suffering from a variety of mental health issues in an outpatient care setting, both in-person at its clinics nationwide and through its digital health telemedicine offering. The company employs psychiatrists, psychologists, psychiatric nurse practitioners, and licensed therapists throughout the US. </span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">LifeStance Health is an equal opportunity employer. We celebrate diversity and are fully committed to creating an inclusive work environment for all our employees.</span></div>
+<div>&nbsp;</div>
+<div><strong>Our values:</strong></div>
+<div><strong>Belonging: </strong>We cultivate a space where everyone can show up as their authentic self.</div>
+<div><strong>Empathy:</strong> We seek out diverse perspectives and listen to learn without judgment.</div>
+<div><strong>Courage:</strong> We are all accountable for doing the right thing - even when it's hard - because we know it's worth it.</div>
+<div><strong>One Team:</strong> We realize our full potential when we work together towards our shared purpose.</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 10px;"">If you elect to interact with us via our website, please only use </span><u style=""font-size: 10px;"">www.lifestance.com</u><span style=""font-size: 10px;"">&nbsp;or&nbsp;</span><u style=""font-size: 10px;"">www.careers.lifestance.com</u><span style=""font-size: 10px;"">.&nbsp; Additionally, our recruiters utilize email addresses with the&nbsp;</span><strong style=""font-size: 10px;"">@lifestance.com&nbsp;</strong><span style=""font-size: 10px;"">domain. Other websites and domains are not affiliated with LifeStance Health and may represent threats to your data security.</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 10px;"">LifeStance Health complies with federal and state disability laws and makes reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact&nbsp;our Human Resources Team at&nbsp; </span><a href=""mailto:ADA@lifestance.com""><span style=""font-size: 10px;"">ADA@lifestance.com</span></a><span style=""font-size: 10px;"">&nbsp;</span><span style=""font-size: 10px;"">or by calling +1-800-308-0994.&nbsp;</span><strong style=""font-size: 10px;"">Please note:</strong><span style=""font-size: 10px;"">&nbsp;This contact is intended solely for accommodation requests. Inquiries regarding applications,</span><strong style=""font-size: 10px;"">&nbsp;resumes and applicant status&nbsp;should not be sent to this email address</strong><span style=""font-size: 10px;"">&nbsp;as they will not be reviewed or responded to. To apply for a position, please use our official&nbsp;</span><a href=""https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcareers.lifestance.com%2F&amp;data=05%7C02%7Cchuck.solomon%40lifestance.com%7C6474740c9d6a41739c4008ddebbe88f8%7C34b5b6f09d2240b1b9bebd425b21d6d3%7C0%7C0%7C638925926113183073%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=zlT8G9r6cbGPUit%2FPRqh1d%2B%2Fxo1n9zba7xX9YVaiDxY%3D&amp;reserved=0""><u style=""font-size: 10px;"">careers page</u></a><span style=""font-size: 10px;"">.&nbsp;&nbsp;</span></div>
+<div>&nbsp;</div>",https://jobs.lever.co/lifestance/596be4a4-6a41-482e-806d-c7e0fb6132df,,,,,,false,false,30,published,2026-11-15,
+"Principal, Product Manager ( L5)",fulltime,Twilio,,,remote,Remote - US,United States,"<div class=""content-intro""><p><strong>Who we are&nbsp;</strong></p>
+<p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=""c-link"" href=""https://customers.twilio.com/"" target=""_blank"" data-stringify-link=""https://customers.twilio.com/"" data-sk=""tooltip_parent"">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p>
+<p>Our dedication to <a class=""c-link"" href=""https://www.twilio.com/en-us/blog/open-work"" target=""_blank"" data-stringify-link=""https://www.twilio.com/en-us/blog/open-work"" data-sk=""tooltip_parent"">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=""color: rgb(255, 255, 255);"">.</span></p>
+<p><strong>Hiring and how we work</strong></p>
+<p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p>
+<p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=""color: rgb(255, 255, 255);"">.</span></p></div><p><strong>See yourself at Twilio</strong></p>
+<p>Join us as a Principal Product Manager on our Emerging Technology and Innovation (ETI) team.</p>
+<p>&nbsp;</p>
+<p><strong>About the job</strong></p>
+<p>We are seeking a visionary and entrepreneurial Product Manager passionate about building the future, not just improving the present. In this role, you will lead Horizon 3 innovation—imagining, shaping, and validating breakthrough product concepts that could fundamentally transform the enterprise landscape over the next 3-5+ years.&nbsp;</p>
+<p>As part of our team, your mandate is to look beyond current product lines and incremental enhancements. You will actively scout emerging technologies, societal and industry shifts, and nascent user problems with the potential to unlock new markets and create transformational value. Your goal is to help imagine the future that will exist based on technological advances across AI/ ML, AGI, quantum computing, blockchain and more. Working side-by-side with world-class researchers, engineers, and designers, you will take bold, unproven ideas from whiteboard to working prototype—navigating ambiguity, systematically de-risking concepts, and driving structured experimentation.</p>
+<p>You’ll drive the vision for ambitious initiatives, frame the strategic bets worth making, and build the business case for high-risk, high-reward ventures that position our company at the forefront of the industry. Your success will be measured by your ability to identify and validate opportunities that can shape the next era of growth for Twilio—and the broader technology ecosystem.</p>
+<p>&nbsp;</p>
+<p><strong>Responsibilities</strong></p>
+<p>In this role, you’ll:</p>
+<ul>
+<li>Define Horizon 3 strategy: Lead the exploration of various technological trends, their implications for business and thus areas of opportunity for Twilio</li>
+<li>Drive Product Vision: Lead discovery and definition of innovative product opportunities. Align user needs, technical feasibility, and business objectives.</li>
+<li>Rapid Experimentation: Design and manage the lifecycle of early prototypes, MVPs, and proofs-of-concept. Leverage lean and agile methodologies to iterate quickly.</li>
+<li>Cross-Functional Collaboration: Work directly with engineering, research, design, and go-to-market teams to transform breakthrough concepts into user-ready solutions.</li>
+<li>Market &amp; User Research: Conduct customer interviews, gather market intelligence, analyze usage patterns, and synthesize insights from early testing to inform ongoing project direction.</li>
+<li>Stakeholder Engagement: Communicate strategic vision, product rationale, and outcomes to executive leadership and cross-functional stakeholders.</li>
+</ul>
+<p><strong>Qualifications&nbsp;</strong></p>
+<p>Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!</p>
+<p><strong>Required:</strong></p>
+<ul>
+<li>Proven experience (5+ years) as a Product Manager or Product Strategy Lead, ideally in a technology/enterprise SaaS, platform, or developer-centric environment.</li>
+<li>Track record of launching new products, features, or experimental projects—ideally with experience in 0→1 product development or R&amp;D environments.</li>
+<li>Familiarity with emerging technologies (AI/ML, developer tools, workflow automation, or similar).</li>
+<li>Strong analytical and user research skills; data-driven but comfortable with ambiguity and hypothesis-driven decision making</li>
+<li>Exceptional communication and storytelling ability to convey vision and inspire action</li>
+<li>Technical acumen; able to collaborate closely with engineering and research teams and ability to draw business implications from technological trends</li>
+<li>Entrepreneurial mindset; eager to take calculated risks, iterate rapidly, and learn from failure as well as success</li>
+<li>BS in Computer Science, Engineering, or equivalent practical experience</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Desired:</strong></p>
+<ul>
+<li>Experience working with AI ML technology and customer engagement platforms</li>
+<li>Experience working in trust, security, or fraud prevention</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Location</strong></p>
+<p>This role will be remote, but is not eligible to be hired in San Francisco, CA, Oakland, CA, San Jose, CA, or the surrounding areas.</p>
+<p><strong>Travel&nbsp;</strong></p>
+<p>We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.</p>
+<p>&nbsp;</p>
+<p><strong>What We Offer</strong></p>
+<p>Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.</p>
+<p>&nbsp;</p>
+<p><strong>Compensation</strong></p>
+<p><em>*Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above.</em></p>
+<p>The estimated pay ranges for this role are as follows:</p>
+<ul>
+<li>Based in Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, Vermont or Washington D.C. : $171,120 - $213,900.</li>
+<li>Based in New York, New Jersey, Washington State, or California (outside of the San Francisco Bay area): $181,200 - $226,500.</li>
+<li>Based in the San Francisco Bay area, California: $201,280- $251,600.</li>
+<li>This role may be eligible to participate in Twilio’s equity plan and corporate bonus plan. All roles are generally eligible for the following benefits: health care insurance, 401(k) retirement account, paid sick time, paid personal time off, paid parental leave.</li>
+</ul>
+<p>The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location.</p>
+<p>Applications for this role are intended to be accepted until February 1st, 2026, but may change based on business needs.&nbsp;</p>
+<p>&nbsp;</p><div class=""content-conclusion""><p><strong>Twilio thinks big. Do you?</strong></p>
+<p>We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call <a href=""https://www.twilio.com/company/values"">Twilio Magic</a>. Additionally, we empower employees to build <a href=""https://twilio.org/support-and-resources/impact-fund"">positive change in their communities</a> by supporting their volunteering and donation efforts.</p>
+<p>So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, <a href=""https://www.twilio.com/company/jobs#open-positions"">please consider other open positions.</a></p>
+<p><strong><span style=""color: rgb(255, 255, 255);"">.</span></strong></p>
+<p><strong>Stay alert to recruitment fraud</strong></p>
+<p>We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @<a href=""http://twilio.com"">twilio.com</a> email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.<br><br><span style=""color: rgb(255, 255, 255);"">.</span><strong> </strong></p>
+<p><strong>Twilio is proud to be an equal opportunity employer.</strong> We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.</p></div>",https://job-boards.greenhouse.io/twilio/jobs/8386024,,171120,251600,USD,yearly,false,false,30,published,2026-11-13,
+Senior Staff Security Researcher,fulltime,Zscaler,,,remote,"Remote - USA; Santa Clara, California, USA",United States,"<div class=""content-intro""><p data-pm-slice=""1 1 []"">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>
+<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong></p>
+<p>We are seeking a Senior Staff Security Researcher to join our Agentic Security Operations Center (SOC) Content-Layer Research team in a remote position within the United States (with an in-office preference for Santa Clara, CA), reporting directly to the Director of Security Research. In this critical individual contributor role, you will lead the content layer, architecting the connectors, normalization mappings, and security data models that transform raw telemetry from dozens of enterprise vendors across EDR, identity, cloud, network, and vulnerability feeds into structured context our AI agents can reason over. Partnering closely with AI engineers, platform architects, product managers, and global research teams, you will directly govern data quality and drive measurable improvements in the accuracy and reliability of agentic conclusions.</p>
+<p><strong>What You'll Do</strong></p>
+<ul>
+<li>Monitor, inspect, and evaluate agentic incidents and investigations across customer environments, performing root-cause analysis across source alerts, data pipelines, and agent reasoning to supply evidence-backed feedback to the AI team</li>
+<li>Define necessary telemetry fields and contextual requirements for analyst-grade investigations while ensuring the content layer reliably surfaces required data across all detection surfaces</li>
+<li>Research, analyze, and onboard end-to-end telemetry from emerging security vendor APIs and log schemas, mapping them seamlessly into a unified security data model</li>
+<li>Architect telemetry normalization, multi-source correlation, and governance frameworks to maintain strict data integrity and consistency across hundreds of vendor mappings</li>
+<li>Design, implement, and benchmark incident rules and triage logic to eliminate false positives and validate the precision of alert grouping</li>
+</ul>
+<p><strong>Who You Are</strong></p>
+<ul>
+<li>You are a recognized technical authority in threat detection and security telemetry who establishes strategic technical standards rather than merely executing defined tasks.</li>
+<li>You are an autonomous, hands-on individual contributor with a proven record of driving complex technical roadmap deliverables from inception to production.</li>
+<li>You bring exceptional analytical discipline and research rigor to troubleshooting complex data regressions, schema inconsistencies, and model evaluation challenges.</li>
+<li>You excel at cross-functional partnership, articulating intricate technical problems with clarity to software engineers, AI researchers, and SOC analysts alike.</li>
+<li>You are deeply committed to data governance and proactive quality baselines, preventing customer-facing regressions and continuously elevating detection efficacy.</li>
+</ul>
+<p><strong>What We're Looking For</strong></p>
+<ul>
+<li>Practical experience working with, evaluating, or optimizing AI agents, large language models, or automated reasoning workflows in security operations or threat analysis</li>
+<li>10+ years of dedicated experience in security engineering, detection engineering, threat hunting, or threat research within an enterprise SOC, MDR provider, or security vendor</li>
+<li>Comprehensive expertise in enterprise security telemetry schemas and trust boundaries across endpoint (EDR), identity (Entra ID, Okta, Active Directory), cloud (AWS, Azure, GCP audit logs), and network (ZTNA, proxy, firewall, DNS)</li>
+<li>Advanced analytical and data querying proficiency using SQL or equivalent data analysis languages to establish baselines, perform impact analysis, and validate raw telemetry</li>
+<li>Hands-on proficiency modifying schemas and data pipelines using Python and JSON alongside the demonstrated ability to rapidly adopt proprietary query tools and APIs</li>
+<li>Exceptional written and verbal communication skills capable of translating complex security telemetry and AI behaviors into actionable technical specifications</li>
+</ul>
+<p><strong>What Will Make You Stand Out</strong></p>
+<ul>
+<li>Specialized expertise designing, evaluating, and fine-tuning multi-agent architectures or autonomous LLM reasoning frameworks for threat triage and incident response</li>
+<li>Strong background in offensive security, red teaming, or penetration testing with the insight to evaluate whether agent-constructed attack timelines and narratives are technically plausible</li>
+<li>Practical experience with open security data schemas (e.g., OCSF, ECS, Google UDM, Splunk CIM) combined with a track record of developing commercial security products in high-growth environments</li>
+</ul>
+<p>#LI-RV1 #LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>
+<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$180,000</span><span class=""divider"">&mdash;</span><span>$225,000 USD</span></div></div></div><div class=""content-conclusion""><p data-pm-slice=""1 3 []"">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>
+<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<ul>
+<li>Various health plans</li>
+<li>Time off plans for vacation and sick time</li>
+<li>Parental leave options</li>
+<li>Retirement options</li>
+<li>Education reimbursement</li>
+<li>In-office perks, and more!</li>
+</ul>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<p data-pm-slice=""1 1 []"">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=""https://www.zscaler.com/candidate-resource-hub"" target=""_blank"">here</a>.</p>
+</div>
+</div>
+<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>
+<p class=""p1"">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>
+<p>Pay Transparency</p>
+<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>
+<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",https://job-boards.greenhouse.io/zscaler/jobs/5267237007,,180000,225000,USD,yearly,false,false,30,published,2026-11-13,
+Senior Technical Program Manager,fulltime,Affirm,,,remote,Remote Canada,Canada,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><h3><span style=""color: #000000;""><strong>About the InfoSec team&nbsp;</strong></span></h3>
+<p><span style=""color: #000000;"">The InfoSec team protects Affirm’s systems and data from evolving threats. We manage security risk, monitor vulnerabilities, and enforce protective controls across the company. The team leads incident response, compliance, identity and access management, and employee training. Our goal is to ensure that security is built into every system and decision at Affirm. We maintain a secure, trustworthy environment so the business can operate and grow with confidence.</span></p>
+<h3><span style=""color: #000000;""><strong>About the role</strong></span></h3>
+<p><span style=""color: #000000;"">As a Senior Technical Program Manager, you will lead programs that protect Affirm’s products, systems, and data. Partnering with Information Security, IT, and Engineering, you will turn complex security priorities into clear plans, drive delivery across teams, and achieve measurable improvements in security and operational health.</span></p>
+<h3><span style=""color: #000000;""><strong>What you’ll do</strong></span></h3>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will lead technical security programs from planning through delivery, aligning Information Security, IT, Engineering, Infrastructure, and Product partners on scope, milestones, ownership, and outcomes.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will partner with security leads to translate priorities and risk assessments into executable roadmaps, balancing risk reduction with engineering capacity and business needs.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will engage in architecture reviews and threat modeling discussions, ask questions that clarify technical tradeoffs, and translate security requirements into concrete engineering deliverables.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will manage dependencies, risks, and delivery commitments across teams, resolve blockers, and escalate decisions early with clear options and recommendations.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will coordinate remediation of vulnerabilities and security findings, helping teams meet agreed service levels and establish sustainable plans for complex or long-term issues.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will establish practical planning, review, and decision-making processes that clarify accountability and improve execution as security programs scale.</span></li>
+</ul>
+<h3><span style=""color: #000000;""><strong>What we look for</strong></span></h3>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have 8+ years of experience leading complex technical programs, including delivery of information security initiatives across multiple teams.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have practical experience in one or more security domains, such as product or platform security, identity and access management, vulnerability management, or risk assessment, and understand how security frameworks translate into technical controls.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You can turn ambiguous goals into achievable plans with clear milestones, dependencies, owners, and success measures, adapting as priorities and risks change.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have improved program delivery through practical processes and meaningful metrics, using evidence and feedback to identify gaps and measure results.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You build trust and influence without direct authority, align partners with competing priorities, and communicate complex technical topics clearly across a distributed organization.</span></li>
+</ul>
+<div>
+<div>
+<p><strong>Base Pay Grade</strong> - L</p>
+<p><strong>Equity Grade</strong> - 5</p>
+<p>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</p>
+<p>Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company).<br><br><strong>CAN base pay range per year: </strong>CAD $128,000 - $188,000</p>
+</div>
+</div>
+<div>
+<div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<div>
+<p><strong>Location - Remote Canada<br></strong>This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.</p>
+</div>
+<div><strong>#LI-Remote</strong></div>
+</div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8199159003,,128000,188000,CAD,yearly,false,false,30,published,2026-11-13,
+Master Class - Business Consultant - Life Sciences Consulting,fulltime,Veeva,,,remote,Spain - Barcelona,United States,"<div>
+<div>Veeva is the industry cloud for Life Sciences. We are enabling agentic biopharma through applications, agents, data, and consulting working together. Learn more about our products, vision, values, and status as a Public Benefit Corporation (PBC) on our <a href=""https://www.veeva.com/"">website</a>.</div>
+<div>&nbsp;</div>
+<div>Consulting is changing, and Veeva Business Consulting is not like other firms. Launched in 2019, we’ve grown quickly and organically to over 500 global experts who combine deep industry knowledge and unique insights to accelerate drug development and commercialization for our customers.</div>
+<div>&nbsp;</div>
+We are growing aggressively and seeking great people to help Life Sciences work in a more efficient and connected way, shaping the future of the industry with the world’s leading AI applications, agents, and data at their back.</div>
+<div>&nbsp;</div>
+<h3>The Role</h3>
+<div>We are hiring high potential people who are early in their careers and want to pivot into Life Sciences Consulting through our <a href=""https://careers.veeva.com/business-consulting-master-class/""><strong>Master Class Program</strong></a>.</div>
+<div>&nbsp;</div>
+<div>Breaking into business consulting after starting your career down a different path can be hard. Designed as an alternative to earning an MBA, this program shapes experienced professionals into Business Consultants capable of making an impact for the Life Sciences industry.</div>
+<div><br>Business Consulting spans five core practice areas: Analytics, Commercial, Content, R&amp;D, and Quality. As a part of Master Class, you will align to one of those practices, allowing you to build targeted industry expertise. You will be asked to choose your preferred practice in the application process.</div>
+<div>&nbsp;</div>
+<div>Early in the program, you will own key workstreams on customer-facing engagements within your practice, creating tailored solutions while collaborating with Veeva team members at all levels. You will be given the tools and resources to accelerate your consulting skills development.</div>
+<div>&nbsp;</div>
+<div>If you’re graduating with an advanced degree, have 3-5 years of industry experience, or have served your country and are excited to pivot your career into consulting for a critical industry, Master Class is for you.</div>
+<div>&nbsp;</div>
+<div>The anticipated start date is <strong>March 2027</strong>.</div><h3>What You'll Do</h3><ul>
+<li>Support and deliver all components of customer engagements (e.g., customer communications, workshops, stakeholder interviews, process and data analysis, managing timelines)</li>
+<li>Collaborate with Business Consultants to create deliverables that optimize customer operating and engagement models, processes, and business performance</li>
+<li>Leverage Veeva’s software and data to pull through tangible business and operational solutions</li>
+</ul><h3>REQUIREMENTS | We are looking for people who meet the following requirements:</h3><ul><div>
+
+<li>3-5 years of experience from one of the following paths: Life Sciences industry or other non-consulting work experience; Advanced Degree (PhD, PharmD, MD); or Veteran/Military Service</li>
+<li>Desire to work within an intense, challenging program and environment</li>
+<li>Excellent verbal and written communication skills</li>
+<li>A problem-solving mindset: anticipating issues early, analyzing, and proactively finding solutions</li>
+<li>A process-driven person who loves digging into operations, numbers, and other data to find opportunities for improvement</li>
+<li>High work ethic. Veeva is a hard-working company</li>
+<li>High integrity and honesty. Veeva is a PBC and a “do the right thing” company, and we expect that from all employees</li>
+<li>Willingness to travel up to 20% of your time per year. Travel varies per customer engagement, coworking, internal meetings, and events with your team</li>
+
+</div></ul><h3>THE PROCESS | Our process is different than most. It is designed to be fast, efficient and respectful. Here are the steps:</h3><ul><div>
+
+<li><strong>Application: </strong>You submit your resume, short cover letter of questions, and take a personality test (unless you have already completed it with Veeva previously). Within one week we will notify you via email if we would like to move you to the next stage</li>
+<li><strong>Leader Interview: </strong>The next step is an interview with a leader of the practice&nbsp;</li>
+<li><strong>Case Exercise: </strong>If we proceed, you will be invited to complete a case exercise within a week</li>
+<li><strong>Offer:&nbsp;</strong>Within one week after completing your case exercise, we will extend you an offer or let you know that we do not wish to move forward. You will have two weeks to make your final decision. If you accept, we will hold a spot for you and expect you to show up on your start date. Accepting an offer and continuing to interview would be an ethical violation in our view</li>
+
+</div></ul><h3>Compensation</h3><ul><div>
+
+<li>Starting Salary: 52,000 EUR</li>
+<li>After one year, if you perform well, you will receive a significant salary increase and be granted equity</li>
+
+</div></ul><div>
+<div><strong style=""font-size: 16px;"">Work Authorization:</strong><span style=""font-size: 16px;""> Qualified candidates should be legally authorized to be employed in the EU.</span></div>
+<div>&nbsp;</div>
+<div><strong style=""font-size: 16px;"">Work Environment:</strong><span style=""font-size: 16px;""> Veeva is a Work Anywhere company. You can choose to work in an office or remotely from home on any given day of the week. There is no requirement to live near a Veeva office if a candidate is in proximity to an airport and able to meet travel requirements.</span></div>
+<div>&nbsp;</div>
+<h6><span style=""font-size: 10px;"">#LI-Remote</span></h6>
+<h6><span style=""font-size: 10px;"">#LI-Associate</span></h6>
+</div><div><br></div><div><span style=""font-size: 16px"">Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva.com.</span></div>",https://jobs.lever.co/veeva/e04083db-8370-46f8-94c6-683cb2cd8795,,,,,,false,false,30,published,2026-11-13,
+"Policy Lead, AI Infrastructure",fulltime,Stripe,,,remote,US-Remote,United States,"<h2><strong>Who we are </strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p><span style=""font-weight: 400;"">Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</span></p>
+<h3><strong>About the team</strong></h3>
+<p>The Policy team works to understand and shape the regulatory and political environment in which Stripe operates — advising on product and business strategy, developing Stripe's policy positions, and engaging with policymakers and regulators around the world. The Policy Development &amp; Strategy team sits at the center of this work, connecting Policy to Stripe's product and business teams and ensuring the company can pursue a proactive, coordinated policy agenda.</p>
+<p>Millions of businesses use Stripe as a core platform to build and grow their own businesses, and increasingly that means building with AI. As AI becomes central to how businesses are built and run, this raises new questions: how infrastructure for AI should operate, what responsibilities sit at the infrastructure layer, and how to keep that infrastructure open, secure, and trusted.</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>We are looking for a public policy professional to define Stripe’s approach to these questions and carry it into the world. In this role, you will develop Stripe’s positions on the public policy issues raised by AI infrastructure and help set the principles behind how Stripe’s AI platforms are governed, including trust, safety, and supportability. You will engage policymakers, regulators, industry groups, civil society, and other partners on these issues, in partnership with Stripe’s Government Relations team.</p>
+<p>The right person will be equally comfortable working through a hard policy question with Product and Legal teams, briefing senior leaders, and representing Stripe's position with regulators or industry coalitions.</p>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li><strong>Develop Stripe's policy strategy for AI infrastructure. </strong>Identify existing and emerging public policy issues and develop substantive positions and priorities that advance Stripe’s interests and reflect our values.</li>
+<li><strong>Shape platform policy principles. </strong>Work with the cross-functional teams that own day-to-day enforcement to set the principles and frameworks behind platform governance, acceptable use, model listing, and escalation, while preserving the benefits of neutral and open infrastructure.</li>
+<li><strong>Drive cross-functional alignment. </strong>Bring Product, Legal, Comms, Risk, Operations, and Government Relations to shared positions and priorities, and advance work from open question to decision to external execution.</li>
+<li><strong>Advise the business on difficult policy choices. </strong>Identify emerging risks and opportunities, translate external policy developments into product and business-model implications, and make recommendations on launches, supportability questions, public commitments, and other high-stakes decisions.</li>
+<li><strong>Develop Stripe's external policy positions. </strong>Turn internal policy work into external policy positions on AI infrastructure regulation in the US and globally: US AI policy at the federal and state level, national-security and export-control regimes, the EU AI Act, and emerging rules and standards for AI intermediaries and providers.</li>
+<li><strong>Engage externally on the substance. </strong>Engage policymakers, regulators, national security agencies, industry groups, standards bodies, academics, civil society, and other stakeholders to understand and anticipate policy developments; help build relationships and coalitions; and work with the Government Relations team to proactively shape policy debates.</li>
+<li><strong>Lead proactive public-policy initiatives and partnerships. </strong>Identify opportunities for Stripe to convene stakeholders, support research, develop industry frameworks, or partner with external organizations on difficult AI-governance and trust-and-safety questions.</li>
+<li><strong>Develop narratives and executive materials. </strong>Produce data-driven policy briefs, consultation responses, talking points, presentations, and executive communications that use Stripe’s data to turn technically and legally complex questions into clear positions for internal and external audiences.</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p><span style=""font-weight: 400;"">We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</span></p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>8+ years of experience in public policy, platform policy, trust and safety, technology policy, government, or a related field.</li>
+<li>Strong policy judgment and a track record of developing positions on complex, contested issues where the legal or regulatory answer is not obvious.</li>
+<li>Meaningful familiarity with trust and safety, platform governance, or online-service policy, including how policy choices translate into product and operational decisions.</li>
+<li>Strong public-policy instincts and experience engaging policymakers, regulators, industry groups, or other external stakeholders.</li>
+<li>Familiarity with AI policy and governance, and the range to engage credibly on fast-moving technical and regulatory questions.</li>
+<li>Demonstrated ability to drive cross-functional work across Product, Legal, Operations, Comms, and business teams.</li>
+<li>Exceptional written and verbal communication, including the ability to produce concise policy analysis and represent a position credibly with senior internal and external audiences.</li>
+<li>Comfort with ambiguity and a bias toward building: this role will often require creating a position, framework, or external strategy where none exists.</li>
+</ul>
+<h3><strong>Preferred qualifications</strong></h3>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Experience at a technology or AI company, government agency, think tank, or civil-society organization working on AI, platform governance, trust and safety, or technology policy&nbsp;</span></li>
+<li style=""font-weight: 400;"">Familiarity with national-security, export-control, or cybersecurity policy; familiarity with payments or internet infrastructure</li>
+<li style=""font-weight: 400;"">JD, MPP, or equivalent advanced degree.</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8334556,,,,,,false,false,30,published,2026-11-13,
+Sr. Clinical Product Manager,fulltime,Lyra Health,,,remote,United States,United States,"<div><span style=""font-size: 15px;""><strong>About Lyra Health</strong></span></div>
+<div>Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness, and cost efficiency. Extensive peer-reviewed research confirms Lyra’s transformative care model helps people recover twice as fast and results in a 26% annual reduction in overall healthcare claims costs. Lyra is transforming access to life-changing mental health care through Lyra Empower, the only fully integrated, AI-powered platform combining the highest-quality care and technology solutions. </div><div><br></div><div>
+<p><strong>About the Role:</strong></p>
+<p>Lyra is at the forefront of increasing access to evidence-based, efficacious mental health services on a large scale. Lyra has developed innovative blended models of coaching and psychotherapy that combine leading clinical expertise with routine outcomes monitoring and engaging clinical digital tools. Scientific publications on Lyra’s mental health coaching&nbsp;<a href=""https://www.liebertpub.com/doi/full/10.1089/tmj.2019.0313"">(Coaching Effectiveness)</a>, <a href=""https://mental.jmir.org/2021/10/e32100"">(Coaching Outcomes)</a>, psychotherapy [<a href=""https://www.jmir.org/2020/7/e18723/"">(Blended Care effectiveness)</a>, <a href=""https://formative.jmir.org/2021/12/e33452"">(Examining Blended Care impact)]</a>, <a href=""https://journals.sagepub.com/doi/pdf/10.1089/tmj.2021.0401?cf-mal-redirected=true&amp;"">(medication management)</a>, and overall workforce mental health programs [<a href=""https://www.tandfonline.com/doi/full/10.1080/15555240.2022.2097087"">(Presenteeism impact)</a>, <a href=""https://esmed.org/MRA/mra/article/view/2574"">(Impact of psychotherapy)</a>] provide strong evidence for the clinical effectiveness of these evidence-based treatment programs.</p>
+<p>We are looking for an experienced psychologist with a passion for writing, intervention development, and skills training to contribute to our care programs (including but not limited to our parent coaching program, other programming related to youth and families, as well as adult programs).&nbsp; For this role, strong expertise in child evidence-based mental health interventions is required. This position will be dedicated to writing on clinical topics and upholding a high quality bar for clinical content and programming.&nbsp;</p>
+<p>You will be part of a highly skilled, creative, and collaborative team with an established track record for developing effective and engaging interventions and digital clinical materials on emotional wellness and psychotherapy skills.&nbsp; By directly reaching tens of thousands of clients, your work on interventions and digital clinical materials will help create meaningful positive change on a large scale.&nbsp;&nbsp;</p>
+</div><h3>Responsibilities:</h3><ul>
+<li>Writing new, engaging clinical content including storytelling and dialogue</li>
+<li>
+<p>Developing clinical curriculums and outlines for digital clinical materials</p>
+</li>
+<li>
+<p>Identifying and proposing clinical topics for materials related to evidence-based care (e.g., parenting and managing child externalizing symptoms, youth and families more broadly, adult mental well-being)</p>
+</li>
+<li>
+<p>Reviewing, updating, and editing clinical content to ensure adherence to up-to-date treatment standards</p>
+</li>
+<li>
+<p>Receiving and incorporating significant feedback on your proposals and writing</p>
+</li>
+<li>
+<p>Conducting trainings to help disseminate the use of digital clinical materials</p>
+</li>
+<li>
+<p>Collaborating cross-functionally to produce educational materials and support clinical programming</p>
+</li>
+<li>
+<p>Completing extensive literature reviews to inform outcomes measure selection for a variety of child mental health presentations</p>
+</li>
+<li>
+<p>Conducting presentations and reviewing written content for customers/broader public audience</p>
+</li>
+</ul><h3>Qualifications:</h3><ul><div>
+
+<li>PsyD, PhD in Clinical / Counseling / School psychology</li>
+<li>
+<p>Must have a specialization in pediatric mental health</p>
+</li>
+<li>
+<p>Passionate about increasing access to child mental health and family-based interventions</p>
+</li>
+<li>
+<p>Very strong clinical training and experience with providing evidence-based treatments for child mental health across a variety of clinical presentations (e.g., behavioral parent training, behavior therapy, exposure-based CBT, IPT, ACT, DBT, ERP)</p>
+</li>
+<li>
+<p>Excellent writer with demonstrated writing experience, passionate about writing on clinical topics</p>
+</li>
+<li>
+<p>3+ years of postdoctoral clinical experience in providing evidence-based treatments for child mental health disorders</p>
+</li>
+<li>
+<p>Experience with creating clinical materials for and training providers to deliver child mental health interventions is a plus</p>
+</li>
+<li>
+<p>Able to think outside the box to create innovative and accessible mental health solutions, openness to working with coaches and paraprofessionals to implement evidence-based skills</p>
+</li>
+<li>
+<p>Comfortable with technology&nbsp;</p>
+</li>
+<li>
+<p>Thrives in a fast-paced environment - we move quickly to develop and evaluate clinical programs thus we seek people who are comfortable with constant change, feedback, and improvement</p>
+</li>
+<li>
+<p>Independent, open-minded, non-judgmental, compassionate, and flexible, with excellent interpersonal skills (communication and listening)</p>
+</li>
+<li>
+<p>Functions well in cross-functional contexts (collaborative); previous experience in digital mental health teams (working with Product, Engineering, Marketing, etc.) is a plus</p>
+</li>
+
+</div></ul><div>
+<p><strong>Note on Generative AI for Applicants</strong></p>
+While this role is dedicated to the clinical application of generative AI, we are seeking the unique clinical expertise and nuanced clinical judgment that only highly-trained clinicians can provide. As such, we ask that you <strong>do not use generative AI to develop your application materials (including cover letter) or when responding to interview questions</strong>.&nbsp;</div><div><br></div><div><span style=""font-size: small;"">""</span><span style=""font-size: 15px;"">We are an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), national origin, age, disability,&nbsp;genetic information or any other category protected by law.</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">By applying for this position,&nbsp;you acknowledge that&nbsp;your&nbsp;personal information&nbsp;will be processed as per&nbsp;the&nbsp;Lyra Health&nbsp;</span><a href=""https://www.lyrahealth.com/workforce-privacy-notice/"" style=""font-size: 11pt;"">Workforce Privacy Notice</a><span style=""font-size: 11pt;"">. Through this application, to the extent permitted by law,&nbsp;we will collect personal information from you including, but not limited to,&nbsp;your name, email address, gender identity, employment information, and phone number for the purposes of recruiting and assessing suitability, aptitude, skills, qualifications, and interests for employment with Lyra.&nbsp;&nbsp;We may also collect information about your race, ethnicity, and sexual orientation, which is considered sensitive personal information under the California Privacy Rights Act (CPRA)&nbsp;and special category data under the UK and EU GDPR.&nbsp; Providing this information is optional and completely voluntary,&nbsp;and if you provide it you consent to Lyra processing it for the purposes as described at the point of collection, for example for diversity and inclusion initiatives.&nbsp; If you are a California resident and would like to limit how we use this information, please use the Limit the Use of My Sensitive Personal Information&nbsp;</span><a href=""https://privacy-central.securiti.ai/#/dsr/be61bec1-10a5-47ac-94ab-3055974aefb1"" style=""font-size: 11pt;"">form</a><span style=""font-size: 11pt;"">.&nbsp; This information will only be retained for as long as needed to fulfill the purposes for which it was collected, as described above. Please note that Lyra does not “sell” or “share” personal information as defined by the CPRA.&nbsp;Outside of the United States, for example in the EU, Switzerland and the UK, you may have the right to request access to, or a copy of, your personal information, including in a portable format; request that we delete your information from our systems; object to or restrict processing of your information; or correct inaccurate or outdated personal information in our systems. These rights may be subject to legal limitations.&nbsp;To exercise your data privacy rights outside of the United States, please contact&nbsp;</span><a href=""mailto:globaldpo@lyrahealth.com"" style=""font-size: 14.6667px;"">globaldpo@lyrahealth.com</a><span style=""font-size: 14.6667px;"">.</span><span style=""font-size: 11pt;"">&nbsp;For more information about how we use and retain your information, please see our&nbsp;</span><a href=""https://www.lyrahealth.com/workforce-privacy-notice/"" style=""font-size: 11pt;"">Workforce Privacy Notice</a><span style=""font-size: 11pt;"">.""</span></div>",https://jobs.lever.co/lyrahealth/4bfc8403-7569-44ae-9f6c-3e8763b3295e,,119000,164000,USD,yearly,false,false,30,published,2026-11-13,
+"Senior Sales Engineer - Majors, NYC Financials",fulltime,Zscaler,,,remote,"Remote - Connecticut, USA; Remote - New Jersey, USA; Remote - New York, USA",United States,"<div class=""content-intro""><p data-pm-slice=""1 1 []"">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>
+<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><a style=""display: block; overflow: hidden; position: relative;"" href=""https://share.synthesia.io/a776e9e3-2fb7-49bf-9d28-fa05bb46094f"" target=""_blank""> <img style=""width: 1336px; display: block; max-width: 100%;"" src=""https://image.synthesia.io/a776e9e3-2fb7-49bf-9d28-fa05bb46094f/thumbnail.gif"" alt=""Inside the Life of a Zscaler Sales Engineer, Major Accounts""> </a></p>
+<div id=""model-response-message-contentr_19dae3e78f11e982"" class=""markdown markdown-main-panel tutor-markdown-rendering stronger enable-updated-hr-color"">
+<p data-path-to-node=""0""><strong data-path-to-node=""0"" data-index-in-node=""0"">Role</strong></p>
+<p data-path-to-node=""0"">We are looking for a Senior Sales Engineer to join our Majors Account team to help support the largest financial customers. This is an East role in NYC Metro, reporting to the Sales Engineering Manager in the Americas Field Sales department.</p>
+<p data-path-to-node=""0"">You will be responsible for architecting technical solutions that directly address and resolve critical customer pain points.</p>
+<p data-path-to-node=""1""><strong data-path-to-node=""1"" data-index-in-node=""0"">What you’ll do (Role Expectations)</strong></p>
+<ul data-path-to-node=""2"">
+<li>
+<p data-path-to-node=""2,0,0"">Overseeing the technical sales process</p>
+</li>
+<li>
+<p data-path-to-node=""2,1,0"">Running Proof of Value from start to finish, as the technical and industry expert</p>
+</li>
+<li>
+<p data-path-to-node=""2,2,0"">Collaborating and supporting internal Zscaler teams</p>
+</li>
+</ul>
+<p data-path-to-node=""3""><strong data-path-to-node=""3"" data-index-in-node=""0"">Who You Are (Success Profile)</strong></p>
+<ul data-path-to-node=""4"">
+<li>
+<p data-path-to-node=""4,0,0"">You act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. You adapt to what’s needed, navigating seamlessly between high-level strategy and hands-on execution.</p>
+</li>
+<li>
+<p data-path-to-node=""4,1,0"">You are a problem-solver. You seek out challenges because you are energized by finding solutions, knowing that solving the hard problems delivers the biggest impact.</p>
+</li>
+<li>
+<p data-path-to-node=""4,2,0"">You are customer-obsessed. You build deep empathy for the customer—both internal and external—and anchor your decisions in solving their real-world problems. You champion their needs from start to finish, knowing their success is our success.</p>
+</li>
+<li>
+<p data-path-to-node=""4,3,0"">You champion simplicity. You are skilled at distilling complex problems, user needs, and technical concepts into clear, simple, and actionable plans. You are a precise communicator who brings clarity and focus to every interaction.</p>
+</li>
+<li>
+<p data-path-to-node=""4,4,0"">You are resilient and adaptable. You view change as an opportunity and setbacks as temporary. You maintain composure and focus in high-pressure situations, guiding yourself and your team through complexity with a steady, positive hand.</p>
+</li>
+</ul>
+<p data-path-to-node=""5""><strong data-path-to-node=""5"" data-index-in-node=""0"">What We’re Looking for (Minimum Qualifications)</strong></p>
+<ul data-path-to-node=""6"">
+<li>
+<p data-path-to-node=""6,0,0"">Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain</p>
+</li>
+<li>Demonstrated ability to act as a Consultative AI Advisor, guiding customers through AI change management, including mapping manual business workflows to agentic AI systems and managing expectations around non-deterministic outputs</li>
+<li>
+<p data-path-to-node=""6,1,0"">Bachelor's Degree or equivalent experience</p>
+</li>
+<li>
+<p data-path-to-node=""6,2,0"">5 to 8+ years of experience as a Sales Engineer or Systems integrator</p>
+</li>
+<li>
+<p data-path-to-node=""6,3,0"">Knowledge of network security technologies</p>
+</li>
+</ul>
+<p data-path-to-node=""7""><strong data-path-to-node=""7"" data-index-in-node=""0"">What Will Make You Stand Out (Preferred Qualifications)</strong></p>
+<ul data-path-to-node=""8"">
+<li>Demonstrate strong AI fluency by leveraging coding assistants, LLMs, and Generative AI tools to accelerate troubleshooting, solution design, automation, and customer problem-solving, while applying sound technical judgment to validate outputs.</li>
+<li>
+<p data-path-to-node=""8,1,0"">Industry certifications including CCNP, JNCIP, PCNSA , CISSP, or CCSP</p>
+</li>
+<li>
+<p data-path-to-node=""8,2,0"">Experience working with large enterprise and major accounts</p>
+</li>
+</ul>
+<p data-path-to-node=""9"">#LI-remote <br>#LI-CW1</p>
+</div><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>
+<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$154,875</span><span class=""divider"">&mdash;</span><span>$221,250 USD</span></div></div></div><div class=""content-conclusion""><p data-pm-slice=""1 3 []"">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>
+<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<ul>
+<li>Various health plans</li>
+<li>Time off plans for vacation and sick time</li>
+<li>Parental leave options</li>
+<li>Retirement options</li>
+<li>Education reimbursement</li>
+<li>In-office perks, and more!</li>
+</ul>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<p data-pm-slice=""1 1 []"">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=""https://www.zscaler.com/candidate-resource-hub"" target=""_blank"">here</a>.</p>
+</div>
+</div>
+<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>
+<p class=""p1"">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>
+<p>Pay Transparency</p>
+<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>
+<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",https://job-boards.greenhouse.io/zscaler/jobs/5292843007,,154875,221250,USD,yearly,false,false,30,published,2026-11-13,
+Clinical Training Specialist,fulltime,Included Health,,,remote,Remote,United States,"<p><strong>Job Summary:</strong></p>
+<p>The Clinical Training Support Specialist plays a vital supportive role in designing and managing high-quality onboarding and clinical training across the entire Included Health Clinical Practice/Clinical Org practice—spanning Virtual Care, Population Health, and emerging service lines. Your primary focus will be on instructional design, transforming complex clinical policies and workflows into engaging digital learning content (eLearning modules, video simulations, and interactive scenarios). As a core pillar of the training team, you will manage our Learning Management System (LMS), collect and analyze training data, and act as a dedicated learner assistant to ensure seamless educational rollouts.</p>
+<p>While your primary focus is content creation and support, you will also assist in cross-covering live training sessions for various onboarding cohorts. You will be an AI-forward builder who uses AI tools and other technologies to accelerate content development, reduce manual work, and embed just-in-time support into the clinician experience. This role is ideal for an instructional design professional who excels at behind-the-scenes content creation and LMS administration, yet remains flexible enough to step into the room to support live learners and educators when needed.</p>
+<p><strong>Responsibilities:</strong></p>
+<p><strong>1. Content Creation, Execution &amp; Maintenance</strong></p>
+<ul>
+<li>Prepare, use, and update existing training materials (slides, facilitator guides, job aids, scenarios, and exercises) created and/or approved by the Senior Clinical Training Specialists, Manager, and CKE team.</li>
+<li>Surface content gaps or inconsistencies you see during training (e.g., slide doesn’t match CRC, workflow screenshot is outdated) so they can be prioritized for formal updates.</li>
+<li>Use LMS and training tools at a proficient user level (launching sessions, tracking completions, pulling basic reports).</li>
+<li>Design instruction based on clinical workflows in collaboration with CKE team and stakeholders.</li>
+</ul>
+<p><strong>2. Cross-Service Line Clinical Facilitation</strong></p>
+<ul>
+<li>Deliver live virtual training (group sessions, small-group breakouts, and 1:1 coaching) for clinical new hires and tenured clinicians across Virtual Care and Population Health service lines.</li>
+<li>Facilitate a mix of foundational, workflow, and application-based sessions (e.g., documentation practice, care plan workflows, triage scenarios, navigation workflows) using adult learning best practices.</li>
+<li>Support or co-lead clinical simulations, mock calls, and role plays, observing performance, giving clear, behavior-based feedback, and escalating clinical safety concerns appropriately.</li>
+<li>Flex into different service lines as hiring volume, redesign work, or audit findings shift the training portfolio — maintaining sufficient cross-training to be safe and effective wherever you are deployed.</li>
+</ul>
+<p><strong>3. Cohort Support &amp; Learner Coaching</strong></p>
+<ul>
+<li>Partner with the Senior Clinical Training Specialists to execute the day-to-day plan for new hire cohorts (agenda, timing, logistics, handoff points).</li>
+<li>Monitor learner engagement, participation, and performance during sessions; identify individuals who need additional support and provide targeted coaching or remediation as directed by the Senior(s) and Manager.</li>
+<li>Use rubrics, checklists, and competency tools to document learner progress and escalate concerns regarding readiness for independent work.</li>
+<li>Contribute to a psychologically safe learning environment where clinicians can practice, make mistakes, and receive direct but supportive feedback.</li>
+</ul>
+<p><strong>4. Data, Feedback, and Continuous Improvement</strong></p>
+<ul>
+<li>Capture and share learner feedback, questions, and pain points from the classroom in a structured way to inform curriculum improvements and service-line decisions.</li>
+<li>Create and monitor formal metrics for learning and successful application of skills.</li>
+<li>Use available data (e.g., knowledge checks, simulation scores, survey results) to describe trends you’re seeing in learner performance and experience, and to validate where additional coaching or clarification is needed.</li>
+<li>Participate in course audits, pilots, and retrospectives, giving concrete recommendations on pacing, activities, and scaffolding from the trainer perspective.</li>
+<li>Champion a “Spirit of Inquiry” by modeling curiosity, evidence-based practice, and openness to feedback in your own facilitation.</li>
+</ul>
+<p><strong>5. Surge Support &amp; Operational Flex</strong></p>
+<ul>
+<li>During surge periods or large cohorts, act as co-facilitator/producer, managing breakout rooms, chat questions, tech issues, and basic operational workflows so Senior Trainers can focus on high-complexity clinical teaching and stakeholder interactions.</li>
+<li>Lead or co-lead baseline operational sessions (e.g., navigation of training environments, structured documentation practice, non-clinical workflows) when appropriate to free up Senior bandwidth.</li>
+<li>Adhere to and reinforce capacity rules and surge protocols defined by the Manager and Senior Trainers (e.g., ratio rules, blackout dates, backup facilitator coverage).</li>
+</ul>
+<p><strong>Required Qualifications:</strong></p>
+<p>Experience:</p>
+<ul>
+<li>2+ years of experience in formal clinical/healthcare training, precepting, clinical education, or adult learning.</li>
+<li>Specifically, instructional design, LMS management, data collection, learner assistance, etc.</li>
+</ul>
+<p>Facilitation &amp; communication:</p>
+<ul>
+<li>Strong virtual facilitation skills (Zoom/Google Meet or similar).</li>
+<li>Demonstrated ability to explain complex clinical workflows in clear, practical language and to give direct, respectful feedback to peers or learners.</li>
+</ul>
+<p>Collaboration &amp; adaptability:</p>
+<ul>
+<li>Comfortable flexing between service lines, cohorts, and workstreams as priorities change.</li>
+<li>Proven ability to build trust with clinicians, people leaders, and cross-functional partners.</li>
+</ul>
+<p><strong>Preferred Qualifications:</strong></p>
+<ul>
+<li>Clinical credentials: RN/BSN or other equivalent clinical degree with an active, unrestricted license (or able to reactivate an expired license, if applicable).</li>
+<li>Experience in one or more of Included Health’s core clinical environments (e.g., Urgent Care, Behavioral Health, Virtual Primary Care, Care Management, Triage, Navigation).</li>
+<li>Familiarity with Athena or similar EHR.</li>
+<li>Exposure to instructional design principles (e.g., ADDIE, flipped classroom, scaffolding).</li>
+<li>Experience working in a fast-paced, high-change or virtual-first environment, comfortable iterating based on feedback and data.</li>
+</ul>
+<div>
+<div>
+<div data-block=""true"" data-editor=""7ukda"" data-offset-key=""5246m-0-0"" style=""list-style-type: revert;"">
+<div data-offset-key=""5246m-0-0"">&nbsp;</div>
+<div data-offset-key=""5246m-0-0"">The salary range for this full time position is <strong>$67,850.00 - $94,000.00</strong> + equity + benefits. This posted range reflects the portion of our internal pay band that is currently funded for new hires in this role across our standard labor markets (<strong>Zones A–C</strong>).&nbsp;</div>
+</div>
+</div>
+<p>For context, these markets include <strong>Zone A</strong> (e.g., Phoenix AZ, San Antonio TX, Columbus OH, Charlotte NC), <strong>Zone B</strong> (e.g., Chicago IL, Denver CO, San Diego CA, Houston TX), and <strong>Zone C</strong> (e.g., Los Angeles CA, Seattle WA, Washington, D.C., Boston MA). At this time, we are not budgeting for hires in <strong>higher-cost Zone D markets</strong> (e.g., San Francisco Bay Area CA, New York City NY, San Jose CA) for this role. Within this range, individual pay is determined by work location, skills, experience, and internal equity. We use structured pay bands and geographic zones based on cost of labor to keep pay fair and consistent.</p>
+</div>
+<div>&nbsp;</div>
+<div><strong>Benefits &amp; Perks:</strong></div>
+<div>&nbsp;</div>
+<div><em>In addition to receiving a great compensation package, the compensation package may include, depending on the role, the following and more:</em></div>
+<div><em>-Remote-first culture</em></div>
+<div><em>-401(k) savings plan through Fidelity</em></div>
+<div><em>-Comprehensive medical, vision, and dental coverage through multiple medical plan options (including disability insurance)</em></div>
+<div><em>-Paid Time Off (""PTO"") and Discretionary Time Off (""DTO"")</em></div>
+<div><em>-12 weeks of 100% Paid Parental leave</em></div>
+<div><em>-Family Building &amp; Compassionate Leave: Fertility coverage, $25,000 for surrogacy/adoption, and paid leave for failed treatments, adoption or pregnancies.</em></div>
+<div><em>-Work-From-Home reimbursement to support team collaboration home office work</em></div>
+<div>&nbsp;</div>
+<div><em>Your recruiter will share more about the salary range and benefits package for your role during the hiring process.</em></div><div><b style=""font-size: 18px"">About Included Health</b></div><div><br></div><div>Included Health is a new kind of healthcare company, delivering integrated virtual care and navigation. We’re on a mission to raise the standard of healthcare for everyone. We break down barriers to provide high-quality care for every person in every community — no matter where they are in their health journey or what type of care they need, from acute to chronic, behavioral to physical. We offer our members care guidance, advocacy, and access to personalized virtual and in-person care for everyday and urgent care, primary care, behavioral health, and specialty care. It’s all included. Learn more at<b>&nbsp;<a href=""http://includedhealth.com/"">includedhealth.com</a>. </b></div><div><br></div><div><span style=""font-size: 11pt"">-----</span></div><div><span style=""font-size: 10.5pt"">Included Health is an Equal Opportunity Employer and considers applicants for employment without regard to race, color, religion, sex, orientation, national origin, age, disability, genetics or any other basis forbidden under federal, state, or local law. Included Health considers all qualified applicants with arrest or conviction records in accordance with the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance, and California law.</span></div>",https://jobs.lever.co/includedhealth/ebbbe036-c260-477b-88bb-104650f9bd66,,67850,94000,USD,yearly,false,false,30,published,2026-11-13,
+Solutions Architect - Digital Native Business (DNB),fulltime,Databricks,,,remote,"Remote - California; San Francisco, California",United States,"<h3><strong>Solutions Architect (L5)</strong></h3>
+<p>FEQ128R74</p>
+<p><strong>The Role</strong><strong><br></strong><strong><br></strong>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain.</p>
+<p><strong>The Impact You Will Have</strong></p>
+<ul>
+<li>Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth</li>
+<li>Lead complex architecture discussions — designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics</li>
+<li>Serve as a trusted technical advisor to customer architects, engineering leads, and Directors</li>
+<li>Drive technical wins in competitive scenarios by demonstrating Databricks’ differentiation through custom-built solutions</li>
+<li>Develop and declare an emerging technical specialization (archetype) — becoming a go-to resource for your team in that domain</li>
+<li>Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs</li>
+<li>Influence product direction by providing structured feedback on customer requirements and competitive gaps</li>
+</ul>
+<p><strong>What We Look For</strong></p>
+<ul>
+<li>6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role</li>
+<li>Strong coding proficiency in Python and SQL — you must demonstrate live coding, debugging, and solution-building skills</li>
+<li>Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms</li>
+<li>Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations)</li>
+<li>Proven ability to lead architecture discussions with senior technical stakeholders — whiteboarding, design reviews, and trade-off analysis</li>
+<li>Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations</li>
+<li>Track record of driving platform adoption and consumption growth within accounts</li>
+<li>Excellent communication skills — able to translate complex architectures into business value for both technical and executive audiences</li>
+<li>Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)</li>
+</ul>
+<p><strong>Nice to Have:</strong></p>
+<ul>
+<li>Databricks certifications (Data Engineer, ML, Platform)</li>
+<li>Experience with competitive platforms (Snowflake, AWS native services, Azure Synapse) — understanding the landscape you'll position against</li>
+<li>Background in a data/AI company or cloud provider</li>
+<li>Industry domain expertise (Financial Services, Healthcare, Retail, Media, etc.)</li>
+</ul>
+<p><strong>Interview Process:</strong> Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Live Coding Assessment → Build, Demo, Pitch! Presentation → Reference Check</p>
+<h3>&nbsp;</h3><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Local Pay Range</div><div class=""pay-range""><span>$180,000</span><span class=""divider"">&mdash;</span><span>$247,500 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002,,180000,247500,USD,yearly,false,false,30,published,2026-11-13,

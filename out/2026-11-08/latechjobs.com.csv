@@ -1,0 +1,99 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Vice President, AI Strategy & Transformation",fulltime,Confidential,,,onsite,"Los Angeles, CA",,"<p><p><b> Vice President, AI Strategy & Transformation </b></p><p><b> About the Company </b></p><p> Leading global biopharmaceutical company developing and commercializing life-changing therapies </p><p><b> Industry </b><br> Biotechnology </p><p><b> Type </b><br> Public Company </p><p><b> About the Role </b></p><p> The Company is seeking a Vice President for AI Strategy and Transformation. This pivotal role is not focused on technology per se, but on the business leadership aspect of defining and executing AI initiatives that will create a competitive edge, drive operational excellence, and accelerate the development and commercialization of life-changing therapies. The successful candidate will be expected to lead enterprise AI workstreams, shape the thinking of senior stakeholders, and develop the next generation of AI-enabled capabilities and talent. This includes defining the AI strategy and roadmap, identifying high-value AI use cases, and translating business priorities into AI product strategies that can be scaled across various functions and regions.
+
+Candidates for this role at The Company should have a strong educational background, with an MBA, MS, or PhD required, and an advanced degree in a quantitative or life sciences discipline being a plus. Experience is also a key factor, with a preference for those who have worked in top-tier strategy consulting with a focus on AI and digital transformation, or in enterprise AI strategy, data science leadership, or digital transformation within biopharma or life sciences. The role demands a deep understanding of modern AI technologies and the ability to translate technical concepts into business strategy. Strong problem-solving, communication, and leadership skills are essential, as is the ability to work in a fast-paced, regulated environment and deliver against timelines. </p><p><b> Functions </b></p><ul><li> Strategy </li><li> Data Management/Analytics </li></ul>Confidential",https://www.whatjobs.com/pub_api__cpl__3228950100__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,,,,,false,false,30,published,2026-11-01,
+"Head of Product, AI Platform",fulltime,Confidential,,,onsite,"Los Angeles, CA",,"<p><p><b> Head of Product, AI Platform </b></p><p><b> About the Company </b></p><p> Innovative AI-powered product studio </p><p><b> Industry </b><br> Information Technology and Services </p><p><b> Type </b><br> Privately Held </p><p><b> About the Role </b></p><p> The Company is seeking a Head of Product to join their early-stage startup and play a pivotal role in defining a new product category in AI. The successful candidate will be responsible for owning the product strategy and roadmap, driving product iteration, and leading social and content dynamics. This role also involves building the brand, ensuring trust, safety, and governance, and leading customer discovery and platformization. The ideal candidate should have a deep understanding of social products, a background in consumer-facing social platforms, and strong instincts around long-term engagement and loyalty. Experience with AI-first experiences, particularly in the context of LLMs, agents, or conversational interfaces, is essential.
+
+Applicants for the Head of Product position at the company must have a proven track record in building AI-driven, data-intensive, or technically complex products, particularly in ambiguous environments. A background at social platforms is a must, with a focus on those that have experience in engagement loops, retention, and growth dynamics. The role requires a candidate who is technically fluent, has a strong sense of interaction quality, and can approach problems as interconnected systems. Experience in early-stage, fast-moving environments and a deep understanding of how product decisions influence user behavior and value creation are also key. The company values candidates with a diverse range of experiences, including those in enterprise SaaS, marketing tech, gaming, and the creator economy, and those who have a background in brand marketing, growth, or enterprise customer engagement. </p><p><b> Functions </b></p><ul><li> Product Management </li></ul>Confidential",https://www.whatjobs.com/pub_api__cpl__3228945194__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,,,,,false,false,30,published,2026-11-01,
+"Software Engineer, Full Stack (Data & Video Analysis)",fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SOFTWARE ENGINEER, FULL STACK (DATA &amp; VIDEO ANALYSIS)</strong></p>
+<p>The Vehicle Analysis Tooling team builds the applications that production, test, and flight depend on. You will own the full path: platforms that ingest and process high-volume engineering data, such as telemetry, sensor data, or video; the tools and interfaces engineers use to review that analysis and act on it; and the infrastructure those applications run on. These systems rarely sit in one specialty. Depth in data, video, or applied models is enough to start. Learning the rest quickly enough to ship it is part of the job.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Design, build, and maintain full-stack applications and platforms used across production, test, and flight, including data processing that turns telemetry, sensor data, or video into analysis engineers can use.</li>
+<li>Work directly with vehicle, propulsion, test, manufacturing, and inspection engineers on their most important analysis problems.</li>
+<li>Build the internal tools and web interfaces engineers use to query, visualize, and act on engineering data and on the results of automated analysis.</li>
+<li>Profile and improve performance where engineers feel it: data processing, database queries, and interactive views of large telemetry or video.</li>
+<li>Integrate statistical models, computer vision, or large language models into review workflows for anomaly detection and inspection.</li>
+<li>Move prototypes into production with automated tests, CI/CD, and a repeatable release process.</li>
+<li>Manage the infrastructure our applications run on, including deployments, monitoring, operations, and capacity planning.</li>
+<li>Operate the applications in production: respond to failures, restore service, and carry the fix into the software and into how the system is run.</li>
+<li>Move across processing, interfaces, models, and operations, and learn unfamiliar parts quickly enough to ship.</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science, engineering, mathematics, physics, or another scientific discipline, or 2+ years of professional software experience in lieu of a degree.</li>
+<li>1+ years of full-stack development experience.</li>
+<li><span data-teams=""true"">1+ years of experience writing Python for data processing, services, or user-facing application code.</span></li>
+</ul>
+<p><span data-teams=""true""><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></span></p>
+<ul>
+<li>Experience with video platforms and their infrastructure, including ingest, storage, transcoding, playback, and review of high-volume engineering video.</li>
+<li>Strong familiarity with large language model tools and capabilities, including how they work and where they can be used, or experience applying them to computer vision problems.</li>
+<li>Experience with computer vision libraries (OpenCV, Ultralytics), machine learning frameworks (PyTorch, scikit-learn), or serving models for inference, including live inference.</li>
+<li>Experience with the Python data stack (Pandas, NumPy, SciPy) and with relational databases such as PostgreSQL.</li>
+<li>Experience with time-series or other signal data, including cleaning, transforming, and analyzing it.</li>
+<li>Experience profiling and optimizing data-heavy software, such as query latency, memory use, throughput, or interactive rendering of large datasets.</li>
+<li>Experience with Linux, Docker, Kubernetes, HPC systems, a web application framework, or CI/CD.</li>
+<li>Experience running production services, including deployment, monitoring, alerting, and incident response.</li>
+<li>Experience with a second language used for services or applications, such as Go, Rust, or C#.</li>
+<li>Experience shipping internal tools that engineers rely on in their work.</li>
+</ul>
+
+<strong>COMPENSATION AND BENEFITS:</strong><br><br>
+Pay Range:<br>
+Level 1: $125,000.00 - $160,000.00<br>Level 2: $145,000.00 - $195,000.00<br><br>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002,,125000,195000,USD,yearly,false,false,30,published,2026-11-03,
+"Sr. Software Engineer, Full Stack (Data & Video Analysis)",fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SOFTWARE ENGINEER, FULL STACK (DATA &amp; VIDEO ANALYSIS)</strong></p>
+<p>The Vehicle Analysis Tooling team builds the applications that production, test, and flight depend on. You will own the full path: platforms that ingest and process high-volume engineering data, such as telemetry, sensor data, or video; the tools and interfaces engineers use to review that analysis and act on it; and the infrastructure those applications run on. These systems rarely sit in one specialty. Depth in data, video, or applied models is enough to start. Learning the rest quickly enough to ship it is part of the job.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Lead the design, implementation, and maintenance of full-stack applications and platforms used across production, test, and flight, including data processing that turns telemetry, sensor data, or video into analysis engineers can use and that feeds model inference.</li>
+<li>Work directly with vehicle, propulsion, test, manufacturing, and inspection engineers on their most important analysis problems, and judge success by time saved and problems caught.</li>
+<li>Build the internal tools and web interfaces engineers use to query, visualize, and act on engineering data and on the results of automated analysis.</li>
+<li>Profile and improve performance where engineers feel it: data processing, database queries, and interactive views of large telemetry or video. Set how the team measures that performance and holds it as volume grows.</li>
+<li>Take statistical models, computer vision, or large language models from evaluation into production review workflows for anomaly detection and inspection, and keep the quality of their results visible once they are in production.</li>
+<li>Move prototypes into production with automated tests, CI/CD, and a repeatable release process.</li>
+<li>Set the architecture and the practices the team uses for testing, CI/CD, observability, and code review.</li>
+<li>Own the infrastructure our applications run on, including deployments, monitoring, operations, capacity planning, and reliability.</li>
+<li>Operate the applications in production: respond to failures, restore service, and carry the fix into the software and into how the system is run. Raise the standard for monitoring and incident response as usage grows.</li>
+<li>Move across processing, interfaces, models, and operations, learn unfamiliar parts quickly enough to ship, and help other engineers do the same.</li>
+<li>Mentor other engineers and set technical direction for the software and for how it is operated.</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science, engineering, mathematics, physics, or another scientific discipline, or 8+ years of professional software experience in lieu of a degree.</li>
+<li>5+ years of software development experience.</li>
+<li>3+ years of experience building and operating production applications or data systems, including full-stack development.</li>
+<li>3+ yearsexperience building production Python systems, including data processing, services, or user-facing application code.</li>
+<li>1+ leading technical work, including design reviews, project direction, and the quality of the code the team ships.</li>
+</ul>
+<p><span data-teams=""true""><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></span></p>
+<ul>
+<li>Production experience with video platforms and their infrastructure, including ingest, storage, transcoding, playback, and review of high-volume engineering video.</li>
+<li>Strong familiarity with large language model tools and capabilities, including how they work and where they can be used, or experience applying them to computer vision problems in production.</li>
+<li>Experience shipping applied machine learning, statistical models, or computer vision into a system other people depend on, or serving models for inference, including live inference. Relevant tools include PyTorch, OpenCV, Ultralytics or other YOLO-family detectors, and scikit-learn.</li>
+<li>Production experience with the Python data stack (Pandas, NumPy, SciPy) and PostgreSQL.</li>
+<li>Experience with time-series or other signal data, including cleaning, transformation, feature extraction, and analysis, or with taking models from training through deployment and maintenance.</li>
+<li>Experience profiling and optimizing production data systems or interactive applications, including query latency, memory use, throughput, or interactive rendering of large datasets, and keeping those gains as volume grows.</li>
+<li>Experience operating production infrastructure, including Linux, Docker, Kubernetes, HPC systems, a web application framework, CI/CD, batch or job processing, or observability.</li>
+<li>Experience leading incident response and reliability work for multi-service applications, including monitoring and alerting.</li>
+<li>Experience with a second language used for services or applications, such as Go, Rust, or C#.</li>
+<li>Experience leading internal tools that engineers rely on, including projects that span hardware and software teams</li>
+</ul>
+
+<strong>COMPENSATION AND BENEFITS:</strong><br><br>
+Pay Range:<br>
+Level 3: $165,000.00 - $265,000.00<br><br>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8927923002?gh_jid=8927923002,,165000,265000,USD,yearly,false,false,30,published,2026-11-03,

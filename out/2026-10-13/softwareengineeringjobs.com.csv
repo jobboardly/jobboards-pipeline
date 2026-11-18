@@ -1,0 +1,690 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Software Engineer, AI Agents",fulltime,Cloudflare,,,onsite,In-Office,,"<div class=""content-intro""><h3>About Us</h3>
+<p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p>
+<p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a ""normalized"" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><h1><strong>Software Engineer, AI Agents</strong></h1>
+<p><strong>Location:</strong> India, Bangalore</p>
+<h2><strong>Exp:</strong> 5 - 10yrs</h2>
+<h2><strong>Why This Role Matters</strong></h2>
+<p>At Cloudflare, we're building industrial-scale AI agents that support customers directly. This isn't research theater. Your code will power real customer interactions from day one, at global scale.</p>
+<p>Cloudflare already has the parts. You will assemble Workers, Durable Objects, KV, R2, D1, Vectorize, Workers AI, AI Gateway, and the Agent SDK into real agents customers use every day.</p>
+<h2><strong>Role Intent</strong></h2>
+<p>Ship production agents on the Cloudflare stack. Build, deploy, learn, repeat. Your code is the front door for Cloudflare customers.</p>
+<h2><strong>What You Will Do</strong></h2>
+<ul>
+<li>Build agents on Workers with Durable Objects for state and short term memory</li>
+<li>Wire tools with the Agent SDK, MCP, and function calling</li>
+<li>Use Vectorize, KV, R2, and D1 for semantic memory, cache, files, and config</li>
+<li>Run models through Workers AI and AI Gateway; integrate third parties when needed</li>
+<li>Create evals, guardrails, and audits. Measure, tune, re-ship fast</li>
+<li>Build agents that summarize, propose fixes, and escalate cleanly to humans</li>
+<li>Expose agent health and metrics in transparent dashboards. No mystery boxes</li>
+<li>Integrate with queues and webhooks; publish events on Queues or Pub/Sub</li>
+<li>Cut cost per case and time to first response. Prove it with data.</li>
+<li>Take end to end ownership including on call for what you ship (with team support)</li>
+<li>Design and maintain robust observability for distributed AI workflows, implementing structured logging and end-to-end tracing across async service boundaries to ensure visibility into agent reasoning and execution.</li>
+<li>Architect security boundaries for agent-led operations; implementing secure credential handling, multi-layer approval gates, and fine-grained trust scoping for mutative actions.</li>
+</ul>
+<h2><strong>Must Have</strong></h2>
+<ul>
+<li>Demonstrated success shipping production systems. Repos and releases that show real work.</li>
+<li>Strong in TypeScript or Rust on Workers. HTTP, queues, async, performance</li>
+<li>Fluency with Durable Objects, KV or R2, and either D1 or Postgres</li>
+<li>Hands on with model tooling. Prompt I/O, tool calling, evals, safety checks</li>
+<li>Observability mindset. Logs, traces, metrics, redlines</li>
+<li>Experience with a2a/multi-agent frameworks</li>
+<li>Experience developing LLM evaluation frameworks; automated scoring systems, CI-integrated quality gates.</li>
+<li>Bias for simple, scalable designs</li>
+</ul>
+<h2><strong>Nice to Have</strong></h2>
+<ul>
+<li>Workers AI, AI Gateway, and Vectorize in production</li>
+<li>Salesforce or Service Cloud experience. Webhooks and case APIs</li>
+<li>Security depth. Prompt injection protection, secrets detection, PII handling</li>
+<li>OSS agent frameworks. Know what to borrow and what to throw away.</li>
+</ul>
+<h2><strong>How We Build</strong></h2>
+<ul>
+<li>Align fast on what matters.</li>
+<li>Divide and conquer. Own your piece.</li>
+<li>Ship. Watch customers use it.</li>
+<li>Learn and repeat.</li>
+</ul>
+<h2><strong>Why Join Cloudflare in India?</strong></h2>
+<p><strong>Impact at global scale:</strong> Your code will serve Cloudflare's customers across every region. Tens of millions of Internet properties depend on us.</p>
+<p><strong>Work on the edge:</strong> Few companies give engineers the chance to build AI directly into an edge platform that runs in 300+ cities worldwide.</p>
+<p><strong>Career growth:</strong> As one of the early engineers in our India based AI team, you'll have visibility, leadership opportunities, and a direct hand in shaping Cloudflare's AI roadmap.</p>
+<p><strong>Culture of ownership:</strong> We believe in autonomy, accountability, and trust. Engineers here own outcomes, not just tickets.</p>
+<p><strong>Learn and grow fast:</strong> Collaborate with peers across Support, Product, Security, and AI Platform teams. We encourage knowledge sharing, mentorship, and continuous learning.</p>
+<h2><strong>Interview Signal</strong></h2>
+<p>Expect to demonstrate your ability to:</p>
+<ul>
+<li>Build a mini agent on Workers using the Agent SDK</li>
+<li>Store session memory in Durable Objects</li>
+<li>Add semantic recall with Vectorize</li>
+<li>Ship behind a KV flag with traces and observability</li>
+<li>Push to production fast and take ownership</li>
+</ul>
+<h2><strong>Team Mission</strong></h2>
+<p>The Agent Tech team owns the end to end stack for customer facing agents on Cloudflare. Everything runs at the edge.</p>
+<p><strong>Core Stack:</strong> Workers, Durable Objects, KV, R2, D1, Queues, Pub/Sub, Vectorize, Workers AI, AI Gateway, Pages, Zero Trust.</p>
+<p><strong>Principles:</strong> Ship fast. Measure truth. Simplify relentlessly. Own outcomes.</p>
+<p>&nbsp;</p>
+<p><strong>Fraud Alert:</strong>&nbsp;<em>Do not fall victim to recruitment fraud. Cloudflare never charges application fees or requires candidates to purchase third-party certifications or training as a condition of employment. All official communication comes strictly from @</em><a href=""http://cloudflare.com/""><span class=""s1""><em>cloudflare.com</em></span></a><em>&nbsp;email addresses.</em></p><div class=""content-conclusion""><h3>What Makes Cloudflare Special?</h3>
+<p><span style=""font-weight: 400;"">We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet.</span></p>
+<p><a href=""https://blog.cloudflare.com/protecting-free-expression-online/""><strong>Project Galileo</strong></a><span style=""font-weight: 400;"">: Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost.</span></p>
+<p><strong><a href=""https://www.cloudflare.com/athenian/"">Athenian Project</a></strong><span style=""font-weight: 400;"">: In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states.</span></p>
+<p><a href=""https://1.1.1.1/""><strong>1.1.1.1</strong></a><span style=""font-weight: 400;"">: We released</span><a href=""https://1.1.1.1/""> <span style=""font-weight: 400;"">1.1.1.1</span></a><span style=""font-weight: 400;""> to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our</span><a href=""https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver""> privacy commitment</a><span style=""font-weight: 400;""> and ensure that no user data is sold to advertisers or used to target consumers.</span></p>
+<p><span style=""font-weight: 400;"">Sound like something you’d like to be a part of? We’d love to hear from you!</span></p>
+<p><span style=""font-weight: 400;"">Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process.</span></p>
+<p><span style=""font-weight: 400;"">This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license.</span></p>
+<p><span style=""font-weight: 400;"">Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual</span> <span style=""font-weight: 400;"">race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. </span><span style=""font-weight: 400;"">We are an AA/Veterans/Disabled Employer.</span></p>
+<p><span style=""font-weight: 400;"">Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at </span><span style=""font-weight: 400;"">hr@cloudflare.com</span><span style=""font-weight: 400;""> or via mail at 101 Townsend St. San Francisco, CA 94107.</span></p></div>",https://boards.greenhouse.io/cloudflare/jobs/8259402?gh_jid=8259402,,,,,,false,false,30,published,2026-10-13,
+"Principal Software Engineer, Agent Infrastructure",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><h2>Why Roblox &amp; Agent Infra</h2>
+<p>The Agent Infra team builds the infrastructure that runs autonomous AI agents at Roblox for millions of creators building experiences on our platform, and for thousands of Roblox engineers shipping production code every day.</p>
+<p>Agent workloads break the assumptions most infrastructure is built on. They run for hours instead of milliseconds, they’re non-deterministic, they execute code nobody wrote, and they need real credentials against real systems to be useful at all. Making that safe, durable, and cost-effective at Roblox’s scale is the hard problem our team is solving.</p>
+<p>As an early member of the Agent Infra team, you’ll work alongside an experienced engineering team on systems that are already in front of real users, at scale, in a field that didn’t exist two years ago.</p>
+<h2>You Are</h2>
+<ul>
+<li><strong>Demonstrated experience:</strong> 8+ years building and operating backend, distributed, or infrastructure systems in production, including systems you designed that held up at scale for years.</li>
+<li><strong>Deep expertise</strong> in at least one of our core domains: workflow orchestration, scalable backend infrastructure, agentic runtimes, or secure sandboxing and access.</li>
+<li><strong>Hands-on: </strong>You spend most of your time building, and you write production code in Go, Python, Rust, or similar.</li>
+<li><strong>Agent-native: </strong>Agents drive your daily work. You’ve experimented with swarms, loops, and orchestration, you have strong opinions on harness and model choice, and you’re constantly evolving your agentic workflow.</li>
+<li><strong>Experienced with agents in production:</strong> You’ve run agents against real systems, seen how they fail, and know what the infrastructure underneath should do about it.</li>
+<li>Bachelor’s degree or equivalent experience in Computer Science, Computer Engineering, or a similar technical field.</li>
+</ul>
+<h2>You Will</h2>
+<ul>
+<li><strong>Set the technical direction:</strong> Own the design and implementation of Roblox’s core agent infrastructure, and scale it to serve every internal and external customer.</li>
+<li><strong>Drive reliability and security: </strong>Keep long-running agents alive through deploys, restarts, and outages. Run untrusted code in sandboxes that keep credentials out of the agent’s reach and control what it can reach on the network. Define the SLOs and observability that hold the platform to account.</li>
+<li><strong>Raise the bar: </strong>Keep learning and experimenting with agentic workflows, and bring what works to the team and the wider Foundation AI org.</li>
+<li><strong>Align across the org: </strong>Partner with Security, Engineering Efficiency, and Infrastructure so the agent platform and the systems it depends on are built in the same direction.</li>
+<li><strong>Multiply the team:</strong> Mentor senior engineers, lead design reviews, and push how far agents can build the agent platform itself.</li>
+</ul>
+<h2>Nice to Have</h2>
+<ul>
+<li>Security experience with systems that run untrusted code: sandbox and container isolation (gVisor, Firecracker, microVMs), Kubernetes hardening, network segmentation and egress control.</li>
+<li>Experience working with Temporal, AWS, and self-hosted models.</li>
+<li>Experience building and deploying production systems on Kubernetes, using GitOps and Argo CD.</li>
+<li>Contributions to open source or experience building your own product with real user traction.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$278,530</span><span class=""divider"">&mdash;</span><span>$345,040 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8259270?gh_jid=8259270,,278530,345040,USD,yearly,false,false,30,published,2026-10-12,
+"Security Engineer, Infrastructure",fulltime,Nuro,,,onsite,"Mountain View, California (HQ)",,"<p><strong>Who We Are&nbsp;</strong></p>
+<p>Nuro is a self-driving technology company on a mission to make autonomy accessible to all. Founded in 2016, Nuro is building the world’s most scalable driver, combining cutting-edge AI with automotive-grade hardware. Nuro licenses its core technology, the Nuro Driver™, to support a wide range of applications, from robotaxis and commercial fleets to personally owned vehicles. With technology proven over years of self-driving deployments, Nuro gives the automakers and mobility platforms a clear path to AVs at commercial scale, empowering a safer, richer, and more connected future.</p>
+<p><strong>About the Role<br><br></strong>As an Infrastructure Security Engineer, you will increase the security of Nuro’s core infrastructure used to develop and operate our autonomous delivery service. You will need to leverage your technical skills to create cross-functional strategic outcomes for Nuro. You will need to use good engineering judgment when evaluating and fixing both real and theoretical vulnerabilities. You work closely with development teams and can build systems. Your work contributes directly to the safety and security of the people in the communities we operate in. You’re a collaborative thinker with an ownership mindset, and thrive in fast-paced and collaborative environments. As a member of Nuro’s Security team, you will work on projects that impact all areas of security, from offensive testing to detection and response.</p>
+<p><strong>About the Work<br></strong></p>
+<ul>
+<li>Assess and secure Nuro and protect user data.&nbsp;</li>
+<li>Evaluate and verify engineering teams' vulnerability remediations (PR review or other evaluations)</li>
+<li>Design and build security tooling and infrastructure for use Nuro’s engineers</li>
+<li>Design and implement core security infrastructure like authentication and authorization systems, pipelines and automation for security incident detection and response, PKI, and others</li>
+</ul>
+<p><strong>About You<br></strong></p>
+<ul>
+<li>Expert in one or more core domains: Securely using a public cloud, securing corporate networks and endpoints, or application security&nbsp;</li>
+<li>Software development skills, preferably in Python, Go, or C++</li>
+<li>You have start-up DNA: You have demonstrated an ability to thrive in the ambiguity of a dynamic, start-up environment or have the DNA to do so</li>
+<li>Excellent communication, presentation, interpersonal, and analytical skills; the ability to communicate complex interaction concepts and risks clearly and persuasively in a highly eng-driven environment</li>
+</ul>
+<p><strong>Bonus Points</strong>&nbsp;<em><br></em></p>
+<ul>
+<li>Demonstrated ability to exploit vulnerabilities, e.g., winning or placing in Capture the Flags, 0-Days/CVEs, or conference talks on security research.</li>
+<li>Experience with:</li>
+<ul>
+<li>Reverse Engineering software using IDA Pro, Ghidra, Radare, Frida, or other tools</li>
+<li>Software or hardware development&nbsp;</li>
+<li>Developing Systems Engineering requirements and verification statements</li>
+<li>Attacking embedded, real-time, safety, or flight-critical systems</li>
+<li>CAN, Automotive Ethernet, or other vehicle buses</li>
+<li>Physical security assessments&nbsp;</li>
+<li>Automotive systems, especially autonomous vehicles</li>
+<li>Building, evaluating, designing, and shipping hardware products</li>
+</ul>
+<li>Scaling Kubernetes and/or Google Cloud security best practices</li>
+</ul>
+<p>At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $160,360 and $240,540 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.</p>
+<p><em><span style=""font-weight: 400;"">At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.</span></em></p>",https://nuro.ai/careersitem?gh_jid=7702403,,,,,,false,false,30,published,2026-10-12,
+Senior / Staff Machine Learning Engineer - 3D Sensor Simulation,fulltime,Zoox,,,hybrid,"Foster City, CA",,"<div>
+<p>The Zoox 3D Sensor Simulation team’s work is at the core of creating in-the-loop simulation and high fidelity synthetic data for training and testing autonomous vehicle AI. We are looking for a machine learning professional with experience applying ML to sensor data, such as LiDAR, radar, and cameras.</p>
+<p>This role lies at the intersection of machine learning and 3D simulation at Zoox, ranging from learned sensor models to neural 3D reconstruction. By improving the realism of simulated sensors (lidar, radar, and cameras), you’ll enable the Zoox robotics autonomy stack to learn, improve, and enhance the mobility of humans.</p>
+</div><h3>In this role, you will:</h3><ul>
+<li>Design, train, and validate ML models that improve the realism of simulated lidar, radar, and camera data in autonomous vehicle (AV) simulation pipelines.</li>
+<li>Collaborate with Synthetic Data and HIL Sim teams to integrate 3DGS and NeRF-based 3D reconstruction with simulation of all sensor modalities.</li>
+<li>Build and curate training datasets from real and simulated sensor data, including GenAI-based data augmentation.</li>
+<li>Partner with Sim V&amp;V and Perception engineers to define sensor realism metrics and close the sim-to-real gaps with the greatest impact on autonomy.</li>
+<li>Mentor engineers and interns, and establish best practices for training and deploying ML on Zoox sensor data.</li>
+</ul><h3>Qualifications:</h3><ul><div>
+<ul style=""margin-top: 0px; margin-bottom: 0px; padding-inline-start: 48px;"">
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;""><span style=""font-size: 11pt;"">2+ years of prior experience as a Technical Lead</span></li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">5+ years of experience developing ML models in Python with PyTorch or TensorFlow</span></p>
+</li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Industry experience applying ML to sensor data (lidar, radar, and/or cameras)</span></p>
+</li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Solid understanding of customizing, tuning, and validating ML training pipelines</span></p>
+</li>
+
+</ul></div></ul><h3>Bonus Qualifications:</h3><ul>
+<li>
+<p>Experience with generative techniques such as diffusion, flow matching, or VAEs</p>
+</li>
+<li>
+<p>Experience with 3D reconstruction (3DGS, NeRFs) or differentiable rendering</p>
+</li>
+<li>
+<p>Prior experience developing autonomy in AVs or other robotics and computer vision&nbsp;</p>
+</li>
+</ul><div><b>About Zoox</b></div><div>Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.</div><div><br></div><div><a class=""postings-link"" href=""https://www.linkedin.com/company/zoox-inc"">Follow us on LinkedIn</a></div><div><br></div><div><b>Accommodations</b></div><div>If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.</div><div><br></div><div><i><b>A Final Note:</b></i></div><div><i>You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.</i></div>",https://jobs.lever.co/zoox/d6748d5e-b0ee-424b-b303-c5688713662a,,242000,348000,USD,yearly,false,false,30,published,2026-10-12,
+Machine Learning Engineer - 3D Sensor Simulation,fulltime,Zoox,,,hybrid,"Foster City, CA",,"<div>
+<p>The Zoox 3D Sensor Simulation team’s work is at the core of creating in-the-loop simulation and high fidelity synthetic data for training and testing autonomous vehicle AI. We are looking for a machine learning professional with experience applying ML to sensor data, such as LiDAR, radar, and cameras.</p>
+<p>This role lies at the intersection of machine learning and 3D simulation at Zoox, ranging from learned sensor models to neural 3D reconstruction. By improving the realism of simulated sensors (lidar, radar, and cameras), you’ll enable the Zoox robotics autonomy stack to learn, improve, and enhance the mobility of humans.</p>
+</div><h3>In this role, you will:</h3><ul><div>
+<ul style=""margin-top: 0px; margin-bottom: 0px; padding-inline-start: 48px;"">
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Design, train, and validate ML models that improve the realism of simulated lidar, radar, and camera data in autonomous vehicle (AV) simulation pipelines.</span></p>
+</li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Collaborate with Synthetic Data and HIL Sim teams to integrate 3DGS and NeRF-based 3D reconstruction with simulation of all sensor modalities.</span></p>
+</li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Build and curate training datasets from real and simulated sensor data, including GenAI-based data augmentation.</span></p>
+</li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Partner with Sim V&amp;V and Perception engineers to define sensor realism metrics and close the sim-to-real gaps with the greatest impact on autonomy.</span></p>
+</li>
+<li style=""font-size: 11pt; font-family: Arial, sans-serif;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 11pt;"">Mentor engineers and interns, and establish best practices for training and deploying ML on Zoox sensor data.</span></p>
+</li>
+
+</ul></div></ul><h3>Qualifications:</h3><ul>
+<li><span style=""font-size: 11pt;"">3+ years of experience developing ML models in Python with PyTorch or TensorFlow</span></li>
+<li><span style=""font-size: 11pt;"">Industry experience applying ML to sensor data (lidar, radar, and/or cameras)</span></li>
+<li><span style=""font-size: 11pt;"">Solid understanding of customizing, tuning, and validating ML training pipelines</span></li>
+</ul><h3>Bonus Qualifications:</h3><ul>
+<li>Experience with generative techniques such as diffusion, flow matching, or VAEs</li>
+<li>Experience with 3D reconstruction (3DGS, NeRFs) or differentiable rendering</li>
+<li>Prior experience developing autonomy in AVs or other robotics and computer vision&nbsp;</li>
+</ul><div><b>About Zoox</b></div><div>Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.</div><div><br></div><div><a class=""postings-link"" href=""https://www.linkedin.com/company/zoox-inc"">Follow us on LinkedIn</a></div><div><br></div><div><b>Accommodations</b></div><div>If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.</div><div><br></div><div><i><b>A Final Note:</b></i></div><div><i>You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.</i></div>",https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f,,189000,283000,USD,yearly,false,false,30,published,2026-10-12,
+Forward Deployed Software Engineer - US Government,fulltime,Palantir,,,onsite,"Norfolk, VA",,"<div><strong><span style=""font-size: 18px;"">A World-Changing Company</span></strong></div>
+<div>&nbsp;</div>
+<div>Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.</div><div><br></div><div><strong style=""font-size: 18px;"">The Role</strong></div>
+<div>&nbsp;</div>
+<div>Forward Deployed Software Engineers (FDSEs) work directly with customers to quickly understand their greatest problems and design and implement solutions to use data against them. Our customers rely on Palantir’s platforms for some of their most critical operations, and projects often start with an open ended question like “Why are we delaying so many flights?” or “How can we better identify instances of money laundering?” As an FDSE, you’ll apply your problem solving ability, creativity, and technical skills to help organizations use their data to drive a real impact in the world. You’ll have the opportunity to gain rare insight into and contribute to some of the world’s most important industries and institutions.<br><br>As an FDSE your responsibilities look similar to those of a startup CTO: you’ll work in small teams with minimal supervision and own end-to-end execution of high stakes projects. Your day might span discussing architecture with fellow engineers, wrangling massive-scale data, coding a custom web app, speaking with customer executives, or establishing strategy for your team. <br><br>Whether you aspire to be an entrepreneur or an engineering leader, we believe Palantir is the best place — with the best colleagues — to learn how. You’ll learn how to unpack a problem and understand the costs and consequences of its solution. You’ll learn new technologies and languages, and even develop them yourself. You’ll work autonomously and make decisions independently, within a community that will support and challenge you as you grow and develop.</div><h3>Our Principles </h3><ul>
+<li>Impact: We take on meaningful and challenging projects that change the world for the better.</li>
+<li>Ownership: We see projects through from beginning to end, working through any obstacles we may encounter.</li>
+<li>Collaboration: We work internally with people from a variety of backgrounds — such as other FDSEs, product teams, and Deployment Strategists. We also work externally with our customers, often on site, to understand and solve their problems.</li>
+<li>Trust: We trust each other to effectively manage time and priorities and give people the space to think for themselves.</li>
+<li>Growth: We encourage ourselves and our peers to seek new challenges and opportunities for growth, as well as find new ways to innovate and share knowledge.</li>
+<li>Learning: We often face entirely novel problems where we need to pick up a lot of new knowledge and learn how to use it to make progress. We believe experiential learning is one of the best teachers.</li>
+</ul><h3>What We Value</h3><ul>
+<li>Strong engineering background, preferred in fields such as Computer Science, Mathematics, Software Engineering, Physics.</li>
+<li>Experience with logistics, materiel, sustainment, aviation, or readiness analysis is a plus.</li>
+<li>Familiarity with data structures, storage systems, cloud infrastructure, front-end frameworks, and other technical tools.</li>
+<li>Understanding of how technical decisions impact the user of what you’re building.</li>
+<li>Strong coder with demonstrated proficiency in programming languages such as Python, Java, C++, TypeScript/JavaScript, or similar.</li>
+<li>Demonstrated ability to collaborate effectively in teams of technical and non-technical individuals, and comfortable working in a rapidly changing environment with dynamic objectives and iteration with users.</li>
+<li>Demonstrated ability to continuously learn, work independently, and make decisions with minimal supervision.</li>
+<li>Willingness and interest to travel as needed.</li>
+</ul><h3>What We Require</h3><ul>
+<li>Active US Security Clearance at or above the Secret level.</li>
+</ul><div><strong style=""font-size: 18px;"">Salary</strong></div>
+<div>&nbsp;</div>
+<div>The estimated salary range for this position is estimated to be $135,000 - $200,000/year. Total compensation for this position may also include Restricted Stock units, sign-on bonus and other potential future incentives. Further note that total compensation for this position will be determined by each individual’s relevant qualifications, work experience, skills, and other factors. This estimate excludes the value of any potential sign-on bonus; the value of any benefits offered; and the potential future value of any long-term incentives.</div><div><br></div><div>Our benefits aim to promote health and wellbeing across all areas of Palantirians’ lives. We work to continuously improve our offerings and listen to our community as we design and update them. The list below details our available benefits and some of the perks that can be enjoyed as an employee of Palantir Technologies.</div>
+<div>&nbsp;</div>
+<div><strong><span style=""font-size: 18px;"">Benefits</span></strong></div>
+<div>&nbsp;</div>
+<div>• &nbsp;Employees (and their eligible dependents) can enroll in medical, dental, and vision insurance as well as voluntary life insurance</div>
+<div>• &nbsp;Employees are automatically covered by Palantir’s basic life, AD&amp;D and disability insurance</div>
+<div>• &nbsp;Commuter benefits</div>
+<div>• &nbsp;Relocation assistance</div>
+<div>• &nbsp;Take what you need paid time off, not accrual based</div>
+<div>• &nbsp;2 weeks paid time off built into the end of each year (subject to team and business needs)</div>
+<div>• &nbsp;10 paid holidays throughout the calendar year</div>
+<div>• &nbsp;Supportive leave of absence program including time off for military service and medical events</div>
+<div>• &nbsp;Paid leave for new parents and subsidized back-up care for all parents</div>
+<div>• &nbsp;Fertility and family building benefits including but not limited to adoption, surrogacy, and preservation</div>
+<div>• &nbsp;Stipend to help with expenses that come with a new child</div>
+<div>• &nbsp;Employees can enroll in Palantir’s 401k plan</div>
+<div>&nbsp;</div>
+<div><strong><span style=""font-size: 18px;"">Life at Palantir</span></strong></div>
+<div>&nbsp;</div>
+<div>We want every Palantirian to achieve their best outcomes, that’s why we celebrate individuals’ strengths, skills, and interests, from your first interview to your longterm growth, rather than rely on traditional career ladders. Paying attention to the needs of our community enables us to optimize our opportunities to grow and helps ensure many pathways to success at Palantir. Promoting health and well-being across all areas of Palantirians’ lives is just one of the ways we’re investing in our community. Learn more at <a href=""https://www.palantir.com/careers/life-at-palantir/"">Life at Palantir</a> and note that our offerings may vary by region.</div>
+<div>&nbsp;</div>
+<div>In keeping consistent with Palantir’s values and culture, we believe employees are “better together” and in-person work affords the opportunity for more creative outcomes. Therefore, we encourage employees to work from our offices to foster connectivity and innovation. Many teams do offer hybrid options (WFH a day or two a week), allowing our employees to strike the right trade-off for their personal productivity. Based on business need, there are a few roles that allow for “Remote” work on an exceptional basis. If you are applying for one of these roles, you must work from the state in which you are employed. If the posting is specified as Onsite, you are required to work from an office.</div>
+<div>&nbsp;</div>
+<div>If you want to empower the world's most important institutions, you belong here. Palantir values excellence regardless of background. We are proud to be an Equal Opportunity Employer for all, including but not limited to Veterans and those with disabilities. Palantir is committed to making the application and hiring process accessible to everyone and will provide a reasonable accommodation for those living with a disability. If you need an accommodation for the application or hiring process<em>, </em>please <a href=""mailto:accommodations@palantir.com"">reach out</a> and let us know how we can help.</div>
+<div>&nbsp;</div>
+<div><em>Please note that you will never be asked to submit a payment or share financial information to participate in our interview process. If you suspect that you've been contacted by a scammer, we recommend you cease all communication with the individual and consider reporting them to the relevant authorities, such as the US <a href=""https://www.ic3.gov/"">FBI Internet Crime Complaint Center (IC3)</a>.</em><br><br><em>If you would like to understand more about how your personal data will be processed by Palantir, please see our <a href=""https://www.palantir.com/privacy-and-security/candidate-privacy-notice/"">Privacy Policy</a>.</em></div>",https://jobs.lever.co/palantir/5b0f37e6-8569-4a62-9e38-c5a4edc67dcf,,,,,,false,false,30,published,2026-10-12,
+"Senior Software Engineer, Pose",fulltime,Nuro,,,onsite,"Mountain View, California (HQ)",,"<p><strong>Who We Are&nbsp;</strong></p>
+<p>Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform: self-driving for all roads and all rides.<br><br>Founded in 2016, Nuro is a physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles, use cases, and markets. Powered by the Nuro Driver™, our universal autonomy platform enables the global mobility ecosystem to deploy autonomy at scale, from robotaxis and logistics fleets to personal vehicles.<br><br>With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions of autonomous vehicles powered by our technology help make everyday life safer, easier, and more connected.<br><br>Nuro has raised over $2B in capital from Uber, NVIDIA, Google, Softbank, Fidelity, T. Rowe Price, and other leading investors.</p>
+<p><strong>About the Role<br></strong></p>
+<p>Our robotics team is growing and we are looking for a Senior Software Engineer to join our Pose team. You will be working on challenging problems in the design and implementation of the pose estimation system running on our current and future robots. We're searching for an experienced engineer with deep experience building robust pose estimation systems that work with real data in uncertain environments, and a strong desire to contribute to the future of robot navigation for logistics and transportation.</p>
+<p><strong>About the Work<br></strong></p>
+<ul>
+<li>Deliver high-quality, real-time vehicle pose estimation software that power the next generation of mobile robots.</li>
+<li>Research, develop, and deploy state of the art, safe and reliable (fail-operational) vehicle pose estimation algorithms.</li>
+<li>Analyze and characterize the accuracy and performance of pose estimation algorithms on a variety of platforms.</li>
+<li>Build well-tested C/C++ software and deploy and test on our robotic platforms and in simulation.</li>
+<li>Collaborate with stakeholders across autonomy, hardware, and systems teams on sensor selection and architectures for next generation vehicles.</li>
+</ul>
+<p><strong>About You<br></strong></p>
+<ul>
+<li>You have a PhD and/or Masters Degree in computer science, electrical engineering, robotics, or related field.</li>
+<li>You have a deep understanding of state estimation, probabilistic filtering, 3D geometry.</li>
+<li>You have experience developing pose estimation algorithms with sensors such as IMU, motor resolvers or encoders, GPS, etc., and sensor fusion.</li>
+<li>You have 3+ years of industry experience as a software engineer.</li>
+<li>Strong C/C++ programming skills, developing well-tested, safety critical software.</li>
+<li>Hands-on experience developing sensor fusion or filtering algorithms for AV, drones, or similar applications.</li>
+</ul>
+<p><strong>Bonus Points</strong>&nbsp;<em><br></em></p>
+<ul>
+<li>Experience developing software for embedded systems in C.</li>
+<li>Experience working with AV safety standards, and redundant, fault-tolerant systems.</li>
+<li>Proficiency with Python.</li>
+</ul>
+<p><em>At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected pay range is between $193,930 and $291,150 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.</em></p>
+<p><em><span style=""font-weight: 400;"">At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics. #LI-DNP</span></em></p>",https://nuro.ai/careersitem?gh_jid=8263455,,,,,,false,false,30,published,2026-10-12,
+"Principal Machine Learning Platform Engineer, Foundation AI",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>ML Platform powers hundreds of use cases and billions of inferences per day across Discovery, Safety, Economy, and Creation. We build the primitives that let teams train, evaluate, deploy, and operate models quickly and safely—so a new ML idea can reach production in weeks or less. We’re looking for a Principal Platform Engineer who treats <em>platform as a product</em>: someone who can turn complex ML/AI infrastructure into clear, durable APIs, SDKs and easy-to-use CLIs/UIs that our internal developers love.</p>
+<p>This role blends product thinking, developer experience, backend engineering, and infrastructure at scale. Hands‑on ML experience is a plus; a track record of building internal platforms that developers love is a must.</p>
+<h2><strong>You Are</strong></h2>
+<ul>
+<li>Have 10+ years of professional experience and have a wealth of system design experience upon which to draw to build a scalable, reliable ML platform for all of Roblox.</li>
+<li>A Code Machine; you love not only to design and communicate ideas but also to actually ship product. You obsess about user feedback, and constantly drive towards getting platform features in customers hands.</li>
+<li>Proficient in API design and developer experience—gRPC/REST APIs, SDKs, CLIs, and simple UIs that developers love to use.&nbsp;</li>
+<li>Good to have - experience with the end‑to‑end ML model lifecycle such as model serving, training, model CI/CD, and GPU resources management, and have built ML platform features that are delightful to use.&nbsp;</li>
+<li>You're passionate about infrastructure‑as‑code and automating painful manual processes. You push for platform solutions that don’t leave on-call teams carrying the burden of design choices.</li>
+<li>Passionate about supporting ML engineers to meet and understand their needs, and translating them into clean, durable platform abstractions.</li>
+<li>A clear communicator who excels at both written and verbal communication across differing levels of technical detail.&nbsp;</li>
+<li>Bachelor's degree in Computer Science, Computer Engineering, Data Science, or a similar technical field.</li>
+</ul>
+<h2><strong>You Will</strong></h2>
+<ul>
+<li>Own platform as a product and set direction end to end: Define requirements, write RFDs, and ship APIs, SDKs, CLIs, and UIs that make ML@Roblox easy to adopt.</li>
+<li>Bootstrap and maintain core ML Platform components: Serving Layer, Model Registry, Pipeline Orchestrator, and Training/Inference control planes.</li>
+<li>Set technical strategy and oversee development of high scale and reliable infrastructure systems, with clear SLOs for latency, availability, and cost.&nbsp;</li>
+<li>Design great developer experiences with paved‑road templates, golden paths, opinionated defaults, and clear docs to reduce time‑to‑first‑production.&nbsp;</li>
+<li>Instrument the platform to measure adoption, friction, reliability, and cost; use data to prioritize roadmap and validate outcomes.&nbsp;</li>
+<li>Partner across organizations (ML Engineering, Data Science, Infra/SRE, Security, Finance) to optimize performance, safety, and spend, especially for GPU‑intensive training and high‑QPS inference.&nbsp;</li>
+<li>Propose and implement new platform tooling to improve time to production for MLEs across the full ML lifecycle.</li>
+<li>Stay abreast of industry trends in machine learning and infrastructure to ensure the adoption of leading‑edge technologies and practices.&nbsp;</li>
+<li>Mentor junior and senior engineers, lead design reviews, and drive cross‑team architectural decisions that last.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$295,250</span><span class=""divider"">&mdash;</span><span>$345,050 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8233722?gh_jid=8233722,,295250,345050,USD,yearly,false,false,30,published,2026-10-12,
+Senior Avionics Test Engineer,fulltime,Relativity Space,,,onsite,"Long Beach, California, United States",,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">At Relativity Space, we’re building rockets to serve today’s needs and tomorrow’s breakthroughs. Our&nbsp;Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch&nbsp;capacity. But that’s just the start. Achieving commercial success with Terran R will unlock new&nbsp;opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond&nbsp;the known.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven’t been solved before, helping develop a rocket, a factory, and a business from the ground up. Whether you’re in propulsion, manufacturing, software, avionics, or a corporate function, you’ll collaborate across teams, shape decisions, and see your work come to life in record time. Relativity is a place where creativity and </span><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">technical rigor go hand in hand, and your voice will help define the stories we’re writing together. Now&nbsp;is a unique moment in time where it’s early enough to leave your mark on the product, the process, and&nbsp;the culture, but far enough along that Terran R is tangible and picking up momentum. The most&nbsp;meaningful work of your career is waiting. Join us.</span></p></div><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>About The Team:&nbsp;</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">The Avionics Test &amp; Operations team is responsible for testing avionics hardware and systems across the entire product lifecycle of Terran R: component-, subsystem-, and vehicle-level. As an Avionics Test Engineer at Relativity Space, you will be responsible for designing, developing, and executing avionics testing strategies for our rocket systems. This includes working closely with the avionics design team to identify and troubleshoot any issues and developing automation and testing infrastructure to improve efficiency and effectiveness.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>About The Role:&nbsp;</strong></span></p>
+<ul>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Develop frameworks and infrastructure to conduct qualification and acceptance testing of Avionics components on the Terran R launch vehicle&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Design equipment to facilitate Avionics component testing: simulation circuits, auxiliary test equipment, test harnesses, mechanical fixtures and enclosures, and system validation tools&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Work with hardware design engineers and software engineers to derive test requirements and methodologies&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Create and maintain test plans and procedures for avionics systems</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Integrate, commission, and operate test rack hardware and software to support component- and system-level functional testing&nbsp;</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>About You:&nbsp;</strong>&nbsp;</span></p>
+<ul>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Undergraduate or graduate degree (BS/MS/PhD) in Electrical Engineering, Computer Engineering, Computer Science, Aerospace Engineering, or a related field</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">+5 years of experience with electronics hardware simulation or test&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with data acquisition and control system platforms such as NI, Beckhoff, or similar&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Experience working with electronics test equipment such as power supplies, DMMs, oscilloscopes, signal generators, and electronic loads&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with common communication protocols such as Ethernet, CAN, UART, SPI, etc.&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Strong communication and interpersonal skills</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>Nice to haves, but not required</strong>:</span></p>
+<ul>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Experience with a schematic capture &amp; PCB design tool such as Altium Designer&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Experience with analog sensors such as pressure transducers, RTDs, and accelerometers&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with embedded software development and integration for avionics systems&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with scripting languages such as Python or MATLAB for data acquisition/recording and analysis&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with wire harness design&nbsp;</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with CAD tools such as NX</span></li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 14px;"">At Relativity Space, we are committed to transparency and fairness in our compensation practices. Actual compensation will be determined based on experience, qualifications, and other job-related factors.</span><br><br><span style=""font-size: 14px;"">Compensation is only one part of our total rewards package. Relativity Space offers competitive salary and equity, a generous PTO and sick leave policy, parental leave, an annual learning and development stipend, and more!&nbsp;To see some of the benefits &amp; perks we offer, please visit <a href=""https://px.sequoia.com/relativityspace"">here.</a></span></p></div><div class=""title"">Hiring Range:</div><div class=""pay-range""><span>$148,000</span><span class=""divider"">&mdash;</span><span>$222,000 USD</span></div></div></div><div class=""content-conclusion""><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.</strong></span></p>
+<p><em><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>If you need a reasonable accommodation, please contact us at <a href=""mailto:accommodations@relativityspace.com"">accommodations@relativityspace.com</a>.</strong></span></em></p>
+<p><em><strong><span style=""font-size: 10pt;"">Please note: Relativity Space does not accept unsolicited resumes, candidate profiles, or referrals from recruitment agencies or search firms. Any unsolicited submission - via email, our website, social media, or directly to an employee - will be deemed the property of Relativity Space, and no fee will be owed absent a current, fully executed agreement with Talent Acquisition that specifically authorizes submissions for the applicable role.</span></strong></em></p></div>",https://boards.greenhouse.io/relativity/jobs/8884190002?gh_jid=8884190002,,148000,222000,USD,yearly,false,false,30,published,2026-10-12,
+"Senior Avionics Systems Test Engineer, Operations",fulltime,Relativity Space,,,onsite,"Long Beach, California, United States",,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">At Relativity Space, we’re building rockets to serve today’s needs and tomorrow’s breakthroughs. Our&nbsp;Terran R vehicle will deliver customer payloads to orbit, meeting the growing demand for launch&nbsp;capacity. But that’s just the start. Achieving commercial success with Terran R will unlock new&nbsp;opportunities to advance science, exploration, and innovation, pioneering progress that reaches beyond&nbsp;the known.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Joining Relativity means becoming part of something where autonomy, ownership, and impact exist at every level. Here, you're not just executing tasks; you're solving problems that haven’t been solved before, helping develop a rocket, a factory, and a business from the ground up. Whether you’re in propulsion, manufacturing, software, avionics, or a corporate function, you’ll collaborate across teams, shape decisions, and see your work come to life in record time. Relativity is a place where creativity and </span><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">technical rigor go hand in hand, and your voice will help define the stories we’re writing together. Now&nbsp;is a unique moment in time where it’s early enough to leave your mark on the product, the process, and&nbsp;the culture, but far enough along that Terran R is tangible and picking up momentum. The most&nbsp;meaningful work of your career is waiting. Join us.</span></p></div><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong><span data-contrast=""none"">About the Team:&nbsp;</span></strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span class=""NormalTextRun SCXW61389752 BCX0"">The Avionics team is responsible for all aspects of the electrical design on the rocket, from electronics, interconnects, associated mechanical design, testing and initial production. This team's scope includes the flight computers, power systems, RF systems, PCB design, autonomous flight safety systems, and telemetry. This team works on complex electrical systems that require modularity and&nbsp;</span><span data-contrast=""none""><span class=""ContextualSpellingAndGrammarError SCXW61389752 BCX0"">flexibility, and</span><span class=""NormalTextRun SCXW61389752 BCX0"">&nbsp;are critical to the successful launch of Terran R, and beyond!&nbsp;</span></span><strong><span data-contrast=""none""><br></span></strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong><span data-contrast=""none"">About the Role:</span></strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span data-contrast=""none"">The Avionics Test &amp; Operations team is responsible for testing avionics hardware and systems across the entire product lifecycle of Terran R: component-, subsystem-, and vehicle-level. As an Avionics Test Engineer at Relativity Space, you will be responsible for designing, developing, and executing avionics testing strategies for our rocket systems. This includes working closely with the avionics design team to identify and troubleshoot any issues, and developing automation and testing infrastructure to improve efficiency and effectiveness.</span></span></p>
+<ul>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Responsible engineer for avionics system-level integration, design validation, test, and operations</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Coordinate test efforts to validate avionics system and subsystem design, including power system validation, fault tolerance and isolation behavior, vehicle network behavior, software validation, etc.</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Develop vehicle-level avionics CONOPs, go/no-go criteria, system automation, and operator manuals</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Support the development and operation of Avionics integrated system testbeds</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Support on-console test operations and data review for the avionics system during stage-level test and launch operations</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong><span data-contrast=""none"">About You:</span></strong></span></p>
+<ul>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Undergraduate or graduate degree (BS/MS/PhD) in Electrical Engineering, Computer Engineering, Computer Science, Aerospace Engineering, or a related field</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">5+ years experience with integrated systems test, such as flight test, hardware or software design validation, or development of hardware in the loop test platforms</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Understanding of engineering requirements capture and the verification/validation test planning process</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Experience testing, validating, and troubleshooting complex integrated electrical and software systems</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Experience with scripting languages such as Python or MATLAB for data acquisition/recording and analysis</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong><span data-contrast=""none"">Nice to haves but not required:&nbsp;</span></strong><span data-ccp-props=""{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></span></p>
+<ul>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with wire harness design tools such as Zuken</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with CAD tools such as NX and Teamcenter</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with a PCB design modeling tool such as Altium Designer</span></li>
+<li style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;"">Familiarity with common communication protocols such as Ethernet, CAN, UART, SPI, etc.</span></li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 14px;"">At Relativity Space, we are committed to transparency and fairness in our compensation practices. Actual compensation will be determined based on experience, qualifications, and other job-related factors.</span><br><br><span style=""font-size: 14px;"">Compensation is only one part of our total rewards package. Relativity Space offers competitive salary and equity, a generous PTO and sick leave policy, parental leave, an annual learning and development stipend, and more!&nbsp;To see some of the benefits &amp; perks we offer, please visit <a href=""https://px.sequoia.com/relativityspace"">here.</a></span></p></div><div class=""title"">Hiring Range:</div><div class=""pay-range""><span>$148,000</span><span class=""divider"">&mdash;</span><span>$222,000 USD</span></div></div></div><div class=""content-conclusion""><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.</strong></span></p>
+<p><em><span style=""font-family: arial, helvetica, sans-serif; font-size: 10pt;""><strong>If you need a reasonable accommodation, please contact us at <a href=""mailto:accommodations@relativityspace.com"">accommodations@relativityspace.com</a>.</strong></span></em></p>
+<p><em><strong><span style=""font-size: 10pt;"">Please note: Relativity Space does not accept unsolicited resumes, candidate profiles, or referrals from recruitment agencies or search firms. Any unsolicited submission - via email, our website, social media, or directly to an employee - will be deemed the property of Relativity Space, and no fee will be owed absent a current, fully executed agreement with Talent Acquisition that specifically authorizes submissions for the applicable role.</span></strong></em></p></div>",https://boards.greenhouse.io/relativity/jobs/8884189002?gh_jid=8884189002,,148000,222000,USD,yearly,false,false,30,published,2026-10-12,
+"Sr. Security Engineer, Enterprise Security",fulltime,Databricks,,,remote,Remote - California,United States,"<p data-pm-slice=""1 1 []"">RDQ427R608</p>
+<p data-renderer-start-pos=""1648"">While candidates in the listed location(s) are encouraged for this role, candidates in other US locations will be considered.</p>
+<p>---</p>
+<div>
+<div>
+<div>
+<div>
+<div>
+<h2>About the Team</h2>
+<p>The Enterprise Security team at Databricks is responsible for securing the corporate environment, including the SaaS platforms, internal tools, integrations, automation workflows, and AI-adjacent systems that Databricks employees and operations depend on.</p>
+<p>We work at the intersection of enterprise architecture, security engineering, and business enablement, partnering with IT, Engineering, Legal, Privacy, and Procurement to surface risk early, set enforceable security standards, and enable the business to operate securely at scale.</p>
+<div><hr></div>
+<h2>The Role</h2>
+<p>As a <strong>Sr. Security Engineer</strong> on the Enterprise Security team, you turn security requirements into working protections across Databricks' enterprise environment.</p>
+<p>You implement, integrate, test, and improve security controls across enterprise applications, identity, endpoint, network, SaaS, and data-security systems. You bring strong hands-on engineering experience, developing automation and reusable capabilities that strengthen preventive controls, improve security coverage, and reduce repetitive manual work.</p>
+<p>You work closely with security domain leads, IT, and platform owners to translate approved security designs into practical implementations. Your focus is on delivering reliable controls, automating recurring security checks and workflows, and continuously validating that protections remain effective as enterprise systems evolve.</p>
+<div><hr></div>
+<h2>The Impact You Will Have</h2>
+<h3>Security Control Engineering &amp; Implementation</h3>
+<ul>
+<li>
+<p>Implement and improve preventive security controls across enterprise systems, translating approved security requirements into tested, operational protections.</p>
+</li>
+<li>
+<p>Partner with security domain leads, IT, and platform owners to implement access, configuration, endpoint, network, and data-protection guardrails.</p>
+</li>
+<li>
+<p>Develop reusable technical implementations and secure configuration patterns that improve consistency and reduce recurring security gaps.</p>
+</li>
+</ul>
+<h3>Security Automation &amp; Integrations</h3>
+<ul>
+<li>
+<p>Build and maintain security automation using Python, Go, APIs, Terraform, or comparable technologies to improve control enforcement and operational efficiency.</p>
+</li>
+<li>
+<p>Automate recurring configuration checks, access validation, evidence collection, and remediation workflows to reduce dependency on manual security processes.</p>
+</li>
+<li>
+<p>Develop and integrate AI-assisted and agent-based security automation to streamline recurring reviews, control validation, and remediation workflows, with appropriate access controls, testing, and auditability.</p>
+</li>
+<li>
+<p>Integrate security platforms and enterprise systems to streamline established review and approval workflows, surface actionable findings, and support consistent enforcement.</p>
+</li>
+</ul>
+<h3>Continuous Control Validation &amp; Remediation</h3>
+<ul>
+<li>
+<p>Develop automated testing, monitoring, and validation capabilities to confirm security controls operate as intended.</p>
+</li>
+<li>
+<p>Identify control gaps, configuration drift, and ineffective enforcement; partner with system owners to implement and validate remediation.</p>
+</li>
+<li>
+<p>Measure improvements in security coverage, control effectiveness, automation reliability, and reduced manual effort.</p>
+</li>
+</ul>
+<h3>Cross-Functional Security Engineering</h3>
+<ul>
+<li>
+<p>Partner with Enterprise Security, IT, Engineering, and business-system owners to deliver security improvements across interconnected enterprise platforms.</p>
+</li>
+<li>
+<p>Troubleshoot complex implementation challenges involving authentication, API integrations, permissions, configurations, and security tooling.</p>
+</li>
+<li>
+<p>Contribute to Security by Design initiatives by translating recurring security requirements into reusable controls, automated checks, and secure defaults.</p>
+</li>
+</ul>
+<div><hr></div>
+<h2>What We Look For</h2>
+<ul>
+<li>
+<p>7+ years of experience in security engineering, enterprise security, infrastructure security, cloud security, or a related field.</p>
+</li>
+<li>
+<p>Demonstrated hands-on experience implementing, integrating, testing, and maintaining security controls in production enterprise environments.</p>
+</li>
+<li>
+<p>Strong programming and automation skills using Python, Go, or comparable languages, including API integrations, infrastructure-as-code, and version control.</p>
+</li>
+<li>
+<p>Experience engineering security controls across one or more domains, such as identity, endpoint, SaaS, cloud, network, or data protection.</p>
+</li>
+<li>
+<p>Strong understanding of authentication, authorization, SSO, OAuth, service identities, API security, secrets management, and least-privilege principles.</p>
+</li>
+<li>
+<p>Experience developing automated security checks, configuration validation, drift detection, and remediation workflows.</p>
+</li>
+<li>
+<p>Hands-on experience building or integrating AI-assisted or agent-based security automation, including appropriate access controls, testing, monitoring, and auditability.</p>
+</li>
+<li>
+<p>Ability to translate approved security requirements into preventive controls, troubleshoot implementation challenges, and validate control effectiveness.</p>
+</li>
+<li>
+<p>Experience applying reliable software engineering practices, including automated testing, CI/CD, error handling, and operational monitoring.</p>
+</li>
+<li>
+<p>Demonstrated ability to independently deliver security engineering improvements, collaborate with Security, IT, and platform owners, and achieve measurable security outcomes.</p>
+</li>
+</ul>
+<div><hr></div>
+<h2>Nice to Have</h2>
+<ul>
+<li>
+<p>Experience implementing security controls across multiple enterprise security domains rather than specializing in a single area.</p>
+</li>
+<li>
+<p>Familiarity with enterprise security platforms and technologies such as Okta, Google Workspace, CrowdStrike, Jamf, Prisma Access, or similar solutions.</p>
+</li>
+<li>
+<p>Experience with specialized policy-as-code frameworks such as Open Policy Agent (OPA), Rego, or comparable enforcement technologies.</p>
+</li>
+<li>
+<p>Experience securing enterprise data and AI platforms, including Databricks or comparable technologies.</p>
+</li>
+<li>
+<p>Experience working in large-scale or rapidly growing cloud and SaaS environments.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div>&nbsp;</div>
+</div>
+</div><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected base salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipated utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Zone 1 Pay Range</div><div class=""pay-range""><span>$167,800</span><span class=""divider"">&mdash;</span><span>$230,800 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 Pay Range</div><div class=""pay-range""><span>$151,000</span><span class=""divider"">&mdash;</span><span>$207,700 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 Pay Range</div><div class=""pay-range""><span>$142,600</span><span class=""divider"">&mdash;</span><span>$196,150 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 4 Pay Range</div><div class=""pay-range""><span>$134,200</span><span class=""divider"">&mdash;</span><span>$184,600 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002,,167800,230800,USD,yearly,false,false,30,published,2026-10-12,
+"Senior Software Engineer, Payments Platform",fulltime,Airbnb,,,onsite,United States,,"<div class=""content-intro""><p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;"">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><strong>The Community You Will Join: </strong></span></p>
+<p>You'll join the Payments Platform Engineering team, which owns everything involved in settling money in Airbnb's global marketplace, from collecting guest payments to paying out hosts. The team builds the platform behind all of Airbnb's lines of business, across infrastructure, core payment services, and user-facing payment experiences. You'll work closely with product managers, data scientists, designers, and operations, as well as engineering teams across Airbnb.</p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><strong>The Difference You Will Make:</strong></span></p>
+<p>You'll design and build the next generation of Airbnb's Payments Platform: scalable, highly available systems that process massive daily transaction volume. Success means shipping reliable, well-instrumented services and product features end-to-end, with strong code quality and observability, while making Airbnb the safest and easiest-to-use payments platform.</p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><strong>A Typical Day:&nbsp;</strong></span></p>
+<ul>
+<li><span style=""color: #000000; font-family: arial, helvetica, sans-serif;"">Design and build service-oriented, modular, observable backend systems with well-defined APIs.<br></span></li>
+<li><span style=""color: #000000; font-family: arial, helvetica, sans-serif;"">Partner with product managers, data scientists, and operations to turn evolving business needs into product features.<br></span></li>
+<li><span style=""color: #000000; font-family: arial, helvetica, sans-serif;"">Take features from ideation through planning, scoping, implementation, and experimental A/B testing.<br></span></li>
+<li><span style=""color: #000000; font-family: arial, helvetica, sans-serif;"">Set up and tune monitoring and alerting to raise the quality and reliability of our systems.<br></span></li>
+<li><span style=""color: #000000; font-family: arial, helvetica, sans-serif;"">Write high-quality, well-tested code and review others' code to uphold engineering best practices.<br></span></li>
+<li><span style=""color: #000000; font-family: arial, helvetica, sans-serif;"">Work with other engineering teams across Airbnb to improve our engineering process and technical foundation.<br></span></li>
+</ul>
+<p><br><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><strong>Your Expertise:</strong></span></p>
+<ul>
+<li>5+ years of backend software engineering experience, ideally in Payments or Fintech.</li>
+<li>Proficiency in Java and/or Kotlin, and comfort working within a microservices environment (RPC frameworks, service IDLs, dependency injection), plus familiarity with React or a similar JavaScript framework.</li>
+<li>Experience with architectural patterns of large, high-scale web applications, such as well-designed APIs, high-volume data pipelines, and efficient algorithms.</li>
+<li>Experience delivering products end-to-end, including A/B testing.</li>
+<li>Commitment to code quality, automated testing, and engineering best practices.</li>
+<li>Strong communication skills and attention to detail, with experience collaborating in cross-functional teams.</li>
+<li>Ability to make data-driven decisions and clearly articulate technical tradeoffs.</li>
+<li>Bachelor's and/or Master's degree, preferably in CS, or equivalent experience.</li>
+</ul>
+<p>&nbsp;</p>
+<p><span style=""color: #000000; font-family: arial, helvetica, sans-serif;""><strong>Your Location:</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><span style=""font-weight: 400;"">This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. </span><a style=""color: #000000;"" href=""https://careers.airbnb.com/"">Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list</a><span style=""font-weight: 400;""> . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.</span></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><strong>Our Commitment To Inclusion &amp; Belonging:</strong></span></p>
+<p><span style=""font-weight: 400; font-family: arial, helvetica, sans-serif; color: #000000;"">Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><span style=""font-weight: 400;"">We strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: </span><a style=""color: #000000;"" href=""mailto:reasonableaccommodations@airbnb.com""><span style=""font-weight: 400;"">reasonableaccommodations@airbnb.com</span></a><span style=""font-weight: 400;"">. Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.&nbsp;</span></span></p>
+<p><span style=""font-weight: 400; font-family: arial, helvetica, sans-serif; color: #000000;"">We ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.</span></p>
+<p><strong>Equal Employment Opportunity</strong>:</p>
+<p>Airbnb values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, gender expression, sexual orientation, or any other legally protected characteristic.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;""><strong><span style=""font-family: arial, helvetica, sans-serif; color: rgb(0, 0, 0);"">How We'll Take Care of You:</span></strong></span></p>
+<p class=""p1""><span style=""font-size: 16px;"">Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=""title"">Pay Range</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$227,000 USD</span></div></div></div><div class=""content-conclusion""><p>&nbsp;</p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @<a href=""http://airbnb.com"">airbnb.com</a> or @<a href=""http://ext.airbnb.com"">ext.airbnb.com</a> email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.</span></p>
+<p>&nbsp;</p></div>",https://careers.airbnb.com/positions/8274802?gh_jid=8274802,,196000,227000,USD,yearly,false,false,30,published,2026-10-12,
+"Android Engineer, Terminal - CA",fulltime,Stripe,,,onsite,"Toronto, CA",,"<h2><strong>Who we are</strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h3><strong>About the team</strong></h3>
+<p>Stripe Terminal helps our users extend their online presence to the physical world. The Terminal team’s mission is to make it as easy for businesses to accept in-person payments as the Stripe API has done for online payments. Stripe was founded to make it easier for developers to accept payments. We’ve solved a small part of that problem, but our ambition is to go much further.&nbsp;</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>You'll build and enhance applications, services, and the OS that run on the physical Terminal devices.&nbsp;</li>
+<li>You'll also build the frameworks for other engineers, both internal and external to Stripe, to develop on our custom platform with ease.</li>
+</ul>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Design, build, and maintain Android apps and SDKs in Kotlin</li>
+<li>Develop Android payment applications for a variety of devices and form factors</li>
+<li>Work with engineers, product managers, designers, and stakeholders across the company to bring new features and products to mobile users</li>
+<li>Collaborate with Android developers who work on the Stripe mobile apps and Stripe Terminal to set best practices for Android development across the company</li>
+<li>Work with user research and product design to understand users and address their needs</li>
+</ul>
+<p>&nbsp;<strong>Who you are</strong></p>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>2+ years of experience in Android development</li>
+<li>Experience working with at least one of the following-&nbsp;Kotlin, Java, Swift, Objective-C, Go, or Python</li>
+</ul>
+<h3><strong>Preferred qualifications</strong></h3>
+<ul>
+<li>Payments expertise or knowledge</li>
+<li>Backend infrastructure or services experience</li>
+<li>Listen well and internalize the best ideas from all over the organization while also setting a vision that others are excited to get behind</li>
+<li>You prefer simple solutions and designs over complex ones, and have a good intuition for what is lasting and scalable</li>
+<li>Thrive in a collaborative environment involving different stakeholders and subject matter experts</li>
+<li>Put yourself in the shoes of your users and be a steward of crafting great developer and consumer experiences</li>
+</ul>
+<p>&nbsp;</p>",https://stripe.com/jobs/search?gh_jid=8274893,,,,,,false,false,30,published,2026-10-12,
+"Software Engineer II, Frontend (Marketing and Privacy)",fulltime,Affirm,,,remote,Remote US,United States,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Marketing &amp; Privacy Engineering (MPE) builds trusted, privacy-aware consumer web experiences and measurement systems that enable sustainable growth. Within MPE, the MarTech pillar owns Affirm’s Logged-Out Web experiences, web experimentation, client-side tagging, marketing technology integrations, attribution, and measurement. As a Software Engineer II on MPE, you will build and improve high-traffic consumer web experiences while contributing to the experimentation, instrumentation, and marketing integrations that help Affirm understand and grow consumer acquisition. You will work in a modern web stack across React, TypeScript, shared component systems, testing, performance, and observability, with opportunities to develop deeper expertise in technologies such as Google Tag Manager, analytics and experimentation platforms, conversion tracking, and marketing APIs. You will partner with senior engineers as well as Product, Design, Marketing, Analytics, and Data Engineering to ship reliable experiences and ensure measurement and privacy requirements are considered during development. This role is a strong fit for an engineer who enjoys building polished web products, learning new technical domains, and taking increasing ownership of systems that operate at scale.<br><br><strong>What You'll Do</strong></p>
+<ul>
+<li>With the support of your team’s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.</li>
+<li>You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li>
+<li>You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” &amp; on-call efforts.</li>
+<li>You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.</li>
+</ul>
+<p><br><strong>What We Look For</strong></p>
+<ul>
+<li>You have a total of 1.5+ years of experience as a software engineer.</li>
+<li>You have experience shipping web apps using declarative UI frameworks like React or Vue.</li>
+<li>You have experience working with Javascript/Typescript.</li>
+<li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li>
+<li>You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li>
+<li>Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li>
+<li>You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</li>
+<li>This position requires either equivalent practical experience or a Bachelor’s degree in a related field</li>
+</ul>
+<div>
+<div>
+<div>
+<p><strong>Base Pay Grade</strong> - L<br><strong>Equity Grade</strong> - 6<br><br>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.<br><br>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)<br><br><strong>USA base pay range (CA, WA, NY, NJ, CT) per year:</strong> $165,000 - $225,000<br><strong>USA base pay range (all other U.S. states) per year:</strong> $146,000 - $206,000<br><br>#LI-Remote</p>
+</div>
+</div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8010608003,,,,,,false,false,30,published,2026-10-08,
+"Engineering Manager, Knowledge Graph Platform",fulltime,Reddit,,,remote,Remote - United States,United States,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><h3><strong>Who We Are:</strong></h3>
+<p>The Knowledge Graph Platform team builds the foundational systems that help Reddit understand entities, relationships, and context across its content. We are evolving an advanced, AI-powered knowledge graph into a reliable, scalable platform that enables teams across Reddit to build better experiences on top of shared, high-quality knowledge.</p>
+<p>This is a high-leverage team at the intersection of data, platform engineering, and AI. Our work supports emerging capabilities such as contextual grounding while creating the contracts, standards, and developer experience that make shared data dependable and easy to use. This team is strategically positioned to impact both ads and consumer roadmaps. Our data is used across ads marketplace models as well as user-facing features on <a href=""http://reddit.com"">reddit.com</a>.</p>
+<h3><strong>What You’ll Do:</strong></h3>
+<ul>
+<li>Lead, coach, and develop a team of engineers building Reddit’s Knowledge Graph Platform; create a high-trust, high-performing environment with clear goals and strong technical ownership.</li>
+<li>Set the technical direction and roadmap for a scalable knowledge graph platform, including data and API contracts, service interfaces, reliability, observability, performance, and developer experience.</li>
+<li>Leverage SOTA LLM and agentic patterns for knowledge graph construction.</li>
+<li>Establish production-grade operating standards: defining SLOs, implementing quality measures of data within the knowledge graph, governance mechanisms, and safe change-management practices.&nbsp;</li>
+<li>Partner with engineering, computational linguists, and domain-expert teams to define a shared operating model for ontology, data quality, governance, and platform evolution.</li>
+<li>Be a steward of data in the KG - ensure the graph has the coverage and freshness needed for priority use cases. Work with our dedicated data labeler team on shared goals around data coverage and quality.</li>
+<li>Work closely with internal product and engineering teams to understand their needs, prioritize high-value use cases, and increase access to the platform.</li>
+<li>Drive the next wave of graph-powered capabilities, including opportunities in shopping, search, ads marketplace models, consumer feed models.</li>
+<li>Stay close to architecture and technical design, helping the team navigate complex system tradeoffs and contribute hands-on when it is the highest-leverage path.</li>
+<li>Communicate the team’s strategy, priorities, risks, and progress clearly across a distributed, cross-functional organization.</li>
+</ul>
+<h3><strong>Who You Might Be:</strong></h3>
+<ul>
+<li>8+ years of total software engineering experience, with 2+ years directly managing, coaching, and developing engineering teams.</li>
+<li>Experience with knowledge graphs, semantic or ontology systems, entity resolution, search, or contextual grounding is highly desired.</li>
+<li>Experience building or operating AI/ML powered, or data-intensive platforms, with a proven track record of leading shared technical systems with multiple internal customers.&nbsp;</li>
+<li>Strong understanding of how to turn a technical system into a product-like platform: setting an operating model with customers, establishing data or service-level contracts, useful documentation, and a path to self-service adoption.</li>
+<li>Experience establishing data contracts around quality, lineage, or governance.</li>
+<li>Strong technical judgment across distributed systems, backend services, data platforms, APIs, reliability, and operational excellence.</li>
+<li>Comfortable making technical and product tradeoffs in ambiguity, including when a dedicated product manager is not present.</li>
+<li>Excellent collaborator and communicator who can earn trust with engineers, senior leaders, and partner teams across time zones.</li>
+<li>Enjoy building clarity and durable operating mechanisms where ownership and processes are still evolving. Excel in evangelization and driving platform adoption cross org.&nbsp;</li>
+<li>Bachelor’s degree in Computer Science, Software Engineering, Data Science, or a related technical field (or equivalent practical experience).</li>
+</ul>
+<h3><strong>Nice to Have:</strong></h3>
+<ul>
+<li>Master’s or Advanced Degree in Computer Science, Artificial Intelligence, Computational Linguistics, or a related field.</li>
+</ul>
+<h3><strong>Location:</strong></h3>
+<p>This role is 100% remote (US &amp; Canada only) and will regularly meet with teams in the EU and the US. Candidates based in ET timezone will be given preference to accommodate team schedules.</p>
+<p><strong>Perks and Benefits:</strong></p>
+<ul>
+<li>100% remote opportunity (we have 4 office locations for hybrid/onsite work preference in NY, SF, LA and Chicago)</li>
+<li>Competitive salary and equity options</li>
+<li>Comprehensive health benefits (medical, dental, vision) &amp; workplace perks (home office set up stipend etc)</li>
+<li>Generous 401k matching</li>
+<li>Flexible vacation policy&nbsp;</li>
+<li>Paid parental leave (4+ months)</li>
+<li>Family planning support</li>
+<li>Paid volunteer time off</li>
+</ul>
+<p>#LI-AS1</p>
+<p><strong>&nbsp;</strong></p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$217,000</span><span class=""divider"">&mdash;</span><span>$303,900 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8256326,,217000,303900,USD,yearly,false,false,30,published,2026-10-07,

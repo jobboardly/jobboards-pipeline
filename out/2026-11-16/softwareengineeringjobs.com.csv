@@ -1,0 +1,321 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Software Engineer,fulltime,Skyeton Inc,,,onsite,"Fayetteville, United States",,"<p><b>Salary: $89,500 - 117,500 per year</b></p>
+    <b>Requirements:</b>
+    <ul><li>Bachelors degree in Computer Science, Software Engineering, Computer Engineering, or a related technical field.</li><li>At least 3 years of professional software development experience; exceptional internship or project experience may be considered for entry-level candidates.</li><li>Proficiency in one or more of C++, C, Python, or Java.</li><li>Experience with Git or another source control system and Linux-based development environments.</li><li>Strong knowledge of software engineering principles and object-oriented programming, with effective debugging and problem-solving skills.</li><li>Ability to work independently and collaborate across multidisciplinary engineering teams.</li><li>Preferred experience in one or more of the following: UAV/UAS software, Embedded Linux, RTOS, robotics or autonomous systems, flight controls, mission planning, sensor integration, MAVLink, PX4, ArduPilot, ROS/ROS2, Qt, Docker, Kubernetes, REST APIs, CI/CD, cloud platforms, GIS or mapping, or AI/machine learning for autonomous systems.</li><li>Strong analytical and systems-thinking abilities, including the ability to turn operational requirements into software solutions.</li><li>Clear written and verbal communication, strong organization and attention to detail, and the ability to manage multiple projects and shifting priorities.</li><li>Flexibility and initiative in a startup environment, with a commitment to software quality, cybersecurity, and continuous improvement.</li><li>Ability to sit at a computer for extended periods, occasionally lift up to 25 pounds, and work in laboratory, manufacturing, and flight-test environments.</li><li>Ability to travel domestically and internationally if required.</li><li>Must successfully complete a background investigation, comply with applicable U.S. export control regulations including ITAR and EAR, and be eligible to work on projects involving controlled technologies.</li><li>Ability to obtain and maintain a U.S. Government security clearance is preferred but not required.</li></ul>
+    <b>Responsibilities:</b>
+    <ul><li>Design, develop, test, and maintain software for UAV systems and supporting ground applications.</li><li>Build embedded, desktop, and/or cloud applications for aircraft operations and mission planning.</li><li>Work with electrical, mechanical, systems, and manufacturing engineers throughout the product lifecycle.</li><li>Develop software interfaces for avionics, sensors, communications equipment, and payload systems.</li><li>Contribute to software architecture, code reviews, and design discussions.</li><li>Create automated testing tools and validation procedures.</li><li>Troubleshoot software during integration, manufacturing, and flight testing.</li><li>Maintain software documentation, design records, and configuration management.</li><li>Support production, field operations, and customer technical issues as needed.</li><li>Help ensure software meets company quality standards and cybersecurity best practices.</li><li>Take part in continuous improvement efforts to strengthen software quality, reliability, and maintainability.</li><li>Support prototype development and rapid design iterations.</li><li>Travel occasionally for testing, demonstrations, customer visits, or deployment activities.</li></ul>
+    <b>Technologies:</b>
+    <ul><li>AI</li><li>CI/CD</li><li>Cloud</li><li>Docker</li><li>Embedded</li><li>GIS</li><li>Git</li><li>Support</li><li>Java</li><li>Kubernetes</li><li>Linux</li><li>Machine Learning</li><li>Python</li><li>Qt</li><li>REST</li><li>ROS</li><li>Robotics</li><li>Security</li><li>AWS</li><li>Azure</li><li>DevOps</li></ul>
+    <p><b>More:</b></p>
+    <p>We are Skyeton, an aerospace and defense technology company that designs, produces, and supports advanced unmanned aerial systems. At our growing Fayetteville, North Carolina operation, our employees help build and scale U.S.-based manufacturing capabilities for demanding customer missions. We combine the energy of a growing organization with the discipline of aerospace manufacturing, valuing teamwork, accountability, practical problem-solving, precise execution, and continuous improvement. In this Software Engineer role, you will work with our systems, avionics, manufacturing, and flight operations teams to create reliable, secure, and scalable software for production and deployed aircraft. We are an Equal Opportunity/Affirmative Action Employer and make employment decisions without regard to characteristics protected by applicable law.</p>
+    <p>last updated 46 week of 2026</p>",https://www.whatjobs.com/pub_api__cpl__3285405319__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14425,,,,,,false,false,30,published,2026-11-16,
+Software Engineer,fulltime,USA QUALITY STAFFING INC,,,onsite,"Phoenix, United States",,"<p><b>Salary: $90,000 - 115,000 per year</b></p>
+    <b>Requirements:</b>
+    <ul><li>We are looking for a software engineer with strong experience in web application and systems development.</li><li>We need hands-on proficiency with SQL, including Postgres, IBM i, and Microsoft SQL Server, as well as Java, JavaScript/TypeScript, C#, and Python.</li><li>We value experience writing clean, maintainable code and working to established engineering standards.</li><li>We expect familiarity with Docker and containerized solution development.</li><li>We are seeking someone who can design, maintain, and optimize database structures and SQL scripts across multiple platforms.</li><li>Experience with ELK Stack components such as Logstash and Elasticsearch is important.</li><li>Familiarity with low-code/no-code platforms, especially Creatio, is preferred.</li><li>We value experience building automated ETL/ELT pipelines using Databricks Workflows/Lakeflow Jobs and working with Apache Spark.</li><li>Knowledge of medallion architecture and real-time or batch data processing workflows is needed.</li><li>We need someone with a strong understanding of automated testing, code review, defect resolution, and performance monitoring.</li><li>Experience working in regulated environments with HIPAA, OWASP Top 10, HITRUST, and broader compliance standards is required.</li><li>Strong technical documentation, analysis, and problem-solving skills are expected.</li></ul>
+    <b>Responsibilities:</b>
+    <ul><li>We design, develop, and maintain complex web applications and utility programs.</li><li>We write maintainable, standards-aligned code and improve existing systems over time.</li><li>We build scalable features and refactor legacy code for better performance.</li><li>We create and optimize database structures, SQL scripts, and data workflows across multiple platforms.</li><li>We develop containerized solutions and support automation with Docker.</li><li>We implement ELK Stack solutions, including Logstash pipelines, Elasticsearch mappings, and data synchronization processes.</li><li>We build and maintain features on our low-code/no-code platform.</li><li>We design and support automated ETL/ELT pipelines and medallion architecture data flows.</li><li>We create data quality checks, validation logic, and error handling across data processing layers.</li><li>We maintain and troubleshoot Apache Spark pipelines and related data workflows.</li><li>We build automated tests, perform black box and white box testing, and validate edge cases.</li><li>We participate in disaster recovery testing, code reviews, and defect remediation.</li><li>We follow HIPAA and OWASP security practices, support HITRUST efforts, and help maintain compliance documentation.</li><li>We analyze ticket requirements, document technical decisions, and maintain project specifications.</li><li>We build prototypes and proof-of-concepts to evaluate new technologies.</li><li>We assess technical risk, document technical debt, and recommend improvements.</li><li>We support applications, respond to production issues, and handle access, permission, password reset, and feature requests.</li><li>We stay current on industry trends, share knowledge, and contribute to engineering best practices.</li></ul>
+    <b>Technologies:</b>
+    <ul><li>AI</li><li>C#</li><li>Cloud</li><li>CTO</li><li>Databricks</li><li>Docker</li><li>ELK</li><li>ETL</li><li>ElasticSearch</li><li>IBM</li><li>Support</li><li>Java</li><li>JavaScript</li><li>OWASP</li><li>Python</li><li>SQL</li><li>Security</li><li>Spark</li><li>TypeScript</li><li>Web</li><li>API</li><li>MVVM</li></ul>
+    <p><b>More:</b></p>
+    <p>We are USAMCO, and we are investing in modern cloud architecture, data platforms, AI-enabled solutions, automation, and secure software engineering to improve how healthcare organizations operate. Our engineers work closely with business leaders, our CTO, architects, product teams, and data scientists to design scalable solutions and influence technical direction. This is an in-person role with a salary range of $90,000 to $115,000 per year, and we offer a benefits package that includes 401(k) matching, health, dental, vision, and life insurance, paid holidays, paid sick time, paid time off, bereavement leave, and work-from-home flexibility.</p>
+    <p>last updated 46 week of 2026</p>",https://www.whatjobs.com/pub_api__cpl__3285364107__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=10197,,90000,115000,USD,yearly,false,false,30,published,2026-11-16,
+Sr. Security Engineer (Vulnerability Management),fulltime,SpaceX,,,onsite,"Bastrop, TX",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SECURITY ENGINEER (VULNERABILITY MANAGEMENT)</strong></p>
+<p>SpaceX is looking for a Sr. Security Engineer to join Information Security to help protect and drive the SpaceX mission. Information drives our business. We must protect the confidentiality, integrity, and availability of systems and processes across the enterprise, and defend against loss of control or confidence in our systems.&nbsp;</p>
+<p>Information drives our business and we must protect the confidentiality, integrity, and availability of systems and processes across the enterprise. As a highly visible and dynamic organization, we must also value and guard against damage to our reputation and brand. It is paramount that we defend against loss of control or confidence in our systems, to guarantee the highest probability of success.</p>
+<p>As a member of the SpaceX Vulnerability Management team, the Security Engineer will act as a trusted partner to application software development teams. This role focuses on identifying, assessing, and remediating vulnerabilities and threats while developing and maintaining internal security tools. The role also includes hands-on work triaging bug reports, conducting Purple and Red Team activities, and continuous threat hunting. Strong communication skills and the ability to turn technical findings into practical, actionable guidance are essential.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Development of tools, processes, and guidance that make security easier to adopt without slowing delivery.</li>
+<li>Conduct software code reviews to identify insecure patterns and help teams remediate issues.</li>
+<li>Perform web application security testing using established frameworks and tools.</li>
+<li>Triage and validate Bugcrowd reports, coordinate with researchers, and work directly with internal teams on remediation and disclosure.</li>
+<li>Perform Purple Team exercises to test controls, improve detection, and close identified gaps.</li>
+<li>Contribute to Red Team operations or simulations, including scoping, execution support, and post-exercise analysis.</li>
+<li>Build and operate emerging vulnerability communication processes so teams receive timely, actionable alerts on new threats.</li>
+<li>Conduct continuous threat assessment by folding threat intelligence, emerging vulnerabilities, and attack trends into scanning coverage, notifications, and prioritization.</li>
+<li>Partner with other security sub-teams (detection/response, compliance, application security, infrastructure) to keep efforts consistent and reduce duplication.</li>
+<li>Escalate critical or time-sensitive issues promptly while offering practical mitigation options.</li>
+<li>Document findings, produce metrics, and provide regular risk summaries to leadership.</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science or another STEM discipline; OR 2+ years of professional experience operating production infrastructure and high school diploma or equivalency certificate in lieu of a degree.</li>
+<li>5+ years of experience operating on-premises Kubernetes in a production environment.</li>
+<li>5+ years of experience with Linux system administration and with Python, Go, or another language used to automate infrastructure.</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Experience identifying, assessing, and remediating vulnerabilities (applications, infrastructure, or cloud).</li>
+<li>Experience working directly with engineering teams to close findings.</li>
+<li>Scripting/automation experience (Python, Bash, PowerShell, or similar) and the ability to develop internal tools.</li>
+<li>Strong understanding of networking fundamentals (TCP/IP, DNS, HTTP/S, firewalls) and how they relate to vulnerability exposure.</li>
+<li>Reverse engineering or vulnerability development experience.</li>
+<li>Experience triaging or working reports from bug bounty platforms (Bugcrowd, HackerOne, or similar).</li>
+<li>Hands-on participation in Purple Team or Red Team exercises.</li>
+<li>OT Security Experience.</li>
+<li>Experience with continuous threat assessment, threat intelligence, or risk-based vulnerability prioritization.</li>
+<li>Experience developing internal security tools, dashboards, or automation pipelines (production-quality code, integrations, etc.).</li>
+<li>Experience with web application testing frameworks and tools.</li>
+<li>Experience performing software code reviews for security issues.</li>
+<li>Experience improving developer experience around security tooling and processes.</li>
+<li>Knowledge of network segmentation principles and implementation.</li>
+<li>Experience with asset discovery or inventory processes.</li>
+<li>Experience building or operating emerging vulnerability notification/alerting workflows.</li>
+<li>Familiarity with AI/LLMs and MCPs.</li>
+<li>Familiarity with cloud environments (AWS, Azure, GCP) and their native security/vulnerability features.</li>
+<li>Experience with configuration management, patching, or infrastructure-as-code.</li>
+<li>Knowledge of threat modeling, risk scoring (e.g., CVSS), and prioritization frameworks.</li>
+<li>Familiarity with enterprise security controls and best practices for Windows, Linux, and macOS.</li>
+<li>Strong communication skills with the ability to translate technical findings into business impact and concrete remediation steps.</li>
+<li>Relevant certifications (e.g., OSCP, GSEC, or equivalent) or demonstrated equivalent experience.</li>
+<li>Demonstrable problem-solving skills and ability to quickly determine root causes of issues.</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and/or weekends as needed.</li>
+<li>This role requires you to be onsite. Hybrid or remote work will not be considered.</li>
+<li>Must have a valid driver's license.</li>
+<li>Ability to pass Air Force background check for Cape Canaveral.</li>
+</ul>
+<p>&nbsp;</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8934146002?gh_jid=8934146002,,,,,,false,false,30,published,2026-11-06,
+"IT Network Infrastructure Engineer, Launch",fulltime,SpaceX,,,onsite,"Starbase, TX",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>IT NETWORK INFRASTRUCTURE ENGINEER, LAUNCH</strong></p>
+<p>As a Network Infrastructure Engineer at SpaceX, you will work in a complex environment designing and supporting a variety of IT systems critical for Starship launch pads. This position will require you to design, install, and maintain the physical cabling, network hardware, on-premises compute, electrical enclosures, and data center environments that together make up our mission critical control networks. You will work directly with the launch automations &amp; controls teams to provide reliable and robust connectivity to their critical control systems. The fiber and copper data network cabling that you will design must survive extreme launch environments to carry operational voice, video, vehicle/payload commanding, ground support equipment telemetry, and the rest of the data needed to launch Starship in high-cadence, airport-like operations to enable life beyond Earth.</p>
+<p><strong>RESPONSIBILITIES:</strong>&nbsp;</p>
+<ul>
+<li>Be an extreme owner of network infrastructure including product selection, procurement, configuration, install, and troubleshooting</li>
+<li>Monitor network&nbsp;health, troubleshooting, and determining root cause of system issues as they arise</li>
+<li>Perform job walks with customers,&nbsp;vendors,&nbsp;and contractors to gather requirements and create project implementation plans&nbsp;</li>
+<li>Closely&nbsp;collaborate&nbsp;with stakeholders and engineers across programs to create highly operable, scalable, and&nbsp;maintainable&nbsp;products&nbsp;</li>
+<li>Continuously create and innovate to build solutions for unique layer1 challenges&nbsp;</li>
+<li>Participate in the day-to-day operation of IT systems, ensuring seamless functionality and reliability during critical launch windows</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong>&nbsp;</p>
+<ul>
+<li>Bachelor’s degree in electrical engineering, aerospace engineering, or other STEM discipline and 5+ years of experience designing, implementing, testing, and maintaining system-level communication architectures, OR 7+ years of experience designing, implementing, testing, and maintaining system-level communication architectures in lieu of a degree</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong>&nbsp;</p>
+<ul>
+<li>Ability to prioritize multiple concurrent competing projects effectively and incorporate significant design changes quickly</li>
+<li>Project management skills including schedule development, writing scopes of work, reading construction drawings, and creating specification documents</li>
+<li>Experience supervising crews of technicians/contractors to execute implementation of your designs</li>
+<li>Experience with configuration and operation of TCP/IP based communication equipment</li>
+<li>Knowledge of industry standards (BICSI, NEC, TIA/EIA), fiber optic cabling types (MM, SM) for interior and exterior usage, copper ethernet cabling types (CAT5, CAT6, CAT6A)</li>
+<li>Understanding of code requirements and fire protection specifications for cable pathways such as tray and conduit, especially in hazardous rated locations</li>
+<li>Motivation to oversee projects from early design through build and closeout</li>
+<li>Keen attention to detail and dedication to thorough documentation</li>
+<li>Proficient with CAD and/or electrical schematics software</li>
+<li>Confidence to present designs and clearly articulate project goals for review by internal and external stakeholders</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong>&nbsp;</p>
+<ul>
+<li>Ability to work in tight quarters and at height</li>
+<li>Must be willing to work long hours and weekends when necessary to support launches and critical path project timelines. Flexibility is required</li>
+<li>Availability for occasional travel to other launch sites</li>
+</ul>
+<p>&nbsp;</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8933928002?gh_jid=8933928002,,,,,,false,false,30,published,2026-11-06,
+"Senior Machine Learning Infrastructure Engineer, Matchmaking",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>Matchmaking is a critical stage downstream of Discovery and Search. Once a player chooses a game to play, matchmaking assigns them to a server for that game. That decision shapes who they play with, the network latency they experience, and the quality of their session. By matching players to servers that fit their needs and each developer’s game, matchmaking helps turn discovery into satisfying play, repeat visits, and long-term engagement, making it a direct lever for Roblox’s growth.</p>
+<p>As a Senior Machine Learning Infrastructure Engineer, you’ll build scalable, reliable, and high-performance infrastructure that powers ML systems across our organization. You’ll operate at the scales of tens of billions of scorings, and redefine how we match hundreds of millions of users to millions of games.</p>
+<p><strong>You will:</strong></p>
+<ul>
+<li>Work at the intersection of model architecture and ML infrastructure, partnering closely with core modelers, data and AI infrastructure engineers, and product teams to push the boundaries of large-scale training and serving.&nbsp;</li>
+<li>Design and own large-scale data engineering and streaming systems that power ML, including real-time event ingestion, streaming feature computation, training-data generation, and data quality and freshness guarantees. This includes building low-latency pipelines with technologies such as Kafka, Flink, Spark Structured Streaming, and Ray, and keeping online and offline features consistent.</li>
+<li>Build online and continual learning systems that let models adapt to user behavior and content shifts in near real time. This includes incremental and streaming training, online model updates and fast model refresh, embedding and parameter-server synchronization, delayed-feedback and label-joining pipelines, and safe deployment through monitoring, drift detection, and automated rollback.</li>
+<li>Investigate model, data, and systems tradeoffs end to end, from streaming data pipelines and distributed training to low-latency inference and production serving. This includes designing efficient cache strategies, applying pruning and quantization, optimizing GPU utilization and memory efficiency, and developing custom kernels where needed.</li>
+<li>Own the architecture, establish engineering best practices of scalability, reliability, and cost-effectiveness of ML infrastructure (e.g., training, serving, feature). You have deep production experience with low-latency key-value stores and feature registries like Redis, Feast, Tecton, or Cassandra.</li>
+<li>Work closely with data scientists, ML engineers, platform teams, and product stakeholders to design, implement, and operate robust ML platforms that accelerate model development and deployment.</li>
+<li>Stay abreast of industry trends in machine learning and infrastructure to ensure the adoption of leading-edge technologies and practices.</li>
+</ul>
+<p><strong>You have:</strong></p>
+<ul>
+<li>5+ years of experience designing, building, and deploying large-scale machine learning and data systems in production environments.</li>
+<li>3+ years of experience tech-leading ML infrastructure or data engineering teams.</li>
+<li>Hands-on experience with large-scale streaming and data processing systems (e.g., Kafka, Flink, Spark, Beam) and real-time feature pipelines.</li>
+<li>Experience building or operating online, incremental, or continual learning systems for recommendation, ranking, or search is a strong plus.</li>
+<li>Strong communication skills and a collaborative approach to problem solving.</li>
+<li>BS, MS, or Ph.D. in Computer Science, Engineering, or equivalent experience.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$243,290</span><span class=""divider"">&mdash;</span><span>$295,250 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8282837?gh_jid=8282837,,243290,295250,USD,yearly,false,false,30,published,2026-11-03,
+Principal Endpoint Platform Engineer,fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>Roblox is seeking a Principal Endpoint Platform Engineer to serve as the technical architect of our global endpoint ecosystem. Reporting to the Client Services Manager, you will define the long-term strategy for how our fleet scales, secures, and evolves. This role goes beyond day-to-day management — you will establish architectural standards, drive automation-first platform design, and ensure thousands of builders have secure, reliable tools to do their best work. From strengthening our security posture in a complex hybrid environment to mentoring senior engineers, you will shape the technical foundation that powers innovation at Roblox.</p>
+<p><strong>You Will:</strong></p>
+<ul>
+<li>Standardize the global security and management strategy for our entire fleet of macOS, Windows, Linux, Android, iOS, and ChromeOS devices to ensure peak performance and ironclad compliance.</li>
+<li>Evolve of our deployment pipeline, driving the automated rollout of patches, OS upgrades, and complex certificate lifecycles for all endpoints.</li>
+<li>Lead the hardening of our endpoint security posture, partnering with InfoSec to architect automated remediation workflows and deploying advanced observability tools like CrowdStrike, and Kolide.</li>
+<li>Design and scale internally owned systems within our hybrid environment.</li>
+<li>Lead complex platform initiatives from architecture through global deployment and operational maturity.</li>
+<li>Collaborate with cross-functional stakeholders across Corporate Engineering, Security, Engineering, and People Ops to align technical roadmaps with broader company goals.</li>
+<li>Navigate and resolve high-level ambiguity, transforming vague technical requirements into scalable engineering solutions.</li>
+</ul>
+<ul>
+<li>Serve as a technical escalation point, diagnosing deep-level architectural failures in hardware, software, and enterprise networking.</li>
+<li>Participate in the team’s on-call rotation, providing senior-level response for critical system availability and high-priority security incidents.</li>
+</ul>
+<p><strong>You Have:</strong></p>
+<ul>
+<li>8+ years of experience in endpoint engineering, systems architecture, or infrastructure engineering.</li>
+<li>Proven experience securing and managing global fleets of 5,000+ devices.</li>
+<li>Deep expertise with endpoint management platforms such as Jamf Pro, Workspace ONE, Google Endpoint Management, Fleet, or Microsoft Intune.</li>
+<li>Strong programming ability in Python, Bash, Go, or Ruby with a focus on automation and systems integration.</li>
+<li>Experience implementing Infrastructure-as-Code and GitOps-based configuration management.</li>
+<li>Advanced knowledge of Identity and Access Management and Zero Trust architecture across Okta, Google Workspace, and Entra ID.</li>
+<li>Strong understanding of PKI, certificate lifecycle management, and enterprise networking security.</li>
+<li>Demonstrated ability to lead large technical initiatives and influence cross-functional stakeholders.</li>
+</ul>
+<p><strong>You Are:</strong></p>
+<ul>
+<li>A security-focused architect passionate about solving complex endpoint challenges at scale.</li>
+<li>Comfortable working through ambiguity, with the ability to provide technical clarity and direction in a fast-paced, evolving environment.</li>
+<li>Heavily metrics-driven and customer-centric, using data to validate the effectiveness of security controls and improve the Builder experience.</li>
+<li>A collaborative engineer who builds strong relationships with cross-functional partners and mentors junior &amp; senior team members.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$230,980</span><span class=""divider"">&mdash;</span><span>$267,390 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8351078?gh_jid=8351078,,230980,267390,USD,yearly,false,false,30,published,2026-11-03,
+"Software Engineer, Crypto Expansion",fulltime,Robinhood,,,onsite,"Toronto, Canada",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&nbsp;</p>
+<p>The <strong>International engineering team's</strong> mission is to expand Robinhood's products globally and scale our platform to support millions of new customers in diverse markets. We build and maintain experiences across onboarding, funding, account setup, localized product experiences, growth incentives, and platform capabilities to operate in new jurisdictions. Our engineering team partners closely with product, design, compliance, marketing teams, along with an array of platform engineering teams to launch new products and optimize user acquisition globally. We prioritize technical rigor, system reliability, and quick execution to deliver reliable products to our growing customer base. Our culture is centered on clear communication, strong team partnership, and a commitment to helping people manage their financial lives!&nbsp;</p>
+<p>As a<strong>&nbsp;Full Stack Software Engineer</strong>, you will be a core technical driver for Robinhood’s global expansion initiatives. You will bridge high-performance frontend interfaces with resilient backend distributed systems, architecting and delivering localized customer experiences—from multi-currency funding and international onboarding to regional asset trading. You will design reusable, extensible platform abstractions that allow Robinhood to scale seamlessly into new international markets while upholding uncompromising standards for security, availability, and compliance.</p>
+<p>This role is based in either our&nbsp;<strong>Toronto, Canada </strong>office, with in-person attendance expected at least 3 days per week.<strong> <br><br></strong>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.&nbsp;<br><br></p>
+<h2>What you’ll do</h2>
+<ul>
+<li>Full Stack Architecture &amp; Engineering: Develop and maintain high-quality frontend interfaces (React/TypeScript) and scale robust backend services (Go/Python)&nbsp;</li>
+<li>Global Product Launches: Own the technical delivery of critical international capabilities, including localized onboarding funnels, identity verification (KYC/AML), multi-currency funding rails, and region-specific trading experiences</li>
+<li>Growth and User Acquisition: Build and optimize high-leverage growth mechanisms, localized promotion engines, and user acquisition pipelines to accelerate international market adoption.</li>
+<li>Reusable Internationalization Platforms: Architect modular, scalable frameworks and internationalization (i18n/l10n) services that make expanding to future jurisdictions faster, safer, and more reliable</li>
+<li>System Reliability &amp; Observability: Ensure backend services and localized products are built for high availability, low latency, and fault tolerance; implement comprehensive telemetry, automated testing, and participate in production on-call rotations</li>
+<li>Cross-Functional Collaboration: Partner closely with Product Management, Product Design, Compliance, Legal, and Platform teams to translate jurisdictional requirements into elegant, user-centric technical solutions</li>
+</ul>
+<h2>What you bring</h2>
+<ul>
+<li>Experience: 2+ years of professional software engineering experience designing, building, and operating production systems across the full stack</li>
+<li>Frontend Depth: Proficiency with modern frontend technologies and frameworks (e.g., React, TypeScript) with an emphasis on performance, accessibility, and state management</li>
+<li>Backend &amp; Distributed Systems: Strong experience building scalable distributed services in languages such as Go or Python, utilizing relational and NoSQL databases (e.g., PostgreSQL, MySQL, Redis), and working with event-driven architectures (e.g., Kafka)</li>
+<li>Product Ownership: Proven track record of taking complex features from ambiguity through technical design, phased rollout, production validation, and post-launch maintenance</li>
+</ul>
+<h3><strong>What we offer<br></strong></h3>
+<ul>
+<li>
+<p><span data-markdown-start-index=""8850"">Challenging, high-impact work to grow your career</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""8901"">Performance driven compensation with multipliers for outsized impact, bonus programs, and equity ownership</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9009"">Top tier benefits to fuel your work, including supplemental health insurance, ancillary insurance, and mental health support programs</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9144"">Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9258"">Lifestyle wallet - a highly flexible employer-paid benefits spending account expenses beyond traditional benefits such as wellness, childcare, learning, and more.</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9422"">Time off to recharge including company holidays, paid time off, sick time, paid volunteer time off, parental leave, and more!</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9549"">Exceptional office experience with catered meals, events, and comfortable workspaces.</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9637"">Monthly commuter stipend to help offset in-office commuting costs</span></p>
+</li>
+</ul>
+<p>Our team is committed to providing an inclusive and welcoming interview experience for all candidates. If you require a specific accommodation during the application or interview process due to a physical or mental condition, please complete this <a href=""https://robinhood.hracuity.net/webform/index/752875e4-42ba-4dff-9951-fd51e315997e"">Applicant Accommodation Form</a> to notify our team. The form should only be completed if you need a specific accommodation.<br>Applicant Accommodation Form</p>
+<p>Vacancy Notice: This job posting represents an existing vacancy that we are actively seeking to fill.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Toronto, ON</div><div class=""pay-range""><span>$136,000</span><span class=""divider"">&mdash;</span><span>$160,000 CAD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src=&gh_jid=8207701,,136000,160000,CAD,yearly,false,false,30,published,2026-11-03,
+"Senior Manager, Software Engineering (Android) - POS Payments Experience",fulltime,Toast,,,remote,"Remote, US",United States,"<p>Toast is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love.</p>
+<p>The Toast POS app is the central pillar of Toast's restaurant products. Every day, hundreds of thousands of servers, hosts, bartenders, and chefs use it to serve&nbsp;<em>millions</em> of guests. Android is the foundation of our POS stack. Toast even designs and sells its own specialized Android tablets, so we can build the best integrated hardware and software products.</p>
+<p>Our POS Payments Experience team powers some of the restaurant's most critical workflows (checking out and taking payments) across a coordinated network of tablets and peripherals that are typically used 10-12 hours a day. The POS needs to work as fast as possible, and if the network has problems, it needs to keep running. Meeting these requirements means pushing our technology stack to the limits. The impact is tangible and direct: small changes in the tightest loops pay off many thousands of times over, improving staff job satisfaction, the guest experience, and the restaurant's bottom line.</p>
+<p>We are seeking a seasoned Engineering Manager to lead the POS Payments Experience team. You will lead a high-performing team of engineers who work hand-in-hand with PM and UX, and partner across POS and Fintech teams. Engineers on the team also contribute to our web-based POS payments configuration experience.</p>
+<p><strong>A day in the life (Responsibilities)</strong></p>
+<ul>
+<li>Drive delivery of business outcomes for POS payments, including planning, schedule, and execution</li>
+<li>Drive cross-team and cross-organization efforts, especially across POS and Fintech, with predictable results and excellent collaboration</li>
+<li>Collaborate closely with PM and UX to fill the team's backlog with actionable, valuable work</li>
+<li>Ensure end-to-end quality and delivery of software, including ownership of monitoring and production issues</li>
+<li>Partner with technical leaders to set technical direction and continuously improve architecture, codebase, and engineering practice</li>
+<li>Hire and develop new team members</li>
+<li>Coach individuals in professional and technical development</li>
+<li>Champion the use of AI tools and practices to accelerate development, improve team velocity, and pioneer new ways of building, setting the bar for what it means to be an AI-first engineering organization</li>
+</ul>
+<p><strong>What you'll need to thrive (Requirements)</strong></p>
+<ul>
+<li>Experience leading and mentoring successful teams to drive predictable business results</li>
+<li>Experience delivering mobile products (Android preferred) to a large customer base, and working in mobile codebases with a large number of developers</li>
+<li>Strong technical background in Java, Kotlin, and Android that you use to guide your team's decisions and plans</li>
+<li>Experience managing a mix of core contributions and cross-team engagements</li>
+<li>Experience communicating technical designs and contributing to the design process</li>
+<li>Not afraid to get hands-on or go deep to help the team reach its goals, and you encourage high agency and exploring creative outlets</li>
+<li>A collaborative, solution-oriented approach with business and product leaders</li>
+<li>A desire to build diverse teams that win together and prioritize customer success</li>
+</ul>
+<p data-pm-slice=""1 1 []""><strong>AI at Toast</strong></p>
+<p>At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture.</p>
+<p data-pm-slice=""1 1 []""><strong>Our Total Rewards Philosophy&nbsp;<br></strong>We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rewards package goes beyond great earnings potential and provides the means to a healthy lifestyle with the flexibility to meet Toasters’ changing needs. Learn more about our benefits at&nbsp;<a href=""https://careers.toasttab.com/toast-benefits"">https://careers.toasttab.com/toast-benefits</a>.</p>
+<p data-pm-slice=""1 1 []"">#LI-REMOTE</p><div class=""content-conclusion""><p><strong>How Toast Uses AI in its Hiring Process</strong></p>
+<p data-pm-slice=""1 1 []"">Throughout the hiring process, our goal is to get to know you. We use AI tools to support our recruiters and interviewers with tasks like note-taking, summarization, and documentation of interviews to ensure they can be fully focused on your conversation. All hiring decisions are made by people. We ask that you complete interviews and assessments on your own, without real-time AI tools, recording, or transcription bots, unless we tell you otherwise in advance. To learn more: <a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/ai-in-hiring"">https://careers.toasttab.com/ai-in-hiring</a></p>
+<p><strong>Our Approach to Hybrid Working</strong><br><br>We embrace a hybrid work model that fosters in-person collaboration while valuing individual needs. Our goal is to build a strong culture of connection as we work together to empower the hospitality community, regardless of location. Please visit the Locations page on our career site to learn more about our in-office expectations by region:&nbsp;<a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/locations-toast"">https://careers.toasttab.com/locations-toast</a></p>
+<p><strong>People Are the Secret Ingredient in Our Recipe for Success</strong></p>
+<p>At Toast, our employees are our secret ingredient—when they thrive, we thrive. The restaurant industry brings together people with a wide range of backgrounds, experiences, and perspectives, and we value that same breadth at Toast. We strive to build a culture grounded in authenticity, respect, and humility, where every Toaster has a real opportunity to grow, contribute, and do their best work—raising the bar in delivering exceptional experiences for our customers and each other.</p>
+<p><strong>Apply today!</strong></p>
+<p>Toast is committed to creating an accessible and inclusive hiring process. As part of this commitment, we strive to provide reasonable accommodations for persons with disabilities to enable them to access the hiring process. If you need an accommodation to access the job application or interview process, please contact <a href=""mailto:candidateaccommodations@toasttab.com"">candidateaccommodations@toasttab.com</a>.</p>
+<p><em>------</em></p>
+<p><em>For roles in the United States, it is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.</em></p></div>",https://careers.toasttab.com/jobs?gh_jid=8349440,,,,,,false,false,30,published,2026-11-03,
+Senior Engineering Manager - Partner Ecosystem,fulltime,Airbnb,,,remote,Remote - United States ,United States,"<div class=""content-intro""><p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;"">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p><strong>The Community You Will Join:</strong></p>
+<p>Airbnb is powered by our Guests &amp; Hosts. Our teams work on everything from driving improvements for the end-to-end Host and Guest experience to launching new product verticals from the ground up. Our job is to build world-class, comprehensive platforms and features to create high quality experiences for our outstanding guest and host communities.</p>
+<p>Within our Guest &amp; Host organization is the Communication and Connectivity team. This role will focus on one area in our connectivity branch, which is responsible for evolving our integration platform to connect 3rd party property management systems at scale.&nbsp;</p>
+<p><strong>The Difference You Will Make:</strong></p>
+<ul>
+<li>Lead the evolution of a world-class supply integration platform to take the third-party supply ecosystem to a new level</li>
+<li>Set the third-party supply growth strategy and technical roadmap in collaboration with the cross-functional leadership team</li>
+<li>Set the technical and AI strategy for the platform, staying at the forefront of technology to improve its capability, efficiency, quality, and scalability</li>
+<li>Build, grow, and mentor a high-performing engineering team, providing people and technical leadership across multiple projects</li>
+<li>Partner with cross-functional leaders as the senior technical voice, aligning priorities and driving delivery</li>
+</ul>
+<p><strong>A Typical Day:</strong></p>
+<ul>
+<li>As a Senior Engineering Manager, you will be highly cross functional and partner with senior leadership across Data Science, Product, and our Business Development teams to align strategies, define multi-year technical roadmaps, set and execute on iterative milestones.</li>
+<li>Work directly with business and third-party partners to select the right partnerships, deliver high-quality integrations, and ensure the continuous reliability and performance of each partner</li>
+<li>Lead, coach and develop a team of engineers, helping them grow their careers, technical expertise, and collaboration skills.</li>
+</ul>
+<p><strong>Your Expertise:</strong></p>
+<ul>
+<li>12+ years of overall engineering experience with 5+ years managing a team in a fast paced, high growth tech environment</li>
+<li>BS, MS or PhD in Computer Science or related field</li>
+<li>Significant experience navigating many internal partners across multiple teams, driving the strategy and alignment to move the business forward. This includes navigating dependencies, competing priorities, and demonstrating curiosity while providing direction&nbsp;&nbsp;</li>
+<li>Experience building, leading, and architecting full-stack products and systems at enterprise scale with a great impact</li>
+<li>Experience in applying modern artificial intelligence technologies to products and development cycles</li>
+<li>Technical leadership: hands on experience leading project teams, setting technical direction and strategy, and working cross functionally with Product and Data Science teams</li>
+<li>Strong communication and collaboration skills. Examples of working across teams, influencing others, assessing the tradeoffs of different approaches,&nbsp; and communicating technical initiatives to both technical and non-technical teams.&nbsp;</li>
+<li><em>Nice to have: </em>Experience with designing and building external facing APIs and AI Agent Integration</li>
+</ul>
+<p><span style=""color: #000000; font-family: arial, helvetica, sans-serif;""><strong>Your Location:</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><span style=""font-weight: 400;"">This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. <a style=""color: #000000;"" href=""https://careers.airbnb.com/"">Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list</a></span><span style=""font-weight: 400;"">. If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.</span></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><strong>Our Commitment To Inclusion &amp; Belonging:</strong></span></p>
+<p><span style=""font-weight: 400; font-family: arial, helvetica, sans-serif; color: #000000;"">Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; color: #000000;""><span style=""font-weight: 400;"">We strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: </span><a style=""color: #000000;"" href=""mailto:reasonableaccommodations@airbnb.com""><span style=""font-weight: 400;"">reasonableaccommodations@airbnb.com</span></a><span style=""font-weight: 400;"">. Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.&nbsp;</span></span></p>
+<p><span style=""font-weight: 400; font-family: arial, helvetica, sans-serif; color: #000000;"">We ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.</span></p>
+<p><strong>Equal Employment Opportunity</strong>:</p>
+<p>Airbnb values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Airbnb are considered without regard to race, color, religion, national origin, age, gender, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, gender expression, sexual orientation, or any other legally protected characteristic.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;""><strong><span style=""font-family: arial, helvetica, sans-serif; color: rgb(0, 0, 0);"">How We'll Take Care of You:</span></strong></span></p>
+<p class=""p1""><span style=""font-size: 16px;"">Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=""title"">Pay Range</div><div class=""pay-range""><span>$248,000</span><span class=""divider"">&mdash;</span><span>$310,000 USD</span></div></div></div><div class=""content-conclusion""><p>&nbsp;</p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @<a href=""http://airbnb.com"">airbnb.com</a> or @<a href=""http://ext.airbnb.com"">ext.airbnb.com</a> email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.</span></p>
+<p>&nbsp;</p></div>",https://careers.airbnb.com/positions/8335541?gh_jid=8335541,,248000,310000,USD,yearly,false,false,30,published,2026-11-02,

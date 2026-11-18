@@ -1,0 +1,87 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Sr. Software Engineer, Network Observability (Starlink)",fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SOFTWARE ENGINEER, NETWORK OBSERVABILITY (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for the world’s best engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+<p>As a Software Engineer on the Starlink Network Monitoring team, you'll design, build, and scale software that powers observability for the entire Starlink network.&nbsp;You will enable real-time alerting and generate rich performance and reliability metrics that help the company understand customer quality of service, track constellation network health, drive engineering initiatives, and provide other critical insights.&nbsp;</p>
+<p>This is a high-impact position where your contributions will shape how we observe and operate one of the most ambitious systems ever built.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li data-uuid=""e9614aca-505a-4302-90ce-7b8f351f98f7"">Design and implement scalable, fault-tolerant data ingestion pipelines to reliably consume raw, high-volume telemetry streams from Starlink satellites, user terminals, gateways, and ground infrastructure in real time</li>
+<li data-uuid=""b076c611-ccf3-47bb-969c-7e70ef80284c"">Develop frontend visualizations, interactive dashboards, and UI components that present processed data in clear, real-time views for monitoring teams and stakeholders</li>
+<li data-uuid=""443073a6-9e73-4bfa-89a8-cdf14057239b"">Drive automation to reduce manual effort in network monitoring operations and improve anomaly detection accuracy</li>
+<li data-uuid=""9ce86cdf-6847-4ecc-be6b-3fb9b95ab908"">Maintain high software standards and software engineering best practices across the full stack</li>
+<li data-uuid=""ce999a65-7745-4abc-8055-70173de787b8"">Deep dive into business&nbsp;problems, find efficient solutions and apply first principles thinking</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li><span data-teams=""true"">Bachelor’s degree in computer science, engineering, math, or STEM discipline and 5+ years of professional experience in software development experience; OR 7+ years of professional experience in software development in lieu of a degree</span></li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li data-uuid=""cc0ef086-8d90-41c5-abbd-5e9c38913b3f"">Experience building or operating large-scale observability, telemetry, or real-time analytics systems.</li>
+<li data-uuid=""e134c4fc-bdab-48b7-8f32-0e89b0b909d4"">Strong backend experience with Python, Go, Java, or similar languages.</li>
+<li data-uuid=""a25aa789-11dc-4548-89ab-e0f8e1103e57"">Frontend experience with React, Angular, or a comparable JavaScript framework.</li>
+<li data-uuid=""8493dd38-b3da-425f-9ef8-356bed3e4691"">Experience with relational databases (PostgreSQL, CockroachDB, etc.) and/or distributed data systems.</li>
+<li data-uuid=""c32edd4e-e3e2-4cf7-988f-76a929d8f2a7"">Experience with Docker and Kubernetes in production environments.</li>
+<li data-uuid=""02719a45-2984-4524-bf5f-68e99e3bc2e0"">Familiarity with streaming data platforms or high-volume data pipelines</li>
+<li data-uuid=""4b6e4917-d0eb-420a-a076-72abef03e7a7"">Demonstrated ability to own projects end-to-end and deliver reliable, high-quality software</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li data-uuid=""7bddfd5e-d0d3-4a4d-a5b1-b7e27c001656"">Ability to work extended hours or weekends as needed for mission critical deadlines</li>
+<li data-uuid=""abfcc30e-ee82-499a-b8d3-5ba585896a15"">Ability to work on an ""on-call"" basis on a weeklong rotational schedule</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong></p>
+<p>Pay Range:<br>Level 3: $165,000.00 - $265,000.00</p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8871849002?gh_jid=8871849002,,,,,,false,false,30,published,2026-10-14,
+Principal Operations Engineer (Application Software),fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>PRINCIPAL OPERATIONS ENGINEER, APPLICATION SOFTWARE</strong></p>
+<p>Do you want to be part of the team that builds the software SpaceX uses to design, build, launch, and operate rockets and satellites? Do you want to help Application Software scale as the company grows in launch rate, complexity, sites, compute, and acquisitions? Do you want to work with SpaceX leadership, take on nebulous problems with no obvious owner, and turn them into future-looking strategy the org can actually run?<span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">As the Principal Operations Engineer for ASW, you will do all of these. The Application Software team is looking for a dedicated individual to directly support the ASW executive team through growth strategy, AOP / capital and headcount planning, building a site activation plan, and many other strategic and tactical problems. This person must be able to help with tactical planning that unblocks fast-paced software delivery while simultaneously informing long-term, robust strategies for how ASW grows with the company — across Corporate Functions, Launch and Missions, Flight Software, Supply Chain and Logistics, and Enterprise / Applied AI. You will take the poorly scoped, future-looking questions — what ASW should look like at the next order of magnitude — and drive them to a point of view, a plan, an owner, and accountability of seeing the plan through. This is not a slide-only job: when a plan is blocked on a tool, a rack, or a missing integration, you get your hands dirty and contribute to the software or hardware build yourself.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Run the Application Software (ASW) operating cadence with the director and leadership team: weekly/monthly rhythm, decision log, and the staff plan that matches company demand to teams</li>
+<li><span data-contrast=""auto""> Own the ASW AOP (headcount, opex, capex, vendors) from bottoms-up inputs through Finance review, in-year change control, and AOP-vs-actuals</span></li>
+<li><span data-contrast=""auto""> Own the M&amp;A playbook and execute integrations: diligence on people, software, vendors, and data; day-1 / 30 / 100 cutover; keep vs. rewrite vs. retire; where acquired teams land</span></li>
+<li><span data-contrast=""auto""> Own site activation for ASW: coverage model, local intake/support, hiring, a go-live plan aligned to first hardware, first shift, or first customer</span></li>
+<li><span data-contrast=""auto""> Own compute and hardware capacity: CPU/GPU/storage forecast; server-rack layout, power, cooling, and floor space with IT/facilities</span></li>
+<li><span data-contrast=""auto""> Redesign intake, prioritization, and SLAs so work enters ASW through one process — not a different path per team, site, or acquired org</span></li>
+<li><span data-contrast=""auto""> Tackle nebulous, multi-org problems with no playbook yet; pull a future-looking ASW growth strategy (org, sites, platforms, compute) out of ambiguity and drive it to a decision</span></li>
+<li><span data-contrast=""auto""> Get hands-on where it unblocks the plan: write software, land an integration, rack and cable hardware, bring up a server row, or join a site/hardware build until it is actually live</span></li>
+<li><span data-contrast=""auto""> Lead a team of 2-3 engineers/analysts; hold a short metric set and use it to change behavior</span></li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in operations, engineering, computer science, mathematics, physics, or a related technical field</li>
+<li><span data-contrast=""auto""> 7+ years of experience or education in management science and engineering, operations engineering, operations research, industrial engineering, or equivalent quantitative operations work</span></li>
+<li><span data-contrast=""auto""> 5+ years of experience in operations, strategy, program management, or technical leadership in a high-rate engineering or software environment</span></li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Master’s degree in management science &amp; engineering, operations research, industrial engineering, or similar</li>
+<li><span data-contrast=""auto""> Track record of owning or heavily contributing to an AOP / annual budget (headcount + opex + capex) for a technical org</span></li>
+<li><span data-contrast=""auto""> Experience forecasting and standing up compute capacity: servers, GPUs, storage, server racks, power/cooling, hardware BOM, and vendor lead times</span></li>
+<li><span data-contrast=""auto""> Experience standing up operations at new sites and/or running M&amp;A diligence and post-merger integration for software, IT, or technical teams</span></li>
+<li><span data-contrast=""auto""> Proven ability to take an undefined, cross-functional problem and produce a durable strategy — not just a short-term workaround</span></li>
+<li><span data-contrast=""auto""> Ability to contribute directly to software (scripting, services, internal tools, integrations) and/or hardware builds (racks, servers, networking, site bring-up) rather than only coordinating them</span></li>
+<li><span data-contrast=""auto""> Comfort with ambiguous executive problems; strong quantitative chops (SQL, Excel, Python, AI) without over-instrumenting; can write a one-pager leadership will actually read</span></li>
+<li><span data-contrast=""auto""> Ability to influence without authority across engineering, recruiting, finance, IT, facilities, and site leadership</span></li>
+<li><span data-contrast=""auto""> Bias for action; willing to walk a rack row, a factory floor, or a finance deck when that is what the problem requires</span></li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed</li>
+<li><span data-contrast=""auto""> Must be willing to travel frequently to SpaceX sites</span></li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $180,000.00 - $275,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8885678002?gh_jid=8885678002,,,,,,false,false,30,published,2026-10-13,

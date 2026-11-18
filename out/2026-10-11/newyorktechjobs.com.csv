@@ -1,0 +1,699 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Staff Software Engineer, Gusto Pro Integrations",fulltime,"Gusto, Inc.",,,hybrid,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><p><strong>About the Role:</strong></p>
+<p>As a Staff Software Engineer on Gusto Pro Integrations, you'll build and own integrations between Gusto and the third-party tools accounting firms already use to run their practice. The team maintains a growing portfolio of integrations today (including our Bookkeeping integrations), and we expect that portfolio to keep expanding as the team grows what ""integrations"" means for Gusto Pro. You'll work hands-on across the stack (Ruby on Rails, Sidekiq), including evaluating both traditional API integrations and emerging AI agent protocols like MCP (Model Context Protocol), while partnering closely with Product, Design, and Data Science to make sure every integration fits naturally into how accountants actually work. This is a high-ownership role on a small, growing team: the Integrations roadmap ahead isn't fully defined yet, and you'll have real input into what gets built next.</p>
+<p><strong>About the Team:</strong></p>
+<p>The Gusto Pro Integrations team builds and maintains integrations between Gusto and the third-party software used by accounting firms — including our existing Bookkeeping integrations, with more added over time. We expect the set of integrations we own to keep growing, across the various tools and platforms accountants already rely on. We work closely with Gusto Pro's other teams to deliver a seamless experience for accounting professionals.</p>
+<p><strong>Here’s what you’ll do day-to-day:</strong></p>
+<ul>
+<li>Own and extend Gusto's existing third-party integrations and help build out new ones as the portfolio grows</li>
+<li>Design and build reliable backend services (Ruby on Rails, Sidekiq) that sync data between Gusto and partner platforms</li>
+<li>Evaluate and help build new integration patterns — including AI agent protocols like MCP — as we expand beyond traditional API integrations</li>
+<li>Help define the technical approach and roadmap as the Integrations domain grows</li>
+<li>Partner with Product, Design, and Data Science to validate accountant workflows and iterate based on feedback</li>
+<li>Participate in code review and help set the technical bar for a team that's still establishing its engineering practices</li>
+<li>Mentor other engineers as the team scales</li>
+</ul>
+<p><strong>Here’s what we're looking for:</strong></p>
+<ul>
+<li>8+ years of professional software development experience</li>
+<li>Experience owning multi-quarter projects end-to-end — scoping, planning, execution, stakeholder management, and launch</li>
+<li>Strong platform/application engineering background: services, APIs, third-party integrations, data flows, observability</li>
+<li>Comfortable operating in an ambiguous, early-stage domain where the roadmap isn't fully written yet</li>
+<li>Ruby on Rails experience strongly preferred; experience with OAuth and third-party API integrations a plus</li>
+<li>Familiarity with AI agent protocols (e.g., MCP) or agentic integration patterns is a plus</li>
+<li>Excellent communication skills — able to explain technical tradeoffs to both engineers and cross-functional partners</li>
+<li>AI-native mindset, with AI tools naturally embedded in your daily engineering workflow (code generation, review, debugging, documentation)</li>
+</ul>
+<p>Our cash compensation amount for this role is targeted at $163,000–$204,000 in Denver, and $197,000–$247,000 for San Francisco, Seattle &amp; New York. Stock equity is additional. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8208432,,,,,,false,false,30,published,2026-10-09,
+Platform Consultant,fulltime,Yext,,,onsite,"New York, NY",,"<div class=""content-intro""><p>Yext (NYSE: YEXT) is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses, Yext gives brands and their partners the visibility intelligence to win every moment of discovery – across AI and traditional search. Yext's API-first architecture connects structured data to APIs, MCP servers, and generative interfaces, so partners and developers can build purpose-built experiences on the same infrastructure powering Yext's own products. Thousands of brands and digital marketing partners in financial services, healthcare, retail, hospitality, and food rely on Yext to manage, measure, and optimize visibility at scale. For more information, visit&nbsp;<span><a href=""http://yext.com"" target=""_blank"">yext.com</a></span>.</p></div><p>Yext is looking for a detail-oriented, proactive, and technically adept <strong>Platform Consultant</strong> to join our dynamic Services team. In this role, you will serve as a Yext product expert, working closely with clients to configure the platform, manage data, and deliver exceptional solutions. As a customer-facing team member, you will play a key role in executing implementation tasks, managing project deliverables, and ensuring effective communication with both clients and internal stakeholders throughout the project lifecycle</p>
+<p>We value individuals who are fast learners, team contributors, strong communicators, and problem solvers. Ideal candidates have experience configuring or implementing B2B technology, can build positive relationships, and quickly learn the parts of our business.</p>
+<p><strong>What You'll Do</strong></p>
+<p>Platform Consultants are Yext technical experts. We expect our Platform Consultants to:</p>
+<ol>
+<li>Lead large projects and client accounts as one of our client-facing roles on the Expert Services team (technical project management).&nbsp;&nbsp;</li>
+<li>Advise customers on the application of our technology to achieve brand visibility results (consulting and solution architecture skills)&nbsp;&nbsp;</li>
+<li>Work within our product and cross-functionally with Engineers, Designers, and other Services team members to implement recommended solutions, whether that be for formal implementations or ad-hoc on-going servicing requests/enhancements on the account (tactical client delivery)&nbsp;</li>
+</ol>
+<p>Responsibilities:</p>
+<ul>
+<li>Technical Project Management (Manage a Book of Business):&nbsp;</li>
+</ul>
+<ul>
+<li>Facilitate and manage the completion of implementations and/or ad hoc enhancement and maintenance requests/projects for assigned client accounts</li>
+<li>Manage &amp; prioritize multiple inbound client configuration or data management requests and drive to completion</li>
+<li>Interpret client and other stakeholder requests, and effectively communicate these requests to other internal teams as necessary, using appropriate tools and methods to tailor communication to stakeholders as needed.&nbsp;</li>
+<li>Provide status updates on your work and communicate potential risks and opportunities to clients and the account team</li>
+</ul>
+<ul>
+<li>Tactical Client Delivery, Consulting, and solution architecture</li>
+<ul>
+<li>Understand complex technical issues in order to build scalable solutions for our clients</li>
+<li>Create business requirements documents outlining client business rules, requirements, and customizations and ensure accurate configuration of the platform</li>
+<li>Configure the Yext environment (Knowledge Graph, Pages, Listings, Search etc.) to meet customer requirements and business goals. This includes building Connectors (data integrations) and analyzing/importing customer data, and providing quality assurance over the information and content loaded into the Yext Platform</li>
+<li>Serve as a technical subject matter expert on Yext solutions&nbsp; to customers as well as internal teams. This includes providing Brand Visibility guidance (SEO, AIO, GEO) , data modeling/integration best practices, and solution optimization guidance throughout engagements to drive customer return on investment</li>
+</ul>
+<li>Cross-functional communication &amp; team work</li>
+<ul>
+<li>Work directly with the customer via meetings and email communications to identify goals and requirements for assigned projects and drive assignments forward to completion</li>
+<li>Partner closely with the broader account team to ensure we are exceeding client expectations, working cross functionally with account managers, sellers, engineers, and designers to achieve success</li>
+<li>Collaborate with Developers, Designers, Delivery Managers, and other Platform Consultants when applicable to build out customer solutions&nbsp;</li>
+<li>Contribute to internal resources and process improvements, such as identifying&nbsp; potential areas to improve all aspects of the platform and products,&nbsp;</li>
+<li>Test new features and workflows in product releases for a clients configuration, apply new features for client book of business and provide feedback to product management</li>
+</ul>
+</ul>
+<p><strong>What You Have</strong></p>
+<ul>
+<li>BA/BS degree in any subject area, or similar college level education&nbsp;</li>
+<li>3-6 years of experience in Software Implementation, Consulting, or similar client-facing roles - preferably SaaS&nbsp;</li>
+<li>Strong data modeling and technical background (such as website development, data integrations, CRM design and management experience), with demonstrated ability of building scalable technical solutions&nbsp;&nbsp;</li>
+<li>Excellent communication &amp; collaboration skills</li>
+<ul>
+<li>Excellent English, both written and verbal</li>
+<li>Outstanding and effective interpersonal skills; along with strong ability to communicate complex problems</li>
+<li>Ability to thrive in a cross-functional team environment</li>
+</ul>
+<li>Ability to learn new concepts quickly and apply them to your work</li>
+<li>Strong attention to detail, organized, process-driven</li>
+<li>Strong work ethic with the ability to work in a fast-paced and dynamic environment</li>
+<li>Takes pride in providing a high level of service and delivering consistent performance</li>
+<li>Fluency and interest in Artificial Intelligence (AI) usage, optimization, and tool creation.</li>
+<li>Must be available for occasional travel (less than 5%)</li>
+</ul>
+<p><strong>Bonus Points</strong></p>
+<p>Understanding of any of the following is a plus:</p>
+<ul>
+<li>Relational Databases</li>
+<li>Search Engine Optimization (SEO)</li>
+<li>Generative Engine Optimization (GEO)</li>
+<li>Artificial Intelligence Optimization (AIO)</li>
+<li>Local Digital Marketing</li>
+<li>Agile Software Development</li>
+<li>User Experience Best Practices</li>
+</ul>
+<p>#LI-JB2</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Pay ranges at Yext are established based on an analysis of salaries for positions with a similar level of accountability and impact in the relevant labor market. Salary levels are expected to change to reflect an employee’s job performance (results and impact) over time. Salaries at the time of hire are typically offered in the lower to middle of the above-referenced range in order to provide the opportunity to reflect performance-based increases over time. In addition to base salaries, employees at Yext are typically eligible for a comprehensive package of benefits including medical, dental and vision benefits; life insurance; short term and long-term disability; 401(k) retirement plan; and vacation and sick leave. Successful candidates may also be eligible for variable pay programs based on performance relative to goals and targets.<br><br><br></p></div><div class=""title"">Annual Base Pay Range</div><div class=""pay-range""><span>$98,100</span><span class=""divider"">&mdash;</span><span>$181,000 USD</span></div></div></div><div class=""content-conclusion""><p>Yext is an equal opportunity employer committed to building a results-driven, engaging culture where every employee has the opportunity to contribute to the success of the Company, perform at the highest possible level, and grow their skills and capabilities. Yext welcomes employees and applicants of all backgrounds and demographics, and does not engage in discrimination on the basis of any protected characteristic recognized under applicable law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. The Company believes a broad variety of life experiences across the Yext team is critical to its mission to help every business in the world be visible everywhere customers search. By seeking out fresh perspectives and fostering a positive interview experience and employee experience, Yext can remain at the forefront of innovation, and better serve its customers.&nbsp;</p>
+<p><span style=""font-weight: 400;"">It is Yext’s policy to provide reasonable accommodations to people with disabilities as required by applicable law. If you have a disability that requires an accommodation in completing this application, interviewing, or participating in the employee selection process, please complete&nbsp;<a href=""https://docs.google.com/forms/d/e/1FAIpQLSexIHU2ZCgSpcOcz5DHaL9Eyk0GIqz-AqdbgbdV8ImC74qkWA/viewform?usp=sf_link"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://docs.google.com/forms/d/e/1FAIpQLSexIHU2ZCgSpcOcz5DHaL9Eyk0GIqz-AqdbgbdV8ImC74qkWA/viewform?usp%3Dsf_link&amp;source=gmail&amp;ust=1630682825064000&amp;usg=AFQjCNEM4K7q8h4cF_oXrXEx8WRpI8YsLA"">this form</a>.<br><br></span><strong>Security Alert</strong></p>
+<p><span style=""font-weight: 400;"">All legitimate Yext communications come from @yext.com email addresses. Messages from other domains (for example, @yext.team) are not authorized and are likely fraudulent. If you receive a message that seems suspicious, do not share personal information, click on links, or provide payment. Instead, please report the communication to&nbsp;<a href=""mailto:security@yext.com"">security@yext.com</a>.<br></span></p></div>",https://job-boards.greenhouse.io/yext/jobs/8267827,,98100,181000,USD,yearly,false,false,30,published,2026-10-09,
+Staff Product Designer,fulltime,Axon,,,onsite,"New York, New York, United States",,"<div class=""content-intro""><h4><strong>Join Axon and be a Force for Good.</strong></h4>
+<p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.<br><br>Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.</p></div><h4><strong>About Axon 911</strong></h4>
+<p>Axon 911 brings together Prepared and Carbyne under Axon. Together, we are creating the only platform that combines modern 911 infrastructure with an AI intelligence layer—helping public safety agencies move faster, make better decisions, and deliver better outcomes in the moments that matter most.<br><br>911 is the backbone of public safety, yet the professionals behind it have long been held back by outdated technology. Axon 911 is here to change that. Joining this team means more than taking a job—it means helping shape the future of emergency response and building a safer, more connected world.</p>
+<h4><strong>Your Impact&nbsp;</strong></h4>
+<p>As a <strong>Staff Product Designer</strong> at Prepared, you will own and shape the user experience across critical, high-impact products that power emergency response. This is a highly autonomous role where you’ll operate as a thought partner to Product and Engineering—deeply understanding customer workflows, driving product direction, and delivering exceptional design in complex, fast-moving environments. Your work will directly influence how 911 professionals operate in high-stakes situations, advancing our mission to ensure every emergency receives the best possible response.</p>
+<p>You’ll operate at the center of multiple critical product surfaces, bringing focus and prioritization in an environment where design resources are limited but impact is high. Success in this role comes from showing up—building deep, trust-based relationships with customers and teammates through consistent, high-touch collaboration.</p>
+<p>This is a <strong>hybrid role</strong>, with an expectation of four days per week in our Manhattan office.</p>
+<h4><strong>What You’ll Do&nbsp;</strong></h4>
+<ul>
+<li>Lead end-to-end design across multiple product areas, including both net-new (0→1) products and existing workflows</li>
+<li>Act as a strategic partner to Product Managers and Engineers—co-owning problem definition, not just executing on requirements</li>
+<li>Build deep relationships with customers (e.g., dispatchers, call takers), proactively engaging in interviews, shadowing, and usability testing</li>
+<li>Rapidly prototype and test ideas (including AI-assisted workflows) to validate solutions before engineering investment</li>
+<li>Create high-quality UX, interaction design, and polished UI that balances usability, speed, and real-world constraints</li>
+<li>Operate within the codebase and design system to ensure designs are implemented with high quality and consistency, partnering closely with engineering to bridge design and production</li>
+<li>Drive clarity in ambiguous problem spaces and identify opportunities across products to improve workflows and outcomes</li>
+</ul>
+<h4><strong>What You Bring</strong></h4>
+<ul>
+<li>5+ years of product design experience, with demonstrated ownership of complex, end-to-end product work</li>
+<li>Proven ability to operate as a <strong>true partner to Product</strong>, influencing direction—not just executing tasks</li>
+<li>Strong track record of <strong>customer obsession</strong>—you proactively engage users, run your own research, and build deep empathy for workflows</li>
+<li>High level of <strong>initiative and work ethic</strong>—you proactively identify problems, test ideas, and drive work forward without waiting for direction</li>
+<li>Experience designing in <strong>ambiguous, fast-paced environments</strong> (startup or similar)</li>
+<li>Strong UX and interaction design skills, with solid visual design fundamentals (visual polish is important, but secondary to impact)</li>
+<li>Proven experience contributing to and extending design systems, including building components that drive consistency and scalability across a suite of products</li>
+<li>Demonstrated experience using <strong>AI tools in design workflows</strong> (e.g., prototyping, ideation, or testing)</li>
+<li>Comfortable owning multiple problem areas and flexing across product domains as needed</li>
+</ul>
+<h4><strong>Benefits that Benefit You</strong></h4>
+<ul>
+<li>Competitive salary and 401k with employer match</li>
+<li>Discretionary paid time off</li>
+<li>Paid parental leave for all</li>
+<li>Medical, Dental, Vision plans</li>
+<li>Fitness Programs</li>
+<li>Emotional &amp; Mental Wellness support</li>
+<li>Learning &amp; Development programs</li>
+<li>Employee Resource Groups (ERGs)</li>
+<li>And yes, we have snacks in our offices</li>
+</ul>
+<p><em>Benefits listed herein may vary depending on the nature of your employment and the location where you work.</em></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Axon is a total compensation company, meaning compensation is made up of base pay, bonus, and stock awards. The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business needs, geographic market, and often a combination of all these factors. Our benefits offer an array of options to help support you physically, financially and emotionally through the big milestones and in your everyday life. To see more details on our benefits offerings please visit <a href=""https://www.axon.com/careers"" target=""_blank"">https://www.axon.com/careers</a>.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$164,738</span><span class=""divider"">&mdash;</span><span>$219,650 USD</span></div></div></div><div class=""content-conclusion""><p>Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.</p>
+<p>Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</p>
+<p><strong>Important Notes</strong></p>
+<p><em>The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.</em></p>
+<p><em>Some roles may also require legal eligibility to work in a firearms environment.</em></p>
+<p><em>We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;<strong data-stringify-type=""bold""><a class=""c-link c-link--underline"" href=""mailto:axongreenhousesupport@axon.com"" target=""_blank"" data-stringify-link=""mailto:axongreenhousesupport@axon.com"" data-sk=""tooltip_parent"">axongreenhousesupport@axon.com</a></strong>&nbsp;or via our&nbsp;<a class=""c-link c-link--underline"" href=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" target=""_blank"" data-stringify-link=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" data-sk=""tooltip_parent"">Axon Privacy Web Form</a>. For more information, please see the Your California Privacy Rights section of our&nbsp;<a class=""c-link c-link--underline"" href=""https://www.axon.com/candidateprivacypolicy"" target=""_blank"" data-stringify-link=""https://www.axon.com/candidateprivacypolicy"" data-sk=""tooltip_parent"">Applicant and Candidate Privacy Notice.</a></em></p>
+<p><em>Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.</em></p>
+<p><em>We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com. </a>&nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.</em></p>
+<p>Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at <a href=""https://www.axon.com/careers"">https://www.axon.com/careers</a>. &nbsp;If you receive a suspicious offer or outreach from an email address that is not <strong>@axon.com</strong>, or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com</a>.</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/axon/jobs/8016225003,,164738,219650,USD,yearly,false,false,30,published,2026-10-09,
+Staff Software Engineer - Services Platform,fulltime,Mercury,,,remote,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",,"<p>At its height, the Venetian Arsenal could produce ships at a speed that were mostly unmatched in its era. Its advantage was not simply that its craftspeople worked faster. Venice standardized the pieces around them. Parts, processes, and responsibilities became reusable enough that shipbuilding became stamp and repeat, not creating from scratch every time.</p>
+<p>Mercury's services ecosystem is reaching a similar transition.</p>
+<p>As more of Mercury moves beyond our core Haskell monolith, product teams are increasingly building and operating independent services. That gives teams more flexibility, but it also creates a new class of infrastructure problems. How should services authenticate to each other? How should they be discovered? What does a safe deployment look like? How does an engineer understand whether their service is healthy? And how do we answer those questions once, rather than asking every product team to build its own version?</p>
+<p>We’re looking for a <strong>Staff Infrastructure Engineer</strong> to become a technical owner for Mercury’s services platform.</p>
+<p>You’ll help define the paved road for building and running services at Mercury. This is a deeply technical role, but the hardest problems won’t be solved by writing code. You’ll need excellent judgment about what is worth standardizing, what should stay flexible, how quickly we can move, and how to bring a large engineering organization along with you. We see this role as the trailblazer for several more engineers to follow so the foundations and relationships you build across the org will pay off for those who come after!</p>
+<p><strong>In this role, you’ll:</strong></p>
+<ul>
+<li>Define and build the platform Mercury engineers use to deploy, operate, and evolve services.</li>
+<li>Own the strategy for service ecosystem at Mercury including identity, authentication, discovery and communication</li>
+<li>Work with product stakeholders and Release Engineering to create a paved deployment path with strong defaults for rollouts, rollbacks, configuration, secrets, and operational safety.</li>
+<li>Help evolve Mercury’s service runtime architecture, including our use of Kubernetes, while keeping existing services healthy through the transition.</li>
+<li>Make observability self-service so product engineers can understand and debug their systems without routing every question through Infrastructure.</li>
+<li>Partner closely with Release Engineering, Security, and product engineering teams to create infrastructure that is compliant with financial regulations and useful enough that teams actively want to adopt it.</li>
+<li>Find the highest-leverage gaps in our services ecosystem and ship pragmatic improvements instead of waiting for a perfect future architecture.</li>
+<li>Establish patterns that let Mercury support many more services without multiplying operational complexity at the same rate.</li>
+<li>Mentor engineers and shape infrastructure thinking beyond the systems you directly own.</li>
+</ul>
+<p><strong>You should:</strong></p>
+<ul>
+<li>Have deep experience operating Kubernetes in production and strong instincts around deployment architecture, failure modes, and migrations.</li>
+<li>Have designed or materially owned service-to-service authentication, workload identity, service discovery, service mesh, or related distributed-systems infrastructure.</li>
+<li>Have experience building self-service observability or operational tooling for application engineers.</li>
+<li>Have strong opinions about platform design, paired with the judgment to know when <em>not</em> to build something.</li>
+<li>Think of internal platforms as products. Adoption, ergonomics, defaults, documentation, and escape hatches matter alongside technical architecture.</li>
+<li>Be able to gain alignment across teams with different goals and perspectives without requiring unanimity or creating unnecessary friction.</li>
+<li>Communicate technical tradeoffs clearly enough that engineers understand both the decision and the reasoning behind it.</li>
+<li>Enjoy operating at the boundary between deep technical work and broad organizational leverage.</li>
+</ul>
+<p>Experience building an internal developer platform or service infrastructure at a scaled engineering organization would be particularly useful, but we care more about the systems you built, the decisions you made, and whether other teams successfully adopted them than the logo on your résumé.</p>
+<p>Mercury’s infrastructure is evolving rapidly every day. The service ecosystem is large enough that these problems are real, but young enough that a great engineer can still shape the fundamentals.</p>
+<p>If you want to build the standards that make the next fifty services feel far less exciting to operate than the first ten, we’d love to talk.</p>
+<p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p>
+<p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p>
+<p>#LI-ME1</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p>
+<p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p>
+<p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=""title"">US employees (any location):</div><div class=""pay-range""><span>$239,000</span><span class=""divider"">&mdash;</span><span>$298,800 USD</span></div></div><div class=""pay-input""><div class=""title"">Canadian employees (any location):</div><div class=""pay-range""><span>$225,900</span><span class=""divider"">&mdash;</span><span>$282,400 USD</span></div></div></div>",https://job-boards.greenhouse.io/mercury/jobs/6221407004,,239000,298800,USD,yearly,false,false,30,published,2026-10-09,
+Product Manager II - Agent Observability,fulltime,Datadog,,,onsite,"New York, New York, USA",,"<p>As organizations move AI agents from experimentation into production, engineering teams need to understand whether those agents are accurate, reliable, performant, and cost-effective. Datadog Agent Observability helps teams understand, evaluate, and improve AI agents across the development lifecycle. By connecting agent traces and evaluations with full-stack production telemetry, Datadog gives teams the context they need to understand agent behavior and resolve problems quickly.</p>
+<p>As the Product Manager for Agent Observability, you will own capabilities that help customers develop and operate reliable AI agents. You will spend significant time with customers, learn how they work, identify their most important problems, and translate those insights into a clear product strategy and roadmap. To succeed in this role, you should be comfortable navigating a rapidly evolving market, presenting to customers, and leading cross-functional efforts to drive adoption and growth.</p>
+<p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p>
+<p><strong>What You’ll Do</strong></p>
+<ul>
+<li>Own the roadmap for new Agent Observability capabilities</li>
+<li>Develop a deep understanding of how teams build, evaluate, monitor, and troubleshoot AI agents</li>
+<li>Engage directly with customers and design partners to validate problems, test product concepts, and improve the product</li>
+<li>Work closely with engineering and design to deliver new capabilities from early concepts through launch and iteration</li>
+<li>Partner with GTM teams on positioning, sales enablement, customer education, and adoption</li>
+<li>Track developments across the broader AI ecosystem to guide priorities&nbsp;</li>
+</ul>
+<p><strong>Who You Are</strong></p>
+<ul>
+<li>3+ years of PM experience, ideally in the AI/ML space</li>
+<li>Working knowledge of how AI agents are built and operated, or have hands-on experience with AI Observability or MLOps tooling</li>
+<li>Take ownership of outcomes and have a strong bias for action</li>
+<li>0 to 1 experience is preferred</li>
+</ul>
+<p>&nbsp;</p>
+<p data-renderer-start-pos=""9229"" data-local-id=""5e8eafc9-f170-4fd3-87bc-1304980c2dd3""><strong data-renderer-mark=""true"">Benefits and Growth:&nbsp;</strong></p>
+<ul class=""ak-ul"" data-local-id=""52c14765-3a7e-4ac5-a728-6afd937ecb13"" data-indent-level=""1"">
+<li>
+<p data-renderer-start-pos=""9342"" data-local-id=""05b20079-dec7-44ee-940e-82377bb2ee03"">New hire stock equity (RSUs) and employee stock purchase plan (ESPP)</p>
+</li>
+<li>
+<p data-renderer-start-pos=""9414"" data-local-id=""66d026db-d1b3-4f9e-9bd4-ba78c6503b77"">Continuous professional development, product training, and career pathing</p>
+</li>
+<li>
+<p data-renderer-start-pos=""9491"" data-local-id=""78ee56f2-dd8a-4b86-9336-f5666110b0fc"">Sales training in <span data-highlighted=""true"" data-vc=""highlighted-text""><span class=""_1mT5xdRAKS""><span class=""_0nmozVaHVx _2V7sgO2M4S _3BoeIDwZ7G _30zrXRyxdf _0ReiIH7zJH"" data-testid=""definition-highlighter"">MEDDIC</span></span></span> and Command of the Message</p>
+</li>
+<li>
+<p data-renderer-start-pos=""9546"" data-local-id=""3324ea0f-380e-4472-9f52-1666b332a455"">Intradepartmental mentor and buddy program for in-house networking</p>
+</li>
+<li>
+<p data-renderer-start-pos=""9616"" data-local-id=""1a06981b-432b-4704-a0a9-53ad70c1f71c"">An inclusive company culture, ability to join our Community Guilds (Datadog employee resource groups)</p>
+</li>
+<li>
+<p data-renderer-start-pos=""9782"" data-local-id=""2d8af845-0ad9-40ef-a349-470ea53d3700"">Free, global Spring Health benefits for employees and dependents age 6+</p>
+</li>
+<li>
+<p data-renderer-start-pos=""9857"" data-local-id=""41c7ea66-36b9-45f4-89ed-54468badf95e"">Competitive global benefits and giving programs</p>
+</li>
+</ul>
+<p data-renderer-start-pos=""9907"" data-local-id=""f5847ffe-836c-4c01-97c0-7ea485f92ced""><em data-renderer-mark=""true"">Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.</em></p>
+<p><em>Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That’s okay. If you’re passionate about technology and want to grow your experience, we encourage you to apply. </em></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.</p></div><div class=""title"">The reasonably estimated yearly salary for this role at Datadog is:</div><div class=""pay-range""><span>$156,000</span><span class=""divider"">&mdash;</span><span>$195,000 USD</span></div></div></div><div class=""content-conclusion""><hr>
+<p><strong>About Datadog:&nbsp;</strong></p>
+<p>Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on <a href=""https://www.instagram.com/datadoghq/?hl=en"" target=""_blank"">Instagram</a>, <a href=""https://www.linkedin.com/company/datadog"" target=""_blank"">LinkedIn,</a> and <a href=""https://learn.datadoghq.com/"" target=""_blank"">Datadog Learning Center. </a></p>
+<hr>
+<p data-renderer-start-pos=""215""><strong data-renderer-mark=""true"">Equal Opportunity at Datadog:</strong></p>
+<p>Datadog is proud to offer <a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf"" target=""_blank"">equal employment opportunity</a> to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our <a href=""https://www.datadoghq.com/legal/candidate-legal-notices/"" target=""_blank"">Candidate Legal Notices</a> for your reference.&nbsp;</p>
+<p>Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete <a href=""https://docs.google.com/forms/d/e/1FAIpQLSeoJeduEZ2NdZF_65uZmWUrCM-zee7yADXX1s6Xr9zAGq8iKA/viewform"" target=""_blank"">this form</a>. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp;</p>
+<p data-renderer-start-pos=""662""><strong data-renderer-mark=""true"">Privacy and AI Guidelines:</strong></p>
+<p data-renderer-start-pos=""662"">Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp;<a class=""c-link"" href=""https://www.datadoghq.com/legal/applicant-candidate-privacy/"" target=""_blank"" data-stringify-link=""https://www.datadoghq.com/legal/applicant-candidate-privacy/"" data-sk=""tooltip_parent"">Applicant and Candidate Privacy Notice</a>. For information on our AI policy, please visit <a href=""https://www.datadoghq.com/legal/interviewing-at-datadog-ai-guidelines/"" target=""_blank"">Interviewing at Datadog AI Guidelines</a>.</p></div>",https://careers.datadoghq.com/detail/8267546/?gh_jid=8267546,,156000,195000,USD,yearly,false,false,30,published,2026-10-09,
+Senior Design Manager - AI Monitoring & Management,fulltime,Datadog,,,onsite,"New York, New York, USA",,"<p>This team owns what it takes for an organization to trust the AI it runs in production, from the GPU infrastructure that trains and serves models, to the agents and LLM systems built on top of it, to the cost and return those systems deliver to the business. When something fails, this team's work explains why and shows how it's affecting the outcomes customers actually care about. It's a fast-moving space with few established patterns, which gives this team real room to define what best-in-class looks like.</p>
+<p>As Senior Design Manager, you'll lead a team of four designers across these three connected product areas, going deep enough on the domain (AI training and development workflows, evaluations, GPU infrastructure, agent debugging) to raise the quality bar, sharpen the product point of view, and mentor the team already doing this work. This is a leadership role built around modern, AI-native design practice: you'll lead and grow a team that builds directly in code rather than handing off static mocks, and you should have the capability to prototype and ship yourself where it has the most impact.</p>
+<p><strong>What You'll Do:</strong></p>
+<ul>
+<li>Go deep on the domain (AI training/development workflows, evals, GPU infrastructure, agent debugging) to the point of having independent, well-informed points of view</li>
+<li>Drive end-to-end product experiences across Agent Observability, GPU Monitoring, and Agent Console, ensuring coherence across the three surfaces</li>
+<li>Prototype and ship directly in code where it has the most impact, to demonstrate direction and quality, not as a substitute for the team's own execution</li>
+<li>Lead and coach a team of four designers, raising their craft, product thinking, and fluency building with AI-native tools</li>
+<li>Conduct regular 1:1s and career conversations; foster psychological safety and a culture of continuous improvement</li>
+<li>Partner with Product and Engineering leadership to shape strategy, prioritization, and roadmap direction</li>
+<li>Set and maintain a high bar for design quality across all output, including interaction design, visual design, coded prototypes, and user testing, and lead design critiques within the domain</li>
+</ul>
+<p><strong>Who You Are:</strong></p>
+<ul>
+<li>10+ years in product design roles, with 3+ years in a design management or leadership position</li>
+<li>Portfolio demonstrating end-to-end product design ownership and deep domain expertise in at least one complex area</li>
+<li>Demonstrated ability to take an existing product area and visibly uplevel its craft and product ownership</li>
+<li>Strong communication and influence skills; able to partner effectively with senior-level PMs and Engineers</li>
+<li>Experience designing complex, data-heavy products</li>
+<li>Capability to prototype and ship directly in code (Claude Code, Cursor, or similar), and comfort leading a team that works the same way</li>
+<li>Demonstrated ability to mentor designers and raise their craft through coaching and example</li>
+<li>Nice to have: experience designing developer tools, AI/ML products, or observability platforms, and comfort with ambiguity in a rapidly evolving space</li>
+</ul>
+<p><em>Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you're passionate about technology and want to grow your skills, we encourage you to apply.</em></p>
+<p><strong>Benefits and Growth:</strong></p>
+<ul>
+<li>New hire stock equity (RSUs) and employee stock purchase plan (ESPP)</li>
+<li>Continuous professional development, product training, and design education</li>
+<li>Intradepartmental mentor and peer coaching program</li>
+<li>Inclusive company culture; access to Datadog Community Guilds (employee resource groups)</li>
+<li>Free, global mental health benefits for employees and dependents age 6+</li>
+<li>Competitive global benefits</li>
+</ul>
+<p><em>Benefits and details may vary based on country of employment and employment nature with Datadog.</em></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.</p></div><div class=""title"">The reasonably estimated yearly salary for this role at Datadog is:</div><div class=""pay-range""><span>$204,000</span><span class=""divider"">&mdash;</span><span>$255,000 USD</span></div></div></div><div class=""content-conclusion""><hr>
+<p><strong>About Datadog:&nbsp;</strong></p>
+<p>Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on <a href=""https://www.instagram.com/datadoghq/?hl=en"" target=""_blank"">Instagram</a>, <a href=""https://www.linkedin.com/company/datadog"" target=""_blank"">LinkedIn,</a> and <a href=""https://learn.datadoghq.com/"" target=""_blank"">Datadog Learning Center. </a></p>
+<hr>
+<p data-renderer-start-pos=""215""><strong data-renderer-mark=""true"">Equal Opportunity at Datadog:</strong></p>
+<p>Datadog is proud to offer <a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf"" target=""_blank"">equal employment opportunity</a> to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our <a href=""https://www.datadoghq.com/legal/candidate-legal-notices/"" target=""_blank"">Candidate Legal Notices</a> for your reference.&nbsp;</p>
+<p>Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete <a href=""https://docs.google.com/forms/d/e/1FAIpQLSeoJeduEZ2NdZF_65uZmWUrCM-zee7yADXX1s6Xr9zAGq8iKA/viewform"" target=""_blank"">this form</a>. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp;</p>
+<p data-renderer-start-pos=""662""><strong data-renderer-mark=""true"">Privacy and AI Guidelines:</strong></p>
+<p data-renderer-start-pos=""662"">Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp;<a class=""c-link"" href=""https://www.datadoghq.com/legal/applicant-candidate-privacy/"" target=""_blank"" data-stringify-link=""https://www.datadoghq.com/legal/applicant-candidate-privacy/"" data-sk=""tooltip_parent"">Applicant and Candidate Privacy Notice</a>. For information on our AI policy, please visit <a href=""https://www.datadoghq.com/legal/interviewing-at-datadog-ai-guidelines/"" target=""_blank"">Interviewing at Datadog AI Guidelines</a>.</p></div>",https://careers.datadoghq.com/detail/8262004/?gh_jid=8262004,,204000,255000,USD,yearly,false,false,30,published,2026-10-09,
+Senior Data Scientist - Growth,fulltime,Mercury,,,remote,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",,"<p>In the 1840s, Charles Babbage and Ada Lovelace worked on an early version of the computer known as the “Analytics Engine”. In the words of computing historian Doron Swade, “What Lovelace saw...was that numbers could represent entities other than quantity” and together they laid the foundation for general-purpose computing.</p>
+<p>While much has changed since then, the importance of numbers in building great technology remains. We’re looking for Data Scientists who can help us build our analytics engine by making meaning from data and identifying opportunities for improvement.</p>
+<p>As a Growth Data Scientist at Mercury, you will partner with Growth product, design, engineering and marketing leaders to shape how Mercury acquires, activates and retains customers across business and personal banking*. This is a strategic, product-facing role: you’ll frame the “why” behind what we build, size opportunities, and turn the growth funnel into clear, prioritized recommendations. You will work as a full-stack Data Scientist on projects end to end and build deep domain expertise at the intersection of Data Science, Product and Growth. You will help set the direction for how Growth measures success and decides where to invest, in line with Mercury’s broader product and company goals.</p>
+<p><strong>Here are some things you’ll do on the job:</strong></p>
+<ul>
+<li>Partner with Growth product, design, engineering and marketing leaders to identify the highest-impact business questions, and influence what gets built and why.</li>
+<li>Own the growth funnel end to end, from first visit through signup, approval, activation and retention, building the metrics, driver trees and narratives that show where we’re winning and where we’re not.</li>
+<li>Size opportunities and help prioritize the Growth roadmap and annual planning, making clear recommendations even when data is incomplete.</li>
+<li>Design, analyze and communicate experiments (A/B tests and quasi-experimental methods) that tell teams whether a change worked and what to do next.</li>
+<li>Right-size your work to the decision: fast and directional when that’s what’s needed, rigorous when the stakes call for it.</li>
+<li>Collaborate with other Data Scientists, Data Engineers and Analytics Engineers to build trusted, self-serve growth metrics.</li>
+<li>Communicate findings and recommendations to audiences at all levels, including executives, with a clear point of view that improves entrepreneurs’ lives and generates revenue for Mercury.</li>
+</ul>
+<p><strong>You should:</strong></p>
+<ul>
+<li>Have 6+ years of experience in data science, product analytics or growth analytics, including 3+ years partnering closely with product growth teams.</li>
+<li>Have strong product sense and a track record of shaping product direction, not just measuring it, including times your work changed what a team built.</li>
+<li>Have deep experience with experiment design and analysis, as well as funnel, cohort and retention analysis.</li>
+<li>Have fluency in SQL and a statistical programming language (e.g. Python, R).</li>
+<li>Have experience with product analytics and BI tools such as Amplitude, Hex, Omni or similar; familiarity with Snowflake and dbt is a plus.</li>
+<li>Be comfortable with ambiguity and with respectfully disagreeing with senior stakeholders, backed by evidence.</li>
+<li>Be a clear, concise communicator who leads with the point and tailors the message to technical and non-technical audiences.</li>
+<li>Nice to have: experience in consumer or SMB fintech, or with mobile product analytics.</li>
+</ul>
+<p>* Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</p>
+<p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p>
+<p><span data-sheets-root=""1"">#LI-RA1</span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p>
+<p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p>
+<p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=""title"">US employees (any location):</div><div class=""pay-range""><span>$200,700</span><span class=""divider"">&mdash;</span><span>$250,900 USD</span></div></div><div class=""pay-input""><div class=""title"">Canadian employees (any location):</div><div class=""pay-range""><span>$189,700</span><span class=""divider"">&mdash;</span><span>$237,100 CAD</span></div></div></div>",https://job-boards.greenhouse.io/mercury/jobs/6221254004,,200700,250900,USD,yearly,false,false,30,published,2026-10-09,
+"Staff+ Fullstack Software Engineer, Safeguards Engineering",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong><em>Note: this job post is for Fullstack Software Engineers only. If you are a Backend Engineer, please see our Backend Software Engineer post&nbsp;</em></strong><a href=""https://job-boards.greenhouse.io/anthropic/jobs/4951844008"" target=""_blank""><strong><em>here</em></strong></a><strong><em>.&nbsp;</em></strong></p>
+<p><strong>About the role</strong></p>
+<p>We are looking for <strong>fullstack </strong>software engineers to help build safety and oversight mechanisms for our AI systems. As a software engineer on the Safeguards team, you will work to monitor models, prevent misuse, and ensure user well-being. This role will focus on building systems to detect unwanted model behaviors and prevent disallowed use of models. You will apply your technical skills to uphold our principles of safety, transparency, and oversight while enforcing our terms of service and acceptable use policies.</p>
+<p><em>We have multiple teams that are currently hiring within Safeguards. Team placement occurs after the interview process, taking into account your interests and experience alongside organizational needs. This flexible approach allows us to match talented engineers where they'll have the greatest impact and growth potential.&nbsp;</em></p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Design and build the internal review tools analysts use to investigate abuse — dashboards, case queues, and evidence viewers that make high-volume, high-stakes decisions fast and accurate.</li>
+<li>Build the interfaces where humans supervise agents: streaming output, interruption and approval flows, and clear provenance for every action an agent takes.</li>
+<li>Surface abuse patterns to our research teams through the visualizations and exploration tools that make emerging patterns legible.</li>
+<li>Own the frontend architecture for tools handling sensitive data at scale — performance under large datasets, correctness under real-time updates, and access controls enforced end to end.</li>
+</ul>
+<p><strong>You may be a good fit if you have:</strong></p>
+<ul>
+<li>A Bachelor’s degree in Computer Science, Software Engineering or comparable experience</li>
+<li>Proficiency in TypeScript and modern React; comfortable in Python for backend work</li>
+<li>The ability to work across the stack</li>
+<li>Strong communication skills and ability to explain complex technical concepts to non-technical stakeholders</li>
+</ul>
+<p><strong>Strong candidates may also:</strong></p>
+<ul>
+<li>8+ years of experience in a software engineering position, not including internships or co-ops</li>
+<li>Have experience building data-dense internal tools or operator interfaces, not just marketing or consumer surfaces</li>
+<li>Have experience with integrity, spam, fraud, or abuse detection and mitigation</li>
+<li>Have experience building trust and safety detection mechanisms and intervention for AI/ML systems</li>
+<li>Have experience with prompt engineering, jailbreak attacks, and other adversarial inputs</li>
+<li>Have worked closely with operational teams to build custom internal tooling</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$405,000</span><span class=""divider"">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5369710008,,405000,485000,USD,yearly,false,false,30,published,2026-10-09,
+"Senior Product Designer, Crypto",fulltime,Robinhood,,,onsite,"Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>Robinhood’s Crypto team owns how customers experience crypto at Robinhood, from buying their first coin to trading actively and going onchain with products that bring centralized and decentralized finance together.</p>
+<p>As a Senior Product Designer, you’ll own design strategy and execution across retail crypto trading as well as support our onchain experiences. You’ll balance ambitious 0-to-1 bets that define new categories with the iterative, detail-driven work that makes our existing products faster, clearer, and more reliable. You’ll partner closely with engineering, product, compliance, and legal, and help shape the long-term vision for retail crypto at Robinhood.</p>
+<p>Design at Robinhood is AI-first. This role is for someone who already uses AI as a core part of how they think, explore, and execute.</p>
+<p><strong>This role is based in our Menlo Park, CA and New York, NY office(s), with in-person attendance expected at least 3 days per week.</strong></p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h2><strong>What you'll do</strong></h2>
+<ul>
+<li>Lead and execute the product design strategy for our retail crypto experiences, balancing new bets with iterative improvements to our core surfaces.</li>
+<li>Collaborate directly with engineering, product, design leadership, and legal and compliance partners from initial concept to final launch.</li>
+<li>Bring clarity to complexity by turning complex concepts into highly usable and intuitive experiences that work for first-time users and crypto natives alike.</li>
+<li>Use AI to explore problem spaces, surface edge cases, and prototype quickly, while you guide intent, structure, and quality.</li>
+<li>Uphold the craft bar, and help set the standard for design quality across the crypto team.</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>Strong product design experience working on complex, consumer-facing products with end-to-end ownership</li>
+<li>Active use of AI in your design workflow</li>
+<li>Solid systems thinking, balancing detail with the big picture</li>
+<li>Experience partnering with engineering, product, research, legal, and compliance in a highly regulated environment</li>
+<li>A strong bias for action: able to find the next step and move forward through ambiguity.</li>
+<li>Crypto curiosity— deep expertise isn't required, but fluency and eagerness to learn is required</li>
+</ul>
+<h2><strong>What we offer</strong></h2>
+<ul>
+<li>Challenging, high-impact work to grow your career</li>
+<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>
+<li>Best in class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>
+<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more</li>
+<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$166,000</span><span class=""divider"">&mdash;</span><span>$195,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$146,000</span><span class=""divider"">&mdash;</span><span>$172,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$129,000</span><span class=""divider"">&mdash;</span><span>$152,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8262776?t=gh_src=&gh_jid=8262776,,166000,195000,USD,yearly,false,false,30,published,2026-10-09,
+"Machine Learning Engineer, Trust & Safety",fulltime,Vercel,,,hybrid,"Hybrid - San Francisco, New York City",,"<div class=""content-intro""><h2>About Vercel:</h2>
+<p><span data-sheets-root=""1"">Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.</span></p>
+<p><span data-sheets-root=""1"">Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.</span></p></div><h2>About the Role:</h2>
+<p>We are looking for a Machine Learning Engineer on our Trust &amp; Safety Engineering team, to build and operate the production systems that detect and stop abuse on the platform at internet scale. This is an engineering-first role, roughly 80% writing and shipping production code (services, pipelines, and infrastructure) and 20% modeling, taking detection and classification approaches from prototype to hardened systems. This is a hybrid role based in San Francisco or New York City, with three days a week in the office.</p>
+<h2><strong>What you’ll do:</strong></h2>
+<ul>
+<li>Design, build, and operate production systems that detect and disrupt abusive behavior across the platform, with an emphasis on reliability, scalability, and observability</li>
+<li>Build and maintain machine learning (ML) infrastructure, including training pipelines, feature pipelines, serving infrastructure, and evaluation frameworks</li>
+<li>Ship large language model (LLM) and classical ML approaches for abuse detection and classification, turning prototypes into maintainable code</li>
+<li>Own systems end to end, from integrating a model into the platform through deployment, monitoring, and iteration</li>
+<li>Work with security, product, and infrastructure teams to turn abuse patterns and detection logic into production systems</li>
+</ul>
+<h2><strong>What you need:</strong></h2>
+<ul>
+<li>5+ years of software engineering experience building and operating production systems at scale</li>
+<li>Wrote production code in Python, plus JavaScript/TypeScript or Go</li>
+<li>Built and maintained ML infrastructure, such as training and serving pipelines, feature stores, or evaluation tooling</li>
+<li>Integrated LLMs into production systems, including prompt engineering and evaluation</li>
+</ul>
+<h2><strong>Bonus if you:</strong></h2>
+<ul>
+<li>Built an open source ML tool</li>
+<li>Worked in the trust and safety, fraud, or abuse prevention domain</li>
+</ul>
+<h2>Compensation &amp; Benefits:</h2>
+<ul>
+<li data-stringify-indent=""0"" data-stringify-border=""0"">Competitive compensation package, including equity.</li>
+<li data-stringify-indent=""0"" data-stringify-border=""0"">Inclusive Healthcare Package.</li>
+<li data-stringify-indent=""0"" data-stringify-border=""0"">Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.</li>
+<li data-stringify-indent=""0"" data-stringify-border=""0"">Flexible Time Off.</li>
+<li data-stringify-indent=""0"" data-stringify-border=""0"">We will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed.</li>
+</ul>
+<p><span data-sheets-root=""1"">The San Francisco, CA base pay range for this role is $208,000.00 - $312,000.00. Actual salary will be based on job-related skills, experience, and location. Compensation outside of San Francisco may be adjusted based on employee location. The total compensation package may include benefits, equity-based compensation, and eligibility for a company bonus or variable pay program depending on the role. Your recruiter can share more details during the hiring process.</span></p>
+<div id=""te-floating-button-container""></div><div class=""content-conclusion""><h2><strong>Disclosures:</strong></h2>
+<ul>
+<li><strong>Privacy: </strong>Please review our <span style=""text-decoration: underline;""><a href=""https://vercel.com/legal/job-applicant-privacy-notice"">Job Applicant Privacy Policy</a></span> for more information on how we handle your data.</li>
+<li><strong>Equal Opportunity:&nbsp;</strong>Vercel is committed to fostering and empowering an inclusive community within our organization. We do not discriminate on the basis of race, religion, color, gender expression or identity, sexual orientation, national origin, citizenship, age, marital status, veteran status, disability status, or any other characteristic protected by law. Vercel encourages everyone to apply for our available positions, even if they don't necessarily check every box on the job description.</li>
+</ul></div>",https://job-boards.greenhouse.io/vercel/jobs/6208037004,,,,,,false,false,30,published,2026-10-09,
+"Staff Software Engineer, Backend Platform",fulltime,Robinhood,,,onsite,"New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>The <strong>Backend Platform</strong> team’s mission is to enable fast, safe, and reliable backend development at scale. The team builds and maintains shared frameworks, libraries, and tooling that support hundreds of engineers working across backend services. By improving development workflows, strengthening security practices, and standardizing how services are built and maintained, this team plays a critical role in how quickly and safely products reach customers. You will help shape the foundation that backend engineers rely on every day!</p>
+<p>As a <strong>Staff Software Developer</strong>, you will set technical direction and lead large, multi-team initiatives that improve how backend systems are developed and operated. You will design and guide adoption of platform capabilities such as service frameworks, static analysis systems, and developer tooling. This role focuses on solving complex system-level challenges, influencing engineering practices across teams, and ensuring long-term scalability and reliability of backend development. You will also support engineers through technical guidance and contribute to planning and execution of major platform investments!</p>
+<p>This role is based in our New York City, New York office(s), with in-person attendance expected at least 3 days per week.</p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>You define and lead large-scale initiatives that improve backend development systems, including frameworks, tooling, and shared libraries</li>
+<li>You design long-term technical solutions that support scalability, reliability, and maintainability across backend services</li>
+<li>You guide the evolution of core tooling such as static analysis, formatting systems, and service scaffolding used across the codebase</li>
+<li>You partner with engineering teams such as infrastructure, security, and product engineering to plan and execute platform improvements</li>
+<li>You mentor engineers and provide technical guidance that improves code quality, system design, and development practices</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>You have extensive experience building and scaling backend systems using Go and Python</li>
+<li>You have deep knowledge of backend frameworks such as Django, gRPC or comparable systems in Go</li>
+<li>You have experience designing internal platforms, developer tooling (Bazel, etc), or shared infrastructure used by multiple teams</li>
+<li>You have demonstrated ability to lead complex technical projects and influence engineering direction across teams</li>
+<li>You are committed to improving developer workflows, system quality, and maintainability through thoughtful design</li>
+</ul>
+<p><strong>What we offer</strong></p>
+<ul>
+<li>Challenging, high-impact work to grow your career</li>
+<li>Performance driven compensation with multipliers for outsized impact, bonus programs, and equity ownership</li>
+<li>Top tier benefits to fuel your work, including supplemental health insurance, ancillary insurance, and mental health support programs</li>
+<li>Lifestyle wallet - a highly flexible employer-paid benefits spending account expenses beyond traditional benefits such as wellness, childcare, learning, and more.</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, paid volunteer time off, parental leave, and more!</li>
+<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>
+<li>Monthly commuter stipend to help offset in-office commuting costs</li>
+</ul>
+<p>Our team is committed to providing an inclusive and welcoming interview experience for all candidates. If you require a specific accommodation during the application or interview process due to a physical or mental condition, please complete this <a href=""https://robinhood.hracuity.net/webform/index/752875e4-42ba-4dff-9951-fd51e315997e"">Applicant Accommodation Form</a> to notify our team. The form should only be completed if you need a specific accommodation.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$230,000</span><span class=""divider"">&mdash;</span><span>$270,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$203,000</span><span class=""divider"">&mdash;</span><span>$238,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$180,000</span><span class=""divider"">&mdash;</span><span>$211,000 USD</span></div></div><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$230,000</span><span class=""divider"">&mdash;</span><span>$270,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107,,230000,270000,USD,yearly,false,false,30,published,2026-10-08,
+"Brand Designer, Web",fulltime,Figma,,,onsite,"San Francisco, CA • New York, NY • United States",,"<div class=""content-intro""><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We’re looking for a Brand Designer to join the Figma Brand Studio and focus on designing for the web. This role will help up-level some of our most important surfaces—our marketing websites—in brand-forward, novel, and unexpected ways.</p>
+<p>This role sits at the intersection of web design, software storytelling, and brand. You’ll need expert visual and UX instincts, a deep curiosity about our products, and a point of view on how to make product stories land on the web—showing what Figma can do, not just telling. You’re someone who loves to tinker and experiment. You have a deep understanding of accessibility, and you’re comfortable taking ideas from early sketch to working prototype, partnering with web engineers to bring new patterns and interactions to life. Working closely across Brand and Marketing, you’ll shape everything from site structure and navigation to launch, campaign, and event experiences. You’ll also help evolve the web design system that helps the team ship quality work at speed. You’ll play a central role in defining how Figma shows up on the web through experiences that are inventive, accessible, and beautifully crafted.</p>
+<p>This is a full time role that can be held from one of our US hubs or remotely in the United States.</p>
+<h4>What you’ll do at Figma:</h4>
+<ul>
+<li>Own and drive best-in-class UX and visual design across Figma’s marketing websites, from concept through prototype and production</li>
+<li>Tell Figma’s software story on the web in compelling, inventive ways, working with Product Marketing and Content Strategy to show (not just tell) what our products can do</li>
+<li>Prototype and develop new web patterns and interactions that move past standard SaaS conventions, and partner with web engineers to make them real</li>
+<li>Design brand-forward web experiences for launches, campaigns, and events that feel novel and unexpected, while staying accessible and performant</li>
+<li>Shape site structure, information architecture, and navigation to better bring our content strategy to life and serve customers’ needs</li>
+<li>Evolve and contribute to our web design system, including templates and components that help the team ship quality work at speed</li>
+<li>Share learnings, experiments, and techniques with Brand Studio and partners to raise the bar across the org</li>
+</ul>
+<div class=""section page-centered"">
+<h4>We'd love to hear from you if you have:</h4>
+<ul>
+<li>5+ years designing websites, with a portfolio that shows creative range, strong visual, interaction, and typographic craft, and a clear point of view on telling software stories on the web</li>
+<li>Fluent in designing, prototyping, and building with Figma, and curious about new design, build, and AI tools, with clear opinions on how and when to use them</li>
+<li>Strong systems thinking, grounded in information architecture, UX and accessibility best practices, and experience contributing to and evolving design systems and templates</li>
+<li>Experience using research and data to run experiments and drive decisions</li>
+<li>Comfortable with ambiguity and able to drive concepts from start to finish on your own, partnering closely with design, copy, strategy, engineering, product marketing, and growth along the way</li>
+</ul>
+<div class=""section page-centered"">At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</div>
+</div><div class=""content-conclusion""><p>At Figma we celebrate and support our differences. We know employing a team rich in diverse thoughts, experiences, and opinions allows our employees, our product and our community to flourish. Figma is an <a href=""https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf"">equal opportunity workplace</a> - we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity/expression, veteran status<strong>, </strong>or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.</p>
+<p>We will work to ensure individuals with disabilities are provided reasonable accommodation to apply for a role, participate in the interview process, perform essential job functions, and receive other benefits and privileges of employment. If you require accommodation, please reach out to <a href=""mailto:accommodations-ext@figma.com"">accommodations-ext@figma.com</a>. These modifications enable an individual with a disability to have an equal opportunity not only to get a job, but successfully perform their job tasks to the same extent as people without disabilities.&nbsp;</p>
+<p>Examples of accommodations include but are not limited to:&nbsp;</p>
+<ul>
+<li>Holding interviews in an accessible location</li>
+<li>Enabling closed captioning on video conferencing</li>
+<li>Ensuring all written communication be compatible with screen readers</li>
+<li>Changing the mode or format of interviews&nbsp;</li>
+</ul>
+<p>To ensure the integrity of our hiring process and facilitate a more personal connection, we require all candidates keep their cameras on during video interviews. Additionally, if hired you will be required to attend in person onboarding.</p>
+<p>By applying for this job, the candidate acknowledges and agrees that any personal data contained in their application or supporting materials will be processed in accordance with <a class=""c-link c-link--underline"" href=""https://www.figma.com/legal/candidate-privacy-notice/"" target=""_blank"" data-stringify-link=""https://www.figma.com/legal/candidate-privacy-notice/"" data-sk=""tooltip_parent"">Figma's Candidate Privacy Notice</a>.</p>
+<p><strong>Application limits:</strong> To help candidates focus on the opportunities most relevant to their skills and experience, Figma limits the number and frequency of applications. These limits apply to all roles:</p>
+<ul>
+<li>Candidates may submit up to 5 applications during any rolling 30-day period.</li>
+<li>Candidates may not reapply to the same role while an application is active or within 90 days of receiving a rejection.</li>
+</ul>
+<p>Once the applicable days has passed, candidates are welcome to apply again.</p></div>",https://boards.greenhouse.io/figma/jobs/6216211004?gh_jid=6216211004,,,,,,false,false,30,published,2026-10-08,
+"Solutions Architect, AI",fulltime,Stripe,,,onsite,"NYC, SF, or Chicago",,"<h2><strong>Who we are</strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>
+<h3><strong>About the team</strong></h3>
+<p>The AI Solutions Architecture team is a group of specialists with a deep understanding of Stripe's products that partners with AI users to realize their full potential through the adoption of prescriptive solutions that drive their growth and success. SAs on this team leverage their expertise in the broader subscription, billing, and payments industry to influence revenue growth across Stripe’s product portfolio, and collaborate with sales, support, product management, and Stripe’s executive team to provide the best experience to our most valued customers.&nbsp;&nbsp;</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>As an AI Solutions Architect, you'll be a key technical advisor driving the adoption of Stripe's product solutions among top AI companies. You'll collaborate with cross-functional teams to craft successful solution plans and shape our product roadmap to meet the unique needs of AI businesses. Your role will involve developing and advising on innovative billing strategies, engaging with AI founders and technical stakeholders, and positioning Stripe as the go-to monetization partner in the AI ecosystem. You'll have the opportunity to influence the future of AI commerce, tackling complex challenges at a global scale in a dynamic, collaborative environment. Your work will be instrumental in establishing Stripe as the leader in AI monetization infrastructure, driving innovation in the rapidly evolving AI industry.</p>
+<h3><strong>Responsibilities</strong>&nbsp;</h3>
+<ul>
+<li><strong>AI-Specific Technical Expertise</strong>: Become the go-to expert on global payments and monetization strategies for AI companies, including real-time metering for APIs, agents, and workflows.</li>
+<li><strong>Custom Solution Development</strong>: Architect innovative solutions that address the unique needs of AI businesses, often working with experimental products and evolving pricing models.</li>
+<li><strong>Product Influence</strong>: Work closely with Stripe product and engineering teams to rapidly close key product gaps and shape the roadmap based on AI company needs.</li>
+<li><strong>Strategic Partnership</strong>: Collaborate with AEs to engage deeply with AI founders and technical stakeholders, positioning Stripe as a strategic partner in their monetization journey.</li>
+<li><strong>Thought Leadership</strong>: Contribute to shifting Stripe's brand perception among AI founders and builders through technical demonstrations, hackathons, and meetups.</li>
+<li><strong>Implementation Support</strong>: Work directly with Professional Services, Partners and Product teams to ensure successful implementation and activation of core payments, Stripe Billing and usage-based billing for AI clients.</li>
+<li><strong>Competitive Intelligence</strong>: Stay informed about alternative solutions in the market and develop strategies to position Stripe's offerings effectively.</li>
+<li><strong>Cross-functional Leadership</strong>: Act as a bridge between sales, product, engineering, and marketing teams, ensuring alignment on AI-specific billing strategies and customer needs.</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p>We're seeking a passionate, adaptable professional who thrives on innovation and isn't afraid to challenge the status quo. The ideal candidate combines deep technical expertise in billing systems with a strong understanding of AI business models and monetization strategies. You should be comfortable engaging with technical founders, articulating complex concepts to diverse audiences, and staying at the forefront of AI industry trends. You're a quick learner who thrives in rapidly changing environments and can adapt strategies as the AI landscape evolves. If you're excited about shaping the future of AI monetization and have a track record of success in technical sales or pre-sales roles, we encourage you to apply, even if your experience doesn't exactly match our requirements.</p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>10+ years of experience in technical sales or pre-sales roles, focusing on solution architecture and best practices</li>
+<li>8+ years of experience in pre-sales</li>
+<li>Strong technical acumen in API integrations, real-time data processing, and cloud-based architectures</li>
+<li>Executive engagement skills and presence, with an ability to establish strong relationships with key decision makers and build credibility at all levels.</li>
+<li>Ability to engage with technical founders and engineers at an API level</li>
+<li>Excellent communication skills to articulate complex technical concepts to diverse audiences</li>
+<li>Experience in the payments/ billing / invoicing / issuing / banking / Fintech space</li>
+<li>Passion for staying at the forefront of AI industry trends and monetization strategies</li>
+<li>Willingness to travel up to 50% of the time to engage with key AI accounts</li>
+</ul>
+<h3>Preferred requirements</h3>
+<ul>
+<li>Experience working with AI companies or deep understanding of AI business models</li>
+<li>Expertise in usage-based billing models and their application in AI products</li>
+<li>Proven track record of solving complex, ambiguous problems in the billing or AI space</li>
+</ul>
+<p>This role offers a unique opportunity to shape the future of AI monetization at one of the world's leading fintech companies. Join us in defining how the next generation of AI businesses will scale and succeed.</p>",https://stripe.com/jobs/search?gh_jid=8248509,,,,,,false,false,30,published,2026-10-08,
+"Principal Product Manager, Payroll Platform",fulltime,"Gusto, Inc.",,,hybrid,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><p><strong>By the Numbers:</strong></p>
+<ul>
+<li>Named <a href=""https://gusto.com/about/awards-recognition"">#1 best software for small business </a>of 2024 by G2</li>
+<li>2,700+ employees in the United States, Canada, Mexico, and Turkiye and growing&nbsp;</li>
+<li>Over $500M in annual revenue&nbsp;</li>
+<li>The SMB market is large (and growing!) with huge opportunities for Gusto to make an incredible impact for SMBs&nbsp;</li>
+<ul>
+<li>There are 6.2M employers in the US, 98% have fewer than 100 employees <sup>(1)&nbsp;</sup></li>
+<li>550,000 new businesses are created each year in the US<sup> (1)&nbsp;</sup></li>
+</ul>
+</ul>
+<p><strong>What Product Management is like at Gusto:</strong></p>
+<ul>
+<li>Our Product team is lean, which means you’ll have a high degree of impact and ownership. We believe in smaller, empowered teams that move quickly with less overhead. You’ll move fast by pairing sharp product judgment with fluency in AI tools, automating what slows teams down and amplifying what makes them creative and high-performing.&nbsp;</li>
+<li>We’re boundaryless builders. Lines between roles are intentionally blurred, and our PMs do whatever it takes to deliver outcomes. You’ll prototype, automate, design, and ship, using AI as your co-builder to turn problems into durable solutions that deliver customer value with urgency and care.</li>
+<li>We’re here to serve small and medium businesses. Gusto has a strong mission-driven culture, and we care deeply about lifting up these business owners, building technology for an AI-first world that gives them the superpowers to run and grow their businesses with confidence.</li>
+<li>We’re comfortable with change. Our environment moves fast, and PMs here thrive in ambiguity, blending curiosity, experimentation, and AI-native craft to shape how products (and work itself) are built at Gusto.</li>
+</ul>
+<p><strong>About the Team:</strong></p>
+<p>Every payday is a promise between a business and the people who make it possible. At Gusto, we want to make keeping that promise effortless so small business owners can focus on growing their business, and their teams can count on being paid. As work evolves, we have an opportunity to make payroll simpler, more connected, and more useful than ever.</p>
+<p>As Principal Product Manager for Payroll Platform, you’ll build the foundation for that future. You’ll shape the APIs that help teams and partners create new ways to pay people, connect payroll to the tools where work happens, and enable AI agents to turn complex tasks into simpler experiences. Your work will help businesses spend less time preparing payroll and give product builders more room to innovate, with trust built into every step. You’ll join a lean team where PMs prototype, experiment, and ship with AI and where your ideas can become the capabilities others build on.</p>
+<p><strong>Here’s what you’ll do day-to-day:</strong></p>
+<ul>
+<li><strong>Ownership:</strong> Define the vision, strategy and roadmap for Payroll Platform. Decide what belongs in the shared platform and what teams build on top, including API contracts, common pay-input interfaces and the boundaries between payroll and neighboring systems.</li>
+<li><strong>North Star:</strong> Drive adoption by the teams, partners and agents building on payroll. Define and use metrics for adoption, reliability and error rates, and connect them to customer outcomes such as fewer payroll errors and less time preparing payroll.</li>
+<li><strong>Collaborate:</strong> Lead work across engineering, design, data and compliance. Partner with the teams consuming the platform, make speed-versus-safety trade-offs explicit, and help what they build feel like one product.</li>
+<li>Build a unified payroll API and lead migrations of existing users and systems onto it, making it easier for teams and partners to support different worker types and new ways to pay people.</li>
+<li>Define the payroll actions, controls, audit trails and evaluations that let AI agents work safely. Prototype and test with AI, and expand agent autonomy as evidence supports it.</li>
+</ul>
+<p><strong>Here’s what we’re looking for</strong></p>
+<ul>
+<li>8+ years of direct Product Management experience.</li>
+<li>Experience owning a platform, API or developer product that other teams or partners built on, and driving its adoption.</li>
+<li>Technical fluency in APIs, data models and system design, with experience leading a migration to a new API or interface and credibility with senior engineers.</li>
+<li>Strong platform judgment: you can decide what the shared system should and shouldn’t do, and make thoughtful choices about contracts and other decisions that are difficult to reverse.</li>
+<li>Experience designing for trust in systems where errors have real consequences, including clear controls, auditability and evidence-based expansion of automation.</li>
+<li>Hands-on experience building with LLMs or agents, including tool design and evaluations. You use AI to prototype and ship, and can explain the choices and trade-offs behind your work.</li>
+<li>Experience leading multi-team work across engineering, design and data, and connecting platform metrics to customer outcomes. Payroll, payments, tax or fintech experience is a plus, not required; we’ll teach the domain.</li>
+</ul>
+<p><em>If you don't think you meet all of the criteria above but still are interested in the job, please apply. Nobody checks every box, and we're looking for someone excited to join the team.</em></p>
+<p>Our cash compensation amount for this role is $179,000,000/yr to $220,000/yr in Denver &amp; most major metro locations, and $210,000/yr to $260,000/yr for San Francisco, Seattle &amp; New York. Final offer amounts are determined by multiple factors, including candidate location, experience, and expertise, and may vary from the amounts listed above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8142163,,,,,,false,false,30,published,2026-10-08,
+Principal Product Designer,fulltime,Ro,,,remote,"New York, NY or Remote",,"<div>
+<p><strong>Join Tech @ Ro to build the future of healthcare, from the ground up!</strong></p>
+<p>At Ro, we believe that when people achieve their health goals, they can achieve their life goals. The highest-leverage way to move society forward is to give people their health, and the current healthcare system isn’t built to do that. It was built to bill, not to serve patients.</p>
+<p>We’re building a new system. One where the patient is in control. One designed from scratch for the digital age.</p>
+<p><strong>At Ro, technology isn’t just a function… It's <em>core to how we deliver care</em>. </strong>We’ve built a vertically integrated healthcare platform that connects telehealth, diagnostics, pharmacy, and logistics into a seamless, end-to-end experience for millions of patients.</p>
+<p>…and we’re just getting started.&nbsp;</p>
+<p>As part of <a href=""https://ro.co/tech/"">Tech @ Ro</a>, you’ll work on systems that operate at scale, with an opportunity to:</p>
+<ul>
+<li>Solve complex, high-concurrency problems across a full-stack platform</li>
+<li>Build and ship quickly with tight feedback loops and real-world impact</li>
+<li>Own systems end-to-end, from architecture to production performance</li>
+<li>Work alongside experienced operators, technical leaders, and clinicians</li>
+<li>Help define how modern healthcare should be delivered</li>
+</ul>
+<p>We’re a performance-driven team with a strong sense of ownership and urgency. We move fast, learn quickly, and hold a high bar for what we build, and do so with a big heart — because patients depend on it.</p>
+<p>If you’re motivated by impact, scale, and the chance to help lead the patient revolution, come build with us.</p>
+</div><div><br></div><div>
+<p>As a Principal Product Designer, you’ll be a senior individual contributor and member of Product Design leadership responsible for raising the quality, creativity, and craft of Ro’s patient experience. You’ll lead through the work, setting a high bar for visual and interaction design, tackling ambiguous problems across the patient journey, and helping the designers around you produce their best work.&nbsp;</p>
+<p>Your primary focus will be evolving Ro’s Design System into a foundation for exceptional product experiences, including how we enable AI-assisted design and development. You’ll partner closely with various partners by bringing strong creative direction, storytelling, and experimentation to the experiences that introduce people to Ro.&nbsp;</p>
+<p>You’ll report to the VP of Product Design and work closely with Design, Product, Engineering, Growth, and Marketing to identify opportunities and shape what great experiences at Ro can become and propagate those improvements through the Design System.</p>
+</div><h3>What You’ll Do:</h3><ul><div>
+
+<li>
+<p><strong>Raise the design quality across Ro:</strong> Lead through direct contribution, bringing exceptional visual craft, creative direction, and product thinking to some of our highest-impact patient experiences.&nbsp;</p>
+</li>
+<li>
+<p><strong>Lead the evolution of Ro’s Design System:</strong> Establish its vision and roadmap, evolve its visual language, and partner with Design Engineering to increase adoption and impact.&nbsp;</p>
+</li>
+<li>
+<p><strong>Shape how our Design Systems enable AI-assisted product development:</strong> Partner across Design and Engineering to ensure tools like Claude and Figma Make can leverage Ro’s systems, patterns, and standards to produce higher-quality, on-system work at greater velocity.&nbsp;</p>
+</li>
+<li>
+<p><strong>Bring creative direction to Vertical Growth:</strong> Partner with designers, Product, Growth, Marketing, and Engineering to develop compelling concepts and experiences that introduce prospective patients to Ro, communicate our value, and improve conversion.&nbsp;</p>
+</li>
+<li>
+<p><strong>Turn creative exploration into org-wide leverage:</strong> Identify new patterns and approaches through hands-on product work, then codify the strongest ideas into reusable systems that can improve across Ro.&nbsp;</p>
+</li>
+<li>
+<p><strong>Lead our hardest design problems from ambiguity through execution:</strong> Identify opportunities proactively, establish a point of view, create and iterate on concepts, and bring the organization along from early exploration through polished implementation&nbsp;</p>
+</li>
+<li>
+<p><strong>Elevate the broader Product Design org:</strong> Mentor and challenge Senior and Staff designers, provide high-quality critique and craft leadership, and help expand the team’s capabilities in visual design, storytelling, concept development, and systems thinking.&nbsp;</p>
+</li>
+<li>
+<p><strong>Partner with Product Design leadership on the future of the patient experience: </strong>Help define where Ro should push creatively, identify opportunities beyond the immediate roadmap, and establish a cohesive standard for how Ro’s products should look, feel, and behave.</p>
+</li>
+
+</div></ul><h3>What You’ll Bring to the Team:</h3><ul><div>
+
+<li>
+<p><strong>Exceptional visual and interaction craft </strong>by sharing a portfolio demonstrating sophisticated use of typography, composition, hierarchy, and storytelling alongside strong product-design fundamentals.&nbsp;</p>
+</li>
+<li><strong>10 years of experience</strong> designing and shipping high-impact digital products across web and mobile.</li>
+<li>
+<p>The ability to operate as both a <strong>systems thinker and hands-on maker</strong> by defining scalable design languages and patterns while personally demonstrating what exceptional execution looks like.&nbsp;</p>
+</li>
+<li>
+<p>Experience <strong>building, evolving, or driving adoption of design systems at scale</strong> with a strong point of view on how systems can increase both product quality and development velocity.&nbsp;</p>
+</li>
+<li>
+<p>Strong <strong>conceptual thinking and creative-direction skills</strong> that allow you to generate compelling ideas, establish a creative point of view, communicate the thinking behind it, and guide others toward a high-quality result.&nbsp;</p>
+</li>
+<li>
+<p>Experience designing <strong>consumer-facing experiences where brand, storytelling, growth, and conversion matter</strong> with an understanding of how creative quality and rigorous experimentation work together.&nbsp;</p>
+</li>
+<li>
+<p>Demonstrated <strong>Principal-level leadership and influence</strong> where you proactively identify ambiguous, high-impact opportunities, align senior cross-functional partners around a direction, and raise the capabilities of experienced designers through your work, critique, and mentorship.</p>
+</li>
+
+</div></ul><div>
+<div>We welcome qualified candidates of all races, creeds, genders, and sexuality to apply.</div>
+<div>&nbsp;</div>
+<div>The target base salary for this position ranges from $242,300 - $285,000, in addition to a competitive equity and benefits package (as applicable). When determining compensation, we analyze and carefully consider several factors, including location, job-related knowledge, skills and experience. These considerations may cause your compensation to vary.</div>
+</div><div><br></div><div>Ro is consistently recognized as a top workplace in Health Care, in New York, and for Women and Parents—earning more than 20 honors from Fortune, Great Place to Work, and PEOPLE since 2021. In 2025 alone, we ranked top 5 among medium workplaces in Health Care and New York, and top 50 nationwide.</div>
+<div>&nbsp;</div>
+<div>
+<div>At Ro, we believe that our diverse perspectives are our biggest strengths — and that embracing them will create real change in healthcare. As an equal opportunity employer, we provide equal opportunity in all aspects of employment, including recruiting, hiring, compensation, training and promotion, termination, and any other terms and conditions of employment without regard to race, ethnicity, color, religion, sex, sexual orientation, gender identity, gender expression, familial status, age, disability and/or any other legally protected classification protected by federal, state, or local law.</div>
+<div>&nbsp;</div>
+<div>Ro is committed to providing reasonable accommodations for qualified individuals with disabilities in our application and interview process. If you require a reasonable accommodation in the application or interview process, please contact us at talent@ro.co.</div>
+<div>&nbsp;</div>
+<div>See our California Privacy Policy&nbsp;<a href=""https://ro.co/job-applicant-privacy-policy/"">here</a>.</div>
+</div>",https://jobs.lever.co/ro/7923cce5-8ac7-4caf-a033-683e81e4dcb9,,,,,,false,false,30,published,2026-10-08,

@@ -1,0 +1,32 @@
+name: weekly-validate-sources
+# Mondays 10:00 UTC: re-check every ATS token in sources.json, drop dead ones (2 failed weeks in a row), log counts.
+on:
+  schedule: [{cron: "0 10 * * 1"}]
+  workflow_dispatch: {}
+permissions: {contents: write, issues: write}
+concurrency: {group: daily-jobs, cancel-in-progress: false}
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Validate sources
+        run: python gha/validate_sources.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "jobs-bot"; git config user.email "jobs-bot@users.noreply.github.com"
+          for f in sources.json sources_state.json sources_log.csv; do [ -e "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "weekly source validation $(date +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+      - name: Open issue on failure
+        if: failure()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh label create pipeline-alert --color d73a4a --force >/dev/null 2>&1 || true
+          { echo "Weekly source validation failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; cat gha_errors.txt 2>/dev/null; } > /tmp/b.md
+          gh issue create --label pipeline-alert --title "Weekly source validation failed $(date +%F)" --body-file /tmp/b.md

@@ -1,0 +1,703 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Senior Machine Learning Systems Engineer, ML Platform",fulltime,Reddit,,,remote,Remote - United States,United States,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p><strong>Who We Are:&nbsp;</strong><strong><br></strong>The Machine Learning Platform team at Reddit is a high-impact team that owns the infrastructure that powers recommendations, content discovery, user and content quantification, while directly impacting other teams such as Growth, Ads, Feeds, and Core Machine Learning teams.</p>
+<p><strong>What You’ll Do:</strong><strong><br></strong>As a <strong>Senior Software Engineer, ML Platform,</strong> you will work on our ML Data Team<strong> </strong>and be instrumental in <strong>architecting, implementing, and maintaining foundational ML infrastructure </strong>powering Feeds Ranking, Content Understanding, Recommendations, Ads, and much more to fulfill Reddit’s mission of bringing community and belonging to everyone in the world. You will create ML data-governance tools that help MLEs discover and reason about signals, while contributing across the broader ML data platform—including prediction logging and training data systems.</p>
+<ul>
+<li>Lead the design, development, testing, and operation of ML signal-governance capabilities that help MLEs discover signals and understand their ownership, lineage, quality, and usage.</li>
+<li>Build tools that help teams assess signal importance and make informed lifecycle decisions.</li>
+<li>Partner with MLEs and cross-functional teams to define governance workflows and deliver reliable, intuitive ways to explore and act on signal metadata.</li>
+<li>Contribute across the ML Data Platform, including prediction logging and training data platforms, to design, develop, test, and operate batch and streaming pipelines processing petabyte-scale data.</li>
+<li>Drive complex projects end to end from technical planning and design through implementation, testing, rollout, and ongoing operation.</li>
+</ul>
+<p><strong>Who You Might Be:</strong></p>
+<ul>
+<li>5+ years of experience in the ML Platform domain.</li>
+<li>Strong customer focus and experience driving projects from requirements to production in close collaboration with multiple cross-functional partners (XFN).</li>
+<li>Experience with large-scale batch and streaming data processing.</li>
+<li>Experience building production-quality systems with testing, monitoring, observability, and reliability practices.</li>
+<li>Deep understanding of distributed systems and data-intensive architectures, with strong communication and collaboration skills.</li>
+</ul>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Comprehensive Healthcare Benefits and Income Replacement Programs</li>
+<li>401k with Employer Match</li>
+<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>
+<li>Family Planning Support</li>
+<li>Gender-Affirming Care</li>
+<li>Mental Health &amp; Coaching Benefits</li>
+<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>
+<li>Generous Paid Parental Leave&nbsp;</li>
+</ul>
+<p>#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$216,700</span><span class=""divider"">&mdash;</span><span>$303,400 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8283770,,216700,303400,USD,yearly,false,false,30,published,2026-10-14,
+Market Activation Analyst (Health Plans / Health Systems),fulltime,Lyra Health,,,remote,United States,United States,"<div><span style=""font-size: 15px;""><strong>About Lyra Health</strong></span></div>
+<div>Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness, and cost efficiency. Extensive peer-reviewed research confirms Lyra’s transformative care model helps people recover twice as fast and results in a 26% annual reduction in overall healthcare claims costs. Lyra is transforming access to life-changing mental health care through Lyra Empower, the only fully integrated, AI-powered platform combining the highest-quality care and technology solutions. </div><div><br></div><div><strong>About the Role: </strong></div>
+<div>
+<p>Reporting to the VP Strategy, the Market Activation Analyst for Health Plans &amp; Health Systems (HP/HS) will serve as the analytical engine driving strategic geographic expansion, market entry, and commercial activation. This role bridges macro-level healthcare market intelligence with tactical target setting to optimize commercial growth and care delivery scaling.</p>
+<p>The ideal candidate possesses deep quantitative rigour, experience working with third-party healthcare datasets, and the ability to turn complex market dynamics into executable, provider-level and payer-level activation playbooks.</p>
+</div><h3>Responsibilities</h3><ul><div>
+<p><strong>Macro Market Analysis &amp; Expansion Strategy</strong></p>
+
+<li>
+<p>Leverage third-party healthcare data platforms and analytical tools (e.g., claims data, census/demographic data, payer landscape analysis) to conduct macro-level market evaluations.</p>
+</li>
+<li>
+<p>Synthesize complex market trends to inform the corporate roadmap and establish data-driven strategic rationales for future geographic expansion and payer contracting priorities.</p>
+</li>
+<li>
+<p>Evaluate payer density, reimbursement models, and local healthcare regulations to identify high-value market entry opportunities.</p>
+</li>
+
+<p><strong>Playbook Customization &amp; Tactical Prioritization</strong></p>
+
+<li>
+<p>Develop and customize market-specific activation playbooks with directional prioritization of target provider groups, health systems, and specialty service lines.</p>
+</li>
+<li>
+<p>Conduct strategic profiling and market-level competitive analysis to pinpoint high-potential clinical partners and network integration opportunities.</p>
+</li>
+<li>
+<p>Partner with cross-functional commercial, clinical operations, and business development teams to tailor market go-to-market strategies based on local competitive dynamics.</p>
+</li>
+
+<p><strong>Funnel Modeling &amp; Target Setting</strong></p>
+
+<li>
+<p>Refine, maintain, and own the market activation Top-of-Funnel (TOFU) and Care Starts quantitative models that drive company-wide target-setting.</p>
+</li>
+<li>
+<p>Track key performance indicators (KPIs) across activation stages—from initial market entry and provider outreach through to patient onboarding and active care starts.</p>
+</li>
+<li>
+<p>Iterate forecast models using empirical performance data to optimize lead generation, funnel efficiency, and revenue predictability per market.</p>
+</li>
+
+</div></ul><h3>Qualifications</h3><ul><div>
+
+<li>
+<p><strong>Experience:</strong> 3+ years of experience in healthcare analytics, management consulting, corporate strategy, business operations, or market intelligence within a digital health, health plan, health system, or high-growth healthtech organization.</p>
+</li>
+<li>
+<p><strong>Data &amp; Analytical Skills:</strong> Advanced quantitative and analytical skills (Excel, Google Sheets, SQL, or BI tools like Tableau/Looker) with proven experience structuring and manipulating large third-party datasets (e.g., IQVIA, Definitely Health, CMS/claims data).</p>
+</li>
+<li>
+<p><strong>Strategic &amp; Funnel Modeling:</strong> Direct experience building and maintaining conversion, pipeline, or top-of-funnel operational models (e.g., lead-to-care start funnels).</p>
+</li>
+<li>
+<p><strong>Industry Knowledge:</strong> Deep understanding of US healthcare delivery models, health plan reimbursement structures, health system operations, and provider profiling.</p>
+</li>
+<li>
+<p><strong>Communication:</strong> Strong narrative synthesis and slide-building abilities to translate dense market data into clear, actionable executive playbooks.</p>
+</li>
+<li>
+<p><strong>Education:</strong> Bachelor’s degree in Healthcare Administration, Business, Economics, Statistics, or a related quantitative field.</p>
+</li>
+
+</div></ul><div><span style=""font-size: small;"">""</span><span style=""font-size: 15px;"">We are an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), national origin, age, disability,&nbsp;genetic information or any other category protected by law.</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">By applying for this position,&nbsp;you acknowledge that&nbsp;your&nbsp;personal information&nbsp;will be processed as per&nbsp;the&nbsp;Lyra Health&nbsp;</span><a href=""https://www.lyrahealth.com/workforce-privacy-notice/"" style=""font-size: 11pt;"">Workforce Privacy Notice</a><span style=""font-size: 11pt;"">. Through this application, to the extent permitted by law,&nbsp;we will collect personal information from you including, but not limited to,&nbsp;your name, email address, gender identity, employment information, and phone number for the purposes of recruiting and assessing suitability, aptitude, skills, qualifications, and interests for employment with Lyra.&nbsp;&nbsp;We may also collect information about your race, ethnicity, and sexual orientation, which is considered sensitive personal information under the California Privacy Rights Act (CPRA)&nbsp;and special category data under the UK and EU GDPR.&nbsp; Providing this information is optional and completely voluntary,&nbsp;and if you provide it you consent to Lyra processing it for the purposes as described at the point of collection, for example for diversity and inclusion initiatives.&nbsp; If you are a California resident and would like to limit how we use this information, please use the Limit the Use of My Sensitive Personal Information&nbsp;</span><a href=""https://privacy-central.securiti.ai/#/dsr/be61bec1-10a5-47ac-94ab-3055974aefb1"" style=""font-size: 11pt;"">form</a><span style=""font-size: 11pt;"">.&nbsp; This information will only be retained for as long as needed to fulfill the purposes for which it was collected, as described above. Please note that Lyra does not “sell” or “share” personal information as defined by the CPRA.&nbsp;Outside of the United States, for example in the EU, Switzerland and the UK, you may have the right to request access to, or a copy of, your personal information, including in a portable format; request that we delete your information from our systems; object to or restrict processing of your information; or correct inaccurate or outdated personal information in our systems. These rights may be subject to legal limitations.&nbsp;To exercise your data privacy rights outside of the United States, please contact&nbsp;</span><a href=""mailto:globaldpo@lyrahealth.com"" style=""font-size: 14.6667px;"">globaldpo@lyrahealth.com</a><span style=""font-size: 14.6667px;"">.</span><span style=""font-size: 11pt;"">&nbsp;For more information about how we use and retain your information, please see our&nbsp;</span><a href=""https://www.lyrahealth.com/workforce-privacy-notice/"" style=""font-size: 11pt;"">Workforce Privacy Notice</a><span style=""font-size: 11pt;"">.""</span></div>",https://jobs.lever.co/lyrahealth/dae012b1-071d-4fab-bccc-607477621439,,106000,146000,USD,yearly,false,false,30,published,2026-10-15,
+"Senior Group Manager, Customer Success",fulltime,Lyra Health,,,remote,United States,United States,"<div><span style=""font-size: 15px;""><strong>About Lyra Health</strong></span></div>
+<div>Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions of mental health care, published more than 35 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness, and cost efficiency. Extensive peer-reviewed research confirms Lyra’s transformative care model helps people recover twice as fast and results in a 26% annual reduction in overall healthcare claims costs. Lyra is transforming access to life-changing mental health care through Lyra Empower, the only fully integrated, AI-powered platform combining the highest-quality care and technology solutions. </div><div><br></div><div>
+<p><strong>About the Role</strong></p>
+<p>Lyra Health is looking for a Senior Group Manager who is energized by engaging with customers, building relationships, and delivering results. Reporting to the Director of Customer Success, you will lead a subset of the team. You should be highly organized, detail-oriented, and resourceful. This role will be a great fit for you if you are a doer, passionate about making a difference, comfortable with ambiguity, and are naturally collaborative.</p>
+</div><h3>Responsibilities:</h3><ul><div>
+
+<li>
+<p>Hire, develop, and retain a team of high-performing Customer Success Managers while ensuring operational consistency across customer tiers and segments.</p>
+</li>
+<li>
+<p>Partner with the Customer Success Director to monitor team performance, optimize operational procedures, and elevate training or enablement needs.</p>
+</li>
+<li>
+<p>Coach Customer Success Managers to maximize member engagement, customer retention, revenue growth, and value actualization through strategic reporting.</p>
+</li>
+<li>
+<p>Drive team accountability for core department KPIs, including renewal rates, customer retention, net-new revenue expansion, and customer satisfaction.</p>
+</li>
+<li>
+<p>Provide consolidated reporting on team achievements, identifying business risks or macroeconomic trends blocking desired results.</p>
+</li>
+<li>
+<p>Lead risk management strategies across assigned segments to address talent, relationship, and revenue risks through cross-functional reviews and account meetings.</p>
+</li>
+<li>
+<p>Oversee monthly revenue forecasting, ensuring strategies are deployed to mitigate financial risks and support underperforming accounts.</p>
+</li>
+<li>
+<p>Manage executive-level client engagement and high-visibility clinical or operational escalations alongside your team.</p>
+</li>
+<li>
+<p>Represent the Customer Success department in late-stage prospect finalist meetings and strategic internal deal reviews.</p>
+</li>
+<li>
+<p>Collaborate closely with cross-functional partners across Partnerships, Marketing, Clinical, Product, Analytics, and Workforce Transformation to ensure the voice of the customer is reflected across all business units.</p>
+</li>
+<li>
+<p>Manage customer relationships as needed.</p>
+</li>
+
+</div></ul><h3>Qualifications:</h3><ul><div>
+
+<li>
+<p>10+ years of work experience in a high-growth, fast-paced environment; experience leading Customer Success or similar teams is preferred</p>
+</li>
+<li>
+<p>5+ years of management experience</p>
+</li>
+<li>
+<p>Experience in employer-sponsored health benefits space required</p>
+</li>
+<li>
+<p>Ability to effectively organize and manage multiple company initiatives and proven ability to positively influence peers</p>
+</li>
+<li>
+<p>Excellent listening and communication skills both verbal and written, with an emphasis on quickly gaining trust; can build relationships at all organizational levels both externally and internally. Ability to communicate effectively with senior management</p>
+</li>
+<li>
+<p>Experience with tools such as Salesforce and Tableau. Experience with Gainsight is a plus</p>
+</li>
+<li>
+<p>Passion for mental health and changing the healthcare landscape</p>
+</li>
+
+</div></ul><div><span style=""font-size: small;"">""</span><span style=""font-size: 15px;"">We are an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), national origin, age, disability,&nbsp;genetic information or any other category protected by law.</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">By applying for this position,&nbsp;you acknowledge that&nbsp;your&nbsp;personal information&nbsp;will be processed as per&nbsp;the&nbsp;Lyra Health&nbsp;</span><a href=""https://www.lyrahealth.com/workforce-privacy-notice/"" style=""font-size: 11pt;"">Workforce Privacy Notice</a><span style=""font-size: 11pt;"">. Through this application, to the extent permitted by law,&nbsp;we will collect personal information from you including, but not limited to,&nbsp;your name, email address, gender identity, employment information, and phone number for the purposes of recruiting and assessing suitability, aptitude, skills, qualifications, and interests for employment with Lyra.&nbsp;&nbsp;We may also collect information about your race, ethnicity, and sexual orientation, which is considered sensitive personal information under the California Privacy Rights Act (CPRA)&nbsp;and special category data under the UK and EU GDPR.&nbsp; Providing this information is optional and completely voluntary,&nbsp;and if you provide it you consent to Lyra processing it for the purposes as described at the point of collection, for example for diversity and inclusion initiatives.&nbsp; If you are a California resident and would like to limit how we use this information, please use the Limit the Use of My Sensitive Personal Information&nbsp;</span><a href=""https://privacy-central.securiti.ai/#/dsr/be61bec1-10a5-47ac-94ab-3055974aefb1"" style=""font-size: 11pt;"">form</a><span style=""font-size: 11pt;"">.&nbsp; This information will only be retained for as long as needed to fulfill the purposes for which it was collected, as described above. Please note that Lyra does not “sell” or “share” personal information as defined by the CPRA.&nbsp;Outside of the United States, for example in the EU, Switzerland and the UK, you may have the right to request access to, or a copy of, your personal information, including in a portable format; request that we delete your information from our systems; object to or restrict processing of your information; or correct inaccurate or outdated personal information in our systems. These rights may be subject to legal limitations.&nbsp;To exercise your data privacy rights outside of the United States, please contact&nbsp;</span><a href=""mailto:globaldpo@lyrahealth.com"" style=""font-size: 14.6667px;"">globaldpo@lyrahealth.com</a><span style=""font-size: 14.6667px;"">.</span><span style=""font-size: 11pt;"">&nbsp;For more information about how we use and retain your information, please see our&nbsp;</span><a href=""https://www.lyrahealth.com/workforce-privacy-notice/"" style=""font-size: 11pt;"">Workforce Privacy Notice</a><span style=""font-size: 11pt;"">.""</span></div>",https://jobs.lever.co/lyrahealth/d02ab3ba-0a01-4e21-bc53-580b5024ec7b,,134000,184000,USD,yearly,false,false,30,published,2026-10-14,
+Cloud Platform Engineer,fulltime,GitLab,,,remote,"Remote, Canada; Remote, United States","United States, Canada","<div class=""content-intro""><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>
+<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=""https://www.youtube.com/watch?v=OuZIb5zszQI"">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>
+<p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>About the Role</strong></span></h2>
+<p><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">We are looking for a skilled Cloud Platform Engineer to join our Runway team. In this role, you will help design, build, and maintain the infrastructure and developer tooling that powers our engineering organization. You will play a key role in advancing our Kubernetes-based platform, maturing our GitOps practices, and driving infrastructure-as-code adoption across the business.</span></p>
+<p><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">This is a hands-on technical role suited to someone who thrives at the intersection of infrastructure, automation, and developer experience.</span></p>
+<h2><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Key Responsibilities</strong></span></h2>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Kubernetes Platform Management</strong> — Operate, maintain, and improve production-grade Kubernetes clusters across cloud environments; manage cluster lifecycle including upgrades, scaling, and reliability.</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>GitOps &amp; Continuous Delivery</strong> — Own and extend our ArgoCD-based GitOps workflows; develop and maintain Application Sets, manage sync policies, and enforce deployment standards across environments.</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Infrastructure as Code</strong> — Write, review, and maintain Terraform modules to provision and manage cloud infrastructure; enforce IaC best practices including module reuse, state management, and drift detection.</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Platform Reliability</strong> — Monitor platform health, respond to incidents, conduct post-mortems, and drive improvements to availability, performance, and observability.</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Developer Enablement</strong> — Collaborate with application teams to onboard services onto the platform; create documentation, runbooks, and self-service tooling that improves developer productivity.</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Security &amp; Compliance</strong> — Implement RBAC, network policies, secrets management (e.g., Vault, Sealed Secrets, External Secrets Operator), and ensure infrastructure meets security and compliance requirements.</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>CI/CD Integration</strong> — Integrate platform capabilities with CI pipelines (e.g., GitHub Actions, GitLab CI, Tekton) to support end-to-end delivery workflows.</span></li>
+</ul>
+<h2><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Required Qualifications</strong></span></h2>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">3–5 years of experience in a platform, infrastructure, DevOps, or SRE role</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Solid hands-on experience with <strong>Kubernetes</strong> in production environments (EKS, GKE, or AKS preferred)</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Demonstrable experience with <strong>ArgoCD</strong> or comparable GitOps tooling (Flux, etc.)</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Proficiency in <strong>Terraform</strong> for cloud infrastructure provisioning; familiarity with remote state, workspaces, and module design</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Experience working with at least one major cloud provider (<strong>AWS</strong>, GCP, or Azure)</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Comfortable writing scripts and automation in <strong>Python</strong>, Bash, or Go</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Familiarity with Helm for Kubernetes package management</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Understanding of networking fundamentals: DNS, load balancing, ingress, service mesh concepts</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Strong written and verbal communication skills; able to document systems clearly and collaborate across teams</span></li>
+</ul>
+<h2><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><strong>Nice to Have</strong></span></h2>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Experience with service mesh technologies (Istio, Linkerd, Cilium)</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Familiarity with policy-as-code tools such as OPA/Gatekeeper or Kyverno</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Exposure to observability stacks (Prometheus, Grafana, OpenTelemetry, Loki)</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Knowledge of Crossplane or other Kubernetes-native IaC approaches</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Contributions to open-source projects or internal platform tooling</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Experience with multi-cluster or multi-region Kubernetes architectures</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Relevant certifications: CKA, CKAD, AWS Solutions Architect, HashiCorp Terraform Associate</span></li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><em>The base salary range for this role’s listed level is currently for residents of the&nbsp;United States only. This range is intended to reflect the role's base salary rate in locations throughout the US.&nbsp;Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data,&nbsp;and geographic location.&nbsp;The base salary range does not include any bonuses, equity, or benefits. See more information on our <a class=""waffle-rich-text-link"" href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/"" data-sheets-formula-bar-text-link=""https://bit.ly/GLBeneUS"" data-sheets-formula-bar-text-style=""font-size:12px;color:#1155cc;font-weight:normal;text-decoration:underline;font-family:''Arial'';font-style:normal;text-decoration-skip-ink:none;"">benefits</a><span data-sheets-formula-bar-text-style=""font-size:12px;color:#000000;font-weight:normal;text-decoration:none;font-family:'Arial';font-style:normal;text-decoration-skip-ink:none;""> and </span><a class=""waffle-rich-text-link"" href=""https://about.gitlab.com/handbook/stock-options/"" data-sheets-formula-bar-text-link=""https://bit.ly/GLequity"" data-sheets-formula-bar-text-style=""font-size:12px;color:#1155cc;font-weight:normal;text-decoration:underline;font-family:''Arial'';font-style:normal;text-decoration-skip-ink:none;"">equity</a>. Sales roles are also eligible for incentive pay targeted at up to 100% of the offered base salary.</em></p></div><div class=""title"">United States Salary Range</div><div class=""pay-range""><span>$126,000</span><span class=""divider"">&mdash;</span><span>$213,000 USD</span></div></div></div><div class=""content-conclusion""><h4><strong>How GitLab Supports Full-Time Employees</strong></h4>
+<ul>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/"">Benefits to support your health, finances, and well-being</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto"">Flexible Paid Time Off&nbsp;</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/"">Team Member Resource Groups</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/total-rewards/stock-options/"">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/"">Growth and Development Fund</a></li>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave"">Parental Leave</a>&nbsp;</li>
+</ul>
+<p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=""https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups"">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p>
+<hr>
+<p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p>
+<p><strong>Privacy Policy: </strong>Please review our <a href=""https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/"" target=""_blank"">Recruitment Privacy Policy.</a> Your privacy is important to us.</p>
+<p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy"" target=""_blank"">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=""https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices"" target=""_blank"">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation"" target=""_blank"">accommodation</a>, please let us know during the&nbsp;<a href=""https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process"" target=""_blank"">recruiting process</a>.</p></div>",https://job-boards.greenhouse.io/gitlab/jobs/8889193002,,126000,213000,USD,yearly,false,false,30,published,2026-10-14,
+"GTM Engineer, Web",fulltime,Toast,,,remote,Remote,United States,"<p>Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.<br><br>Toast’s Marketing Operations AI team is the central team responsible for improving marketing performance, quality and efficiency with AI. As the team’s AI Solutions Specialist for Web, you’ll build the AI workflows and experiences that speed up web production and increase website conversion. You’ll also help drive AI adoption and fluency across the broader marketing org. You’ll be a part of the Marketing Operations AI Team, with a dotted line to Web &amp; eCommerce, and work with Web Platform, CRO, PMM, SEO, Legal and Brand.</p>
+<p><strong>A day in the life (Responsibilities) </strong><strong><br></strong><strong><br></strong><strong>In your first 6 months:</strong> you’ll measurably cut web production cycle time and lift visit-to-opportunity conversion through AI-powered site experiences.</p>
+<p><strong><em>&nbsp;</em></strong><strong>Web production responsibilities&nbsp;</strong></p>
+<ul>
+<li>Map the page and copy the production process, including the SEO, PMM, Legal and Brand checkpoints, and build AI workflows that cut cycle time and rework.</li>
+<li>Standardize requirements intake with templates, intake agents and automated briefs.</li>
+<li>Build efficiencies in Contentful, its plug-ins and connected tools with Web Platform engineering.</li>
+<li>Find and fix bottlenecks in the web scrum process, from prioritization through deployment.</li>
+</ul>
+<p><strong>Website experience responsibilities</strong></p>
+<ul>
+<li>Assist in building AI-powered experiences that improve visit-to-opportunity conversion.</li>
+<li>Build first-party AI tools for use on the Web, including prompts and evals.</li>
+<li>Configure and improve third-party tools: on-site chat, data enrichment, voice AI and personalization.</li>
+<li>Set guardrails for AI on the public website with Legal, Brand and Privacy.</li>
+<li>Define success metrics, run experiments to prove impact, and monitor live tools.</li>
+</ul>
+<p><strong>Scale responsibilities</strong></p>
+<ul>
+<li>Build reusable systems, and document playbooks so teams can run tools on their own.</li>
+<li>Share what works beyond the Web through demos, training and office hours, and help shape marketing’s AI standards and tools.</li>
+<li>Advise on build vs. buy decisions.</li>
+</ul>
+<p><strong>What you'll need to thrive (Requirements)</strong></p>
+<ul>
+<li>5+ years in web operations, web production, CRO/growth, marketing technology or solutions engineering, with recent hands-on AI building.</li>
+<li>Shipped AI agents or automated workflows that teams use every day.</li>
+<li>Experience running or redesigning a website production process (CMS, intake, review, release). Contentful preferred.</li>
+<li>Experience designing experiments and tying website changes to pipeline.</li>
+<li>Experience with evals, monitoring and guardrails for customer-facing AI.</li>
+<li>Clear communicator with technical and non-technical teams, with experience training others on new tools. Works independently end to end.</li>
+</ul>
+<p><strong>Special Sauce* (Nice to Haves)</strong></p>
+<ul>
+<li>On-site chat, chatbot, voice AI or personalization tools.</li>
+<li>LLM APIs and agent tooling (Anthropic, OpenAI, Gemini, MCP, RAG) and automation platforms (Zapier, Workato, n8n).</li>
+<li>AI governance: legal review, accessibility, privacy and consent.</li>
+<li>Web-to-CRM lead flow: forms, enrichment, routing, attribution. Clay is a plus.</li>
+</ul>
+<p data-pm-slice=""1 1 []""><strong>AI at Toast</strong></p>
+<p>At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture.</p>
+<p><br><strong>Our Total Rewards Philosophy</strong></p>
+<p>We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rewards package goes beyond great earnings potential and provides the means to a healthy lifestyle with the flexibility to meet Toasters’ changing needs. Learn more about our benefits at <a class=""c-link"" href=""https://careers.toasttab.com/toast-benefits"" target=""_blank"" data-stringify-link=""https://careers.toasttab.com/toast-benefits"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">https://careers.toasttab.com/toast-benefits</a>.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span data-sheets-root=""1"">The base salary range for this role is listed below. The starting salary will be determined based on skills, experience, and geographic location. In addition to base salary, our total rewards components include cash compensation (overtime, bonus/commissions if eligible), equity, and benefits. You can learn more about how we align pay with local labor markets in our <a class=""in-cell-link"" href=""https://careers.toasttab.com/us-pay-zones"" target=""_blank"">Geographic Pay Zone Philosophy</a>.</span></p></div><div class=""title"">Zone A</div><div class=""pay-range""><span>$124,000</span><span class=""divider"">&mdash;</span><span>$198,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone B</div><div class=""pay-range""><span>$108,000</span><span class=""divider"">&mdash;</span><span>$173,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone C</div><div class=""pay-range""><span>$97,000</span><span class=""divider"">&mdash;</span><span>$155,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>How Toast Uses AI in its Hiring Process</strong></p>
+<p data-pm-slice=""1 1 []"">Throughout the hiring process, our goal is to get to know you. We use AI tools to support our recruiters and interviewers with tasks like note-taking, summarization, and documentation of interviews to ensure they can be fully focused on your conversation. All hiring decisions are made by people. We ask that you complete interviews and assessments on your own, without real-time AI tools, recording, or transcription bots, unless we tell you otherwise in advance. To learn more: <a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/ai-in-hiring"">https://careers.toasttab.com/ai-in-hiring</a></p>
+<p><strong>Our Approach to Hybrid Working</strong><br><br>We embrace a hybrid work model that fosters in-person collaboration while valuing individual needs. Our goal is to build a strong culture of connection as we work together to empower the hospitality community, regardless of location. Please visit the Locations page on our career site to learn more about our in-office expectations by region:&nbsp;<a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/locations-toast"">https://careers.toasttab.com/locations-toast</a></p>
+<p><strong>People Are the Secret Ingredient in Our Recipe for Success</strong></p>
+<p>At Toast, our employees are our secret ingredient—when they thrive, we thrive. The restaurant industry brings together people with a wide range of backgrounds, experiences, and perspectives, and we value that same breadth at Toast. We strive to build a culture grounded in authenticity, respect, and humility, where every Toaster has a real opportunity to grow, contribute, and do their best work—raising the bar in delivering exceptional experiences for our customers and each other.</p>
+<p><strong>Apply today!</strong></p>
+<p>Toast is committed to creating an accessible and inclusive hiring process. As part of this commitment, we strive to provide reasonable accommodations for persons with disabilities to enable them to access the hiring process. If you need an accommodation to access the job application or interview process, please contact <a href=""mailto:candidateaccommodations@toasttab.com"">candidateaccommodations@toasttab.com</a>.</p>
+<p><em>------</em></p>
+<p><em>For roles in the United States, it is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.</em></p></div>",https://careers.toasttab.com/jobs?gh_jid=8261282,,124000,198000,USD,yearly,false,false,30,published,2026-10-14,
+Licensed Mental Health Counselor (LMHC),parttime,LifeStance Health,,,remote,"Greenville, RI",United States,"<div><span style=""font-size: 11pt;"">At LifeStance Health, we believe in a truly healthy society where mental and physical healthcare are unified to make lives better. Our mission is to help people lead healthier, more fulfilling lives by improving access to trusted, affordable, and personalized mental healthcare. Everywhere. Every day. It’s a lofty goal; we know. But we make it happen with the best team in behavioral health.&nbsp;</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">Thank you for taking the time to explore a career with us. As the fastest growing behavioral health practice group in the country, now is the perfect time to join our clinical team! </span></div>
+<div>&nbsp;</div><div><br></div><div><span style=""font-size: 11pt;"">We are actively looking to hire talented therapists in the area, who are passionate about patient care and committed to clinical excellence.</span></div><h3>Is this you?</h3><ul>
+<li>Wanting to deliver high quality behavioral healthcare.</li>
+<li>Seeking work life balance.</li>
+<li>Interested in growing professionally.</li>
+</ul><h3>What we offer Therapists:</h3><ul>
+<li>Flexible work schedules.</li>
+<li>Telemedicine, hybrid, and in-person flexibility.</li>
+<li>Generous ‘above market’ compensation with unlimited/uncapped earnings.</li>
+<li>Sign on bonus.</li>
+<li>Cash productivity bonus.</li>
+<li>Compensation range $72,000-$115,200, compensation model based on productivity.</li>
+<li>Full benefits package: health, dental, vision, life, 401k (with match), paid parental leave, EAP and more.</li>
+<li>Collegial work environment.</li>
+<li>Newly designed and modern offices.</li>
+<li>Full administrative support.</li>
+<li>Latest in digital technology.</li>
+<li>Strong work/life balance.</li>
+</ul><h3>Licensed Therapists are a critical part of our clinical team. We’re seeking Licensed Therapists that are:</h3><ul>
+<li>Fully licensed and credentialed in Rhode Island.</li>
+<li>Experienced in working with adult, and/or child and adolescent populations.</li>
+</ul><div><strong style=""font-size: 10pt;"">Dana Laghezza</strong></div>
+<div><span style=""font-size: 10pt;"">Director, Practice Development</span></div>
+<div><span style=""font-size: 10pt;"">LifeStance Health, Inc.</span></div>
+<div><span style=""font-size: 10pt;"">(e)&nbsp;Dana.Laghezza@LifeStance.com</span></div><div><br></div><div><strong style=""font-size: 11pt;"">About LifeStance Health&nbsp;</strong></div>
+<div><span style=""font-size: 12pt;"">LifeStance is a national provider of mental healthcare services focused on evidenced-based, medically driven treatment services for children, adolescents and adults suffering from a variety of mental health issues in an outpatient care setting, both in-person at its clinics nationwide and through its digital health telemedicine offering. The company employs psychiatrists, psychologists, psychiatric nurse practitioners, and licensed therapists throughout the US. </span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">LifeStance Health is an equal opportunity employer. We celebrate diversity and are fully committed to creating an inclusive work environment for all our employees.</span></div>
+<div>&nbsp;</div>
+<div><strong>Our values:</strong></div>
+<div><strong>Belonging: </strong>We cultivate a space where everyone can show up as their authentic self.</div>
+<div><strong>Empathy:</strong> We seek out diverse perspectives and listen to learn without judgment.</div>
+<div><strong>Courage:</strong> We are all accountable for doing the right thing - even when it's hard - because we know it's worth it.</div>
+<div><strong>One Team:</strong> We realize our full potential when we work together towards our shared purpose.</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 10px;"">If you elect to interact with us via our website, please only use </span><u style=""font-size: 10px;"">www.lifestance.com</u><span style=""font-size: 10px;"">&nbsp;or&nbsp;</span><u style=""font-size: 10px;"">www.careers.lifestance.com</u><span style=""font-size: 10px;"">.&nbsp; Additionally, our recruiters utilize email addresses with the&nbsp;</span><strong style=""font-size: 10px;"">@lifestance.com&nbsp;</strong><span style=""font-size: 10px;"">domain. Other websites and domains are not affiliated with LifeStance Health and may represent threats to your data security.</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 10px;"">LifeStance Health complies with federal and state disability laws and makes reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact&nbsp;our Human Resources Team at&nbsp; </span><a href=""mailto:ADA@lifestance.com""><span style=""font-size: 10px;"">ADA@lifestance.com</span></a><span style=""font-size: 10px;"">&nbsp;</span><span style=""font-size: 10px;"">or by calling +1-800-308-0994.&nbsp;</span><strong style=""font-size: 10px;"">Please note:</strong><span style=""font-size: 10px;"">&nbsp;This contact is intended solely for accommodation requests. Inquiries regarding applications,</span><strong style=""font-size: 10px;"">&nbsp;resumes and applicant status&nbsp;should not be sent to this email address</strong><span style=""font-size: 10px;"">&nbsp;as they will not be reviewed or responded to. To apply for a position, please use our official&nbsp;</span><a href=""https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcareers.lifestance.com%2F&amp;data=05%7C02%7Cchuck.solomon%40lifestance.com%7C6474740c9d6a41739c4008ddebbe88f8%7C34b5b6f09d2240b1b9bebd425b21d6d3%7C0%7C0%7C638925926113183073%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=zlT8G9r6cbGPUit%2FPRqh1d%2B%2Fxo1n9zba7xX9YVaiDxY%3D&amp;reserved=0""><u style=""font-size: 10px;"">careers page</u></a><span style=""font-size: 10px;"">.&nbsp;&nbsp;</span></div>
+<div>&nbsp;</div>",https://jobs.lever.co/lifestance/2619d5ab-5b6e-42b0-801b-02c40968ad43,,72000,115200,USD,yearly,false,false,30,published,2026-10-14,
+Licensed Marriage and Family Therapist (LMFT),parttime,LifeStance Health,,,remote,"Greenville, RI",United States,"<div><span style=""font-size: 11pt;"">At LifeStance Health, we believe in a truly healthy society where mental and physical healthcare are unified to make lives better. Our mission is to help people lead healthier, more fulfilling lives by improving access to trusted, affordable, and personalized mental healthcare. Everywhere. Every day. It’s a lofty goal; we know. But we make it happen with the best team in behavioral health.&nbsp;</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">Thank you for taking the time to explore a career with us. As the fastest growing behavioral health practice group in the country, now is the perfect time to join our clinical team! </span></div>
+<div>&nbsp;</div><div><br></div><div><span style=""font-size: 11pt;"">We are actively looking to hire talented therapists in the area, who are passionate about patient care and committed to clinical excellence.</span></div><h3></h3><ul>
+<li>Wanting to deliver high quality behavioral healthcare.</li>
+<li>Seeking work life balance.</li>
+<li>Interested in growing professionally.</li>
+</ul><h3>What we offer Therapists:</h3><ul>
+<li>Flexible work schedules.</li>
+<li>Telemedicine, hybrid, and in-person flexibility.</li>
+<li>Generous ‘above market’ compensation with unlimited/uncapped earnings.</li>
+<li>Sign on bonus.</li>
+<li>Cash productivity bonus.</li>
+<li>Compensation range $72,000-$115,200, compensation model based on productivity.</li>
+<li>Full benefits package: health, dental, vision, life, 401k (with match), paid parental leave, EAP and more.</li>
+<li>Collegial work environment.</li>
+<li>Newly designed and modern offices.</li>
+<li>Full administrative support.</li>
+<li>Latest in digital technology.</li>
+<li>Strong work/life balance.</li>
+</ul><h3>Licensed Therapists are a critical part of our clinical team. We’re seeking Licensed Therapists that are:</h3><ul>
+<li>Fully licensed and credentialed in Rhode Island.</li>
+<li>Experienced in working with adult, and/or child and adolescent populations.</li>
+</ul><div><strong style=""font-size: 11pt;"">Dana Laghezza</strong></div>
+<div><span style=""font-size: 11pt;"">Director, Practice Management</span></div>
+<div><span style=""font-size: 11pt;"">LifeStance Health, Inc.</span></div>
+<div><span style=""font-size: 11pt;"">(e)&nbsp;Dana.Laghezza@LifeStance.com</span></div><div><br></div><div><strong style=""font-size: 11pt;"">About LifeStance Health&nbsp;</strong></div>
+<div><span style=""font-size: 12pt;"">LifeStance is a national provider of mental healthcare services focused on evidenced-based, medically driven treatment services for children, adolescents and adults suffering from a variety of mental health issues in an outpatient care setting, both in-person at its clinics nationwide and through its digital health telemedicine offering. The company employs psychiatrists, psychologists, psychiatric nurse practitioners, and licensed therapists throughout the US. </span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 11pt;"">LifeStance Health is an equal opportunity employer. We celebrate diversity and are fully committed to creating an inclusive work environment for all our employees.</span></div>
+<div>&nbsp;</div>
+<div><strong>Our values:</strong></div>
+<div><strong>Belonging: </strong>We cultivate a space where everyone can show up as their authentic self.</div>
+<div><strong>Empathy:</strong> We seek out diverse perspectives and listen to learn without judgment.</div>
+<div><strong>Courage:</strong> We are all accountable for doing the right thing - even when it's hard - because we know it's worth it.</div>
+<div><strong>One Team:</strong> We realize our full potential when we work together towards our shared purpose.</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 10px;"">If you elect to interact with us via our website, please only use </span><u style=""font-size: 10px;"">www.lifestance.com</u><span style=""font-size: 10px;"">&nbsp;or&nbsp;</span><u style=""font-size: 10px;"">www.careers.lifestance.com</u><span style=""font-size: 10px;"">.&nbsp; Additionally, our recruiters utilize email addresses with the&nbsp;</span><strong style=""font-size: 10px;"">@lifestance.com&nbsp;</strong><span style=""font-size: 10px;"">domain. Other websites and domains are not affiliated with LifeStance Health and may represent threats to your data security.</span></div>
+<div>&nbsp;</div>
+<div><span style=""font-size: 10px;"">LifeStance Health complies with federal and state disability laws and makes reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact&nbsp;our Human Resources Team at&nbsp; </span><a href=""mailto:ADA@lifestance.com""><span style=""font-size: 10px;"">ADA@lifestance.com</span></a><span style=""font-size: 10px;"">&nbsp;</span><span style=""font-size: 10px;"">or by calling +1-800-308-0994.&nbsp;</span><strong style=""font-size: 10px;"">Please note:</strong><span style=""font-size: 10px;"">&nbsp;This contact is intended solely for accommodation requests. Inquiries regarding applications,</span><strong style=""font-size: 10px;"">&nbsp;resumes and applicant status&nbsp;should not be sent to this email address</strong><span style=""font-size: 10px;"">&nbsp;as they will not be reviewed or responded to. To apply for a position, please use our official&nbsp;</span><a href=""https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcareers.lifestance.com%2F&amp;data=05%7C02%7Cchuck.solomon%40lifestance.com%7C6474740c9d6a41739c4008ddebbe88f8%7C34b5b6f09d2240b1b9bebd425b21d6d3%7C0%7C0%7C638925926113183073%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=zlT8G9r6cbGPUit%2FPRqh1d%2B%2Fxo1n9zba7xX9YVaiDxY%3D&amp;reserved=0""><u style=""font-size: 10px;"">careers page</u></a><span style=""font-size: 10px;"">.&nbsp;&nbsp;</span></div>
+<div>&nbsp;</div>",https://jobs.lever.co/lifestance/40b1e363-2fdf-4e61-9fca-401071b518f4,,72000,115200,USD,yearly,false,false,30,published,2026-10-14,
+Principal Product Manager,fulltime,Samsara,,,remote,Remote - US,United States,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif;""><strong>Who we are</strong></span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.</span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term.</span></p></div><p><strong>About the role:</strong></p>
+<p>Samsara's Telematics Business Unit — the company's oldest business line and the core of its revenue — is looking for a Principal Product Manager to take on a highly strategic, commercially-oriented mandate that cuts across the entire BU. In this role, you'll move fluidly between influencing company-wide strategic initiatives and hands-on building with engineering, reporting directly to the leader of the Telematics Business Unit.</p>
+<p>This role exists to drive two things in parallel: step-function improvement in the core telematics business, and new, adjacent product bets that grow out of our core vehicle gateway (VG) products. You'll act as a single-threaded owner on cross-cutting initiatives forming your own hypotheses and business cases, then building and shipping alongside engineering to prove them out.</p>
+<p><strong>This is a remote position open to candidates residing in the US, based in the Eastern Time Zone.</strong></p>
+<p><strong>You should apply if:</strong></p>
+<ul>
+<li><strong>You want to impact the industries that run our world:</strong> Your efforts will result in real-world impact – helping to keep the lights on, get food into grocery stores, reduce emissions, and most importantly, ensure workers return home safely.</li>
+<li><strong>You are the architect of your own career:</strong> If you put in the work, this role won’t be your last at Samsara. We set up our employees for success and have built a culture that encourages rapid career development, countless opportunities to experiment and master your craft in a hyper growth environment.</li>
+<li><strong>You’re energized by our opportunity:</strong> The vision we have to digitize large sectors of the global economy requires your full focus and best efforts to bring forth creative, ambitious ideas for our customers.</li>
+<li><strong>You want to be with the best:</strong> At Samsara, we win together, celebrate together and support each other. You<strong> </strong>will be surrounded by a high-calibre team that will encourage you to do your best.&nbsp;</li>
+</ul>
+<h4><strong>In this role, you will:</strong><span style=""font-weight: 400;"">&nbsp;</span></h4>
+<ul>
+<li>Own cross-cutting initiatives that drive step function business &amp; commercial impact for the entire Telematics business unit, working directly with the head of Telematics and with our GTM &amp; field leaders.</li>
+<li>Identify, scope, and incubate new product bets adjacent to our core telematics and vehicle gateway products — forming hypotheses, building business cases, and, once validated, pairing with a small engineering pods to prototype and get in front of real customers.</li>
+<li>Operate as a deep individual contributor on highly ambiguous, complex problems — this is a path for someone who wants to stay hands-on.</li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Champion, role model, and embed Samsara’s cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices.</span></li>
+</ul>
+<p><strong>Minimum requirements for the role:</strong></p>
+<ul>
+<li>Product management experience in B2B (ideally enterprise B2B), with direct, hands-on familiarity working with field, go-to-market, and sales teams, and finding product-market fit for a B2B SaaS product.</li>
+<li>A track record of taking a product from 0 to 1 (or 1 to 10) in a B2B environment — you've built from a blank sheet of paper, not just optimized an existing roadmap.</li>
+<li>Strong commercial and business judgment — comfortable sizing a market opportunity and building a business case from first principles.</li>
+<li>Comfortable using AI tools to prototype and build quickly.</li>
+<li>No deep telematics domain expertise required — you'll build that on the job.</li>
+</ul>
+<p><strong>An ideal candidate also has:</strong></p>
+<ul>
+<li>Former founder or other high-ownership, self-starter experience.</li>
+<li>Experience in a business with some physical-world tangibility, similar to Samsara's own focus on physical operations.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;"">The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed.</span></p>
+<p><span style=""font-size: 16px;"">The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below.</span></p></div><div class=""title"">Annual Base Salary</div><div class=""pay-range""><span>$137,200</span><span class=""divider"">&mdash;</span><span>$245,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Total Rewards</strong></p>
+<p>At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why <a href=""https://www.samsara.com/company/careers/benefits"">our rewards</a> are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.</p>
+<p>Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here.</p>
+<p><strong>Flexible Working&nbsp;</strong></p>
+<p><span style=""font-weight: 400;"">At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.</span></p>
+<p><strong>Belonging at Samsara</strong></p>
+<p>At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.</p>
+<p><strong>Accommodations&nbsp;</strong></p>
+<p>Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email <a href=""mailto:accessibleinterviewing@samsara.com"">accessibleinterviewing@samsara.com</a> or <a href=""https://forms.gle/DrM6DFQUiSgfPtCVA"">click here</a> if you require any reasonable accommodations throughout the recruiting process.</p>
+<p><strong>Our Commitment to Authenticity</strong></p>
+<p>We use <a href=""https://hiretofu.com/privacyPolicy"">Tofu</a>, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara’s <a href=""https://www.samsara.com/legal/candidate-privacy-notice"">Candidate Privacy Notice</a> for more information.</p>
+<p><strong>Fraudulent Employment Offers</strong></p>
+<p>Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our&nbsp;<a href=""https://samsara.com/blog/avoiding-fake-job-offers"">blog post here</a>.</p></div>",https://www.samsara.com/company/careers/roles/8233947?gh_jid=8233947,,137200,245000,USD,yearly,false,false,30,published,2026-10-14,
+Analytics Engineer,fulltime,Reddit,,,remote,Remote - United States,United States,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p>We are looking for a talented and driven individual to be a key part of our Analytics Engineering team within the Data Science organization. We are looking for someone who can work closely with Data Scientists and Engineers across diverse areas of the organization (Consumer, Ads, and Marketing) to curate, develop, and deploy the right data and analytic tooling to drive Reddit’s product forward and provide a data and tooling foundation that will last decades. Your work will empower thousands of your colleagues to improve the user experience and grow our consumer base.</p>
+<p>Successful candidates have a strong track record of understanding and deeply caring about the purpose of data to support business goals, and can act as an effective conduit between Data Producers and Data Consumers. This role sits at the intersection of Data Science and Data Engineering, and the ideal candidate has skills, experience, and passion in both areas.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Be a key contributor and collaborator to the success of data quality, performance, reliability, and automation initiatives.</li>
+<li>Manage a portfolio of data products that deliver high-quality, trustworthy data</li>
+<li>Develop and maintain robust data pipelines and workflows for data ingestion, processing, and transformation. Work closely with engineering to ensure the quality and reliability of these data pipelines.</li>
+<li>Develop and implement data quality checks, conduct QA and implement monitoring routines</li>
+<li>Create and manage new data integrations across internal and external systems</li>
+<li>Create tools and applications for internal use that streamline data analysis and reporting. Drive widespread adoption of these tools and applications with a relentless focus on automation, consistency, and reliability.</li>
+<li>Serve as a thought partner for data scientists, engineering managers, and leadership on data foundations, communicating and shaping the data foundations roadmap and strategy for Reddit.<br><br></li>
+</ul>
+<p><strong>Qualifications:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science or a quant educational field</li>
+<li>3+ years of experience working with large-scale ETL systems (implementation, strategy, and maintenance), building clean, maintainable code and systems (Python preferred) in a production environment.</li>
+<li>Strong programming proficiency in Python, SQL, Spark, Scala, etc.</li>
+<li>Experience with data modeling, ETL and ELT concepts, and patterns for efficient data governance. Experience with manipulating massive-scale structured and unstructured data.</li>
+<li>Experience with data workflows (such as Airflow), data modeling, front-end or back-end engineering.</li>
+<li>Experience in data analysis and dashboard design.</li>
+<li>Deep understanding of technical and functional designs for relational and MPP Databases.</li>
+<li>Proven track record of cross-functional execution and collaboration.&nbsp;</li>
+<li>Agentic AI-assisted development experience.</li>
+<li>Excellent communication skills to collaborate with cross-functional stakeholders at all levels of the company, of differing levels of technical acumen.</li>
+<li>Self-starter, ability to work independently and autonomously, as well as part of a team.<br><br></li>
+</ul>
+<p>Check out our r/RedditEng post to learn more about the team, and what we do: <a href=""https://www.reddit.com/r/RedditEng/comments/1mnmf71/analytics_engineering_reddit/"">https://www.reddit.com/r/RedditEng/comments/1mnmf71/analytics_engineering_reddit/</a>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Comprehensive Healthcare Benefits and Income Replacement Programs</li>
+<li>401k with Employer Match</li>
+<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>
+<li>Family Planning Support</li>
+<li>Gender-Affirming Care</li>
+<li>Mental Health &amp; Coaching Benefits</li>
+<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>
+<li>Generous Paid Parental Leave&nbsp;</li>
+</ul>
+<p>#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$164,200</span><span class=""divider"">&mdash;</span><span>$229,990 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8282760,,164200,229990,USD,yearly,false,false,30,published,2026-10-14,
+Senior Financial Insights Analyst,fulltime,Instacart,,,remote,"Canada - Remote (ON, AB, BC, or NS Only)",Canada,"<div class=""content-intro""><p><strong>We're transforming the grocery industry</strong></p>
+<p><span class=""im"">At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</span></p>
+<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>
+<p><strong>Instacart is a Flex First team </strong></p>
+<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=""https://www.instacart.careers/flex-first"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://instacart.careers/remote/&amp;source=gmail&amp;ust=1651869232122000&amp;usg=AOvVaw37OlxP8hAKN7nq4YwHQH7e"">Learn more about our flexible approach to where we work.</a></p></div><h2>Why this role is on the menu</h2>
+<p>The Senior Financial Insights Analyst sits at the center of Instacart's Finance organization, with a mandate to identify and close areas of P&amp;L leakage through rigorous financial and transactional data analysis and compelling narratives that drive action.&nbsp;</p>
+<p>&nbsp;</p>
+<p>The team works through invoice challenges with retailers and serves as experts in the broader Instacart financial ecosystem. Invoicing retailers correctly is a key operational responsibility that impacts financial success and builds trust with retailer partners.&nbsp;</p>
+<p>&nbsp;</p>
+<p>This is a highly visible, high-impact role for someone who is relentlessly optimistic, eager to learn, and excited about combining deep financial expertise with AI and automation tools. We are looking for a great team member who helps carry the culture and gets things done in a no-ego way.</p>
+<p>&nbsp;</p>
+<h2>What you'll cook up in your first year</h2>
+<ul>
+<li>P&amp;L leakage is identified and closed through rigorous analysis of Instacart's financial and transactional data.&nbsp;</li>
+<li>AI and automation tools are used to build and maintain alerting capabilities that surface issues in real time.</li>
+<li>An expert-level understanding of Instacart's marketplace data, reporting capabilities, and invoicing processes is developed and applied. Invoice challenges are diagnosed, retailer partnerships are leveraged to resolve them, and financial outcomes improve as a result.</li>
+<li>Complex datasets from multiple systems are connected and analyzed using advanced SQL, Excel or Google Sheets, and Python. Findings are synthesized into clear, visually compelling narratives and presented to internal and external stakeholders via Google Slides or PowerPoint.</li>
+<li>Strong stakeholder relationships are maintained internally and externally. Time is continuously prioritized toward the highest-impact problems, with ambiguous challenges deconstructed into efficient, high-quality approaches to resolution.</li>
+</ul>
+<p>&nbsp;</p>
+<h2>The secret ingredients we're looking for</h2>
+<p><strong>Must-have pantry staples (Minimum Qualifications)</strong></p>
+<ul>
+<li>5+ years of experience in Strategic Finance, FP&amp;A, Investment Banking, Private Equity, or Management Consulting supporting commercial deals or growth initiatives in technology, e-commerce, marketplace, logistics, or retail</li>
+<li>Bachelor’s degree in Finance, Economics, Accounting, Business, or a related quantitative field (or equivalent practical experience)</li>
+<li>Strong analytical and technical skills; a strong understanding of data and how to structure it to get at the answers we need efficiently</li>
+<li>Ability to craft compelling narratives and identify the insights that are most impactful in answering the key questions</li>
+<li>Ability to combine insights into an easy to understand, visually appealing story that helps convince retailers to take action</li>
+<li>Ability to connect large data sets from multiple systems and establish real-time alerting capabilities</li>
+<li>Experience with Powerpoint / Google Sides</li>
+<li>Experience writing advanced SQL queries</li>
+<li>Ability to deal with ambiguity; the ability to quickly deconstruct a problem into its most important components, have a good sense of where digging deeper will likely yield results, and coming up with an efficient and high quality approach to solving the problem</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Optional garnishes (Preferred Qualifications)</strong></p>
+<ul>
+<li>2+ years of experience applying AI solutions to a specific business vertical such as e-commerce, FinTech, or two- or three-sided marketplaces</li>
+<li>Experience with marketplace or retailer/CPG partnerships, multi-sided platform economics, and/or merchant POS data analysis</li>
+<li>Hands-on collaboration with Sales or Account Management on deal terms and partner economics</li>
+<li>Experience in Investment Banking or Consulting</li>
+</ul>
+<p>#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=""https://instacart.careers/flex-first/"">here</a>. Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.</p>
+<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=""https://instacart.careers/taste-of-instacart/"">here</a>.</p>
+<p>For Canadian based candidates, the base pay ranges for a successful candidate are listed below.</p></div><div class=""title"">CAN</div><div class=""pay-range""><span>$126,000</span><span class=""divider"">&mdash;</span><span>$133,000 CAD</span></div></div></div>",https://instacart.careers/job/?gh_jid=8282591,,126000,133000,CAD,yearly,false,false,30,published,2026-10-14,
+Senior Financial Insights Analyst,fulltime,Instacart,,,remote,United States - Remote,United States,"<div class=""content-intro""><p><strong>We're transforming the grocery industry</strong></p>
+<p><span class=""im"">At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</span></p>
+<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>
+<p><strong>Instacart is a Flex First team </strong></p>
+<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=""https://www.instacart.careers/flex-first"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://instacart.careers/remote/&amp;source=gmail&amp;ust=1651869232122000&amp;usg=AOvVaw37OlxP8hAKN7nq4YwHQH7e"">Learn more about our flexible approach to where we work.</a></p></div><h2>Why this role is on the menu</h2>
+<p>The Senior Financial Insights Analyst sits at the center of Instacart's Finance organization, with a mandate to identify and close areas of P&amp;L leakage through rigorous financial and transactional data analysis and compelling narratives that drive action.&nbsp;</p>
+<p>&nbsp;</p>
+<p>The team works through invoice challenges with retailers and serves as experts in the broader Instacart financial ecosystem. Invoicing retailers correctly is a key operational responsibility that impacts financial success and builds trust with retailer partners.&nbsp;</p>
+<p>&nbsp;</p>
+<p>This is a highly visible, high-impact role for someone who is relentlessly optimistic, eager to learn, and excited about combining deep financial expertise with AI and automation tools. We are looking for a great team member who helps carry the culture and gets things done in a no-ego way.</p>
+<p>&nbsp;</p>
+<h2>What you'll cook up in your first year</h2>
+<ul>
+<li>P&amp;L leakage is identified and closed through rigorous analysis of Instacart's financial and transactional data.&nbsp;</li>
+<li>AI and automation tools are used to build and maintain alerting capabilities that surface issues in real time.</li>
+<li>An expert-level understanding of Instacart's marketplace data, reporting capabilities, and invoicing processes is developed and applied. Invoice challenges are diagnosed, retailer partnerships are leveraged to resolve them, and financial outcomes improve as a result.</li>
+<li>Complex datasets from multiple systems are connected and analyzed using advanced SQL, Excel or Google Sheets, and Python. Findings are synthesized into clear, visually compelling narratives and presented to internal and external stakeholders via Google Slides or PowerPoint.</li>
+<li>Strong stakeholder relationships are maintained internally and externally. Time is continuously prioritized toward the highest-impact problems, with ambiguous challenges deconstructed into efficient, high-quality approaches to resolution.</li>
+</ul>
+<p>&nbsp;</p>
+<h2>The secret ingredients we're looking for</h2>
+<p><strong>Must-have pantry staples (Minimum Qualifications)</strong></p>
+<ul>
+<li>5+ years of experience in Strategic Finance, FP&amp;A, Investment Banking, Private Equity, or Management Consulting supporting commercial deals or growth initiatives in technology, e-commerce, marketplace, logistics, or retail</li>
+<li>Bachelor’s degree in Finance, Economics, Accounting, Business, or a related quantitative field (or equivalent practical experience)</li>
+<li>Strong analytical and technical skills; a strong understanding of data and how to structure it to get at the answers we need efficiently</li>
+<li>Ability to craft compelling narratives and identify the insights that are most impactful in answering the key questions</li>
+<li>Ability to combine insights into an easy to understand, visually appealing story that helps convince retailers to take action</li>
+<li>Ability to connect large data sets from multiple systems and establish real-time alerting capabilities</li>
+<li>Experience with Powerpoint / Google Sides</li>
+<li>Experience writing advanced SQL queries</li>
+<li>Ability to deal with ambiguity; the ability to quickly deconstruct a problem into its most important components, have a good sense of where digging deeper will likely yield results, and coming up with an efficient and high quality approach to solving the problem</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Optional garnishes (Preferred Qualifications)</strong></p>
+<ul>
+<li>2+ years of experience applying AI solutions to a specific business vertical such as e-commerce, FinTech, or two- or three-sided marketplaces</li>
+<li>Experience with marketplace or retailer/CPG partnerships, multi-sided platform economics, and/or merchant POS data analysis</li>
+<li>Hands-on collaboration with Sales or Account Management on deal terms and partner economics</li>
+<li>Experience in Investment Banking or Consulting</li>
+</ul>
+<p>#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy </span><a href=""https://instacart.careers/flex-first/"" target=""_blank"">here</a>.</p>
+<p><span style=""font-weight: 400;"">Offers may vary based on many factors, such as candidate experience and skills required for the role. </span><span style=""font-weight: 400;"">Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please rea</span><span style=""font-weight: 400;"">d more about our benefits offerings </span><a href=""https://instacart.careers/taste-of-instacart/"" target=""_blank""><span style=""font-weight: 400;"">here</span></a><span style=""font-weight: 400;"">. <br><br></span><span style=""font-weight: 400;"">For US based candidates, the base pay ranges for a successful candidate are listed below.</span></p></div><div class=""title"">CA, NY, CT, NJ</div><div class=""pay-range""><span>$152,000</span><span class=""divider"">&mdash;</span><span>$160,500 USD</span></div></div><div class=""pay-input""><div class=""title"">WA</div><div class=""pay-range""><span>$146,000</span><span class=""divider"">&mdash;</span><span>$154,000 USD</span></div></div><div class=""pay-input""><div class=""title"">OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI</div><div class=""pay-range""><span>$140,000</span><span class=""divider"">&mdash;</span><span>$147,500 USD</span></div></div><div class=""pay-input""><div class=""title"">All other states</div><div class=""pay-range""><span>$127,000</span><span class=""divider"">&mdash;</span><span>$134,000 USD</span></div></div></div>",https://instacart.careers/job/?gh_jid=8282526,,152000,160500,USD,yearly,false,false,30,published,2026-10-14,
+Senior Director of Enablement,fulltime,Toast,,,remote,"Remote, United States",United States,"<p>Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. At Toast, we are passionate about innovation, excellence, and building a community of customers and employees who love what they do.</p>
+<p>The Senior Director of Enablement is a senior leader responsible for driving product activation, adoption and self-service for Toast's customers. They are also accountable for time-to-proficiency and role mastery for the Toasters who serve them, so that every customer has a great experience with Toast. In order to accomplish these goals, this leader owns the vision, operating model and execution of Enablement across its functions: Learning Design, Knowledge Content Management, Customer Training and Certification, and Internal Enablement (New Hire Enablement and Continuous Enablement) for our Customer Success and Support teams.</p>
+<p>A big part of this role is leading Enablement's transformation for the AI era, evolving and innovating on how each function produces, delivers and measures its work. This leader will also co-own Toast's AI self-service strategy in close collaboration with Product and Customer Care, since the knowledge Enablement creates is the “brain” of our AI self-service experiences.</p>
+<p>This is a highly visible role that works closely with senior leaders across the organization, and is accountable for Enablement's impact on both customer outcomes (activation, adoption, self-service rate, support contact rate) and Toaster outcomes (time to proficiency, role mastery, and Support and Customer Success performance).</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Own the Enablement vision, strategy and operating model across Learning Design, Knowledge Content Management, Customer Training and Certification, and Internal Enablement functions. Report Enablement's impact to Toast senior leadership using metrics tied to quantified business outcomes.</li>
+<li>Lead Enablement's transformation for the AI era by redefining how each function produces, delivers and measures its work. Decide where AI does the work and where people add judgment and validation, and build the team's AI fluency to drive continuous improvement.</li>
+<li>Run and refine a transparent, data-driven intake and prioritization process for enablement requests. Diagnose root causes and route non-enablement issues (process, product, policy, tooling) to the correct owners.</li>
+<li>Co-own Toast's AI self-service strategy with Product and Customer Care. Set the standards for AI-ready knowledge (coverage, structure, accuracy, freshness), establish the governance to maintain them as the product changes, and run the feedback loop that turns AI performance data into content improvements.</li>
+<li>Drive product activation and adoption by optimizing how customers discover, learn and apply new knowledge.</li>
+<li>Enable Toast to maintain a high rate of innovation by leading the enablement workstream for product launches and enterprise-wide education initiatives so customers, agents and CSMs are ready at release.</li>
+<li>Enable customer self-service by owning the strategy and quality of Toast's knowledge content and self-help experiences, measured by Self-Service Rate, content gaps and support contact rate.</li>
+<li>Shorten time to proficiency for new Care agents and Customer Success Managers by building the foundational knowledge, skills, tools and process proficiency every new hire needs.</li>
+<li>Advance role mastery for tenured Toasters through continuous enablement across role skills, product knowledge, and process and tool adoption, to improve Support outcomes (Customer Satisfaction, Time to Resolve, First Contact Resolution) and Customer Success outcomes (Product Adoption and Retention).</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>10+ years in education or enablement, with at least 5 years leading leaders across multiple functions.</li>
+<li>Extensive experience with learning strategy, instructional design and training delivery across modalities (e-learning, instructor-led, video, in-product).</li>
+<li>Experience leading a knowledge management or content operation at scale, including for AI-powered self-service.</li>
+<li>Understanding of how frontline Support agents and Customer Success Managers operate day to day, and how customers learn and adopt software.</li>
+<li>Hands-on experience using generative AI tools in enablement or support work, with a clear view of where they perform well and where they do not.</li>
+<li>Track record of leading a team through a significant change in its operating model.</li>
+<li>Comfortable working with data: defining metrics, interpreting results, and connecting enablement inputs to customer and business outcomes.</li>
+<li>Able to establish credibility and trust with executives, cross-functional partners, and frontline managers and employees.</li>
+<li>Excellent written and verbal communication.</li>
+</ul>
+<p data-pm-slice=""1 1 []""><strong>AI at Toast</strong></p>
+<p>At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture.</p>
+<p><br><strong>Our Total Rewards Philosophy</strong></p>
+<p>We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rewards package goes beyond great earnings potential and provides the means to a healthy lifestyle with the flexibility to meet Toasters’ changing needs. Learn more about our benefits at <a class=""c-link"" href=""https://careers.toasttab.com/toast-benefits"" target=""_blank"" data-stringify-link=""https://careers.toasttab.com/toast-benefits"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">https://careers.toasttab.com/toast-benefits</a>.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span data-sheets-root=""1"">The base salary range for this role is listed below. The starting salary will be determined based on skills, experience, and geographic location. In addition to base salary, our total rewards components include cash compensation (overtime, bonus/commissions if eligible), equity, and benefits. You can learn more about how we align pay with local labor markets in our <a class=""in-cell-link"" href=""https://careers.toasttab.com/us-pay-zones"" target=""_blank"">Geographic Pay Zone Philosophy</a>.</span></p></div><div class=""title"">Zone A</div><div class=""pay-range""><span>$222,000</span><span class=""divider"">&mdash;</span><span>$355,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone B</div><div class=""pay-range""><span>$192,000</span><span class=""divider"">&mdash;</span><span>$307,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone C</div><div class=""pay-range""><span>$173,000</span><span class=""divider"">&mdash;</span><span>$277,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>How Toast Uses AI in its Hiring Process</strong></p>
+<p data-pm-slice=""1 1 []"">Throughout the hiring process, our goal is to get to know you. We use AI tools to support our recruiters and interviewers with tasks like note-taking, summarization, and documentation of interviews to ensure they can be fully focused on your conversation. All hiring decisions are made by people. We ask that you complete interviews and assessments on your own, without real-time AI tools, recording, or transcription bots, unless we tell you otherwise in advance. To learn more: <a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/ai-in-hiring"">https://careers.toasttab.com/ai-in-hiring</a></p>
+<p><strong>Our Approach to Hybrid Working</strong><br><br>We embrace a hybrid work model that fosters in-person collaboration while valuing individual needs. Our goal is to build a strong culture of connection as we work together to empower the hospitality community, regardless of location. Please visit the Locations page on our career site to learn more about our in-office expectations by region:&nbsp;<a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/locations-toast"">https://careers.toasttab.com/locations-toast</a></p>
+<p><strong>People Are the Secret Ingredient in Our Recipe for Success</strong></p>
+<p>At Toast, our employees are our secret ingredient—when they thrive, we thrive. The restaurant industry brings together people with a wide range of backgrounds, experiences, and perspectives, and we value that same breadth at Toast. We strive to build a culture grounded in authenticity, respect, and humility, where every Toaster has a real opportunity to grow, contribute, and do their best work—raising the bar in delivering exceptional experiences for our customers and each other.</p>
+<p><strong>Apply today!</strong></p>
+<p>Toast is committed to creating an accessible and inclusive hiring process. As part of this commitment, we strive to provide reasonable accommodations for persons with disabilities to enable them to access the hiring process. If you need an accommodation to access the job application or interview process, please contact <a href=""mailto:candidateaccommodations@toasttab.com"">candidateaccommodations@toasttab.com</a>.</p>
+<p><em>------</em></p>
+<p><em>For roles in the United States, it is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.</em></p></div>",https://careers.toasttab.com/jobs?gh_jid=8282307,,222000,355000,USD,yearly,false,false,30,published,2026-10-14,
+"Manager, Actuarial",fulltime,Oscar Health,,,remote,Remote,United States,"<p>Hi, we're Oscar. We're hiring a Manager, Actuarial to join our Actuarial team.</p>
+<p>Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family.</p>
+<p><strong>About the role:</strong></p>
+<p>The Manager, Actuarial leads a team of analysts and is responsible for pricing of several ACA markets. You will be a critical partner to Market P&amp;L, Insurance Product, and other analytic support responsibilities for consultation of regional specific pricing, network and product strategy. You will own the end-to-end regulatory submission, will understand risks underlying their markets, and are responsible to ensure pricing is actuarially sound.</p>
+<p>You will report into the Associate Director, Actuarial.</p>
+<p><strong>Work Location:</strong> This position is fully remote and open to candidates residing in the U.S., <strong>excluding</strong> Alaska; Delaware; Hawaii; Louisiana; Montana; North Dakota; Oklahoma; West Virginia; Wyoming; and U.S. Territories. Daily work is completed from your home office, with occasional travel required for team meetings and company events. #LI-Remote</p>
+<p><strong>Pay Transparency: </strong>The base pay for this role in the states of California, Connecticut, New Jersey, New York, and Washington is: $135,792 - $178,227 per year. The base pay for this role in all other locations is: $122,213 - $160,404 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program and annual performance bonuses.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Maintain pricing models and methodologies, perform various trend analyses and experience monitoring.</li>
+<li>Oversee the end-to-end rate development within a specific region for Oscar's ACA markets.</li>
+<li>Influence and collaborate with partners to guide strategic business decisions with respect to rates.</li>
+<li>Monitor and understand emerging A:E and market dynamics in your region and apply those learnings to guide the prospective pricing strategy.</li>
+<li>Provide an actuarial viewpoint across cross-functional teams to ensure sustainable growth for Oscar's ACA-compliant Individual Markets.</li>
+<li>Mentor, coach, and provide pricing analysts with regular feedback.</li>
+<li>Promote and shape Oscar actuarial best practices with respect to automation and documentation.</li>
+<li>Maintain strong relationships, rapport, and lines of communication with both internal and external stakeholders.</li>
+<li>Compliance with all applicable laws and regulations</li>
+<li>Other duties as assigned</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>College degree in a STEM field.</li>
+<li>Associate or Fellow of the Society of Actuaries (SOA), or on the track to become one.</li>
+<li>5+ years of quantitative analysis experience.</li>
+</ul>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Excellent communication, collaboration, and relationship-building skills.</li>
+<li>Strong understanding of health insurance concepts and nuances.</li>
+</ul><div class=""content-conclusion""><p><span style=""font-weight: 400;"">This is an authentic Oscar Health job opportunity.</span></p>
+<p><span style=""font-weight: 400;"">At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.</span></p>
+<p><strong>Pay Transparency:&nbsp; </strong><span style=""font-weight: 400;"">Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. </span><span style=""font-weight: 400;"">Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.</span></p>
+<p><span style=""font-weight: 400;""><strong>Artificial Intelligence (AI): </strong>Our <a href=""https://oscarhealth.com/careers/ai-guidelines"" target=""_blank"">AI Guidelines</a> outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.</span></p>
+<p><strong>Reasonable Accommodation: </strong><span style=""font-weight: 400;"">Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.</span></p>
+<p><span style=""font-weight: 400;""><strong>California Residents:</strong> For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our <a href=""https://oscarhealth.com/privacy-policy"" target=""_blank"">Privacy Policy</a>.</span></p></div>",https://job-boards.greenhouse.io/oscar/jobs/8282080,,,,,,false,false,30,published,2026-10-14,
+"Associate Director, Actuarial",fulltime,Oscar Health,,,remote,Remote,United States,"<p>Hi, we're Oscar. We're hiring an Associate Director, Actuarial to join our Actuarial team.</p>
+<p>Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family.</p>
+<p><strong>About the role:</strong></p>
+<p>The Associate Director, Actuarial leads and develops a team of Actuarial professionals and is responsible for pricing several ACA markets. The Associate Director, Actuarial will review the reasonableness of results, quantifies risks inherent in decisions, and makes recommendations that help Oscar achieve market goals. The Associate Director, Actuarial mentors and develops Oscar's team of actuaries, including Managers and Analysts, and collaborates closely with cross-functional teams in Finance, Market P&amp;L, and Product Development.</p>
+<p>You will report into the VP, Actuarial.</p>
+<p><strong>Work Location:</strong> This position is fully remote and open to candidates residing in the U.S., <strong>excluding</strong> Alaska; Delaware; Hawaii; Louisiana; Montana; North Dakota; Oklahoma; West Virginia; Wyoming; and U.S. Territories. Daily work is completed from your home office, with occasional travel required for team meetings and company events. #LI-Remote</p>
+<p><strong>Pay Transparency: </strong>The base pay for this role in the states of California, Connecticut, New Jersey, New York, and Washington is: $180,504 - $236,912 per year. The base pay for this role in all other locations is: $162,454 - $213,220 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program and annual performance bonuses.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Own financial estimates and forecasts; communicate findings and critical actuarial recommendations to senior management.</li>
+<li>Lead team initiatives to enhance actuarial models and methodologies.</li>
+<li>Oversee the end-to-end actuarial pricing processes within a specific portfolio or sub-portfolio.</li>
+<li>Influence and collaborate with key stakeholders to guide strategic business decisions with respect to rates.</li>
+<li>Have an in-depth understanding of key financial risks and opportunities within the portfolio and across Oscar's business. Apply learnings to guide analytical pricing, prospective pricing strategy, SAE considerations, network strategy, and other unique mitigation strategies.</li>
+<li>Provide an actuarial viewpoint across cross-functional teams for your portfolio as we rapidly grow in existing and new markets and business lines.</li>
+<li>Mentor, coach, and provide actuarial team members with regular feedback.</li>
+<li>Lead and shape Oscar actuarial best practices with respect to automation and documentation.</li>
+<li>Develop strong relationships, rapport, and lines of communication with both internal and external stakeholders.</li>
+<li>Compliance with all applicable laws and regulations</li>
+<li>Other duties as assigned.</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>Bachelor's degree in a STEM field, or 4 years commensurate experience.</li>
+<li>Fellow of the Society of Actuaries (SOA), or actively pursuing exams to attain fellowship.</li>
+<li>7+ years of actuarial and / or quantitative analysis experience.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Bachelor's degree in a STEM field.</li>
+<li>Excellent communication, collaboration, and relationship-building skills.</li>
+<li>Strong understanding of health insurance concepts and nuances.</li>
+</ul><div class=""content-conclusion""><p><span style=""font-weight: 400;"">This is an authentic Oscar Health job opportunity.</span></p>
+<p><span style=""font-weight: 400;"">At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.</span></p>
+<p><strong>Pay Transparency:&nbsp; </strong><span style=""font-weight: 400;"">Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. </span><span style=""font-weight: 400;"">Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.</span></p>
+<p><span style=""font-weight: 400;""><strong>Artificial Intelligence (AI): </strong>Our <a href=""https://oscarhealth.com/careers/ai-guidelines"" target=""_blank"">AI Guidelines</a> outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.</span></p>
+<p><strong>Reasonable Accommodation: </strong><span style=""font-weight: 400;"">Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.</span></p>
+<p><span style=""font-weight: 400;""><strong>California Residents:</strong> For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our <a href=""https://oscarhealth.com/privacy-policy"" target=""_blank"">Privacy Policy</a>.</span></p></div>",https://job-boards.greenhouse.io/oscar/jobs/8281722,,,,,,false,false,30,published,2026-10-14,
+"Product Designer, Terminal",fulltime,Stripe,,,remote,US Remote,United States,"<h2><strong>Who we are</strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h3><strong>About the team</strong></h3>
+<p>The Product Design team is made up of several groups that define, create, and deliver all user-facing aspects of Stripe’s brand and product. Product Designers are strategic partners to Engineering and Product Management within their product area. In close collaboration with product teams, they shape user experiences, then translate them into high-quality designs that can be tested, shipped, and refined. Designers are responsible for building elegant, functional products that users love—and want to tell others about.</p>
+<p>The Terminal design team crafts product experiences that empower users to configure and manage in person payments. This team transforms the intricate world of payments into intuitive solutions, letting users focus on growing their businesses. The team spans hardware and software, focusing on many types of users: end users who pay at the point of sale, cashiers and operations managers who set up and run the devices, and merchants who manage a fleet of devices and need to monitor performance.</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>As a product designer, you’ll work closely with the product manager and engineering team to envision payments features in the Stripe Dashboard and our end-user-facing surfaces and partner with go-to-market teams to bring them to users. That includes new feature development, product quality improvements to our most frequently used workflows, and setting vision for our products to meet new user expectations in an increasingly data and AI-driven world.</p>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Understand user workflows and pain points, and produce, test, and iterate on high-quality designs to solve user needs</li>
+<li>Partner closely with product, engineering, marketing, and strategy partners to define a north star and product experience for new features</li>
+<li>Prototype user experiences for user research testing and internal communication</li>
+<li>Collaborate with teams across Stripe to craft a seamless dashboard user experience</li>
+<li>Conduct user research to test design decisions before shipping</li>
+<li>Collaborate with our design systems teams to leverage and improve page templates and components</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>Has 4+ years relevant design experience at a product-driven tech company</li>
+<li>Has strong craft demonstrated through a portfolio of work</li>
+<li>Has demonstrated skills in prototyping at a high fidelity</li>
+<li>Has experience collaborating closely with engineering teams</li>
+<li>Has excellent written and verbal communication skills, demonstrated through design deliverables, videos, and written artifacts</li>
+</ul>
+<h3><strong>Preferred qualifications</strong></h3>
+<ul>
+<li>Are excited about building collaborative relationships with many partners</li>
+<li>Are passionate for turning complexity into usable, beautiful experiences</li>
+<li>Are a strong design leader comfortable with bringing your point of view to a team</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8282390,,,,,,false,false,30,published,2026-10-14,

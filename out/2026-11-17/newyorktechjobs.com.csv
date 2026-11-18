@@ -1,0 +1,552 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Applied AI Architect, Beneficial Deployments (Non-Profits)",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About Beneficial Deployments</strong></h2>
+<p>Beneficial Deployments ensures AI reaches and benefits the communities that need it most. We partner with nonprofits, foundations, and mission-driven organizations to deploy Claude in education, global health, economic mobility, and life sciences — focusing on raising the floor for those who need it most.</p>
+<h2><strong>About the Role</strong></h2>
+<p>We're looking for an Applied AI Architect to join Beneficial Deployments, focused on helping nonprofits and foundations get real value from Claude. You'll be the technical lead for a portfolio of partners, working alongside our Account Executives from first conversation through deployment. You'll help partners find where Claude makes a real difference to their mission and their operations, design solutions that fit their budgets, data and teams, and turn early pilots into lasting adoption. What works for one partner becomes something the whole sector can use.</p>
+<h2><strong>Responsibilities</strong></h2>
+<ul>
+<li>
+<p>Serve as the primary technical advisor to a portfolio of nonprofit partners from discovery through deployment, turning their priorities into scoped use cases with clear measures of success.</p>
+</li>
+<li>
+<p>Partner with Account Executives on account plans, discovery and technical evaluation.</p>
+</li>
+<li>
+<p>Design and demo solutions with Claude, the API and Claude Code across program delivery, fundraising, operations and data analysis.</p>
+</li>
+<li>
+<p>Guide partners through security review, data governance and procurement.</p>
+</li>
+<li>
+<p>Run workshops and trainings that build AI fluency across partner teams.</p>
+</li>
+<li>
+<p>Build reusable assets (reference designs, connectors, prompt and eval templates) so one partner's work helps the next.</p>
+</li>
+<li>
+<p>Spot patterns across partners, bring field insight back to Product and Research, and help partners measure what changed.</p>
+</li>
+<li>
+<p>Travel to partner sites for workshops, technical deep dives and relationship building.</p>
+</li>
+</ul>
+<h2><strong>You Might Be a Good Fit If You Have</strong></h2>
+<ul>
+<li>
+<p>3+ years in customer-facing technical roles such as solutions architecture, sales engineering, forward-deployed engineering or technical consulting.</p>
+</li>
+<li>
+<p>A track record of getting lean, skeptical or slow-moving teams to adopt technology and keep using it, including working through how they buy and govern it.</p>
+</li>
+<li>
+<p>Hands-on experience building with LLM APIs: you have built and evaluated working prototypes or agents, and can guide a partner's own engineers on architecture and evals. You don't need to write production code.</p>
+</li>
+<li>
+<p>Clear written and spoken communication across a broad audience. The ability to explain technical tradeoffs to program leads, operations staff and executives.</p>
+</li>
+<li>
+<p>Patience with long buying cycles, a knack for knowing how to make them go smoothly, and real care for public benefit.</p>
+</li>
+<li>
+<p>A track record of agency and autonomy: you spot what needs doing before anyone asks, agree that it matters, drive it to a finished result and know when to pull others in.</p>
+</li>
+<li>
+<p>Comfort operating in ambiguity: you bring clarity to fuzzy problems, wear multiple hats and do whatever it takes to further the mission.</p>
+</li>
+<li>
+<p>Bonus if you've worked in a sales team, or with or at nonprofits, foundations or other mission-driven organizations.</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$240,000</span><span class=""divider"">&mdash;</span><span>$315,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5484035008,,240000,315000,USD,yearly,false,false,30,published,2026-11-16,
+"Senior Security Engineer 1, Platform",fulltime,Oscar Health,,,onsite,"New York, New York, United States",,"<p>Hi, we're Oscar. We're hiring a Senior Security Engineer 1, Platform, to join our Security Team..</p>
+<p>Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family.</p>
+<p><strong>About the role:</strong></p>
+<p>You will report into the Associate Director Platform Security</p>
+<p>The Senior Security Engineer I takes on a leadership role in enhancing Oscar's security procedures, spearheading initiatives to elevate the organization's security posture. This individual not only identifies innovative perspectives on security but also pioneers solutions for intricate challenges. The Senior Security Engineer I collaborates extensively with diverse teams, offering strategic insights and counsel to ensure the alignment of Oscar's security objectives with overarching business goals. Furthermore, this role involves shaping and driving Oscar's security strategies, fostering a secure and resilient company environment through proactive measures and continuous improvement.</p>
+<p><strong>Work Location: </strong>This position is based in our New York City office, requiring a hybrid work schedule with 3 days of in-office work per week. Thursdays are a required in-office day for team meetings and events, while your other two office days are flexible to suit your schedule. #LI-Hybrid</p>
+<p><strong>Pay Transparency: </strong>The base pay for this role is: $163,944.00- $215,176.00 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, company equity grants and annual performance bonuses.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Collaborate closely with cross-functional teams to proactively identify, address, and resolve security concerns across Oscar, including proposing enhanced controls and procedural strategies to mitigate technical risks.&nbsp;</li>
+<li>Lead internal workshops with cross functional teams to discuss outcomes from technical reviews and develop a plan for mitigating identified risks.</li>
+<li>Exhibit a deep understanding of Oscar’s technology footprint, how our systems work and how they may be attacked or abused.</li>
+<li>Collaborate effectively with Security Leadership, providing insights into technical issues and their potential impacts.</li>
+<li>Collaborate with non-technical teams to propose control and process enhancements to mitigate technical risk.</li>
+<li>Engage in multiple-layers of oscars Technology stack to design security measures around protecting Oscars systems.</li>
+<li>Simplify intricate security concerns into actionable steps for effective remediation or risk mitigation.</li>
+<li>Define hardening and secure design standards and use them to perform application security reviews in partnership with developer teams.</li>
+<li>Compliance with all applicable laws and regulations.</li>
+<li>Other duties as assigned</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>4+ years experience in Technology related field&nbsp;</li>
+<li>4+ years experience in Security Engineering</li>
+</ul>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Familiarity with industry standards and compliance frameworks (such as SOC, SOX, NIST, HIPAA) and experience in ensuring organizational adherence to these standards</li>
+<li>Certifications such as CISSP, CISM, CISA, CEH, or vendor-specific certifications</li>
+<li>Proficiency in managing security projects, including planning, execution, and successful delivery within timelines and budgets</li>
+<li>Hands-on experience in Cloud Engineering</li>
+<li>Experience with database data access/management including SQL and BigQuery</li>
+<li>Experience writing scripts with JavaScript, Go, or Python</li>
+<li>Experience implementing modern cloud infrastructure services in AWS or GCP with Terraform</li>
+<li>Experience using containers and container orchestration technology (Mesos and Kubernetes)</li>
+<li>Experience with Terraform or ArgoCD</li>
+</ul><div class=""content-conclusion""><p><span style=""font-weight: 400;"">This is an authentic Oscar Health job opportunity.</span></p>
+<p><span style=""font-weight: 400;"">At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.</span></p>
+<p><strong>Pay Transparency:&nbsp; </strong><span style=""font-weight: 400;"">Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. </span><span style=""font-weight: 400;"">Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.</span></p>
+<p><span style=""font-weight: 400;""><strong>Artificial Intelligence (AI): </strong>Our <a href=""https://oscarhealth.com/careers/ai-guidelines"" target=""_blank"">AI Guidelines</a> outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.</span></p>
+<p><strong>Reasonable Accommodation: </strong><span style=""font-weight: 400;"">Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.</span></p>
+<p><span style=""font-weight: 400;""><strong>California Residents:</strong> For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our <a href=""https://oscarhealth.com/privacy-policy"" target=""_blank"">Privacy Policy</a>.</span></p></div>",https://oscarhealth.com/careers/jobs?gh_jid=8382174,,163944,215176,USD,yearly,false,false,30,published,2026-11-16,
+"Docs Lead, Platform",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>As Platform Docs Lead at Anthropic, you will be the single-threaded owner of developer documentation for the Claude Platform. You'll own the information architecture, the content, and the overall experience of platform.claude.com/docs — from a developer's first quickstart to the reference page they keep open in a pinned tab.</p>
+<p>This role sits on the DevX team and is closer to DevRel than to traditional technical writing. The job is taste, judgment, and end-to-end developer empathy in addition to strong writing skills: you'll be expected to build with the Claude API yourself, understand the product firsthand, and turn that understanding into documentation developers genuinely love.</p>
+<p>You'll also own documentation written for AI agents and contribute to the skill that teaches Claude how to help developers use the Claude API. Writing for an LLM reader is a new craft, and you'll be one of the people defining what good looks like.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>
+<p>Set and hold the quality bar for every page on platform.claude.com/docs — clarity, correctness, completeness, voice</p>
+</li>
+<li>
+<p>Own the information architecture: structure the docs so developers and agents find what they need on the first try, and restructure when the product evolves underneath it</p>
+</li>
+<li>
+<p>Write and rewrite the highest-leverage pages yourself; review and edit contributions from product, engineering, and DevRel partners</p>
+</li>
+<li>
+<p>Own docs for new launches end-to-end, from early PRD through GA</p>
+</li>
+<li>
+<p>Write docs for agents as well as humans</p>
+</li>
+<li>
+<p>Ship code on the Claude API regularly so your understanding of the developer experience is firsthand, not secondhand</p>
+</li>
+<li>
+<p>Contribute to the claude-api skill, and author and maintain related docs-for-agents artifacts, defining how documentation should be written for LLM consumers</p>
+</li>
+<li>
+<p>Act as the primary customer of our internal docs-automation tooling, with a calibrated point of view on where Claude accelerates docs work and where human judgment is the bottleneck</p>
+</li>
+<li>
+<p>Build feedback loops from support tickets, community channels, and product analytics into docs improvements, and measure whether those improvements actually reduce confusion</p>
+</li>
+<li>
+<p>Partner closely with the DevX engineers who own the docs platform to shape the reading experience, navigation, search, and in-product docs surfaces</p>
+</li>
+<li>
+<p>Translate recurring developer friction into concrete product and API feedback when documentation alone can't fix it</p>
+</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>
+<p>You've been the end-to-end owner (not just a contributor) of a developer-facing surface like docs, SDKs, quickstarts, or a content program: setting a quality bar, holding it without being chased, and saying no to things that don't meet it</p>
+</li>
+<li>
+<p>You're an excellent technical writer. You can take a confusing page and make it clear, take a correct page and make it useful, and explain why each change made it better</p>
+</li>
+<li>
+<p>You have strong information architecture skills and can articulate why a docs site is structured well or badly within minutes of landing on it</p>
+</li>
+<li>
+<p>You're hands-on technical. You write and read code in at least one programming language, you've shipped working software on top of APIs, and you can hold your own in a design discussion with engineers</p>
+</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>
+<p>Background in developer relations, developer experience, developer education, or API product teams</p>
+</li>
+<li>
+<p>Experience owning docs or developer content at an API-first or developer-tools company</p>
+</li>
+<li>
+<p>Genuine curiosity about building with LLMs and a calibrated, non-hype view of what they're good at today</p>
+</li>
+<li>
+<p>Experience writing content intended for LLM consumption (skills, system prompts, retrieval corpora)</p>
+</li>
+<li>
+<p>Background in information architecture, UX writing, or content design</p>
+</li>
+<li>
+<p>Experience working with docs-as-code toolchains and contributing to docs infrastructure</p>
+</li>
+<li>
+<p>Public writing that demonstrates your voice (blog, newsletter, talks, open-source docs)</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$365,000</span><span class=""divider"">&mdash;</span><span>$435,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5482310008,,365000,435000,USD,yearly,false,false,30,published,2026-11-16,
+Senior Data Engineer II,fulltime,Oscar Health,,,onsite,"New York, New York, United States",,"<p>We're hiring a Senior Data Engineer II to join our Data team.</p>
+<p><strong>About the role:</strong></p>
+<p>In this role, you will build the trusted member-context and event-data foundation that powers personalization, predictive models, and LLM-enabled experiences.</p>
+<p>This role will help build Oscar Health’s personalization platform. We combine longitudinal member context with real-time behavioral signals to forecast what is likely to happen for a member and determine the most useful next action for the member to engage across web and app, our member facing health AI agent (Oscar), tools used by Oscar teammates during member conversations, and intentional outbound engagement.</p>
+<p>The work includes predictive modeling; creating a catalogue of action and journey options to engage members with; recommendation and ranking systems; experimentation and measurement; and practical use of AI and LLMs to interpret context, support recommendations, and generate tailored experiences. We are looking for people who have built and operated personalization, recommender, ranking, predictive-modeling, search, decisioning, or applied-AI systems at meaningful scale. This is a unique opportunity to build an advanced platform leveraging the latest capabilities at an AI-forward company that owns its technology stack, with tangible benefits for members’ health and lives.</p>
+<p>You will report into the Senior Director, Data Science.</p>
+<p><strong>Work Location: </strong>This position is based in our New York City office, requiring a hybrid work schedule with 3 days of in-office work per week. Thursdays are a required in-office day for team meetings and events, while your other two office days are flexible to suit your schedule. #LI-Hybrid</p>
+<p><strong>Pay Transparency:</strong> The base pay for this role is: $180,504 - $236,912 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, company equity grants, and annual performance bonuses.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Build batch and streaming member-context pipelines with point-in-time correctness, data quality, lineage, and reusable data contracts</li>
+<li>Architect data for both traditional ML inference and LLM consumption</li>
+<li>Become the expert on your team's business and technical domains</li>
+<li>Lead the planning, execution and release of complex technical projects</li>
+<li>Work with partners, product managers, and designers to solve challenging problems</li>
+<li>Lead and mentor engineers on the team to improve technology and apply best practices</li>
+<li>Independently responsible for large or complex technology capabilities (set of components or services) within their team's domain or spanning multiple domains</li>
+<li>Facilitates, encourages, and enhances cross-team execution and collaboration; knows when cross-team projects are at risk and actively mitigates risk to deliver on time</li>
+<li>Prolific contributor to the objectives of their functional group, as well as (potentially) organization-wide projects</li>
+<li>Drives prioritization of technical roadmap and influences prioritization of product roadmap and process enhancements within their team</li>
+<li>Actively identifies and reduces failure domains</li>
+<li>Builds software to minimize effort and business impact during maintenance and failures&nbsp;</li>
+<li>Guides the development of Service-Level Objectives (SLOs) for systems they are responsible for</li>
+<li>Own medium to large features or infrastructure projects from technical design through completion</li>
+<li>Compliance with all applicable laws and regulations</li>
+<li>Other duties as assigned</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>6+ years of professional software engineering experience, working with a variety of technologies, and have increasingly impactful accomplishments</li>
+<li>Experience proposing, experimenting, and iterating, whether it be a new shiny technology or an arcane, ill-conceived data structure; our company may be new, but the health industry isn’t!</li>
+<li>Experience as a major contributor cross-pod or cross-company deliverables</li>
+<li>Experience leading technical contributions, improving the quality of what your teams create, and are excited to build fault-tolerant, and scalable software systems</li>
+<li>Demonstrates expertise of the practical application of CS concepts within their team</li>
+<li>Sets and enforces the standard for writing stable, correct, and maintainable code</li>
+<li>Experience mentoring and training more junior engineers</li>
+<li>Work according to the Work Location section above</li>
+</ul>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Experience building data assets for ML or LLM consumption, such as curated context pipelines, retrieval-ready corpora, embedding inputs, or structured context layers</li>
+<li>Extensive experience with Kafka, Google Cloud Dataflow, AWS Kinesis or equivalent</li>
+<li>Expert-level fluency in Python</li>
+</ul><div class=""content-conclusion""><p><span style=""font-weight: 400;"">This is an authentic Oscar Health job opportunity.</span></p>
+<p><span style=""font-weight: 400;"">At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.</span></p>
+<p><strong>Pay Transparency:&nbsp; </strong><span style=""font-weight: 400;"">Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. </span><span style=""font-weight: 400;"">Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.</span></p>
+<p><span style=""font-weight: 400;""><strong>Artificial Intelligence (AI): </strong>Our <a href=""https://oscarhealth.com/careers/ai-guidelines"" target=""_blank"">AI Guidelines</a> outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.</span></p>
+<p><strong>Reasonable Accommodation: </strong><span style=""font-weight: 400;"">Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.</span></p>
+<p><span style=""font-weight: 400;""><strong>California Residents:</strong> For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our <a href=""https://oscarhealth.com/privacy-policy"" target=""_blank"">Privacy Policy</a>.</span></p></div>",https://oscarhealth.com/careers/jobs?gh_jid=8386377,,180504,236912,USD,yearly,false,false,30,published,2026-11-16,
+"Product Designer, Growth",fulltime,Figma,,,onsite,"San Francisco, CA • New York, NY • United States",,"<div class=""content-intro""><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We’re looking for an experienced product designer to join our Growth &amp; Monetization area—a cross-functional space that spans core product experiences like onboarding, account management, admin tooling, billing, and beyond. As a designer on this team, you’ll shape experiences that fuel Figma’s growth—from how users discover value to how organizations manage their accounts and scale over time. You’ll partner closely with cross-functional teams to design intuitive, high-impact solutions that balance user needs with business goals, and help customers expand their use of the Figma ecosystem. This role calls for a systems thinker and skilled visual designer who can move fluidly between strategy, storytelling, and execution. You’ll simplify complex workflows, contribute to product strategy, and design scalable systems that strengthen the relationship between users and Figma—always with a strong sense of craft and user advocacy.</p>
+<p>This is a full time role that can be held from one of our US hubs or remotely in the United States.</p>
+<h4><strong>What you’ll do at Figma:</strong></h4>
+<ul>
+<li>Contribute to overall strategy and decision-making about product direction</li>
+<li>Help deliver and refine clear storytelling around product needs and opportunities</li>
+<li>Work cross-functionally with product management, engineering, design, and research peers</li>
+<li>Create and iterate on flows, prototypes, and high-fidelity visuals, as well as provide thoughtful feedback for others doing the same so you can all do your best work</li>
+<li>Design and ship high-quality product improvements</li>
+<li>Contribute to our design org’s culture by participating in design critiques, mentoring peers, and sharing best practices across teams</li>
+</ul>
+<h4><strong>We’d love to hear from you if you have:</strong></h4>
+<ul>
+<li>3+ years of work experience designing UX and UI for a software product of similar scale and complexity</li>
+<li>Great attention to detail and a strong eye for visual craft, such as composition, typography, and layout</li>
+<li>Fluency in interaction design and prototyping, to express and refine nuanced design decisions</li>
+<li>A track record of independently driving design processes from discovery through launch, guiding decisions with structured thinking, clearly articulated rationale, and user-centered research</li>
+<li>Experience designing for multiple user types (e.g., individual users, admins, buyers) and&nbsp;using experimentation and metrics to inform design decisions</li>
+</ul>
+<h4><strong>While it’s not required, it’s an added plus if you also have:</strong></h4>
+<ul>
+<li>Experience designing in growth, monetization, or enterprise environments</li>
+<li>A generative mindset and excitement for uncovering new opportunities across the product ecosystem</li>
+</ul>
+<p>At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong><span style=""font-size: 16px;"">Pay Transparency Disclosure</span></strong></p>
+<p>Job level and actual compensation will be decided based on factors including, but not limited to, individual qualifications objectively assessed during the interview process (including skills and prior relevant experience, potential impact, and scope of role), market demands, and specific work location.&nbsp;</p>
+<p>Figma offers equity to employees, as well as a competitive package of additional benefits, including health, dental, and vision coverage; retirement benefits with company contributions; parental leave and reproductive or family planning support; mental health and wellness benefits; and paid time off. Figma provides paid sick leave, holidays, and other leave benefits in compliance with applicable federal, state, and local laws, including the requirements of the Washington Minimum Wage Act and related regulations. Exempt employees are eligible for employer‑provided paid flexible PTO in addition to flexible paid sick leave. PTO is subject to manager approval. Additional benefits may include company recharge days, cell phone and home internet reimbursements, and a number of lifestyle spending accounts. Figma also offers sales incentive compensation for most sales roles and an annual bonus plan for eligible non-sales roles. All compensation and benefits are subject to applicable plan terms and may be modified by Figma at any time, consistent with applicable law.</p></div><div class=""title"">Annual Base Salary Range:</div><div class=""pay-range""><span>$169,000</span><span class=""divider"">&mdash;</span><span>$303,000 USD</span></div></div></div><div class=""content-conclusion""><p>At Figma we celebrate and support our differences. We know employing a team rich in diverse thoughts, experiences, and opinions allows our employees, our product and our community to flourish. Figma is an <a href=""https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf"">equal opportunity workplace</a> - we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity/expression, veteran status<strong>, </strong>or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.</p>
+<p>We will work to ensure individuals with disabilities are provided reasonable accommodation to apply for a role, participate in the interview process, perform essential job functions, and receive other benefits and privileges of employment. If you require accommodation, please reach out to <a href=""mailto:accommodations-ext@figma.com"">accommodations-ext@figma.com</a>. These modifications enable an individual with a disability to have an equal opportunity not only to get a job, but successfully perform their job tasks to the same extent as people without disabilities.&nbsp;</p>
+<p>Examples of accommodations include but are not limited to:&nbsp;</p>
+<ul>
+<li>Holding interviews in an accessible location</li>
+<li>Enabling closed captioning on video conferencing</li>
+<li>Ensuring all written communication be compatible with screen readers</li>
+<li>Changing the mode or format of interviews&nbsp;</li>
+</ul>
+<p>To ensure the integrity of our hiring process and facilitate a more personal connection, we require all candidates keep their cameras on during video interviews. Additionally, if hired you will be required to attend in person onboarding.</p>
+<p>By applying for this job, the candidate acknowledges and agrees that any personal data contained in their application or supporting materials will be processed in accordance with <a class=""c-link c-link--underline"" href=""https://www.figma.com/legal/candidate-privacy-notice/"" target=""_blank"" data-stringify-link=""https://www.figma.com/legal/candidate-privacy-notice/"" data-sk=""tooltip_parent"">Figma's Candidate Privacy Notice</a>.</p>
+<p><strong>Application limits:</strong> To help candidates focus on the opportunities most relevant to their skills and experience, Figma limits the number and frequency of applications. These limits apply to all roles:</p>
+<ul>
+<li>Candidates may submit up to 5 applications during any rolling 30-day period.</li>
+<li>Candidates may not reapply to the same role while an application is active or within 90 days of receiving a rejection.</li>
+</ul>
+<p>Once the applicable days has passed, candidates are welcome to apply again.</p></div>",https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004,,169000,303000,USD,yearly,false,false,30,published,2026-11-16,
+"Software Engineer, Backend - Government Products",fulltime,Robinhood,,,onsite,"Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. Our engineering group is composed of the Brokerage, Incentives, and Identity teams, which are essential to our core platform and user growth. Together, we build and scale services that support trading, deliver personalized rewards, and protect our customers by preventing fraud. We collaborate with teams across Data Science, Crypto, Security, and Product to build reliable infrastructure! Our culture is high-performing, fast-moving, and ethical in everything we do.</p>
+<p>As a Software Engineer, Backend - Government Products, you will design, build, and own backend services, infrastructure, and data systems that support Robinhood’s core products. You will solve complex scalability challenges while gaining deep expertise in financial systems and making a direct impact on the products used by millions. In this position, you will build product-facing features and platform enhancements that meet strict correctness standards. You will partner with engineering leads and product managers to deliver impactful technical solutions that expand our services.</p>
+<p>This role is based in our Menlo Park, CA or New York, NY office(s), with in-person attendance expected at least 3 days per week. At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Design, build, test, and deploy scalable backend services and systems with a strong emphasis on long-term maintainability.</li>
+<li>Develop product-facing features and platform enhancements that meet strict correctness and scalability standards.</li>
+<li>Identify and implement improvements to system performance, engineering productivity, and risk reduction.</li>
+<li>Collaborate closely with client teams, product partners, and external vendors to deliver impactful technical solutions.</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>2+ years of experience in software development.</li>
+<li>Strong track record of successfully delivering large-scope technical projects in collaborative team environments partnering across engineering, product, and operations.</li>
+<li>Commitment to high standards in code quality and review processes.</li>
+<li>Solid understanding of backend development, system design, and the intersection of product and engineering.</li>
+<li>Proficiency in Go or Python.</li>
+<li>Hands-on experience with Kafka or similar data streaming technologies.</li>
+<li>Familiarity with managing and processing large-scale datasets.</li>
+</ul>
+<h2><strong>Bonus points</strong></h2>
+<ul>
+<li>Experience working at a fintech company or financial institution.</li>
+<li>Familiarity with technologies like Postgres, Kubernetes (K8s), Redis, and AWS (or similar cloud platforms).</li>
+</ul>
+<h2><strong>What we offer</strong></h2>
+<ul>
+<li>Challenging, high-impact work to grow your career.</li>
+<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.</li>
+<li>Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.</li>
+<li>Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.</li>
+<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not.&nbsp;</li>
+<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more.</li>
+<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits.</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>
+<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>
+</ul>
+<p><strong>Position Restriction:</strong> This position is restricted to US citizens or lawful permanent residents</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$166,000</span><span class=""divider"">&mdash;</span><span>$195,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$147,000</span><span class=""divider"">&mdash;</span><span>$172,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$130,000</span><span class=""divider"">&mdash;</span><span>$152,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931,,130000,195000,USD,yearly,false,false,30,published,2026-11-16,
+"Senior Product Manager, Activation",fulltime,Justworks,,,onsite,"New York, New York",,"<div class=""content-intro""><h1><strong>Who We Are</strong></h1>
+<p><span style=""font-weight: 400;"">At Justworks, you’ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our most prized asset - our people.</span></p>
+<p><span style=""font-weight: 400;"">We’re helping businesses get off the ground by enabling them to focus on running their business. We solve HR issues. We’re data-driven and never stop iterating. If you’d like to work in a supportive, entrepreneurial environment, are interested in building something meaningful and having fun while doing it, we’d love to hear from you.</span></p>
+<p><span style=""font-weight: 400;"">We're united by shared goals and shared motivations at Justworks. These are best summed up in our company values, which are reflected in our product and in our team.</span></p>
+<p><a href=""https://www.justworks.com/careers#values""><span style=""font-weight: 400;"">Our Values</span></a></p>
+<p><span style=""font-weight: 400;"">If this sounds like you, you’ll fit right in.</span></p></div><h3><span style=""font-size: 24pt;""><strong>About Justworks&nbsp;</strong></span></h3>
+<p>Justworks is leveling the playing field for all small businesses. We handle the nitty-gritty of payroll, benefits, compliance, and HR, so our customers have more time to learn, grow, and seek something worthwhile. Today, Justworks offices in New York, Toronto, London, Tampa and Mexico City serve more than 12,000 businesses and 200,000 workers around the globe.&nbsp;</p>
+<p>Our mission is to help entrepreneurs and businesses grow with confidence. This means our customers are at the center of everything we do, and working at Justworks is an opportunity to obsess over creating and delivering value that helps millions achieve their dreams.</p>
+<p>We’re united by shared goals and motivations, best summed up in our <a href=""https://www.justworks.com/careers#values"">company values</a>, which are reflected in our products and our team.</p>
+<h3><span style=""font-size: 24pt;""><strong>About the team / Product at Justworks</strong></span></h3>
+<p>The Justworks Product team advances our mission by building products that extend levels of personal care and deep expertise that our customers have never experienced before. They craft innovative solutions that guide users through the most complicated challenges of running (and working for) a small business, with ease. They deeply understand complex regulatory spaces like FinTech, Healthcare, and HRTech, and have a keen intuition for how to connect threads across our customers’ needs and our business’ risk management and commercialization strategy. Our Product Managers lead highly collaborative creative endeavors, bringing together stakeholders across engineering, design, data services, operations, and customer-facing teams to deliver tangible value.</p>
+<p>By joining us, you’ll be part of an experienced team of Product Managers who have a proven track record of building large-scale software products that impact small businesses worldwide.</p>
+<p>We’re looking for teammates who will help shape Justworks’ future and make a profound impact on our business. As a Product Manager, you’ll be working across complex spaces - Fintech, Healthcare, HR Tech - all with serious policy/regulatory environments that will require you to have a keen intuition for customer needs, risk management, and commercialization. Care is at the center of everything we do, and you’ll need to love talking with customers and engaging with our Customer Success, Sales and Marketing teams to make sure that care is coming through in every part of our customers’ experience. You’ll be joining a diverse community of craftspeople who are passionate about learning, uphold exceptionally high standards of quality, and foster an environment of strategic thinking where product people can reach new heights.</p>
+<h3><span style=""font-size: 24pt;""><strong>About the role&nbsp;</strong></span></h3>
+<p>The <strong>Activation</strong> team is a new pod within the Onboarding &amp; Activation mission, sitting alongside our Company Onboarding and People Onboarding pods. While those pods focus on getting companies and their employees service-ready, the Activation pod’s goal is to get Justworks customers to that moment of value recognition as quickly and efficiently as possible. Comprised of Product, Engineering, Design, and Data, this pod will work cross-functionally with GTM, Ops, and other core product teams to drive activation across the customer lifecycle.</p>
+<p>As a <strong>Senior Product Manager on the Activation team</strong>, you'll own the strategy, experimentation roadmap, and cross-functional execution to get customers to their first moment of value faster and turn initial setup into ongoing product adoption across core products like Payroll, PEO, EOR, and cross-product integrations and add-ons.</p>
+<h3><span style=""font-size: 24pt;""><strong>Responsibilities</strong></span></h3>
+<ul>
+<li>Embrace complex platform and experience related stakeholder problems</li>
+<li>Analyze funnel drop-offs, design and run experiments, work with research to interview customers, and partner with Data Science to define and track activation metrics</li>
+<li>Demonstrate expertise in deploying a product strategy and effectively tie insights to roadmap outcomes</li>
+<li>Scope, prioritize, and execute projects to deliver measurable business impact while ensuring clarity on objectives, leverage, and accountability for outcomes</li>
+<li>Partner deeply with Design and Engineering peers and organize and lead effective team processes and routines</li>
+<li>Demonstrate a rich understanding of engineering concepts, concerns and tradeoffs, and effectively communicate them to manage stakeholder expectations around deadlines and scope</li>
+<li>Drive camaraderie with your team while demonstrating effective collaboration with PMs across other pods/teams</li>
+</ul>
+<h3><span style=""font-size: 24pt;""><strong>What you’ll need</strong></span></h3>
+<ul>
+<li>5+ years in product management, with 2+ years in product-led growth, self-serve activation, or onboarding</li>
+<li>0-to-1 product execution, including experience standing up a new pod, defining baseline metrics, and building a roadmap from scratch</li>
+<li>Proven track record running A/B tests and shipping in-app flows -- checklists, nudges, guided setups -- that moved conversion, adoption, or time-to-value</li>
+<li>Strong data background and comfortable digging into funnel and cohort data and partnering closely with Data Science</li>
+<li>Excellent stakeholder management and ability to influence your working partners without authority</li>
+<li>Interest in leveraging generative AI to alleviate daily tasks and expedite delivery while retaining critical thinking and knowledge on core concepts</li>
+<li>Experience leading complex, cross-team initiatives from ideation to execution</li>
+<li>Track record of shipping continuous product improvements to an existing product portfolio at-scale</li>
+<li>Strong problem-solving skills, capable of breaking down complex problems for team execution against business needs</li>
+<li>Deep user empathy and a high bar for user experience</li>
+<li>Strong communication skills for effectively conveying product-related matters, including changes in scope or strategic direction</li>
+</ul>
+<p><span data-sheets-root=""1"">The base wage range for this position based in our New York City Office is targeted at $166,000 - $242,500 per year.</span></p><div class=""content-conclusion""><p><span style=""font-weight: 400;"">Actual compensation is based on multiple factors that are unique to each candidate, including and not limited to skill set, level of relevant experience, and specific work location.&nbsp; </span><span style=""font-weight: 400;"">Salary ranges for positions based in other locations may differ based on the cost of labor in that location.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">For more information about Justworks’ Total Reward Philosophy, including all of the perks and benefits we are proud to offer our team members, please visit </span><a href=""https://www.justworks.com/careers#total-reward-philosophy"">Total Rewards @ Justworks</a><span style=""font-weight: 400;"">.&nbsp;</span></p>
+<h1><strong>Diversity At Justworks</strong></h1>
+<p><span style=""font-weight: 400;"">Justworks is committed to maintaining a workplace where diversity of identity, culture, and life experience is the norm and is celebrated authentically and respected consistently. Diversity in our work, our people, and our product drives creativity and innovation, entrepreneurial leadership and integrity, competitiveness, and collaboration throughout our business and in the market. We depend on our differences to make our team stronger, our workplace more dynamic, and our product accessible to all of our customers.</span></p>
+<p>We’re proud to be an equal opportunity employer open to all qualified applicants regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital or familial status, disability, pregnancy, gender identity or expression, veteran status, genetic information, or any other legally protected status. Justworks is fully dedicated to providing necessary support to candidates with disabilities who may require reasonable accommodations. We also provide reasonable accommodations to employees based on their sincerely held religious beliefs, as well as for other covered reasons consistent with applicable federal, state, and local laws. If you're in need of a reasonable accommodation, please reach out to us at <a href=""mailto:accommodations@justworks.com"">accommodations@justworks.com</a>. Your comfort and success matter to us, and we're here to ensure an inclusive experience.</p>
+<p><a href=""https://www.justworks.com/press/company-news/justworks-impact-report-2024"" target=""_blank""><span style=""font-weight: 400;"">Our DEIB Report&nbsp;</span></a></p></div>",https://boards.greenhouse.io/justworks/jobs/8356649?gh_jid=8356649,,166000,242500,USD,yearly,false,false,30,published,2026-11-16,
+"Director, Product Design - Systems & Infrastructure",fulltime,Figma,,,onsite,"San Francisco, CA • New York, NY • United States",,"<div class=""content-intro""><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><p>We're looking for a Design Leader to oversee multiple Systems and Infrastructure teams as the company transforms and expands. This is a rare opportunity to become the steward of the system behind how Figma designs and builds Figma: the foundations, tokens and variables, component libraries, tooling, governance, and shared infrastructure that help our teams create with quality and coherence at scale. The work will shape every Figma product and, through them, the experience of millions of people.</p>
+<p>This is a Director-level leadership role with meaningful scope. You'll lead designers across multiple Design workstreams, set direction through a complex transformation, and partner deeply with Design, Product, and Engineering to turn strong foundations into greater quality, speed, and leverage across Figma. If you believe the best systems create coherence without limiting the autonomy teams need to do exceptional work, this is the role for you.</p>
+<p>This is a full time role that can be held from one of our US hubs or remotely in the United States.&nbsp;</p>
+<h4>What you’ll do at Figma:</h4>
+<ul>
+<li>Lead and grow designers across Figma's internal Design Systems foundations, tokens and variables, component libraries, internal tooling, governance, and adoption</li>
+<li>Set a clear vision and quality bar for how Figma's shared design foundations evolve, translating the company's transformation into coherent, durable foundations for the product suite</li>
+<li>Partner with cross-functional leaders on strategy, resourcing, technical direction, adoption, and execution across a complex organization</li>
+<li>Bring clarity and momentum to ambiguous, cross-functional work, balancing system coherence with the autonomy product teams need to solve distinct problems well</li>
+<li>Evolve the Design Systems operating model, including governance, contribution paths, critiques and reviews, documentation, feedback loops, and adoption practices</li>
+<li>Hire, coach, retain, and develop an exceptional team, helping designers grow their craft, judgment, and leadership throughout the team&nbsp;</li>
+<li>Represent the Design Systems perspective in broader organizational decisions and ensure Figma's design infrastructure evolves with its expanding product suite</li>
+</ul>
+<div class=""section page-centered"">
+<h4>We'd love to hear from you if you have:</h4>
+<ul>
+<li>5+ years of product design management experience, including direct people leadership across multiple workstreams and a demonstrated history of hiring, coaching, retaining, and developing designers</li>
+<li>Technical fluency with design foundations, tokens and variables, component libraries, internal tooling, and system architecture, plus direct experience applying or leading AI-enabled Design Systems workflows</li>
+<li>Experience evolving an internal design system at scale, earning trust across a sizable product organization, and leading the change required to drive meaningful adoption</li>
+<li>Deep, hands-on Figma expertise, high agency, end-to-end ownership, and a track record of creating clarity and momentum through organizational change</li>
+<li>Experience connecting coded component systems with design libraries and design-to-code workflows</li>
+</ul>
+<h4>While it’s not required, it’s an added plus if you also have:</h4>
+<ul>
+<li>Building token pipelines and maintaining reliable synchronization between design foundations and code</li>
+<li>Creating internal tooling and automation that improves system maintenance, contribution, and adoption</li>
+<li>A track record of building shared platform or infrastructure services that other teams depend on</li>
+<li>Experience leading large-scale system migrations or design-infrastructure transformations across a multi-product organization</li>
+</ul>
+<div class=""section page-centered"">At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</div>
+</div><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong><span style=""font-size: 16px;"">Pay Transparency Disclosure</span></strong></p>
+<p>Job level and actual compensation will be decided based on factors including, but not limited to, individual qualifications objectively assessed during the interview process (including skills and prior relevant experience, potential impact, and scope of role), market demands, and specific work location.&nbsp;</p>
+<p>Figma offers equity to employees, as well as a competitive package of additional benefits, including health, dental, and vision coverage; retirement benefits with company contributions; parental leave and reproductive or family planning support; mental health and wellness benefits; and paid time off. Figma provides paid sick leave, holidays, and other leave benefits in compliance with applicable federal, state, and local laws, including the requirements of the Washington Minimum Wage Act and related regulations. Exempt employees are eligible for employer‑provided paid flexible PTO in addition to flexible paid sick leave. PTO is subject to manager approval. Additional benefits may include company recharge days, cell phone and home internet reimbursements, and a number of lifestyle spending accounts. Figma also offers sales incentive compensation for most sales roles and an annual bonus plan for eligible non-sales roles. All compensation and benefits are subject to applicable plan terms and may be modified by Figma at any time, consistent with applicable law.</p></div><div class=""title"">Annual Base Salary Range:</div><div class=""pay-range""><span>$290,000</span><span class=""divider"">&mdash;</span><span>$376,000 USD</span></div></div></div><div class=""content-conclusion""><p>At Figma we celebrate and support our differences. We know employing a team rich in diverse thoughts, experiences, and opinions allows our employees, our product and our community to flourish. Figma is an <a href=""https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf"">equal opportunity workplace</a> - we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity/expression, veteran status<strong>, </strong>or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.</p>
+<p>We will work to ensure individuals with disabilities are provided reasonable accommodation to apply for a role, participate in the interview process, perform essential job functions, and receive other benefits and privileges of employment. If you require accommodation, please reach out to <a href=""mailto:accommodations-ext@figma.com"">accommodations-ext@figma.com</a>. These modifications enable an individual with a disability to have an equal opportunity not only to get a job, but successfully perform their job tasks to the same extent as people without disabilities.&nbsp;</p>
+<p>Examples of accommodations include but are not limited to:&nbsp;</p>
+<ul>
+<li>Holding interviews in an accessible location</li>
+<li>Enabling closed captioning on video conferencing</li>
+<li>Ensuring all written communication be compatible with screen readers</li>
+<li>Changing the mode or format of interviews&nbsp;</li>
+</ul>
+<p>To ensure the integrity of our hiring process and facilitate a more personal connection, we require all candidates keep their cameras on during video interviews. Additionally, if hired you will be required to attend in person onboarding.</p>
+<p>By applying for this job, the candidate acknowledges and agrees that any personal data contained in their application or supporting materials will be processed in accordance with <a class=""c-link c-link--underline"" href=""https://www.figma.com/legal/candidate-privacy-notice/"" target=""_blank"" data-stringify-link=""https://www.figma.com/legal/candidate-privacy-notice/"" data-sk=""tooltip_parent"">Figma's Candidate Privacy Notice</a>.</p>
+<p><strong>Application limits:</strong> To help candidates focus on the opportunities most relevant to their skills and experience, Figma limits the number and frequency of applications. These limits apply to all roles:</p>
+<ul>
+<li>Candidates may submit up to 5 applications during any rolling 30-day period.</li>
+<li>Candidates may not reapply to the same role while an application is active or within 90 days of receiving a rejection.</li>
+</ul>
+<p>Once the applicable days has passed, candidates are welcome to apply again.</p></div>",https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004,,290000,376000,USD,yearly,false,false,30,published,2026-11-16,
+"Principal Product Manager, Pricing & Packaging",fulltime,"Gusto, Inc.",,,hybrid,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><p><strong>By the Numbers:</strong></p>
+<ul>
+<li>Named <a href=""https://gusto.com/about/awards-recognition"">#1 best software for small business </a>of 2024 by G2</li>
+<li>2,700+ employees in the United States, Canada, Mexico, and Turkey and growing&nbsp;</li>
+<li>Over $500M in annual revenue&nbsp;</li>
+<li>The SMB market is large (and growing!) with huge opportunities for Gusto to make an incredible impact for SMBs&nbsp;</li>
+<ul>
+<li>There are 6.2M employers in the US, 98% have fewer than 100 employees (1)&nbsp;</li>
+<li>550,000 new businesses are created each year in the US (1)&nbsp;</li>
+</ul>
+</ul>
+<p><strong>What Product Management is like at Gusto:</strong></p>
+<ul>
+<li>We’re looking for high-autonomy, entrepreneurial Product Managers to come build high-impact solutions for small businesses and their employees. We believe in high-ownership Product Managers who operate like business owners - owning an entire roadmap end to end and shipping product all the way from strategy through to the nitty gritty details (some describe this kind of role as a “GM” type role).</li>
+<li>Our Product team is lean, which means you’ll have a high degree of impact and ownership.&nbsp;</li>
+<li>We’re here to serve small and medium businesses. Gusto has a strong mission-driven culture, and we care deeply about lifting up these business owners.</li>
+</ul>
+<p><strong>About the Team:</strong></p>
+<p>This team sits under our Growth Commerce team and is focused on the company’s pricing and product packaging strategies, which are vital drivers of revenue and business outcomes. This position requires a thorough understanding of how product packages are assembled, including determining optimal price points for various product offerings and developing a robust methodology for analyzing price elasticity to assess the impact of pricing changes on profit volume. This is a small but mighty team of 8+ people across Engineering, Data Science, and Design.</p>
+<p><strong>Here’s what you’ll do day-to-day:</strong></p>
+<ul>
+<li>Leading the pricing, packaging and promotion product team -&nbsp; with responsibility for driving experimentation to inform pricing, packaging &amp; promotion strategies - as well as the optimal presentation of pricing, packaging &amp; promotion within the customer experience&nbsp;</li>
+<li>Working with the Head of Pricing (marketing), this role will use experimentation to understand complex pricing/volume trade-offs for the purpose of informing pricing decisions. This role is also responsible for the presentation of prices and packages with the consumer experience to optimize revenue and consumer comprehension</li>
+<li>Collaborating closely with the Head of Pricing around pricing and packaging strategies</li>
+<li>Using strong analytical skills enabling the conversion of pricing strategies into experiments that quantify price elasticity as well as extrapolating individual experimental outcomes into broader observations around price/volume interaction&nbsp;</li>
+<li>Leading an Engineering, Data and Design team to execute experiments and build consumer experiences presenting pricing &amp; packaging</li>
+<li>Innovating new promotions, understanding their consumer and business effectiveness via experimentation, and then integrating them into the consumer experience</li>
+</ul>
+<p><strong>Here’s what we're looking for:</strong></p>
+<ul>
+<li>8+ years of growth product management experience, and ideally prior experience in an environment that builds skills related to economic analysis (consulting/banking)</li>
+<li>Exceptionally analytical with a strong quantitative background in economics, physics, or mathematics</li>
+<li>An individual with a background that has enabled them to develop expertise in pricing strategy, economic modeling, and experimentation frameworks.</li>
+<li>Experience in working with cross-functional teams in a technology or SaaS environment.</li>
+<li>Strong understanding of consumer psychology and behavioral economics in relation to pricing and promotions.</li>
+<li>A track record of using data-driven insights to influence business strategy and drive revenue growth.</li>
+</ul>
+<p><em>If you don't think you meet all of the criteria above but still are interested in the job, please apply. Nobody checks every box, and we're looking for someone excited to join the team.</em></p>
+<p>Our cash compensation amount for this role is $179,000/yr to $220,000/yr in Denver &amp; most major metro locations, and $210,000/yr to $260,000/yr for San Francisco, Seattle &amp; New York. Final offer amounts are determined by multiple factors, including candidate location, experience, and expertise, and may vary from the amounts listed above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8346795,,,,,,false,false,30,published,2026-11-16,
+"Staff Software Engineer, Backend (Communications Platform)",fulltime,Squarespace,,,onsite,New York City,,"<p>Squarespace is looking for a Backend Staff Software Engineer to lead the technical direction of our Communications Platform team. The Communications Platform is a critical engine powering customer engagement across Squarespace — providing internal teams with a scalable, reliable, and secure infrastructure for delivering communications via email, push notifications and in-product messaging.</p>
+<p>The team owns multiple interconnected production platforms that collectively send over 1.75+ million notifications per day, strategic initiatives including platform modernization, In-Product Placements, and multi-channel communication capabilities.</p>
+<p>In this role, you’ll serve as the senior technical voice for the team — driving architecture, shaping roadmap execution, and elevating the engineering quality of a small but high-impact team. This is a hands-on role with real technical depth, paired with broad cross-functional influence.</p>
+<p>This is a hybrid role based in our NYC office (3 days per week), reporting to the Engineering Manager of Communications Platform.</p>
+<h2><strong>You’ll Get To… </strong></h2>
+<ul>
+<li>Drive the architecture, design, and implementation of the Communications Platform’s platforms — including Email Delivery, In-Product Notifications and Push Notifications.</li>
+<li>Define and own the technical strategy for platform modernization, reliability hardening, and engineering standards across backend services.</li>
+<li>Provide hands-on technical leadership and mentorship to a team of backend and frontend engineers, helping them grow in system design, decision-making, and ownership.</li>
+<li>Write high-quality Java code and stay close to execution — leading design reviews, code reviews, and architectural decisions that raise the bar across the codebase.</li>
+<li>Proactively identify and address systemic risks in performance, reliability, security, and operability before they become incidents.</li>
+<li>Serve as a key technical partner on cross-team and company-wide architecture initiatives.</li>
+<li>Balance short-term delivery with long-term platform health, communicating tradeoffs clearly to stakeholders and leadership.</li>
+</ul>
+<h2><strong>Who We’re Looking For </strong></h2>
+<ul>
+<li>10+ years of backend engineering experience, with significant time building and operating large-scale, customer-facing systems.</li>
+<li>Deep expertise in Java and backend service development, including APIs, async processing, messaging systems (ex: Kafka), and data stores (ex: MongoDB, CockroachDB).</li>
+<li>Strong experience with distributed systems in production — including reliability, scaling, failure modes, and observability.</li>
+<li>A proven track record of technical leadership at the Staff or Senior-plus level, influencing architecture across multiple teams or services.</li>
+<li>Experience evolving existing systems — modernizing legacy platforms, simplifying complexity, and strengthening reliability without unnecessary rewrites.</li>
+<li>Experience operating within platform engineering contexts, where your customers are internal or external product teams and the quality of your APIs and abstractions directly shapes their velocity.</li>
+<li>A strong understanding of multi-channel communication infrastructure (email delivery, push, in-product notifications) is a meaningful plus.</li>
+<li>The ability to communicate complex technical concepts clearly to both technical and non-technical partners.</li>
+<li>A mindset oriented toward mentorship, collaboration, and inclusive technical leadership.</li>
+</ul>
+<h2><strong>Benefits &amp; Perks</strong></h2>
+<ul>
+<li>A choice between medical plans with an option for 100% covered premiums&nbsp;</li>
+<li>Fertility and adoption benefits</li>
+<li>Access to supplemental insurance plans for additional coverage</li>
+<li>Headspace mindfulness app subscription</li>
+<li>Global Employee Assistance Program</li>
+<li>Retirement benefits with employer match</li>
+<li>Flexible paid time off</li>
+<li>12 weeks paid parental leave and family care leave</li>
+<li>Pretax commuter benefit</li>
+<li>Education reimbursement</li>
+<li>Employee donation match to community organizations</li>
+<li>7 Global Employee Resource Groups (ERGs)</li>
+<li>Dog-friendly workplace</li>
+<li>Free lunch and snacks</li>
+<li>Private rooftop</li>
+<li>Hack week twice per year</li>
+</ul>
+<h3>Cash Compensation Range: $185,500 - $299,000 USD</h3>
+<p>The base salary for this position will vary based on job-related criteria including relevant skills, experience, and location, among other factors.</p>
+<p>In addition to the cash compensation above (which includes base salary and, where applicable for eligible roles, may include overtime pay), Squarespace employees are eligible to be granted an option to purchase our common stock. Sales positions generally offer a competitive On Target Earnings (OTE) incentive structure in addition to base salary.</p>
+<h2><strong>About Squarespace</strong></h2>
+<p>Squarespace is a design-driven platform helping entrepreneurs build brands and businesses online. We empower millions of customers in more than 200 countries and territories with all the tools they need to create an online presence, build an audience, monetize, and scale their business. Our suite of products range from websites, domains, ecommerce, and marketing tools, as well as tools for scheduling with Acuity and creating and managing social media presence with Bio Sites and Unfold. Our team of more than 1,700 is headquartered in New York City, with offices in Dublin, Ireland, and Aveiro, Portugal. For more information about our company, visit <a href=""https://www.squarespace.com/about/careers"">https://www.squarespace.com/about/careers</a>.</p>
+<h2><strong>Our Commitment&nbsp;</strong></h2>
+<p><span style=""font-weight: 400;"">Today, more than a million people around the globe use Squarespace to share different perspectives and experiences with the world. Not only do we embrace and celebrate the diversity of our customers, but we also work toward the same in our employees. At Squarespace, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, national origin, gender, sex, gender identity or expression, sexual orientation, age, citizenship, marital or parental status, disability, veteran status, or other class protected by applicable law. We are proud to be an equal opportunity workplace.</span></p>
+<p><span style=""font-weight: 400;"">#LI-Hybrid</span></p><div class=""content-conclusion""><p style=""text-align: center;""><strong>Thank you in advance for providing the following details about your work history from your resume! This helps us ensure that your candidate information is accurate and consistent during the hiring process.</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><strong>Squarespace will never solicit your personal banking information or ask you to transfer money in connection with a job offer or interview. We also will not reach out to you via phone or SMS without your permission or knowledge.</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><strong>If you plan to use AI in any capacity during your candidate journey, please review our <span><a href=""https://sqsp.link/Sxow3s"" target=""_blank"">Candidate AI Policy</a></span>.</strong></p></div>",http://www.squarespace.com/about/careers?gh_jid=8392750,,185500,299000,USD,yearly,false,false,30,published,2026-11-16,

@@ -1,0 +1,818 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Developer Relations,fulltime,OrcaRouter,,,onsite,"Seattle, WA 98127",,"<p><b> Company Description </b> OrcaRouter is an intelligent AI routing layer that automatically selects the most suitable model for every prompt from a catalog of over 200 models. By optimizing model choice in real time, OrcaRouter significantly reduces inference costs—often by up to 80%—while maintaining high performance. The platform offers one unified API, making it easier for teams to integrate and manage multiple AI models without added complexity. With zero markup and no vendor lock-in, OrcaRouter gives developers and organizations flexibility, transparency, and control over their AI infrastructure. <p></p><p><b> Role Description </b> This is a remote contract role for a Developer Relations professional at OrcaRouter. In this role, the individual will help developers understand, adopt, and succeed with OrcaRouter’s unified AI routing API through documentation, tutorials, sample code, and technical content. Day-to-day responsibilities include engaging with the developer community via forums, social channels, events, and webinars; gathering feedback on product features; and collaborating with engineering and product teams to improve the developer experience. The role also involves building reference implementations and demos, supporting key partners and customers during integration, and advocating for developers’ needs inside the organization. </p><p></p><p><b> Qualifications </b></p><ul><li> Strong technical communication abilities, including writing clear documentation, tutorials, and technical blog posts. </li><li> Experience with APIs and developer tools, ideally in AI/ML, cloud platforms, or SaaS environments. </li><li> Comfort with at least one modern programming language (e.g., Python, JavaScript/TypeScript) and common developer workflows (version control, CI/CD). </li><li> Background in developer advocacy, community building, or technical evangelism, with experience presenting to technical audiences. </li><li> Ability to collaborate effectively with product, engineering, and marketing teams and translate technical concepts into accessible content. </li><li> Strong problem-solving skills and a user-centric mindset, with the ability to collect and synthesize developer feedback. </li><li> Experience working remotely and managing priorities independently in a fast-paced, evolving environment. </li><li> Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent practical experience; prior experience in AI/ML or infrastructure tooling is a plus. </li></ul>",https://www.whatjobs.com/pub_api__cpl__3223517650__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,,,,,false,false,30,published,2026-10-31,
+Data Engineer,fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY; Seattle, WA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>Anthropic's go-to-market teams are scaling quickly, and the decisions they make, from who to sell to and how to cover them to where to invest next, are only as good as the intelligence and infrastructure underneath them. As a Data Engineer on the GTM Systems data foundations team, you'll help build that layer: the data products that give sellers, operators, and analysts a rich, current, and trusted picture of the market, and the engineering rigor that lets our GTM systems run reliably as the business grows.</p>
+<p>This is an engineering role that goes beyond pipelines. You'll treat GTM data as a product and a platform: built once, kept current, and available wherever people work. Alongside the build, you'll help shape what the data means: how attributes are defined, which sources are trusted, and how the business puts them to use. The role sits at the intersection of the sales organization, the data organization, and the systems that data flows through. You'll partner closely with Sales Strategy and Operations, Finance, Data Science, and the central data engineering team.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>
+<p>Bring disparate internal and external sources together: orchestrate, model, and normalize first-party product and revenue data alongside third-party data into one usable understanding of the company landscape</p>
+</li>
+<li>
+<p>Build and maintain identity and entity resolution, so every source attaches to one trusted record for each company and the relationships between companies are clear</p>
+</li>
+<li>
+<p>Help build the canonical layer where key attributes are defined once and mean the same thing everywhere, with clear sourcing logic, provenance, and freshness</p>
+</li>
+<li>
+<p>Turn data into intelligence: scores, signals, and AI-generated attributes that help GTM teams prioritize and act, held to the same quality bar as any other source</p>
+</li>
+<li>
+<p>Deliver that intelligence to the surfaces where teams work, including the CRM, and bring production discipline to how data moves through those systems</p>
+</li>
+<li>
+<p>Operate what you build as a living system, with observability, data quality, cost, security, and access controls designed in, so problems surface before the field sees them</p>
+</li>
+<li>
+<p>Partner with the owners of GTM processes such as planning, segmentation, and routing to settle definitions, make clear commitments, and communicate tradeoffs</p>
+</li>
+<li>
+<p>Make the platform easy for other teams to build on, so work is contributed once and not rebuilt in silos</p>
+</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>
+<p>Experience as a data engineer or analytics engineer building and operating production pipelines and data models</p>
+</li>
+<li>
+<p>Strong SQL and Python, and experience with modern transformation and orchestration tooling on a cloud data warehouse</p>
+</li>
+<li>
+<p>Experience making messy data from many sources usable, including record matching, deduplication, and reconciling conflicting values</p>
+</li>
+<li>
+<p>Familiarity with go-to-market data and the CRM systems it flows through</p>
+</li>
+<li>
+<p>Judgment beyond the pipeline: weighing data sources, shaping definitions with business partners, and making calls on data quality</p>
+</li>
+<li>
+<p>Clear written and verbal communication with technical and non-technical partners</p>
+</li>
+<li>
+<p>Regular hands-on use of AI tools in your engineering work</p>
+</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>
+<p>5+ years of experience in data engineering, analytics engineering, or GTM data roles</p>
+</li>
+<li>
+<p>Experience building a shared data product or platform that several teams depend on and contribute to</p>
+</li>
+<li>
+<p>Experience with company data such as firmographics, corporate hierarchies, or master data management</p>
+</li>
+<li>
+<p>Experience using LLMs inside data pipelines and evaluating their output</p>
+</li>
+<li>
+<p>Hands-on Salesforce experience, including working at large data volumes</p>
+</li>
+<li>
+<p>Experience supporting GTM planning processes such as territory design, segmentation, or scoring</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$320,000</span><span class=""divider"">&mdash;</span><span>$405,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5464234008,,320000,405000,USD,yearly,false,false,30,published,2026-10-30,
+Sr. Software Engineer (Starlink),fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SOFTWARE ENGINEER (STARLINK)</strong></p>
+<p>As a Sr. Software Engineer on the Starlink Enterprise Products team you will define, build, and deploy product features and capabilities that unlock new opportunities to advance global connectivity. Your software will have a meaningful and measurable impact in areas such as aviation, maritime, transportation, healthcare, remote communities, research operations, media broadcast, datacenters, and more.&nbsp;</p>
+<p>To succeed in this role, you must be a technically excellent first-principles problem solver. You must be a self-starter and have a passion for making things work in high-impact situations.&nbsp;&nbsp;</p>
+<p><strong>RESPONSIBILITIES:&nbsp;</strong></p>
+<ul>
+<li>Develop highly reliable real-time software&nbsp;running&nbsp;on network switches,&nbsp;servers,&nbsp;ground antennas,&nbsp;and satellites&nbsp;to optimize network performance&nbsp;to support the most demanding applications and environments.&nbsp;</li>
+<li>Own&nbsp;the impact of the&nbsp;software&nbsp;you create&nbsp;over its complete lifecycle including&nbsp;architecture design, implementation, testing, and support.&nbsp;Incorporate&nbsp;learnings&nbsp;from real-world&nbsp;deployments&nbsp;to drive continual improvement.&nbsp;</li>
+<li>Develop tools&nbsp;where needed to support testing, performance monitoring and troubleshooting of the systems that depend on your software.&nbsp;</li>
+<li>Build prototypes and manage experiments to prove out key design concepts.&nbsp;</li>
+<li>Innovate next-generation networking technologies to direct data through an ever-changing network of satellites, ground stations, and users.&nbsp;</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:&nbsp;</strong></p>
+<ul>
+<li>Bachelor’s degree in computer science, engineering, math, or science discipline.</li>
+<li>5+ years of professional experience in software development.</li>
+<li>Experience with networking protocols (UDP, TCP/IP, etc.) and&nbsp;operating&nbsp;systems.&nbsp;</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:&nbsp;</strong></p>
+<ul>
+<li>Experience writing software on embedded devices.&nbsp;</li>
+<li>Experience&nbsp;writing C&nbsp;or&nbsp;C++ in a production environment.&nbsp;</li>
+<li>Experience owning development,&nbsp;testing,&nbsp;and deployment of&nbsp;software&nbsp;for&nbsp;real-world applications.&nbsp;</li>
+<li>Experience developing software for&nbsp;network optimization, traffic shaping, or bandwidth management.&nbsp;</li>
+<li>Proven ability&nbsp;to work effectively in a dynamic environment with changing needs and requirements.&nbsp;</li>
+<li>Experience with security issues associated with distributed systems and internet services.&nbsp;</li>
+<li>Deep understanding of service provider networks including but not limited to:&nbsp;</li>
+<ul>
+<li>Connectivity (Ethernet, IPv4, IPv6 and MPLS)&nbsp;</li>
+<li>Routing (BGP, OSPF, IS-IS)&nbsp;</li>
+<li>Internet services (subscriber provisioning, BRAS, DNS, DHCP, NTP)&nbsp;</li>
+<li>Excellent written and verbal communication skills.</li>
+</ul>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $165,000.00 - $270,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8924709002?gh_jid=8924709002,,165000,270000,USD,yearly,false,false,30,published,2026-10-30,
+"Principal Product Manager, Enterprise AI",fulltime,Okta,,,onsite,"Bellevue, Washington; Chicago, Illinois; San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>The Enterprise AI Engineering Team</strong><br>At Okta, you’ll be part of an <strong>Enterprise AI Engineering Team</strong> that spans the US and India. You’ll work on cutting-edge <strong>Applied AI products</strong> while shaping the <strong>platform foundations</strong> that make secure, scalable AI possible at enterprise scale. If you’re passionate about building AI that is <strong>smarter, faster, and always secure</strong>, this is your opportunity to make an impact.<br><strong>The Principal Product Manager, Enterprise AI Opportunity</strong><br>Okta is building the next generation of AI-native enterprise products, transforming how customers, employees, and partners work. Within Technology, Data &amp; Intelligence (TDI), we operate as Customer Zero, designing and delivering AI-powered products that reshape how Okta Secures AI and inform what we bring to market.<br>You’ll own the full lifecycle of AI-native enterprise products, from 0-&gt;1 innovations to 1-&gt;N scaling them into company-wide capabilities. You'll balance rapid experimentation with disciplined execution, building AI experiences that fundamentally change how work gets done.<br><strong>What you’ll be doing</strong></p>
+<ul>
+<li>Discover and validate new AI use cases (0→1 innovation)</li>
+<li>Build and ship AI-native experiences: agents, copilots, workflow automation</li>
+<li>Scale proven products into reliable, reusable capabilities (1→N)</li>
+<li>Define quality metrics, evaluate AI performance, and drive adoption</li>
+<li>Partner across IT, HR, Finance, and GTM to ensure real business impact</li>
+</ul>
+<div><strong>What you'll bring to the role</strong><br><strong>Experience:</strong></div>
+<ul>
+<li>10+ years in product management, with 2+ years shipping AI/ML products in production</li>
+<li>Track record taking products from idea → MVP → broad adoption</li>
+<li>Experience building AI-powered products with LLMs, agents, or RAG</li>
+</ul>
+<div><strong>Skills:</strong></div>
+<ul>
+<li>Strong understanding of AI capabilities and how to apply them to real problems</li>
+<li>Ability to balance speed and quality, knowing when to experiment vs. standardize</li>
+<li>Experience building AI evaluation frameworks and measuring quality</li>
+<li>Excellent cross-functional leadership and storytelling skills</li>
+<li>User empathy and ability to translate complex workflows into simple experiences</li>
+</ul>
+<div><strong>Nice-to-have:</strong></div>
+<ul>
+<li>Familiarity with responsible AI principles and enterprise compliance</li>
+<li>Understanding of AI operational economics (costs, latency, quality tradeoffs)</li>
+<li>Experience with agentic system design</li>
+</ul>
+<div><strong>Why Join Us</strong></div>
+<ul>
+<li>Customer Zero Impact: Build products that reshape how Okta Secures AI, informing what we bring to market</li>
+<li>Speed + Scale: Combine startup-like innovation with enterprise rigor</li>
+<li>AI Leadership: Work at the intersection of identity and AI, two of the most important domains in enterprise software</li>
+</ul>
+<p>P23413</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in San Francisco Bay Area. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title""> The annual base salary range for this position for candidates located in the San Francisco Bay area is between: </div><div class=""pay-range""><span>$210,000</span><span class=""divider"">&mdash;</span><span>$289,000 USD</span></div></div><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$188,000</span><span class=""divider"">&mdash;</span><span>$258,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8332523?gh_jid=8332523,,188000,289000,USD,yearly,false,false,30,published,2026-10-30,
+"Staff Software Engineer, AI Developer Experience",fulltime,SoFi,,,onsite,CA - San Francisco; WA - Seattle,,"<div class=""content-intro""><p><a href=""https://www.sofi.com/sofi-employee-applicant-privacy-notice/"" target=""_blank""><strong>Employee Applicant Privacy Notice</strong></a></p>
+<p><strong>Who we are:</strong></p>
+<div>
+<p>Shape a brighter financial future with us.</p>
+<p>Together with our members, we’re changing the way people think about and interact with personal finance.</p>
+<p>We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. <strong>Join us to invest in yourself, your career, and the financial world.</strong></p>
+</div></div><p data-path-to-node=""30""><strong data-path-to-node=""30"" data-index-in-node=""0"">The role:</strong></p>
+<p data-path-to-node=""31"">SoFi's AI Platform team builds the foundation that enables every engineer at SoFi to ship faster, safer, and with higher leverage from AI. Our AI Developer Experience (AI DevEx) team owns SoFi's interactive coding strategy and underlying infrastructure: AI economics, coding harnesses and harness vending, our evaluation platform, the enterprise AI Gateway, and intelligent model routing.&nbsp;</p>
+<p data-path-to-node=""31""><span data-path-to-node=""32,0"">As a founding Staff Software Engineer, you'll be a technical leader on the team: owning major platform systems, setting the team's engineering standards, and working closely with our Autonomous Coding, CI/CD, and Code Factory teams and the engineering teams we serve.</span></p>
+<p data-path-to-node=""33""><strong data-path-to-node=""33"" data-index-in-node=""0"">What you’ll do:</strong></p>
+<ul data-path-to-node=""34"">
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-28"" data-path-to-node=""34,0,0""><span data-path-to-node=""34,0,0,0"">Own platform systems end-to-end: design, build, and operate foundational components of the AI Gateway, model routing, eval platform, and harness vending, transforming broadly defined challenges into production-grade systems</span><span data-path-to-node=""34,0,0,2"">.</span></p>
+</li>
+<li>
+<p data-path-to-node=""34,1,0"">Instrument AI economics: develop usage telemetry, cost allocation, and chargeback mechanisms that provide transparent visibility into AI spend per developer.</p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-29"" data-path-to-node=""34,2,0""><span data-path-to-node=""34,2,0,0"">Lead team execution: plan feature architecture and implementation paths, parallelize work streams across teammates, and align cross-team dependencies with product and engineering leaders</span><span data-path-to-node=""34,2,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-30"" data-path-to-node=""34,3,0""><span data-path-to-node=""34,3,0,0"">Guide technical design: facilitate design reviews, evaluate architectural trade-offs, and align critical technical outcomes with the broader SoFi engineering community</span><span data-path-to-node=""34,3,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-31"" data-path-to-node=""34,4,0""><span data-path-to-node=""34,4,0,0"">Establish technical standards: define coding conventions, automated patterns, and architectural standards that result in maintainable, extensible software for other engineers</span><span data-path-to-node=""34,4,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-32"" data-path-to-node=""34,5,0""><span data-path-to-node=""34,5,0,0"">Drive operational excellence: automate build, test, and deployment workflows; serve as a leading resolver on production incidents; and resolve root causes through post-incident actions</span><span data-path-to-node=""34,5,0,2"">.</span></p>
+</li>
+<li>
+<p data-path-to-node=""34,6,0"">Maintain a 6-to-12-month technical vision: anticipate system growth, prioritize architectural hygiene, and make pragmatic build-versus-adopt choices across an evolving tooling ecosystem.</p>
+</li>
+<li>
+<p data-path-to-node=""34,7,0"">Partner with internal engineering teams: engage directly with developers as primary customers to understand their workflows, drive adoption of interactive coding tools, and translate feedback into continuous system enhancements.</p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-33"" data-path-to-node=""34,8,0""><span data-path-to-node=""34,8,0,0"">Mentor and develop engineers: provide well-calibrated, constructive code and design feedback to accelerate team member growth</span><span data-path-to-node=""34,8,0,2"">.</span></p>
+</li>
+</ul>
+<p data-path-to-node=""35""><strong data-path-to-node=""35"" data-index-in-node=""0"">What you’ll need:</strong></p>
+<ul data-path-to-node=""36"">
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-34"" data-path-to-node=""36,0,0""><span class="""" data-path-to-node=""36,0,0,0""><strong data-path-to-node=""36,0,0,0"" data-index-in-node=""0"">Education &amp; Minimum Experience Requirements:</strong> Bachelor’s Degree + 3–4 Years of Experience <strong data-path-to-node=""36,0,0,0"" data-index-in-node=""89"">OR</strong> Master’s Degree + 2–3 Years of Experience in software engineering, computer science, or a related field</span><span data-path-to-node=""36,0,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-35"" data-path-to-node=""36,1,0""><span data-path-to-node=""36,1,0,0"">Advanced programming expertise in at least one modern backend language (such as Java, Kotlin, Python, Go, or Scala)</span><span data-path-to-node=""36,1,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-36"" data-path-to-node=""36,2,0""><span data-path-to-node=""36,2,0,0"">Proven distributed systems expertise with sound judgment evaluating trade-offs across security, concurrency, fault tolerance, horizontal scaling, and idempotence</span><span data-path-to-node=""36,2,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-37"" data-path-to-node=""36,3,0""><span data-path-to-node=""36,3,0,0"">Track record of technical leadership guiding feature delivery, cross-functional alignment, and architecture on production platforms</span><span data-path-to-node=""36,3,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-38"" data-path-to-node=""36,4,0""><span data-path-to-node=""36,4,0,0"">Hands-on experience developing with or building AI-assisted developer tooling and LLM-based systems (e.g., coding assistants, autonomous agents, prompt engineering, and tool execution frameworks)</span><span data-path-to-node=""36,4,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-39"" data-path-to-node=""36,5,0""><span data-path-to-node=""36,5,0,0"">Hands-on experience with cloud infrastructure (AWS/GCP), containerization, modern CI/CD pipelines, and operational on-call service ownership</span><span data-path-to-node=""36,5,0,2"">.</span></p>
+</li>
+<li>
+<p data-path-to-node=""36,6,0"">Product-oriented engineering mindset: commitment to treating internal developers as customers and measuring success through platform adoption and user sentiment.</p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-40"" data-path-to-node=""36,7,0""><span data-path-to-node=""36,7,0,0"">Clear written and verbal communication skills, including the ability to draft structured technical design documents and present options to diverse stakeholders</span><span data-path-to-node=""36,7,0,2"">.</span></p>
+</li>
+</ul>
+<p data-path-to-node=""37""><strong data-path-to-node=""37"" data-index-in-node=""0"">AI-Assisted Engineering Expectations:</strong></p>
+<ul data-path-to-node=""38"">
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-41"" data-path-to-node=""38,0,0""><span data-path-to-node=""38,0,0,0"">Apply AI tools responsibly to prototype solutions, navigate unfamiliar codebases, and accelerate implementation velocity while upholding high security and safety standards</span><span data-path-to-node=""38,0,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-42"" data-path-to-node=""38,1,0""><span data-path-to-node=""38,1,0,0"">Critically inspect and validate AI-generated code, backing all implementations with comprehensive automated tests to ensure long-term maintainability</span><span data-path-to-node=""38,1,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-43"" data-path-to-node=""38,2,0""><span data-path-to-node=""38,2,0,0"">Maintain rigorous compliance with data governance and security policies, ensuring sensitive member data and proprietary assets are never exposed to unapproved tools</span><span data-path-to-node=""38,2,0,2"">.</span></p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-44"" data-path-to-node=""38,3,0""><span data-path-to-node=""38,3,0,0"">Elevate team productivity by establishing and sharing proven harnesses, prompt templates, and operational guardrails</span><span data-path-to-node=""38,3,0,2"">.</span></p>
+</li>
+</ul>
+<p data-path-to-node=""39""><strong data-path-to-node=""39"" data-index-in-node=""0"">Nice to have:</strong></p>
+<ul data-path-to-node=""40"">
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-45"" data-path-to-node=""40,0,0""><span data-path-to-node=""40,0,0,0"">Direct experience building or operating LLM evaluation pipelines, model proxies, or semantic request routing layers</span><span data-path-to-node=""40,0,0,2"">.</span></p>
+</li>
+<li>
+<p data-path-to-node=""40,1,0"">Experience engineering internal developer platforms (IDP), developer tooling, or CLI workflows.</p>
+</li>
+<li>
+<p data-path-to-node=""40,2,0"">Experience with cost telemetry, usage-based metering, or FinOps instrumentation.</p>
+</li>
+<li>
+<p id=""p-rc_e6eae2957f98c1bb-46"" data-path-to-node=""40,3,0""><span data-path-to-node=""40,3,0,0"">Background in fintech or adjacent environments operating under strict data compliance and security regulations</span><span data-path-to-node=""40,3,0,2"">.</span></p>
+</li>
+</ul><div class=""content-conclusion""><div class=""gmail_default""><strong>Compensation and Benefits</strong></div>
+<div class=""gmail_default"">The base pay range for this role is listed below. Final base pay offer will be determined based on individual factors such as the candidate’s experience, skills, and location.&nbsp;</div>
+<div class=""gmail_default"">&nbsp;</div>
+<div class=""gmail_default"">To view all of our comprehensive&nbsp;and competitive&nbsp;benefits, visit our&nbsp;<strong><a href=""https://sofietyinfo.sofi.com/sofi-benefits"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://sofietyinfo.sofi.com/sofi-benefits&amp;source=gmail&amp;ust=1667318410571000&amp;usg=AOvVaw0ZqbRtznVe1JsWWUOWQUnN"">Benefits at SoFi</a>&nbsp;</strong>page!</div>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion (including religious dress and grooming practices), sex (including pregnancy, childbirth and related medical conditions, breastfeeding, and conditions related to breastfeeding), gender, gender identity, gender expression, national origin, ancestry, age (40 or over), physical or medical disability, medical condition, marital status, registered domestic partner status, sexual orientation, genetic information, military and/or veteran status, or any other basis prohibited by applicable state or federal law.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">The Company hires the best qualified candidate for the job, without regard to protected characteristics.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</span></h5>
+<h5 style=""text-align: center;""><a href=""https://dol.ny.gov/system/files/documents/2022/02/ls740_1.pdf"" target=""_blank""><span style=""font-weight: 400;"">New York applicants: Notice of Employee Rights</span></a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi is committed to an inclusive culture. As part of this commitment, </span><span style=""font-weight: 400;"">SoFi </span><span style=""font-weight: 400;"">offers reasonable accommodations to candidates with physical or mental disabilities. If you need accommodations to participate in the job application or interview process, please let your recruiter know or email </span><a href=""mailto:accommodations@sofi.com"" target=""_blank"">accommodations@sofi.com.</a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">We are unable to accommodate remote work from Hawaii, Alaska or Puerto Rico at this time.</span></h5>
+<div class=""gmail_default""><strong>Internal Employees</strong></div>
+<div class=""gmail_default"">If you are a current employee, do not apply here - please navigate to our Internal Job Board in Greenhouse to apply to our open roles.</div></div>",https://sofi.com/careers/job/8089599003?gh_jid=8089599003,,,,,,false,false,30,published,2026-10-30,
+"Senior Staff Software Engineer, AI Developer Experience",fulltime,SoFi,,,onsite,CA - San Francisco; WA - Seattle,,"<div class=""content-intro""><p><a href=""https://www.sofi.com/sofi-employee-applicant-privacy-notice/"" target=""_blank""><strong>Employee Applicant Privacy Notice</strong></a></p>
+<p><strong>Who we are:</strong></p>
+<div>
+<p>Shape a brighter financial future with us.</p>
+<p>Together with our members, we’re changing the way people think about and interact with personal finance.</p>
+<p>We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. <strong>Join us to invest in yourself, your career, and the financial world.</strong></p>
+</div></div><p data-path-to-node=""38""><strong data-path-to-node=""38"" data-index-in-node=""0"">The role:</strong></p>
+<p data-path-to-node=""39"">SoFi's AI Platform team builds the foundation that lets every engineer at SoFi ship faster, safer, and with more leverage from AI. Our AI Developer Experience (AI DevEx) team owns SoFi's interactive coding strategy and the underlying infrastructure: AI economics, coding harnesses and harness vending, our evaluation platform, the AI Gateway, and intelligent model routing.&nbsp;</p>
+<p data-path-to-node=""39"">As a founding Senior Staff Software Engineer, you'll be the technical lead and subject matter expert for this area across AI Platform: setting architecture, shaping the interactive coding strategy, and leading work across Autonomous Coding, CI/CD, Code Factory, and our customer engineering teams.</p>
+<p data-path-to-node=""41""><strong data-path-to-node=""41"" data-index-in-node=""0"">What you’ll do:</strong></p>
+<ul data-path-to-node=""42"">
+<li>
+<p data-path-to-node=""42,0,0""><strong data-path-to-node=""42,0,0"" data-index-in-node=""0"">Set Technical Direction:</strong> Define and drive the architecture for the enterprise AI Gateway, model routing, automated evaluation platform, and harness vending, ensuring seamless support for interactive and autonomous workflows across multiple business units.</p>
+</li>
+<li>
+<p data-path-to-node=""42,1,0""><strong data-path-to-node=""42,1,0"" data-index-in-node=""0"">Shape Strategy &amp; Roadmaps:</strong> Proactively identify systemic developer productivity bottlenecks, translate opportunities into a 12–24 month technical roadmap, and execute high-impact design and build initiatives.</p>
+</li>
+<li>
+<p data-path-to-node=""42,2,0""><strong data-path-to-node=""42,2,0"" data-index-in-node=""0"">Lead AI Economics Engineering:</strong> Architect cost models, metering systems, telemetry, and adaptive routing policies that balance model accuracy, latency, and operational spend across the engineering organization.</p>
+</li>
+<li>
+<p data-path-to-node=""42,3,0""><strong data-path-to-node=""42,3,0"" data-index-in-node=""0"">Drive Cross-Group Initiatives:</strong> Plan and technically lead initiatives spanning multiple engineering teams; establish shared interfaces and platform contracts with Autonomous Coding, CI/CD pipelines, and Code Factory.</p>
+</li>
+<li>
+<p data-path-to-node=""42,4,0""><strong data-path-to-node=""42,4,0"" data-index-in-node=""0"">Resolve Architectural Deficiencies:</strong> Identify and remediate root causes of complex architectural bottlenecks (latency, throughput, state management, dependencies) across distributed systems.</p>
+</li>
+<li>
+<p data-path-to-node=""42,5,0""><strong data-path-to-node=""42,5,0"" data-index-in-node=""0"">Evaluate Build-vs-Buy Choices:</strong> Continuously assess emerging AI tooling and foundational models, recommending vendor-neutral, future-proof integration patterns.</p>
+</li>
+<li>
+<p data-path-to-node=""42,6,0""><strong data-path-to-node=""42,6,0"" data-index-in-node=""0"">Represent Group Architecture:</strong> Lead department-level technical planning, establish architectural RFC standards, and facilitate rigorous design reviews across product areas.</p>
+</li>
+<li>
+<p data-path-to-node=""42,7,0""><strong data-path-to-node=""42,7,0"" data-index-in-node=""0"">Raise Operational Excellence:</strong> Set production standards for resilience, testing, and deployment; act as a lead incident resolver capable of coordinating responses to high-severity incidents and driving post-incident reviews to root-cause prevention.</p>
+</li>
+<li>
+<p data-path-to-node=""42,8,0""><strong data-path-to-node=""42,8,0"" data-index-in-node=""0"">Mentor &amp; Elevate Talent:</strong> Actively coach and develop Senior (IC3) and Staff (IC4) engineers, cultivating an engineering culture of craft, ownership, and psychological safety.</p>
+</li>
+</ul>
+<p data-path-to-node=""43""><strong data-path-to-node=""43"" data-index-in-node=""0"">What you’ll need:</strong></p>
+<ul data-path-to-node=""44"">
+<li>
+<p data-path-to-node=""44,0,0""><strong data-path-to-node=""44,0,0"" data-index-in-node=""0"">Education &amp; Minimum Experience Requirements:</strong> Bachelor’s Degree + 4+ Years of Experience <strong data-path-to-node=""44,0,0"" data-index-in-node=""88"">OR</strong> Master’s Degree + 3+ Years of Experience in software engineering, computer science,<span class=""""> or a related technical field.</span></p>
+</li>
+<li>
+<p data-path-to-node=""44,1,0""><span class="""">Proven track record of technical leadership on software initiatives spanning multiple teams and complex distributed architectures.</span></p>
+</li>
+<li>
+<p data-path-to-node=""44,2,0"">Adept system design capability with large-scale, high-availability distributed systems, platform infrastructure, and cross-domain APIs.</p>
+</li>
+<li>
+<p data-path-to-node=""44,3,0"">Hands-on engineering experience building with LLM-based architectures, model APIs, and AI-assisted development tools (coding agents, developer harnesses, prompt/context evaluation, tool integration).</p>
+</li>
+<li>
+<p data-path-to-node=""44,4,0"">Hands-on experience designing or operating model evaluation pipelines, AI proxies/gateways, or dynamic routing systems.</p>
+</li>
+<li>
+<p data-path-to-node=""44,5,0"">Demonstrated ability to analyze infrastructure unit economics, capacity trade-offs, and operational telemetry.</p>
+</li>
+<li>
+<p data-path-to-node=""44,6,0"">Exceptional communication and cross-functional leadership skills, with a track record of driving technical alignment across engineering squads and leadership.</p>
+</li>
+<li>
+<p data-path-to-node=""44,7,0"">Commitment to engineering best practices, security guardrails, data privacy, and maintainable software design.</p>
+</li>
+</ul>
+<p data-path-to-node=""45""><strong data-path-to-node=""45"" data-index-in-node=""0"">AI-Assisted Engineering Expectations:</strong></p>
+<ul data-path-to-node=""46"">
+<li>
+<p data-path-to-node=""46,0,0"">Use AI tools responsibly to accelerate prototyping, explore new architectures, and streamline ramp-up across new domains.</p>
+</li>
+<li>
+<p data-path-to-node=""46,1,0"">Review AI-generated code and architecture critically, enforcing rigorous automated testing, safety, and long-term maintainability.</p>
+</li>
+<li>
+<p data-path-to-node=""46,2,0"">Adhere strictly to data-handling and security protocols to safeguard proprietary and member data.</p>
+</li>
+<li>
+<p data-path-to-node=""46,3,0"">Elevate team productivity by sharing effective AI development workflows,<span class=""""> spec templates,</span><span class=""""> and evaluation guardrails.</span></p>
+</li>
+</ul>
+<p data-path-to-node=""47""><strong data-path-to-node=""47"" data-index-in-node=""0"">Nice to have:</strong></p>
+<ul data-path-to-node=""48"">
+<li>
+<p data-path-to-node=""48,0,0"">Experience designing or scaling internal developer platforms (IDPs) and developer tooling at enterprise scale.</p>
+</li>
+<li>
+<p data-path-to-node=""48,1,0"">Practical exposure to FinOps frameworks for tracking and optimizing cloud or AI compute spend.</p>
+</li>
+<li>
+<p data-path-to-node=""48,2,0"">Direct experience developing autonomous agentic workflows or deep integrations into engineering development lifecycle tools.</p>
+</li>
+<li>
+<p data-path-to-node=""48,3,0"">Background in financial technology, banking platforms, or regulated engineering environments.</p>
+</li>
+</ul><div class=""content-conclusion""><div class=""gmail_default""><strong>Compensation and Benefits</strong></div>
+<div class=""gmail_default"">The base pay range for this role is listed below. Final base pay offer will be determined based on individual factors such as the candidate’s experience, skills, and location.&nbsp;</div>
+<div class=""gmail_default"">&nbsp;</div>
+<div class=""gmail_default"">To view all of our comprehensive&nbsp;and competitive&nbsp;benefits, visit our&nbsp;<strong><a href=""https://sofietyinfo.sofi.com/sofi-benefits"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://sofietyinfo.sofi.com/sofi-benefits&amp;source=gmail&amp;ust=1667318410571000&amp;usg=AOvVaw0ZqbRtznVe1JsWWUOWQUnN"">Benefits at SoFi</a>&nbsp;</strong>page!</div>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion (including religious dress and grooming practices), sex (including pregnancy, childbirth and related medical conditions, breastfeeding, and conditions related to breastfeeding), gender, gender identity, gender expression, national origin, ancestry, age (40 or over), physical or medical disability, medical condition, marital status, registered domestic partner status, sexual orientation, genetic information, military and/or veteran status, or any other basis prohibited by applicable state or federal law.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">The Company hires the best qualified candidate for the job, without regard to protected characteristics.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</span></h5>
+<h5 style=""text-align: center;""><a href=""https://dol.ny.gov/system/files/documents/2022/02/ls740_1.pdf"" target=""_blank""><span style=""font-weight: 400;"">New York applicants: Notice of Employee Rights</span></a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi is committed to an inclusive culture. As part of this commitment, </span><span style=""font-weight: 400;"">SoFi </span><span style=""font-weight: 400;"">offers reasonable accommodations to candidates with physical or mental disabilities. If you need accommodations to participate in the job application or interview process, please let your recruiter know or email </span><a href=""mailto:accommodations@sofi.com"" target=""_blank"">accommodations@sofi.com.</a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">We are unable to accommodate remote work from Hawaii, Alaska or Puerto Rico at this time.</span></h5>
+<div class=""gmail_default""><strong>Internal Employees</strong></div>
+<div class=""gmail_default"">If you are a current employee, do not apply here - please navigate to our Internal Job Board in Greenhouse to apply to our open roles.</div></div>",https://sofi.com/careers/job/8089606003?gh_jid=8089606003,,,,,,false,false,30,published,2026-10-30,
+"Senior Software Engineer, Capacity & Efficiency",fulltime,Robinhood,,,onsite,"Bellevue, WA",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>The <strong>Capacity &amp; Efficiency Engineering team</strong> builds the software that manages, governs, and reduces Robinhood's AWS cloud spend across compute, databases, and storage, operating at the intersection of cloud infrastructure, data engineering, and FinOps. We own the full lifecycle of cloud cost, from attribution and forecasting to automation that rightsizes infrastructure at fleet scale and keeps a bursty, latency-sensitive trading platform both reliable and cost-effective. Our work carries CEO-level visibility, has already driven millions of dollars in annualized savings, and is delivered in close partnership with Infrastructure, Finance, and product engineering teams across Robinhood.</p>
+<p>As a <strong>Senior Software Engineer</strong> on the team, you will own capacity and efficiency for Robinhood's storage and database fleet, from Aurora clusters to S3 and the caches and volumes in between. You will build the systems that size this fleet to demand: Aurora reader counts and writer sizes set from market hours, declared events, and live load instead of fixed schedules; databases, caches, and volumes rightsized to what they actually use; and S3 data kept in the right storage class, with lifecycle rules that keep growth in check. You will take each from recommendations the Storage team validates to automation that safely applies its own changes in production. This is a 0-to-1 build with measurable impact on reliability at market peaks and on the AWS bill.</p>
+<p>&nbsp;</p>
+<p>This role is based in our <strong>Bellevue, WA office</strong>, with in-person attendance expected at least <strong>3 days per week</strong>.</p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Build forecast-driven capacity planning for the storage and database fleet, turning traffic history, load tests, and known events (market open, earnings, IPOs, promotions) into plans that scale up ahead and back down after, with an expiry on every temporary capacity hold</li>
+<li>Design and build a capacity planner for Aurora that sets reader counts and writer instance sizes from demand and load signals (IOPS, CPU, connections, replica lag), replacing fixed scaling schedules</li>
+<li>Rightsize databases, caches, and block storage (RDS, ElastiCache, DynamoDB, EBS) on instance size, provisioned IOPS and throughput, and idle capacity, and keep them right-sized as load changes</li>
+<li>Own S3 efficiency at scale: storage class and Intelligent-Tiering strategy, lifecycle and retention policies, noncurrent versions and incomplete uploads, and request costs, using Storage Lens and inventory data</li>
+<li>Take every recommendation to closed-loop automation with guardrails, progressive rollout, and rollback, in partnership with the Storage infrastructure team, handling constraints such as AWS capacity shortages, fallback instance types, and connection pooling</li>
+<li>Measure outcomes in cost and reliability (savings against baseline, forecast error, utilization, capacity left behind after events) and share our forecasts with the pod rightsizing system so compute and storage scale together</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>Deep hands-on experience operating AWS storage and databases at scale, especially Aurora or RDS (MySQL or PostgreSQL) and S3, including replication, read scaling, storage classes, and lifecycle management</li>
+<li>Capacity planning and forecasting experience: modeling time-series demand, load testing, and translating traffic into instance counts, sizes, and storage growth</li>
+<li>A track record of rightsizing infrastructure from utilization data (CPU, memory, IOPS, throughput, bytes stored) without hurting latency or availability</li>
+<li>Strong Python or Go engineering, with experience building automation that safely modifies production infrastructure (guardrails, progressive rollout, and rollback built in), not just systems that observe and report</li>
+<li>Familiarity with AWS storage and database pricing (S3 storage classes and requests, Aurora I/O-Optimized vs. Standard, Reserved Instances) is a strong plus</li>
+<li>Experience with bursty, event-driven workloads (trading, payments, ticketing) or with Spark, Airflow, or Kubernetes is a plus</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>What we offer</strong></p>
+<ul>
+<li>Challenging, high-impact work to grow your career.</li>
+<li>Performance-driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.</li>
+<li>Best-in-class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.</li>
+<li>Lifestyle wallet — a highly flexible benefits spending account for wellness, learning, and more.</li>
+<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits.</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>
+<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$230,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$172,000</span><span class=""divider"">&mdash;</span><span>$202,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$153,000</span><span class=""divider"">&mdash;</span><span>$179,000 USD</span></div></div><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$230,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8331571?t=gh_src=&gh_jid=8331571,,153000,230000,USD,yearly,false,false,30,published,2026-10-28,
+AI Operations Engineer,fulltime,Robinhood,,,onsite,"Bellevue, WA; Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.&nbsp;</p>
+<p>The Corporate Engineering team is building and scaling the next generation of enterprise AI infrastructure at Robinhood. Our mission is to make AI capabilities reliable, secure, and accessible across the company, enabling teams to build, deploy, and operate intelligent solutions at scale. From enterprise LLM integrations to agentic workflows and hybrid cloud infrastructure, we're creating the foundation that supports how Robinhood leverages AI internally.</p>
+<p>As an AI Operations Engineer, you'll help support, maintain, and improve the AI platforms and infrastructure used by teams across Robinhood. You'll work hands-on with LLM integrations, automation, monitoring, and production systems, partnering with engineers and internal users to troubleshoot issues and build solutions that make our AI capabilities more reliable and easier to use. This is an opportunity to grow your expertise in AI infrastructure while contributing to a rapidly evolving area of Corporate Engineering.</p>
+<p><strong>This role is based in our Menlo Park, CA, New York, NY, and Bellevue, WA offices, with in-person attendance expected at least 3 days per week.</strong></p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.&nbsp;</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Build internal tooling, automation, and self-service solutions that streamline AI operations, reduce manual intervention, and improve the developer experience.</li>
+<li>Support and maintain enterprise AI platforms and infrastructure across cloud-based and on-premises environments, helping ensure reliable performance and availability.</li>
+<li>Troubleshoot technical issues involving LLM integrations, APIs, model behavior, and system performance, working directly with developers and internal teams to identify and resolve problems.</li>
+<li>Support enterprise LLM integrations, including Anthropic Claude and Google Gemini, helping monitor API usage, token consumption, performance, and reliability.</li>
+<li>Implement and maintain monitoring, observability, and deployment workflows for AI systems, identifying issues and opportunities to improve operational efficiency.</li>
+<li>Collaborate with Product, Software Engineering, Business Systems, and AI Strategy teams to gather feedback, investigate recurring issues, and improve the reliability and usability of enterprise AI solutions.</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>Experience in IT Operations, Site Reliability Engineering, or AI infrastructure and support, with a track record of operating complex production systems.</li>
+<li>Practical experience working with AI platforms, LLM integrations, or AI-powered applications, including exposure to Anthropic Claude, Google Gemini, or similar models.</li>
+<li>Working knowledge of Linux administration and experience writing scripts or automation using Python, Bash, or similar languages.</li>
+<li>Familiarity with infrastructure management, configuration, or orchestration tools such as Terraform, Ansible, Chef, or Kubernetes.</li>
+<li>Experience troubleshooting production systems, investigating technical issues, and working with monitoring or observability tools.</li>
+<li>Strong problem-solving skills, curiosity, and an interest in learning emerging AI technologies and infrastructure.</li>
+<li>Ability to communicate technical issues clearly and collaborate with developers, engineers, and internal stakeholders.</li>
+<li>Bonus: Exposure to GPU infrastructure, AI workload orchestration, vector databases, RAG applications, agentic frameworks, or hybrid cloud environments.</li>
+</ul>
+<h2><strong>What we offer</strong></h2>
+<ul>
+<li>Challenging, high-impact work to grow your career.</li>
+<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.</li>
+<li>Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.</li>
+<li>Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.</li>
+<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not.&nbsp;</li>
+<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more.</li>
+<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits.</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>
+<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$132,000</span><span class=""divider"">&mdash;</span><span>$155,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$116,000</span><span class=""divider"">&mdash;</span><span>$136,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$103,000</span><span class=""divider"">&mdash;</span><span>$121,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8305772?t=gh_src=&gh_jid=8305772,,103000,155000,USD,yearly,false,false,30,published,2026-10-28,
+"Data Science Tech Lead Manager, Model Experience",fulltime,Anthropic,,,onsite,"New York City, NY; San Francisco, CA; Seattle, WA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About the role</strong><strong><br></strong>As part of our growing Data Science and Analytics team, you will play an instrumental role in our company's mission of building safe and beneficial artificial intelligence by driving data-informed decision making across our organization. You bring experience from high-bar teams and are eager to help shape the norms and best practices of a growing data science team as Anthropic continues to scale. In this unique company, technology, and moment in history, your work will be critical to informing our strategy as we deploy safe, frontier AI at scale to the world.</p>
+<p>You'll be the senior data science leader for Model Experience and a strategic thought partner to product, engineering, and research leaders. Working where frontier AI research reaches the public, you'll help shape model roadmap and launch decisions, bringing a point of view on how users experience our models and what good looks like beyond benchmark scores. As a tech lead manager, you'll also hire and manage a team of data scientists, setting their agenda, personally leading the highest-stakes analyses, and raising the bar for how data shapes model and product decisions.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Act as a strategic thought partner to product, engineering, and research leaders, helping shape model roadmap priorities, launch decisions, and the major bets the team makes</li>
+<li>Set the data science agenda for Model Experience, deciding where the team can have the most impact on model development and launch decisions and what it should deprioritize</li>
+<li>Hire, manage, and develop a team of data scientists, coaching them to move from answering questions to shaping decisions</li>
+<li>Frame the most important and ambiguous questions about model quality and user experience, size the opportunities, and make clear recommendations, including when they challenge the current direction</li>
+<li>Define how Model Experience measures success, establishing the core metrics and measurement frameworks across external products and internal testing that align teams and leadership on what matters</li>
+<li>Set the standard for experimentation and causal inference across Model Experience, including where launches lack a clean A/B test, and personally lead the highest-stakes analyses</li>
+</ul>
+<ul>
+<li>Turn complex analyses of model and user behavior into clear narratives and recommendations that drive decisions with senior leadership and cross-functional partners</li>
+<li>Establish foundational data practices and shape the analytics infrastructure Model Experience needs to support rapid iteration and decision-making as our models and products evolve</li>
+</ul>
+<p><strong>You may be a good fit if you:</strong></p>
+<ul>
+<li>Have extensive experience in data science, including leading analytics for a product or research area at significant scale</li>
+<li>Have 3+ years managing data science teams, including setting team direction, hiring, and developing senior data scientists</li>
+<li>Have been a trusted partner to senior product, research, and business leaders, with clear examples of changing a roadmap or high-stakes decision</li>
+<li>Bring strong product sense and business judgment, including the ability to frame the right question and take a position with incomplete information</li>
+<li>Have deep expertise in experimental design, causal inference, and statistical modeling at high scale, with enough fluency in Python and SQL to stay hands-on and guide others' technical work</li>
+<li>Communicate clearly in writing and in presentations, including to executive audiences</li>
+<li>Have a bias for action and thrive in ambiguous, fast-moving environments where you must create clarity and drive progress</li>
+<li>Care about the company's mission of building helpful, honest, and harmless AI</li>
+<li>Strong candidates may also have:</li>
+<li>Experience with AI/ML products, large language models, or developer tools in the AI/ML ecosystem</li>
+<li>Experience as a tech lead manager or player-coach, balancing hands-on technical work with people management</li>
+<li>Experience building or scaling a data science team in a fast-growing organization</li>
+<li>Experience working closely with Product or Research teams, especially on LLM or AI products</li>
+<li>Comfort working with unstructured data</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$380,000</span><span class=""divider"">&mdash;</span><span>$460,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5197211008,,380000,460000,USD,yearly,false,false,30,published,2026-10-28,
+"Technical Platform Administrator, Enablement Systems",fulltime,Okta,,,onsite,"Chicago, Illinois; San Francisco, California; Seattle, Washington",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><h3><strong>About the Role</strong></h3>
+<p>The Technical Platform Administrator<strong>, Enablement Systems</strong> will play a critical role in powering the technology infrastructure that delivers governed content, workflow guidance, and AI-assisted enablement to Okta’s global sales organization. Reporting to the Senior Manager of Enablement Systems, you will serve as the day-to-day administrator behind our revenue enablement stack, supporting content and platform health and owning the ongoing maintenance, governance, and optimization of our core content and learning technology. You will collaborate closely with knowledge management, content strategy, learning design, and revenue operations to ensure our platforms are scalable, discoverable, AI-ready, and seamlessly integrated into sellers' daily flow of work.</p>
+<p>The ideal candidate embodies a high-performance mindset, consistently raising the bar, turning action into traction, thriving in change, and moving fast to simplify and repeat. Navigating technical requirements with urgency and an obsession for concrete outcomes, you will bridge the gap between platform architecture, content governance, and AI-driven experiences for our sellers. Effective platform administration skills, hands-on troubleshooting, and a disciplined approach to developing and enforcing platform standards are necessary for driving platform adoption, maintaining a trusted knowledge ecosystem, and winning as a team.</p>
+<p><strong>This is a hybrid role based in San Francisco Bay Area, Bellevue or Chicago and requires 2 days per week in the office.</strong></p>
+<h3><strong>In this role, you will:</strong></h3>
+<ul>
+<li><strong>Platform Administration:</strong> Execute end-to-end technical platform management, seamless taxonomy, user permissioning, system health and critical integrations (Salesforce, Gong, Snowflake, etc.) without disrupting field operations.</li>
+<li><strong>Operationalize Content Strategy &amp; Governance:</strong> Enforce governed content architecture, metadata standards, versioning control, and ownership structures within our enablement tools, ensuring knowledge remains governed, reusable, and relevant.</li>
+<li><strong>Optimize Search &amp; In-Flow Delivery:</strong> Monitor and configure search algorithms, AI prompt workflows, and content delivery mechanisms within enablement platforms to ensure sellers can quickly find, learn, and do in the flow of their daily workflow.</li>
+<li><strong>Drive Platform Analytics &amp; Reporting:</strong> Monitor, analyze, and report on platform health, content reuse, search queries, and adoption metrics to give leadership actionable insight into content quality and knowledge performance.</li>
+<li><strong>Partner Cross-Functionally:</strong> Collaborate with Global Enablement, GTM Ops, Sales Leadership, Product Marketing, IT, and other content owners to troubleshoot system friction, refine intake workflows, and translate business needs into technical functionality.</li>
+<li><strong>Support AI-Enabled Content Delivery:</strong> Maintain the metadata, structure, and permissions that allow AI assistants, agents, and search to retrieve accurate, current, and appropriately scoped content, and monitor the quality of AI-generated answers and outputs.</li>
+<li><strong>Evaluate AI Features and Integrations: </strong>Test new AI capabilities and integrations (e.g., MCP connections, AI assistants, generated content and role-play features), document findings, and recommend enablement and rollout approaches.</li>
+</ul>
+<h3><strong>You will thrive in this role if you:</strong></h3>
+<ul>
+<li><strong>Experience:</strong> Have 3–5+ years of experience in enablement technology administration, revenue operations, or sales technology management. SaaS industry experience is preferred.</li>
+<li><strong>Platform Mastery:</strong> Possess hands-on administrative expertise with revenue enablement content or learning platforms. Experience supporting large scale platform migration, taxonomy structures, and metadata tagging protocols.</li>
+<li><strong>Technical &amp; Governance Acumen:</strong> Understand knowledge management architectures and content lifecycle governance.</li>
+<li><strong>Analytical &amp; Data-Driven:</strong> Demonstrate competency in leveraging platform analytics and usage data to identify content gaps, measure adoption, and optimize system performance.</li>
+<li><strong>Execution &amp; High-Performance Mindset:</strong> Thrive in fast-paced environments, navigating change with agility, self-motivation, choosing ambition over comfort, and consistently raising your own bar.</li>
+<li><strong>Cross-functional Collaboration:</strong> Exhibit strong interpersonal and problem-solving skills with a proven ability to work collaboratively across cross-functional teams with competing priorities.</li>
+<li><strong>Technical Support Mindset:</strong> Strong service orientation with experience troubleshooting technical issues, resolving platform friction, and supporting Sales, Partners, or Customer Success users with patience and urgency.</li>
+<li><strong>AI and Knowledge Fluency: </strong>Working knowledge of how AI-native enablement tools ingest, index, and retrieve governed content, and of how content quality, metadata, and permissions affect AI output accuracy.</li>
+<li><strong>Preferred: </strong>Hands-on experience with AI assistants, prompt-based workflows, or MCP-style integrations; familiarity with AI role-play or coaching tools; experience with AI content governance, including review, accuracy, and appropriate-use controls.</li>
+</ul>
+<p>P26112_3600124</p>
+<p>#LI-TP2</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The OTE range for this position for candidates located in the San Francisco Bay area is between:</div><div class=""pay-range""><span>$117,000</span><span class=""divider"">&mdash;</span><span>$160,600 USD</span></div></div><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Below is the annual On Target Compensation (OTE) range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual OTE, which is inclusive of base salary and incentive compensation, will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable) and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: </span><a href=""https://rewards.okta.com/us""><span style=""font-weight: 400;"">https://rewards.okta.com/us</span></a><span style=""font-weight: 400;"">.&nbsp;<br></span></p></div><div class=""title"">The annual OTE range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$104,000</span><span class=""divider"">&mdash;</span><span>$143,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8328599?gh_jid=8328599,,117000,160600,USD,yearly,false,false,30,published,2026-10-27,
+PCB Designer (Starlink),fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>PCB DESIGNER (STARLINK)</strong></p>
+<p>SpaceX is leveraging its experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to 7M+ users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact. As we continue to upgrade and expand the constellation, we’re looking for best-in-class engineers to join the team.</p>
+<p>As a PCB Designer at SpaceX, you’ll be responsible for creating the layout for all our in-house board designs. You’re not just connecting the dots. Here you’ll partner closely with Hardware Development Engineers as they develop their schematics, providing your expertise and recommendations at each design review, and iterating your designs to come up with the best possible solutions. You’ll contribute to a variety of design mixes from radio phased arrays to solar power converters and more.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li data-uuid=""a484be13-67f2-41b6-9fb0-e10d07f5fe5d"">Determine layer stackup, perform component package selection, component placement, routing feasibility studies of printed circuit boards (PCB)</li>
+<li data-uuid=""e98fe6ef-fd4d-41ae-9908-387fed2d9545"">Perform multilayer PCB layout (2-20+ layers), including component placement, high-speed digital, analog, RF, and power routing</li>
+<li data-uuid=""c74cbeac-283b-4682-b1e9-1e2873bb9d86"">Perform DRC/ERC checks, peer reviews, and design audits; collaborate with electrical and mechanical engineers to capture design requirements</li>
+<li data-uuid=""0b23007c-8e00-4e09-812d-4871216d9d1a"">Manage high-speed design constraints to ensure signal / power integrity, thermal performance, impedance control and EMI/EMC compliance</li>
+<li data-uuid=""d39c3baa-9881-4de9-b74c-02215646476c"">Create all documentation required for fabrication and assembly of PCB/PCBAs</li>
+<li data-uuid=""3cad5e5a-0f02-4a24-a432-b22bef7053a6"">Analyze designs for manufacturability; incorporate production feedback from fabrication houses and assembly partners to reduce costs and improve yield</li>
+<li data-uuid=""3caf39e0-9950-4007-9481-d1ba9b398319"">Collaborate with internal manufacturing teams and PCB vendors to continually improve design rules, constraints and design for test and manufacturing guidelines</li>
+<li data-uuid=""fd2cd59a-1128-4989-a1ec-bdc22cd20aee"">Utilize PCB design tools, maintain and evaluate new tools, and train team members to use tools&nbsp;</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li data-uuid=""f99f0739-384e-4c62-97c3-6b69e220fcf4"">Bachelor’s degree in electrical engineering and 1+ years of professional experience with PCB layout OR 3+ years of professional experience with PCB layout in lieu of a degree (internships and club/project work applies)</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li data-uuid=""7057ba0e-5886-4e0d-96ec-5dbd30a05c11"">2+&nbsp;years of experience with PCB layout and routing in one or all of the following areas: modern passive and active electronics components, surface-mount, RF components, ball-grid array and similar fine pitch, or high pin density components&nbsp;</li>
+<li data-uuid=""7ae2b49d-24ab-496f-a7dd-25a0e95bf5f1"">1+ years of experience with ECAD libraries and library configuration management</li>
+<li data-uuid=""2b2affce-9cc5-4636-bf19-24d3b96cc470"">Experience with schematic capture and PCB layout software (Xpedition, Allegro, Altium, KiCad)</li>
+<li data-uuid=""c8106e73-7338-40a3-a7fd-4971cc6b7946"">Experience with layout of mixed analog and digital designs, high speed buses, FPGA, DRAM and CPU designs, power supplies, DC-DC converters, transmission lines, impedance-controlled traces and power traces</li>
+<li data-uuid=""adfef986-d4b8-4d2d-a254-7c8f91a604ca"">Demonstrated understanding of design for manufacturability, assembly, and test</li>
+<li data-uuid=""258294f1-f026-4715-9d04-a2727579989c"">Proficiency in generating fabrication outputs (Gerber, ODB++, IPC-2581, drill files), DFM/DFA analysis, constraint-driven design, and collaboration with libraries (symbols, footprints, 3D models)</li>
+<li data-uuid=""430462fd-97ce-4c19-b569-8890e3721052"">Experience with MIL-STD, commercial and IPC standards and design</li>
+<li data-uuid=""3da80672-deb7-4b55-aa8a-9cbbd8cb45a1"">Proficiency in writing code and/or leveraging AI tools to automate CAD workflow. (Python, Altium/Xpedition scripting, Allegro SKILL)</li>
+<li data-uuid=""68efcb10-6a69-4714-83ea-6a4bd588b20e"">Demonstrated cross functional project management skills and ability to collaborate with other engineering disciplines</li>
+<li data-uuid=""72b5c814-b577-4f70-80fe-4578ecbfeeb1"">Excellent verbal and written communication skills</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 1: $105,000.00 - $145,000.00<br>Level 2: $120,000.00 - $175,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8918169002?gh_jid=8918169002,,105000,175000,USD,yearly,false,false,30,published,2026-10-27,
+"iOS Engineer, Identity",fulltime,Stripe,,,onsite,"Seattle, WA; San Francisco, CA; New York City, NY",,"<ul>
+<li style=""font-weight: 400;"">
+<h1>Who we are</h1>
+<h3>About Stripe</h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h3>About the team</h3>
+<p>Before Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users.</p>
+<br>
+<p>Identity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy.</p>
+<br>
+<p>The Identity Product Experience team owns Stripe Identity’s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe’s backend systems.&nbsp;</p>
+<br>
+<p><strong>Why Stripe Identity?</strong></p>
+<ul>
+<li>Build mobile experiences that help establish trust between businesses and their users.</li>
+<li>Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.</li>
+<li>Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms.</li>
+<li>Help shape the future of digital identity and make verification easier, safer, and more accessible.</li>
+</ul>
+<br>
+<p>Our vision is to build the world’s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond.</p>
+<br>
+<p>We’re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems.</p>
+<p>Join us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust.</p>
+<h1>What you’ll do</h1>
+<h3>Responsibilities</h3>
+<p>As an iOS engineer on the Identity team, you will:</p>
+<ul>
+<li>Design, build, and maintain Stripe Identity’s mobile SDKs and verification experiences across iOS, Android, and React Native.</li>
+<li>Create intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.</li>
+<li>Build reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.</li>
+<li>Work across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.</li>
+<li>Improve SDK performance, reliability, observability, testing, release processes, and backward compatibility.</li>
+<li>Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.</li>
+<li>Partner closely with product managers, designers, machine-learning engineers, backend engineers, user researchers, and other mobile teams.</li>
+<li>Work with Stripe users and field teams to understand integration challenges and turn their feedback into product and platform improvements.</li>
+<li>Help establish and evolve mobile-engineering practices across Identity and Stripe.</li>
+<li>Operate and maintain the systems and SDKs the team owns, including diagnosing production issues and improving them based on what we learn.</li>
+</ul>
+<h1>Who you are</h1>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3>Minimum requirements</h3>
+<ul>
+<li>3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs.</li>
+<li>Experience developing for at least one major mobile platform using technologies such as Swift or Objective-C for iOS</li>
+<li>Strong software-design fundamentals and experience creating maintainable APIs, components, or frameworks.</li>
+<li>Experience delivering mobile functionality beyond an isolated UI layer for example, integrating with APIs and services, handling local state, or working with device capabilities.</li>
+<li>Experience testing, debugging, monitoring, and improving mobile software in production.</li>
+<li>Ability to collaborate effectively with engineering, product, design, and other technical and non-technical partners.</li>
+<li>A demonstrated commitment to building high-quality user and developer experiences.</li>
+</ul>
+<h3>Preferred qualifications</h3>
+<ul>
+<li>Experience building mobile SDKs, shared libraries, or developer-facing APIs used outside your immediate team.</li>
+<li>Experience with both iOS and Android, or with cross-platform technologies such as React Native or Kotlin Multiplatform.</li>
+<li>Experience with camera, image-processing, document-capture, biometrics, or other device-integrated mobile experiences.</li>
+<li>Experience designing mobile software that handles sensitive data and applies security and privacy principles by default.</li>
+<li>Familiarity with accessibility, internationalization, mobile performance, and unreliable network conditions.</li>
+<li>Experience with mobile CI, automated testing, release automation, observability, or developer-productivity tooling.</li>
+<li>Experience contributing to backend APIs or services that support mobile products.</li>
+<li>Ability to simplify complex requirements and favor durable, scalable solutions.</li>
+<li>Comfort reasoning clearly and moving with urgency in a fast-paced, ambiguous environment.</li>
+<li>Familiarity with Stripe’s products, ideally through integrating Stripe APIs or SDKs into another application.</li>
+</ul>
+</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8311082,,,,,,false,false,30,published,2026-10-26,
+"Android Engineer, Identity",fulltime,Stripe,,,onsite,"Seattle, WA; San Francisco, CA; New York City, NY",,"<h1>Who we are</h1>
+<h3>About Stripe</h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h3>About the team</h3>
+<p>Before Stripe, every growing internet platform needed a payments team. Today, every growing internet platform needs a way to establish trust in its users.</p>
+<p>Identity verification is a core piece of economic infrastructure for online businesses. Stripe Identity enables businesses to digitally verify their users through identity documents and other signals for fraud prevention, regulatory, and trust and safety use cases. We are building the future of identity verification and trust in the digital economy.</p>
+<p>The Identity Product Experience team owns Stripe Identity’s mobile SDKs for iOS, Android, and React Native. These SDKs enable businesses to embed secure, high-quality identity-verification experiences directly in their mobile applications. Our work spans mobile user experience, reusable SDK architecture, camera and document-capture experiences, developer experience, security, accessibility, reliability, and integration with Stripe’s backend systems.&nbsp;</p>
+<p><strong>Why Stripe Identity?</strong></p>
+<ul>
+<li>Build mobile experiences that help establish trust between businesses and their users.</li>
+<li>Solve challenging product and technical problems involving mobile platforms, sensitive data, fraud prevention, and global scale.</li>
+<li>Create SDKs used by developers across industries, including fintech, marketplaces, and online platforms.</li>
+<li>Help shape the future of digital identity and make verification easier, safer, and more accessible.</li>
+</ul>
+<p>Our vision is to build the world’s most trusted store of verified identities, enabling frictionless identity verification across Stripe and beyond.</p>
+<p>We’re looking for engineers who care deeply about mobile craft and the entire user journey. You should enjoy translating complex technical and regulatory requirements into simple, polished experiences; working through ambiguity; and learning new technologies and systems.</p>
+<p>Join us to build mobile identity-verification experiences that businesses can integrate easily and that their users can trust.</p>
+<h1>What you’ll do</h1>
+<h3>Responsibilities</h3>
+<p>As an Android engineer on the Identity team, you will:</p>
+<ul>
+<li>Design, build, and maintain Stripe Identity’s mobile SDKs and verification experiences across iOS, Android, and React Native.</li>
+<li>Create intuitive, polished experiences for complex flows such as identity-document and selfie capture, while accounting for accessibility, device capabilities, and varied real-world conditions.</li>
+<li>Build reliable and extensible SDK APIs and reusable components that make it easy for developers to integrate Stripe Identity into their applications.</li>
+<li>Work across mobile clients, supporting APIs, and services to deliver features end to end rather than treating the mobile application as an isolated layer.</li>
+<li>Improve SDK performance, reliability, observability, testing, release processes, and backward compatibility.</li>
+<li>Make thoughtful architectural decisions that balance user experience, developer experience, security, privacy, and long-term maintainability.</li>
+<li>Partner closely with product managers, designers, machine-learning engineers, backend engineers, user researchers, and other mobile teams.</li>
+<li>Work with Stripe users and field teams to understand integration challenges and turn their feedback into product and platform improvements.</li>
+<li>Help establish and evolve mobile-engineering practices across Identity and Stripe.</li>
+<li>Operate and maintain the systems and SDKs the team owns, including diagnosing production issues and improving them based on what we learn.</li>
+</ul>
+<h1>Who you are</h1>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3>Minimum requirements</h3>
+<ul>
+<li>3+ years of professional software-development experience, including meaningful experience building and shipping mobile applications or SDKs.</li>
+<li>Experience developing for at least one major mobile platform using technologies such as Kotlin or Java for Android.</li>
+<li>Strong software-design fundamentals and experience creating maintainable APIs, components, or frameworks.</li>
+<li>Experience delivering mobile functionality beyond an isolated UI layer for example, integrating with APIs and services, handling local state, or working with device capabilities.</li>
+<li>Experience testing, debugging, monitoring, and improving mobile software in production.</li>
+<li>Ability to collaborate effectively with engineering, product, design, and other technical and non-technical partners.</li>
+<li>A demonstrated commitment to building high-quality user and developer experiences.</li>
+</ul>
+<h3>Preferred qualifications</h3>
+<ul>
+<li>Experience building mobile SDKs, shared libraries, or developer-facing APIs used outside your immediate team.</li>
+<li>Experience with both iOS and Android, or with cross-platform technologies such as React Native or Kotlin Multiplatform.</li>
+<li>Experience with camera, image-processing, document-capture, biometrics, or other device-integrated mobile experiences.</li>
+<li>Experience designing mobile software that handles sensitive data and applies security and privacy principles by default.</li>
+<li>Familiarity with accessibility, internationalization, mobile performance, and unreliable network conditions.</li>
+<li>Experience with mobile CI, automated testing, release automation, observability, or developer-productivity tooling.</li>
+<li>Experience contributing to backend APIs or services that support mobile products.</li>
+<li>Ability to simplify complex requirements and favor durable, scalable solutions.</li>
+<li>Comfort reasoning clearly and moving with urgency in a fast-paced, ambiguous environment.</li>
+<li>Familiarity with Stripe’s products, ideally through integrating Stripe APIs or SDKs into another application.</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8311069,,,,,,false,false,30,published,2026-10-26,
+"Manager, Technical Program Management - Product & Platforms",fulltime,DoorDash USA,,,onsite,"San Francisco, CA; Sunnyvale, CA; Seattle, WA",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h2><strong>About the Team</strong></h2>
+<p>At DoorDash we’re building the industry’s most scalable and reliable delivery network to support our three-sided marketplace of consumers, merchants, and dashers. TPMs on our Engineering teams provide fundamental support to the underlying technology services as well as the engineers building these services. It’s no simple task, but it wouldn’t be interesting if it was!</p>
+<h2><strong>About the Role</strong></h2>
+<p>Our team is looking for a Manager to lead our growing Technical Program Management Team. You will work closely with our Product &amp; Platforms Engineering Teams to drive important engineering-wide initiatives.&nbsp;</p>
+<p>You will report to a Director of TPM within our Engineering Operations organization. This is a flexible hybrid role, requiring accessibility to a DoorDash Engineering office location.</p>
+<h2><strong>You're excited about this opportunity because you will…</strong></h2>
+<ul>
+<li>Lead, mentor, coach and grow a team of Technical Program Managers who drive planning and execution of high impact, complex programs throughout the company</li>
+<li>Own team building strategy, performance reviews, continuous feedback, and career growth feedback for your team</li>
+<li>Develop partnerships with leaders across the company to understand their strategic goals and be a sounding board on how to achieve those goals</li>
+<li>Provide hands-on support on programs that require leadership involvement to meet key milestones or deliverables</li>
+<li>Be an escalation point for high risk issues requiring leadership support and guidance</li>
+</ul>
+<h2><strong>We're excited about you because you have…&nbsp;</strong></h2>
+<ul>
+<li>Hands-on experience owning and driving high impact programs with multiple cross-functional teams inside and outside of Engineering – you can build consensus while dealing with ambiguity</li>
+<li>Willingness to lean in and course-correct a faltering program or bootstrap a new project</li>
+<li>Coaching best practices that are derived from your own experiences from diving into program details and working closely with team members to solve hard problems</li>
+<li>Strong partnerships with Product teams in defining strategy and requirements</li>
+<li>Experience designing, scoping, shepherding features, creating roadmaps, and driving technical specs with Engineering teams – you operate at the lowest level of detail and understand the complexity and interdependencies of technologies and teams</li>
+<li>An empathetic leadership style, providing timely feedback to team members and seeking feedback to grow as a leader</li>
+<li>Adaptability, resiliency, and ability to thrive in ambiguity – things can change quickly, and you'll need to help the team evolve</li>
+</ul>
+<h2><strong>Qualifications</strong></h2>
+<ul>
+<li>Bachelor’s Degree</li>
+<li>5+ years as a TPM, Engineering leader, or Product Manager in a relevant technical domain&nbsp;</li>
+<li>At least 2 years of experience managing a TPM or Engineering-related team in a relevant technical domain</li>
+<li>Excellent written &amp; verbal communication skills – able to convey concepts and considerations to non-experts and experts alike</li>
+<li>Experience in Computer Science, Software Engineering or other related disciplines desired</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation</strong></span></p>
+<p>The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul></div><div class=""title"">The national base pay range for this position within the United States, including Illinois and Colorado.</div><div class=""pay-range""><span>$193,800</span><span class=""divider"">&mdash;</span><span>$285,000 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br><br></strong></p>
+<p>Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only</p>
+<p>We used Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provided Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023.&nbsp; We resumed using Covey Scout for Inbound again on June 29, 2024, and ceased using Covey Scout for Inbound on April 30, 2026.</p>
+<p>The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here:<strong>&nbsp;<a href=""https://getcovey.com/nyc-local-law-144"">https://getcovey.com/nyc-local-law-144</a>.<br></strong><em>Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at <span class=""_80om1qgj _1e0c1nu9"" data-testid=""smart-link-draggable-inline""><span class=""loader-wrapper""><span class=""hover-card-trigger-wrapper"" data-testid=""hover-card-trigger-wrapper""><a class=""_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1 _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw _1di615s3"" href=""https://careersatdoordash.com/recruitment-scam-awareness"" data-testid=""inline-card-resolved-view""><span class=""_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66"" data-testid=""inline-card-icon-and-title""><span class=""_19itglyw _vchhusvi _r06hglyw"">Recruitment Scam Awareness - DoorDash</span></span></a></span></span></span> .</em></p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/8311047,,193800,285000,USD,yearly,false,false,30,published,2026-10-22,
+AI Enablement Architect,fulltime,Zscaler,,,onsite,"Bellevue, Washington, USA; Santa Clara, California, USA",,"<div class=""content-intro""><p data-pm-slice=""1 1 []"">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>
+<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong>&nbsp;</p>
+<p>We are looking for an <strong>AI Enablement Architect </strong>&nbsp;to join our team. This is a hybrid in-office (Santa Clara CA HQ preferred, Bellevue, WA possible) role, reporting to the Director, People Success Enablement in our People &amp; Culture organization. As Zscaler transitions to an AI-native organization, this individual will serve as the hands-on catalyst to develop and scale company-wide enablement initiatives, reimagining workforce capability building for the age of AI. You will design workflow-embedded learning solutions, facilitate interactive learning labs, and champion human-AI collaboration to accelerate workforce productivity and responsible adoption.</p>
+<p><strong>What you’ll do (Role Expectations)</strong></p>
+<ul>
+<li>Pioneer agentic enablement by designing and deploying conversational agents, contextual digital coaches, and workflow-embedded guidance rather than static LMS courses</li>
+<li>Architect and scale company-wide AI capability-building initiatives, orchestrating high-impact learning sprints, live tool walkthroughs, and practical learning labs across diverse skill levels</li>
+<li>Own the end-to-end enablement charter for the People &amp; Culture organization, turning functional teams into AI power users and internal champions</li>
+<li>Activate peer knowledge scaling by cultivating an internal network of AI champions to crowdsource real-world use cases and cross-team best practices</li>
+<li>Establish holistic enablement measurement frameworks that track business impact, productivity gains, and reclaimed time, while ensuring alignment with security, privacy, and ethical guardrails</li>
+</ul>
+<p><strong>Who You Are (Success Profile)</strong></p>
+<ul>
+<li>You are AI-native by default. Generative AI is your everyday thought partner and productivity accelerator, instinctively collaborating with modern tools to ideate, synthesize, and iterate while applying sound critical judgment.</li>
+<li>You are a pragmatic builder. You thrive on rolling up your sleeves to prototype, test, and ship hands-on enablement solutions, balancing rapid execution with user-centric value creation.</li>
+<li>You thrive in dynamic environments. You are energized by emerging technology, comfortable navigating evolving priorities, and eager to adapt quickly in high-growth settings.</li>
+<li>You are an engaging facilitator. You bring infectious energy, clarity, and actionable guidance to every session, creating collaborative spaces where employees at all skill levels can experiment and build fluency.</li>
+<li>You are a continuous learner. You maintain relentless curiosity for advancements in AI, proactively mastering new workflows and translating complex technical capabilities into simple, accessible insights.</li>
+</ul>
+<p><strong>What We’re Looking for (Minimum Qualifications)</strong></p>
+<ul>
+<li>Demonstrated, hands-on daily proficiency using modern generative AI tools (e.g., enterprise LLMs) to develop effective enablement solutions and accelerate everyday workflows</li>
+<li>5+ years of experience in enablement, talent development, or instructional design within fast-paced environments, including direct AI enablement or AI transformation experience</li>
+<li>Proven track record designing modern, bite-sized learning assets, playbooks, and toolkits embedded directly into daily workflows rather than relying on traditional long-form training</li>
+<li>Demonstrated success facilitating engaging, interactive workshops and hands-on learning labs for cross-functional audiences</li>
+<li>Proven ability to partner with cross-functional stakeholders to drive capability-building and organizational change initiatives</li>
+</ul>
+<p><strong>What Will Make You Stand Out (Preferred Qualifications)</strong></p>
+<ul>
+<li>Experience designing modern agentic learning solutions, custom internal AI assistants, or AI literacy curricula that move beyond static LMS courses</li>
+<li>Prior background driving enablement or change initiatives within high-growth SaaS, enterprise software, or cybersecurity environments</li>
+<li>Track record of measuring enablement success through behavioral scorecards, sentiment analysis, and tangible business impact metrics rather than traditional training completion hours</li>
+</ul>
+<p>#LI-RL2 #LI-Hybrid</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>
+<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$127,400</span><span class=""divider"">&mdash;</span><span>$182,000 USD</span></div></div></div><div class=""content-conclusion""><p data-pm-slice=""1 3 []"">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>
+<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<ul>
+<li>Various health plans</li>
+<li>Time off plans for vacation and sick time</li>
+<li>Parental leave options</li>
+<li>Retirement options</li>
+<li>Education reimbursement</li>
+<li>In-office perks, and more!</li>
+</ul>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<p data-pm-slice=""1 1 []"">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=""https://www.zscaler.com/candidate-resource-hub"" target=""_blank"">here</a>.</p>
+</div>
+</div>
+<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>
+<p class=""p1"">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>
+<p>Pay Transparency</p>
+<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>
+<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",https://job-boards.greenhouse.io/zscaler/jobs/5270709007,,127400,182000,USD,yearly,false,false,30,published,2026-10-21,

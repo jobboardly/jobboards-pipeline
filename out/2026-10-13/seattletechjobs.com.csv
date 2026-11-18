@@ -1,0 +1,873 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Senior Site Reliability Engineer  - EPG,fulltime,Okta,,,onsite,"Bellevue, Washington; San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>&nbsp;</p>
+<p><span style=""font-size: 18pt;""><strong>Get to know Okta</strong></span></p>
+<p>Okta is The World’s Identity Company. We free everyone to safely use any technology—anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication, and automation that transforms how people move through the digital world, putting Identity at the heart of business security and growth.&nbsp;</p>
+<p>At Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box, we’re looking for lifelong learners and people who can make us better with their unique experiences.&nbsp;</p>
+<p>Join our team! We’re building a world where Identity belongs to you.&nbsp;</p>
+<p>&nbsp;</p>
+<h1><strong>The Engineering Opportunity</strong></h1>
+<p>We are looking for an experienced Senior Site Reliability Engineer to join Okta's Emerging Products Group (EPG). Our mission is to build highly reliable, scalable, and secure cloud services that our customers can trust. We embrace an automation-first mindset and continuously invest in platform engineering, observability, and operational excellence to enable our engineering teams to move quickly and safely.</p>
+<p>This role is ideal for an engineer who enjoys solving complex technical challenges at scale, building automation, and improving the reliability of production systems. You will serve as a key contributor within the EPG SRE organization, partnering closely with software engineers, architects, and product teams to design, build, and operate world-class cloud services.</p>
+<p>The ideal candidate exemplifies the philosophy of ""if you have to do it more than once, automate it"" and possesses a strong passion for continuous improvement, operational excellence, and software engineering.</p>
+<h1><strong>What You'll Be Doing</strong></h1>
+<h2><strong>Reliability &amp; Operations</strong></h2>
+<ul>
+<li>Design, build, and operate large-scale cloud infrastructure and production services.</li>
+<li>Participate in a global on-call rotation supporting highly available customer-facing systems.</li>
+<li>Participate in incident response efforts and drive post-incident reviews focused on systemic improvements.</li>
+<li>Define, measure, and improve Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error budgets.</li>
+<li>Partner with engineering teams to improve service availability, scalability, performance, and resilience.</li>
+<li>Ensure all infrastructure and operational practices adhere to strict FedRAMP compliance and security mandates, maintaining continuous audit readiness.</li>
+<li>Continuously improve observability through metrics, logging, tracing, dashboards, and alerting.</li>
+</ul>
+<h2><strong>Engineering &amp; Automation</strong></h2>
+<ul>
+<li>Develop software, automation, and infrastructure using Go, Python, Terraform, and related technologies.</li>
+<li>Eliminate operational toil through automation, tooling, and platform engineering.</li>
+<li>Improve deployment safety and operational workflows through CI/CD and GitOps practices.</li>
+<li>Collaborate on modernizing existing workloads and aligning them with evolving platform capabilities.</li>
+<li>Build self-service platforms, operational guardrails, and automation that improve developer velocity while maintaining reliability and security.</li>
+</ul>
+<h2><strong>Collaboration &amp; Technical Contribution</strong></h2>
+<ul>
+<li>Support complex reliability initiatives spanning multiple engineering teams.</li>
+<li>Guide engineers in adopting operational best practices and reliability engineering principles.</li>
+<li>Collaborate, mentor, and assist junior and mid-level engineers on the team, providing code reviews, operational guidance, and promoting best practices.</li>
+<li>Participate in architecture design and operational decisions through data-driven recommendations and engineering expertise.</li>
+<li>Drive projects from conception through production rollout and long-term operational ownership.</li>
+</ul>
+<h2><strong>Innovation</strong></h2>
+<ul>
+<li>Explore and apply AI-assisted engineering techniques to improve operational efficiency, incident response, troubleshooting, and automation.</li>
+<li>Identify opportunities to leverage emerging technologies to reduce toil and improve engineering productivity.</li>
+</ul>
+<h2><strong>Our Tech Stack</strong></h2>
+<ul>
+<li>Infrastructure/Orchestration: Kubernetes (EKS/GKE), Terraform, Helm, Git, ArgoCD, GitOps</li>
+<li>Programming: Golang, Python, Rust</li>
+<li>Observability: Datadog, Splunk, Graphana</li>
+<li>Data Stores: PostgreSQL, Redis, OpenSearch, Snowflake</li>
+</ul>
+<p><strong>What We Are Looking For</strong></p>
+<h2><strong>Technical Excellence</strong></h2>
+<ul>
+<li>Strong experience operating large-scale production services in AWS and/or GCP.</li>
+<li>Deep expertise with Linux and Kubernetes in production environments.</li>
+<li>Experience troubleshooting Kubernetes networking, storage, scheduling, scaling, and workload lifecycle issues.</li>
+<li>Extensive experience with Infrastructure as Code technologies such as Terraform and Helm.</li>
+<li>Strong software engineering skills in Golang and/or Python.</li>
+<li>Experience building automation and internal engineering platforms.</li>
+<li>Experience operating and troubleshooting distributed data platforms such as PostgreSQL, Redis, OpenSearch, MySQL, Cassandra, or similar technologies.</li>
+<li>Strong understanding of cloud networking fundamentals including DNS, load balancing, ingress, TLS, service networking, and traffic management.</li>
+<li>Experience with observability platforms, monitoring strategies, and production telemetry.</li>
+<li>Experience with or strong interest in AI-assisted engineering and operational automation.</li>
+</ul>
+<h2><strong>Operational Excellence</strong></h2>
+<ul>
+<li>Strong expertise operating customer-facing production systems subject to SLA</li>
+<li>Experience leading incident response and driving operational improvements.</li>
+<li>Deep understanding of reliability engineering concepts including SLIs, SLOs, error budgets, and capacity planning.</li>
+<li>Strong understanding of CI/CD pipelines, deployment strategies, and automation-first operational practices.</li>
+<li>Proven ability to balance reliability, scalability, security, and engineering velocity.</li>
+</ul>
+<h2><strong>Federal Eligibility Requirements</strong></h2>
+<ul>
+<li>This role supports US FedRAMP projects and requires the employee to be a US Person (US Citizen or Green Card Holder) to meet FedRAMP compliance and security clearance standards.</li>
+</ul>
+<h2><strong>Security &amp; Compliance</strong></h2>
+<ul>
+<li>Understanding of cloud security fundamentals, IAM, secrets management, and secure infrastructure design.</li>
+<li>Experience implementing operational controls, compliance standards (e.g., FedRAMP, SOC2, HIPAA), and best practices in highly regulated or security-sensitive government cloud environments is highly preferred.</li>
+</ul>
+<h2><strong>Leadership</strong></h2>
+<ul>
+<li>Demonstrated success contributing to complex engineering initiatives.</li>
+<li>Strong collaboration and communication skills.</li>
+<li>Experience working effectively within globally distributed engineering organizations spanning multiple timezones and cultures.</li>
+<li>Experience collaborating with engineers and contributing to technical capabilities within an organization.</li>
+<li>Ability to influence technical direction through expertise, partnership, and execution.</li>
+</ul>
+<h2><strong>Preferred Qualifications</strong></h2>
+<ul>
+<li>Experience operating SaaS platforms serving large-scale customer workloads.</li>
+<li>Experience working within Kubernetes-based microservices environments.</li>
+<li>Experience supporting globally distributed production environments.</li>
+<li>Experience with GitOps and ArgoCD.</li>
+<li>Experience implementing AI-assisted operational tooling or automation workflows.&nbsp;</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>What you can look forward to as an Okta employee!</strong></p>
+<ul>
+<li>Amazing <a href=""https://rewards.okta.com/"">Benefits</a></li>
+<li>Making a <a href=""https://www.okta.com/okta-for-good/"">Social Impact</a></li>
+<li>Fostering <a href=""https://www.okta.com/diversity/"">Diversity, Equity, Inclusion and Belonging at Okta&nbsp;</a></li>
+</ul>
+<p>Okta cultivates a dynamic work environment, providing the best tools, technology and benefits to empower our employees to work productively in a setting that best and uniquely suits their needs. Each organization is unique in the degree of flexibility and mobility in which they work so that all employees are enabled to be their most creative and successful versions of themselves, regardless of where they live. Find your place at Okta<a href=""https://www.okta.com/company/careers/""> today! https://www.okta.com/company/careers/</a>.</p>
+<p>Okta is an Equal Opportunity Employer/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws. If reasonable accommodation is needed to participate in the job application or interview process, please use this<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit""> Form</a> to request an accommodation.</p>
+<p>Okta is committed to complying with applicable data privacy and security laws and regulations. For more information, please see our Privacy Policy at <a href=""https://www.okta.com/privacy-policy/"">https://www.okta.com/privacy-policy/</a>.<br><br></p>
+<p>#LI-Hybrid<br><br>#LI-MA1</p>
+<p>P12776_3577800</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in San Francisco Bay Area. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title""> The annual base salary range for this position for candidates located in the San Francisco Bay area is between: </div><div class=""pay-range""><span>$165,000</span><span class=""divider"">&mdash;</span><span>$226,600 USD</span></div></div><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$147,000</span><span class=""divider"">&mdash;</span><span>$202,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8268917?gh_jid=8268917,,165000,226600,USD,yearly,false,false,30,published,2026-10-12,
+"Senior Product Security Engineer, Assessments",fulltime,MongoDB,,,onsite,New York City; Seattle; United States,,"<h3>Who You Are</h3>
+<p>You are a seasoned security professional with a deep passion for uncovering vulnerabilities and improving product security through technical assessments and hands-on penetration testing. You pride yourself on being able to execute sophisticated security tests, identify issues, and implement pragmatic solutions, all while keeping the customer experience central. You enjoy working collaboratively across teams and have the ability to communicate complex technical concepts in a clear, approachable manner.</p>
+<h3>Who We Are</h3>
+<p>The MongoDB Product Security organization is a diverse collection of individuals working together to scale MongoDB’s security, both security of the products themselves and the security features we offer to customers. The team is responsible for assessing the security of our products including<a href=""https://www.mongodb.com/cloud""> MongoDB Atlas Cloud</a>,<a href=""https://www.mongodb.com/products/ops-manager""> Ops Manager</a>,<a href=""https://www.mongodb.com/docs/kubernetes-operator/master/""> Kubernetes Operator</a>, and the MongoDB Server (<a href=""https://www.mongodb.com/products/self-managed/community-edition"">Community</a> and <a href=""https://www.mongodb.com/products/self-managed/enterprise-advanced"">Enterprise</a> editions). Our team provides assurance that new MongoDB products and features are built to meet our customers’ high security needs through rigorous threat modeling, code analysis, and penetration testing.</p>
+<p>The MongoDB Product Security organization works with software engineers to design, implement, and operate systems in a manner that protects our customers and their data. It is a multidisciplinary team that covers product, software, cloud, infrastructure, and operational security concerns.</p>
+<p>The Product Security team:</p>
+<ul>
+<li>Conducts rigorous penetration testing and security assessments of MongoDB products</li>
+<li>Develops and deploys advanced AI tooling and modern automation to enhance assessment efficiency and workflows</li>
+<li>Works closely with Product and Engineering teams to advocate for security best practices and remediate vulnerabilities</li>
+<li>Builds a developer-driven security program where there is tight integration between engineering artifacts, process, and tooling</li>
+<li>Uses software architecture and coding patterns to reduce the impact of security issues</li>
+</ul>
+<h3>Role Responsibilities</h3>
+<p>As a Product Security Engineer specializing in security assessments, your responsibilities will include:</p>
+<ul>
+<li>Leading the evolution of our internal security and assessment processes by leveraging AI-based analysis to enhance threat modeling, penetration testing workflows, and assessment efficiency</li>
+<li>Conducting deep-dive penetration tests and hands-on security assessments of MongoDB products, including architecture reviews, threat modeling, static/dynamic code analysis, and vulnerability exploit verification</li>
+<li>Researching, prototyping, and executing new attack vectors and techniques to strengthen our defensive measures</li>
+<li>Collaborating closely with engineering teams to advocate security best practices and to remediate identified vulnerabilities</li>
+<li>Recommending secure coding patterns, container security measures, and secrets management strategies to strengthen our products</li>
+<li>Partnering with product development teams to ensure secure delivery across cloud environments, applications, and systems</li>
+<li>Coordinating closely with the red team and detection functions and processes to address potential security incidents or implement new defensive or monitoring capabilities</li>
+</ul>
+<h3>Requirements</h3>
+<ul>
+<li>7+ years of experience in application security, product security or penetration testing roles, including manual and automated approaches</li>
+<li>Proven expertise in product security assessment techniques such as threat modeling, penetration testing, red teaming, and secure code reviews</li>
+<li>Some programming and scripting skills, with familiarity in one or more languages such as Python or Golang</li>
+<li>Hands-on experience with one or more major cloud providers (AWS, GCP, Azure)</li>
+<li>Experience leading threat modeling workshops and discussing security issues with engineers</li>
+<li>Comfortable explaining and communicating technical concepts and findings to both technical and non-technical audiences</li>
+<li>Demonstrated ownership of security initiatives, with the ability to deliver results autonomously or collaboratively</li>
+<li>Working knowledge of large-scale distributed systems and container technologies (e.g., Kubernetes, Docker)</li>
+<li>Knowledge of security tools and frameworks for cloud and application security</li>
+</ul>
+<h3>Success in This Role Looks Like</h3>
+<ul>
+<li>Driving improvements in MongoDB’s product security through end-to-end ownership of security assessments</li>
+<li>Guiding and mentoring the team through the technological evolution of our security assessment processes using modern AI capabilities</li>
+<li>Proactively uncovering vulnerabilities and presenting actionable recommendations to engineering teams</li>
+<li>Building trust and establishing yourself as a key security partner within the organization</li>
+<li>Growing MongoDB’s security capabilities and contributing to innovative solutions that enhance customer trust and product robustness</li>
+</ul>
+<h3>About MongoDB</h3>
+<p>MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.</p>
+<p>With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.</p>
+<p>Our compass at MongoDB is our <a href=""https://www.mongodb.com/company"">Leadership Commitment,</a> guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.&nbsp;</p>
+<p>To drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. <a href=""https://www.mongodb.com/company/blog/culture/employee-benefits-that-make-a-difference-at-mongodb"">From employee affinity groups, to fertility assistance and a generous parental leave policy</a>, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys.<a href=""https://www.mongodb.com/blog/channel/culture""> Learn more about what it’s like to work at MongoDB</a>, and help us make an impact on the world!</p>
+<p>MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.</p>
+<p>MongoDB, Inc. provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type and makes all hiring decisions without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.</p>
+<p>Req ID: 3273577529</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>MongoDB’s base salary range for this role is posted below. Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience, qualifications, and work location. Salary is one part of MongoDB’s total compensation and benefits package. Other benefits for eligible employees may include: equity, participation in the employee stock purchase program, flexible paid time off, 20 weeks fully-paid gender-neutral parental leave, fertility and adoption assistance, 401(k) plan, mental health counseling, access to transgender-inclusive health insurance coverage, and health benefits offerings. Please note, the base salary range listed below and the benefits in this paragraph are only applicable to U.S.-based candidates.</p></div><div class=""title"">MongoDB’s base salary range for this role in the U.S. is:</div><div class=""pay-range""><span>$126,000</span><span class=""divider"">&mdash;</span><span>$248,000 USD</span></div></div></div>",https://www.mongodb.com/careers/job/?gh_jid=8268264,,126000,248000,USD,yearly,false,false,30,published,2026-10-12,
+"Product Manager, Radar",fulltime,Stripe,,,remote,"San Francisco, Seattle, New York, US-Remote",United States,"<h2><strong>About the team</strong></h2>
+<p>Radar helps businesses prevent fraud and abuse without getting in the way of legitimate customers. We combine machine learning powered by Stripe’s global network with intuitive dashboard experiences and developer APIs, to give our users comprehensive controls and insights to protect their business against threats ranging from payment fraud and card testing to bot and free trial abuse.&nbsp;</p>
+<p>Fraud doesn’t stand still, and it isn’t limited to checkout. As businesses launch new products and business models, attackers find new ways to exploit them. We obsess about understanding those attacks, identifying defenses that work, and making sophisticated fraud prevention simple for the businesses that depend on us to help them protect and grow their revenue with confidence.</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>As a product manager on the Radar team, you’ll help customers, developers, and partners bring fraud prevention naturally into the systems and workflows they rely on. You’ll shape products that make fraud management feel effortless, connecting Radar’s capabilities to the tools and experiences our users build and run.</p>
+<p>You’ll work at the intersection of customer needs and commercial opportunities to shape what we build and how we bring it to market. Working closely with engineering, data science, design, and go-to-market teams, you’ll build products and relationships that deliver lasting value to customers and partners. You’ll connect technical decisions to commercial outcomes while maintaining a high bar for reliability, craft, and the details that make complex products feel simple.</p>
+<h2><strong>Responsibilities</strong></h2>
+<ul>
+<li>Develop a deep understanding of the payments and fraud landscape, how businesses manage risk, and the systems and workflows they rely on.</li>
+<li>Work directly with customers, developers, and partners to uncover unmet needs, understand integration challenges, and identify opportunities to build broadly useful products.</li>
+<li>Develop and communicate a clear product strategy and roadmap, prioritizing opportunities based on user impact, technical feasibility, and business value.</li>
+<li>Partner closely with engineering and data science to turn sophisticated fraud control and monitoring capabilities into reliable APIs, intuitive tools, and well-crafted developer experiences.</li>
+<li>Drive product development from ideation through launch, setting the pace, scoping thoughtfully, prioritizing ruthlessly, and executing with rigor.</li>
+<li>Collaborate deeply with sales, marketing, and partnerships teams to identify opportunities, validate demand, and drive the adoption of new experiences.</li>
+<li>Work with customers and partners through early implementations, using hands-on feedback to improve documentation, onboarding, and the path from initial evaluation to production use.</li>
+<li>Own metrics for integration success, adoption, retention, revenue, and user value; use results to guide product and commercial decisions and communicate progress.</li>
+<li>Communicate clearly with internal and external stakeholders about priorities, trade-offs, progress, and results, building alignment across teams you don’t directly manage.</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>8+ years of Product Management experience</li>
+<li>Highly analytical, with a rigorous approach to quantitative and qualitative evidence. You’re comfortable digging into data, writing SQL when needed, and connecting product decisions to user and business outcomes.</li>
+<li>Scrappy and resourceful, with experience taking products from zero to one. You thrive in early-stage environments, test ideas quickly, and turn what you learn into products that scale.</li>
+<li>Strong commercial and business acumen. You understand how customer needs, market dynamics, and product differentiation translate into adoption and durable business value.</li>
+<li>Proven cross-functional leadership, including experience partnering with B2B sales teams on customer discovery, technical evaluation, and commercialization.</li>
+<li>Experience shipping Dashboard and API products, with empathy for end users and developers alike.&nbsp;</li>
+<li>Experience developing pricing and monetization models for B2B products.</li>
+<li>Technical fluency to go deep with engineers on APIs, system architecture, and integration trade-offs, and to explain those decisions clearly to customers.</li>
+<li>Strong written and verbal communication skills, with a talent for distilling complex user problems into precise, actionable framing.</li>
+<li>An ownership mindset and a high bar for product quality. You do what it takes to solve user problems and care deeply about the details of the experience.</li>
+</ul>
+<h3><strong>Preferred qualifications</strong></h3>
+<ul>
+<li>Experience building fraud prevention, risk, security, or ML powered products.</li>
+<li>Experience building developer platforms and working with integration partners, including navigating technical dependencies and high-stakes external relationships.</li>
+</ul>
+<p>&nbsp;</p>",https://stripe.com/jobs/search?gh_jid=7983854,,,,,,false,false,30,published,2026-10-06,
+"Software Engineer, Staff: Applied AI, Science & Engineering",fulltime,Anthropic,,,onsite,"New York City, NY; San Francisco, CA; Seattle, WA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h3 class=""heading""><strong>About the role</strong></h3>
+<p>At Anthropic, we're building AI systems that are safe, beneficial, and transformative. Our mission is to develop AI that benefits humanity, and we believe the most powerful capabilities emerge when we thoughtfully bridge the gap between research breakthroughs and real-world applications.</p>
+<p>Claude is getting good at research. Given a well-posed problem, it can read the literature, write and run simulations, analyze results, and iterate on a design across physics, materials, chemistry, and engineering. But most of the hardest problems in science and engineering aren't well-posed. They live inside companies and labs with their own data, tools, constraints, and experts, and progress depends on turning all of that into work a model can actually do and check.</p>
+<p>Our Applied AI, Science &amp; Engineering team takes Claude to the scientists and engineers working on hard problems in energy, materials, hardware design, and other physical-world fields. We build the tools&nbsp; Claude needs to do real research and engineering work. Mostly that means software: the agent harnesses, integrations, evaluations, and working processes that turn a partner's problem into something Claude can make progress on and validate. We find real-world problems and test what we build through partner engagements, then feed our learnings back to our research and product teams. It's early, and the engineers who join now will shape how Claude gets applied to science and engineering.</p>
+<p>This is an engineering role first. You'll spend real time with domain experts, become the person who knows how to get Claude working in their field, and prototype quickly alongside them. Most of your time, though, goes into building and hardening the systems that make that work repeatable, not into writing recommendations or configuring someone else's product. A science or engineering background is a big plus, but what matters most is that you can earn the trust of expert researchers, turn a fuzzy problem into something concrete and checkable, and ship.</p>
+<h3 class=""heading""><strong>Responsibilities</strong></h3>
+<ul>
+<li style=""line-height: 2;"">Build the agent harnesses and research loops that let Claude carry a problem from literature review through hypothesis generation, simulation, analysis, and design iteration</li>
+<li style=""line-height: 2;"">Connect scientific computing and simulation tools (finite element, CFD, electromagnetic, or molecular modeling codes, for example) so Claude can drive them reliably and at scale</li>
+<li style=""line-height: 2;"">Design and build evaluations that tell us whether Claude's work is actually right, and be honest about where it isn't</li>
+<li style=""line-height: 2;"">Sit with scientists and engineers at partner organizations to learn their problem, data, tools, and constraints, and turn open-ended questions into well-specified, verifiable tasks with clear success criteria</li>
+<li style=""line-height: 2;"">Prototype with partners, ship pilots into their workflows, and cut anything that doesn't move the problem forward</li>
+<li style=""line-height: 2;"">Turn what works in one engagement into shared tools, reusable components, and documented processes the next one can start from</li>
+<li style=""line-height: 2;"">Be the technical voice on how Claude performs on science and engineering work, explaining results, limits, and tradeoffs clearly to researchers, engineering leads, and non-technical stakeholders alike</li>
+<li style=""line-height: 2;"">Partner with our research and product teams to share where models fall short on science and engineering work, and help shape what comes next</li>
+</ul>
+<h3 class=""heading""><strong>You may be a good fit if you</strong></h3>
+<ul>
+<li style=""line-height: 2;"">Have 8+ years of experience building software, with strong engineering fundamentals and comfort across the stack, from data pipelines to tooling to quick interfaces</li>
+<li style=""line-height: 2;"">Have built real systems with large language models, including agents, tool use, or evaluations</li>
+<li style=""line-height: 2;"">Have worked on technical problems in a science or engineering field, such as physics, materials, chemistry, or electrical or mechanical engineering</li>
+<li style=""line-height: 2;"">Have a track record of zero-to-one work in startup or startup-like environments\</li>
+<li style=""line-height: 2;"">Can work directly with expert users, understand their workflows deeply, and still keep the focus on building the right system rather than the one first requested</li>
+<li style=""line-height: 2;"">Have good judgment about what can and can't be verified, and are comfortable saying a result isn't good enough yet</li>
+<li style=""line-height: 2;"">Bring high agency, pick up new domains quickly, and hold strong opinions loosely</li>
+<li style=""line-height: 2;"">Communicate clearly with researchers, engineers, and external partners, and care about the societal impacts of your work</li>
+</ul>
+<h3 class=""heading""><strong>Strong candidates may also have</strong></h3>
+<ul>
+<li style=""line-height: 2;"">An advanced degree or research experience in a physical science or engineering field</li>
+<li style=""line-height: 2;"">Hands-on experience with scientific computing and simulation, numerical methods, or optimization</li>
+<li style=""line-height: 2;"">Experience in industrial R&amp;D, a national lab, or a deep-tech company in areas like energy, materials, manufacturing, or hardware</li>
+<li style=""line-height: 2;"">Experience building alongside customers or technical partners, for example in forward-deployed, applied AI, or solutions engineering roles, ideally where you also owned the software that came out of it</li>
+<li style=""line-height: 2;"">Experience with ML research, RL environments, or evaluation design</li>
+</ul>
+<h3 class=""heading""><strong>Candidates need not have</strong></h3>
+<ul>
+<li>
+<p>100% of the skills listed above</p>
+</li>
+<li>
+<p>Formal certifications or education credentials</p>
+</li>
+<li>
+<p>Expertise in every scientific domain we work in</p>
+</li>
+<li>
+<p>Direct machine learning or AI research experience</p>
+</li>
+</ul>
+<p><strong>Deadline to apply:</strong> None. Applications will be reviewed on a rolling basis.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$405,000</span><span class=""divider"">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5444766008,,405000,485000,USD,yearly,false,false,30,published,2026-10-06,
+"Sr. Staff Product Manager, Ads Quality Ranking",fulltime,Pinterest,,,onsite,"Palo Alto, CA, US; Seattle, WA, US",,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p>The Ads Quality team helps Pinners move from inspiration to action by showing the right ad at the right time.&nbsp; We are at the core of the entire ads system optimizing for Pinner, Advertiser, and Pinterest value.&nbsp; The output of this work will both be highly impactful (driving measurable value for Pinners and Advertisers) and highly visible (your launches will change the way the app looks and feels), and will critically contribute to our mission of helping hundreds of millions of people find the inspiration to create a life they love.&nbsp;</p>
+<p><br><br></p>
+<p>The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.&nbsp; In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams, and PMM and understand&nbsp; the interaction effects of introducing qualitatively different content onto the page, and tradeoff dynamics of the ads marketplace.&nbsp;&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>What you’ll do:&nbsp;</strong></p>
+<ul>
+<li><strong>Own</strong> a vision for new and existing capabilities that help match the right ad to the right Pinner at the right time, and translate problem statements into clear business and technical requirements through focused business requirements documents (BRDs) and product requirement documents (PRDs), including epics, user stories, and acceptance criteria, for your area. Create and maintain a clear, prioritized roadmap and requirements backlog, track requirement status from discovery through GA, and ensure traceability from business goals to shipped features. Plan and deliver a sequenced roadmap, aligning with partner teams on architecture, guardrails, and experimentation so launches drive measurable advertiser and Pinner outcomes. Coordinate changes to well-defined components within back-end ads delivery systems (e.g., parts of retrieval, ranking, pacing/budgeting, auction/bidding, quality/diversity guardrails, conversion visibility, forecasting, modeling, or measurement) to meet product requirements.</li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Partner</strong> day-to-day with engineering, ML, data science/analytics, design, and research to deliver high-quality features; collaborate with PMM, sales, and policy/integrity as needed for launches. Work closely with PM peers across Ads Quality (e.g., retrieval, ranking, pacing/budgeting, measurement/incrementality, integrity) and with PMs on front-end presentation/components (e.g., modules, formats, surfaces) to manage dependencies, define APIs/contracts for your area, align on experiment design and guardrails, and coordinate GTM and feedback loops. Facilitate roadmap and requirements reviews, keep shared artifacts (roadmap, PRDs, dependency trackers) up to date, and proactively surface risks, decisions, and changes.</li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Build</strong> features within our ads bidding and optimization solutions that help advertisers clearly express objectives and align budgets to their business needs, while maintaining a safe, delightful Pinner experience. Deliver scoped improvements from discovery through launch and adoption, instrumenting metrics, writing documentation, and incorporating learnings into subsequent iterations. Define success metrics and acceptance criteria up front, track requirement completion and quality signals post-launch, and use insights to update the roadmap and next set of requirements.</li>
+</ul>
+<p><br><br></p>
+<p><strong>What we’re looking for:</strong></p>
+<ul>
+<li>Minimum 8 years of experience working as a Product Manager, Engineering Manager, Data Scientist, or related role.&nbsp;</li>
+<li>Strong evidence of the ability to review and define new products and strategies with back-end products in an ambiguous space and to execute from ideation, roadmaps, to go-to-market.</li>
+<li>Experience working with Engineering, data, or PMM cross functional teams and a strong ability to empathize with, anticipate the needs of, and effectively collaborate with a diverse set of stakeholders.&nbsp;</li>
+<li>Deep understanding of business metrics and tradeoffs in the contexts of online marketplaces</li>
+<li>Preferred but not required: Experience with Ads Marketplace and/or Ads Formats&nbsp;</li>
+<li>Preferred but not required: Direct experience with and fundamental understanding of ads delivery systems.&nbsp;</li>
+<li>Preferred but not required: Design, run, or analyze marketplace experiments.</li>
+<li>Bachelor’s degree in a relevant field such as Computer Science, or equivalent experience</li>
+</ul>
+<div class=""p-rich_text_section""><strong data-stringify-type=""bold"">We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</strong></div>
+<div class=""p-rich_text_section"">&nbsp;</div>
+<div class=""p-rich_text_section""><strong data-stringify-type=""bold"">In-Office Requirement Statement:</strong></div>
+<div class=""p-rich_text_section"">
+<ul>
+<li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore needs to be in a commutable distance from one of the following offices: San Francisco or Seattle</li>
+</ul>
+</div>
+<p>&nbsp;</p>
+<p>This position is not eligible for relocation assistance.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>#LI-REX</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$230,280</span><span class=""divider"">&mdash;</span><span>$402,990 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=7986197,,230280,402990,USD,yearly,false,false,30,published,2026-10-05,
+"Staff + Software Security Engineer, Labs",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY | Seattle, WA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>Frontier AI is on track to be among the most consequential and most adversarially-targeted technology in the world. The capability curve is steep, the adversaries who want these systems are extremely well-resourced, and the security bar this will eventually require is well beyond where the industry operates today. Incremental hardening alone is not going to close that gap, so we need breakthroughs and a group of people to go find them.</p>
+<p>Security Labs is that team. We run a portfolio of high-risk, high-expected-value security projects: the work that seems impractical until someone optimistic and stubborn enough actually tries it. Projects run on the order of weeks rather than quarters, and each one is either handed off to the Anthropic team that will own it in production or wound down with a writeup of what we learned. We expect a meaningful fraction of our bets not to land.</p>
+<p>This team is intentionally scrappy and ambitious. We're intentionally iterating fast on high-risk research bets and we expect a meaningful fraction not to land. If a 30% project success rate sounds uncomfortable, or uncharted and chaotic territory isn’t both frightening and exciting, this probably isn't the right fit. There are other places in Anthropic Security doing important work with more structure, less risk, and more certain paths to positive outcomes.&nbsp;</p>
+<p>The questions we're trying to answer include:</p>
+<ul>
+<li>Can our core research workflows survive extreme isolation?</li>
+<li>Can we replace trust with cryptographic guarantees?</li>
+<li>Can the models themselves become our most effective security control?</li>
+<li>What would it actually take to defend against a tier-1 state adversary, and how much of that can we build now?</li>
+</ul>
+<p><strong>Who we're looking for. </strong>We're hiring generalists with rare depth. You're a strong software engineer as a baseline, and on top of that you've gone deep in at least one area most engineers don't get near: firmware or hardware security, applied cryptography, OS / kernel / hypervisor internals, formal methods, reverse engineering, or high-assurance and cross-domain systems. You've built things under your own direction, you're comfortable jumping layers when the problem demands it, and you'd rather take a swing at something that might not work than ship the safe incremental thing. You think the trajectory of AI matters a great deal, you're not comfortable with how the security side of it is going by default, and you'd rather be on the inside building the answer than watching from outside.</p>
+<h2>Current Project Areas</h2>
+<p>The portfolio changes as we learn. The kinds of bets currently in flight or queued:</p>
+<ul>
+<li>Standing up a prototype high-assurance research cluster: running real Anthropic training and research workloads under extreme isolation and physical security controls, and finding out exactly where productivity breaks and what we'd need to invent to get it back</li>
+<li>Provable inference: cryptographic verification (zero-knowledge proofs, attestation chains) that a given output came from a specific model running specific code, replacing ""trust us"" with math</li>
+<li>Build hypervisor-isolated microVM workload isolation across the fleet</li>
+<li>Compiling an ML kernel through a formally verified pipeline where every lowering step carries a machine-checked proof of equivalence, making compilation-layer sabotage mathematically detectable</li>
+<li>Regenerating clusters: automation that spins up a purpose-built cell, runs a workload, and tears the whole thing down on a TTL measured in hours, so attacker persistence has an expiry date</li>
+<li>Using Claude itself to drive security work end to end: threat modeling new compute platforms, rewriting critical services to zero external dependencies, running the test equipment that validates what hardware datasheets claim</li>
+</ul>
+<p>Part of your job is deciding what comes next. We hire people we trust to pick good bets, and project selection is owned by the engineers doing the work.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>Own Security Labs projects end to end. You'll scope the bet, build the prototype, run it against real workloads, and bring it to either a hand-off or a documented exit</li>
+<li>Stand up novel security infrastructure fast (isolated clusters, attestation chains, hypervisor and runtime work, verification tooling) optimizing for what we learn rather than for permanence</li>
+<li>Find the receiving team early, bring them along while you build, and hand them something they actually want to own</li>
+<li>Work embedded with research and infrastructure teams (Pretraining, RL, Inference, Compute) to test whether their workflows survive what you're proposing, and document precisely where they don't</li>
+<li>Turn experimental results into short writeups that shape Anthropic's long-term security architecture, and into costed contingency plans we could execute on short notice</li>
+<li>Help pick the next round of bets and influence the industry to get better along the way</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>Genuinely care about where AI is heading and want to work on the security problems that determine whether it goes well. This is the most important thing on this list</li>
+<li>Have real depth in at least one area most software engineers don't touch (e.g. firmware or hardware security, applied cryptography, OS / kernel / hypervisor internals, formal methods and verification, reverse engineering and exploit development, or high-assurance / cross-domain systems)</li>
+<li>Have built and shipped things under your own direction. Maybe you founded a company or research group, maintained an open-source project other people depend on, or shipped research that changed how people in your field work. We weight this far more than where you've worked or for how long</li>
+<li>Have a track record of choosing the problem yourself and seeing it through, rather than only executing a plan someone else handed you</li>
+<li>Are comfortable jumping between domains and layers of the stack when the problem calls for it, and have actually done so</li>
+<li>Have run prototypes or experiments where the goal was answering a hard question rather than shipping a permanent system, including ones that didn't pan out</li>
+<li>Write clearly enough to turn weeks of work into a couple of pages someone can act on</li>
+<li>Change your mind when the evidence says to, and are fine being the least-expert person in a room full of specialists</li>
+<li>Care about defense. Plenty of folks here come from offense and that background is valuable, but what you actually want to spend your time on now is making systems hold up</li>
+<li>Are a strong programmer (Python plus at least one of Rust, Go, or C/C++) and can stand up real infrastructure without that being the interesting part of your week</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>Experience inside airgapped or high-side environments (classified networks, cross-domain solutions, ICS/SCADA, financial trading infrastructure) and the operational realities of working in them</li>
+<li>A background in offensive security, red teaming, or vulnerability research, with calibrated intuitions for which threats actually matter</li>
+<li>Familiarity with ML infrastructure (training pipelines, distributed schedulers, inference serving, accelerator hardware) sufficient for grounded conversations with researchers about what their workloads actually need</li>
+<li>A history of working in environments built around rapid iteration rather than rigid change control: startups, applied research groups, independent consulting, small security shops</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$320,000</span><span class=""divider"">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5440477008,,320000,485000,USD,yearly,false,false,30,published,2026-10-05,
+SaaS Platform and AI Partner Marketing Lead,fulltime,Stripe,,,remote,"San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",United States,"<h2><strong>Who we are </strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h3><strong>About the team</strong></h3>
+<p>The Partner Marketing team extends Stripe’s marketing reach to customers and prospects by educating, engaging and enabling partners, globally, to build market awareness and generate demand for their Stripe solutions and services. We recruit prospective partners and support the on-boarding and growth of existing partners as they build, launch, market, and scale business through the Stripe Partner Ecosystem and the Stripe platform. We partner closely with our global partnerships, GTM partners, marketing, sales, and product teams and serve many different partner types.</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>We’re looking for an experienced, strategic, and results-oriented marketing leader to own Stripe’s global partner marketing strategy for SaaS platform and AI partners. You’ll lead a global team, define the multi-year operating and investment model, build influential relationships with partner and Stripe leaders, and scale programs that drive partner-sourced and partner-attached pipeline, customer activation, and product adoption. This role requires setting a clear long-term direction while leading through others and using performance insights to focus the organization on its highest-impact opportunities.</p>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Set the multi-year vision and global strategy for SaaS platform and AI partner marketing, translating Stripe’s company, marketing, and partnerships priorities into an operating model, investment strategy, and measurable outcomes.</li>
+<li>Lead and develop a high-performing global team of six Partner Marketing professionals across APAC, AMER, and EMEA. Establish clear accountability, build organizational capability, evolve the team as business needs change, and ensure agencies and vendors extend the team effectively.</li>
+<li>Build trusted relationships with partner CMOs and senior Stripe leaders. Develop joint strategies with priority partners and align global and regional teams around shared priorities, investments, and execution.&nbsp;</li>
+<li>Own end-to-end go-to-market strategies for priority partnerships, from market opportunity, audience definition, positioning, and launch through demand generation, sales activation, product adoption, and ongoing growth.&nbsp;</li>
+<li>Use customer, partner, competitive, and market insights to identify ecosystem opportunities, shape Stripe’s SaaS platform and AI partner narrative, and influence broader product and go-to-marketing priorities.&nbsp;</li>
+<li>Build differentiated program benefits for strategic partners and scalable programs for the broader ecosystem, integrating partners into Stripe campaigns, regional initiatives, co-sell motions, events, content, and enablement to drive pipeline, activation, and product adoption.</li>
+<li>Shape joint value propositions, messaging, and customer evidence, and turn successful programs into reusable playbooks that can scale across partners and regions.</li>
+<li>Establish governance for market development funds and other investments, alongside the performance framework, dashboards, and business-review cadence. Use data and financial insight to assess impact, address underperformance, and reallocate resources toward the strongest opportunities.</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p><span style=""font-weight: 400;"">We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</span></p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>15+ years of relevant B2B marketing experience, including substantial experience in partner, ecosystem, channel, or alliances marketing and a strong understanding of partner business models and indirect GTM motions.</li>
+<li>A track record of setting and leading global marketing strategy across regions, translating company priorities into long-term plans, scalable operating models, and measurable business outcomes.</li>
+<li>Experience building, leading, and developing a distributed team of experienced marketers, including setting direction and accountability, coaching talent, and evolving organizational capabilities through change.</li>
+<li>Demonstrated ability to lead complex cross-functional initiatives with a high degree of autonomy, build trusted relationships with partner and internal executives, and align senior stakeholders without relying on direct authority.</li>
+<li>Proven success delivering measurable partner-marketing outcomes and using analytical and financial judgment to manage significant budgets or market development funds, evaluate ROI, and make portfolio trade-offs.</li>
+<li>Excellent written and verbal communication skills, with the judgment to simplify complex issues, articulate a compelling vision, and turn strategy and performance insights into clear executive recommendations and action.</li>
+</ul>
+<h3><strong>Preferred qualifications</strong></h3>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Experience developing marketing strategies for SaaS platform or AI partners in a global, high-growth technology environment.</span></li>
+<li>Experience in payments, financial technology, enterprise software, or an adjacent industry.</li>
+<li>Breadth across partner marketing and adjacent disciplines such as demand generation, product marketing, field marketing, or integrated campaigns.</li>
+<li>Experience managing agencies or vendors across markets and holding them accountable for quality and results.</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8248507,,,,,,false,false,30,published,2026-10-05,
+"Sr Software Engineer, EPD Ads",fulltime,Pinterest,,,remote,"San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",United States,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p>Within the EPD (Engineering, Product, and Design), Ads Engineering teams connects the dots between the aspirations of Pinners and the products offered by our partners. In this role, you will be responsible for developing and executing a vision for the evolution of the machine learning technology stack within Ads.<br><br>We are looking for inquisitive, well-rounded senior Full-stack and backend engineers to join our Monetization Engineering teams. Working closely with product managers, designers, and other engineers, you’ll play an important role in enabling the newest technologies and experiences. You will build robust frameworks &amp; features. You will empower both developers and Pinners alike. You’ll have the opportunity to find creative solutions to thought-provoking problems. Even better, because we covet the kind of courageous thinking that’s required in order for big bets and smart risks to pay off, you’ll be invited to create and drive new initiatives, seeing them from inception through to technical design, implementation, and release.</p>
+<p><strong>What you’ll do:</strong></p>
+<ul>
+<li>Build out full-stack Pinner-facing features to power the future of inspiration on Pinterest</li>
+<li>Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale to support millions of users</li>
+<li>Partner with design, product, and backend teams to build end-to-end functionality</li>
+<li>Put on your Pinner hat to suggest new product ideas and features</li>
+<li>Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop</li>
+<li>Grow as an engineer by working with world-class peers on varied and high impact projects</li>
+</ul>
+<p><strong>What we’re looking for:</strong></p>
+<ul>
+<li>Minimum 4 years of industry full-stack or backend development experience, building consumer or business facing products</li>
+<li>Bachelor’s or Master’s degree in a relevant field such as Computer Science, or equivalent experience</li>
+<li>Proficiency in one or more common backend and frontend tech stacks: e.g. Javascript, React, API, storage, caching and data processing</li>
+<li>Experience in following best practices in writing reliable and maintainable code that may be used by many other engineers</li>
+<li>Ability to keep up-to-date with new technologies to understand what should be incorporated</li>
+<li>Strong collaboration and communication skills</li>
+</ul>
+<p><strong>Relocation Statement:</strong></p>
+<ul>
+<li>This position is not eligible for relocation assistance. Visit our<a href=""https://www.pinterestcareers.com/pinflex/""> PinFlex</a> page to learn more about our working model.</li>
+</ul>
+<p><strong>In-Office Requirement Statement:</strong></p>
+<ul>
+<li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times per month and therefore can be situated anywhere in the Bay Area, Seattle, or New York City.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>#LI-HYBRID&nbsp;<br>#LI-AK7</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$155,584</span><span class=""divider"">&mdash;</span><span>$320,320 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=8231071,,155584,320320,USD,yearly,false,false,30,published,2026-10-05,
+"Software Engineer, AI Infrastructure (Starshield)",fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SOFTWARE ENGINEER, AI INFRASTRUCTURE (STARSHIELD)&nbsp;</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the Starshield constellation. Starshield is the world’s largest US government satellite constellation and is tasked with providing immediate access to critical intelligence and national security data for the US government anywhere on the globe. We design, build, test, and operate all parts of the system – receivers that allow users to connect within minutes, and the software that brings it all together. We’ve only begun to scratch the surface of Starshield's global impact and are looking for best-in-class engineers to help us further our ambitious goals.</p>
+<p>As an engineer focused on Starshield's software and GPU infrastructure, you will design, operate and scale the infrastructure that supports critical national security missions. These positions cover a variety of areas ranging from Site Reliability Engineering, Developer Operations, and GPU platforms. You will develop automation to deploy and manage on-premise compute resources, create highly scalable and maintainable software products, and directly collaborate with engineering across the board.</p>
+<p><strong>RESPONSIBILITIES:&nbsp;</strong></p>
+<ul>
+<li>Manage GPU/CPU infrastructure deployments to Top Secret datacenters</li>
+<li>Manage and provide support for GPU as a service for external customers on bare metal hardware and virtualized platforms</li>
+<li>Design, validate, and productize solutions for AI clusters (100k+ GPU scale)</li>
+<li>Develop automation to deploy and manage on-premise Kubernetes\AI clusters, and operating systems</li>
+<li>Deploy and manage core infrastructure such as databases, monitoring and distributed storage</li>
+<li>Closely collaborate with AI engineers to create highly scalable, operable, and maintainable products</li>
+<li>Engage in and improve the whole lifecycle of services -- from inception and design, through deployment, operation and refinement</li>
+<li>Monitoring and alerting supporting systems to have high availability</li>
+<li>Identify areas for improvement and create innovative solutions that enable high system availability</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in computer science, information systems/IT, or an engineering discipline and 1+ years of professional experience in site reliability engineering or DevOps; OR 3+ years of professional experience in site reliability engineering or DevOps in lieu of a degree</li>
+<li>1+ years of professional experience with Linux operating systems</li>
+<li>Experience with Terraform, Ansible, or other infrastructure tools</li>
+<li>Experience with containerization technologies (i.e. OCI containers, Kubernetes)</li>
+<li>Experience scripting in Bash, Python, or other similar languages</li>
+<li>Development experience in Python, C++, or Go</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>1+ years of experience with Python and Python-based development frameworks</li>
+<li>Experience managing Kubernetes clusters, not just using them</li>
+<li>Knowledge of Linux boot process and systems configuration</li>
+<li>Deep understanding of testing, continuous integration, build, deployment &amp; continuous monitoring</li>
+<li>Understanding of relevant build technologies, such as Bazel and Makefiles</li>
+<li>Focus on performance bottlenecks and performance improvement techniques</li>
+<li>Understanding of distributed databases and data modeling</li>
+<li>Experience with automatically managing thousands of servers (eg: Terraform or Ansible)</li>
+<li>Strong networking knowledge of TCP/IP</li>
+<li>Cloud virtualization experience (as the cloud provider)</li>
+<li>Experience using NVIDIA GPU deployment stacks (Blackwell/Rubin)</li>
+<li>Excellent communications skills with the ability to communicate with customers, peers, management etc. in both formal and informal situations</li>
+<li>Active Top Secret, Top Secret SCI, or DOE Level Q clearance</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed</li>
+<li>Must be willing to travel domestically and globally in the future when needed</li>
+<li>This position requires successfully obtaining and maintaining a Top Secret Security Clearance as a condition of employment. While the clearance may not be immediately necessary upon hire, we encourage you to initiate the application process promptly upon accepting this offer. Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role. Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 1: $125,000.00 - $165,000.00<br>Level 2: $145,000.00 - $200,000.00</p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p>
+<p>Those with an active clearance will receive a 10% differential, up to an additional $20,000 annually, once officially briefed into a classified program.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002,,,,,,false,false,30,published,2026-10-01,
+"Sr. Software Engineer, AI Infrastructure (Starshield)",fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SOFTWARE ENGINEER, AI INFRASTRUCTURE (STARSHIELD)&nbsp;</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy the Starshield constellation. Starshield is the world’s largest US government satellite constellation and is tasked with providing immediate access to critical intelligence and national security data for the US government anywhere on the globe. We design, build, test, and operate all parts of the system – receivers that allow users to connect within minutes, and the software that brings it all together. We’ve only begun to scratch the surface of Starshield's global impact and are looking for best-in-class engineers to help us further our ambitious goals.</p>
+<p>As an engineer focused on Starshield's software and GPU infrastructure, you will design, operate and scale the infrastructure which supports critical national security missions. These positions cover a variety of areas ranging from Site Reliability Engineering, Developer Operations, and GPU platforms. You will develop automation to deploy and manage on-premise compute resources, create highly scalable and maintainable software products, and directly collaborate with engineering across the board.</p>
+<p><strong>RESPONSIBILITIES:&nbsp;</strong></p>
+<ul>
+<li>Manage GPU/CPU infrastructure deployments to Top Secret data centers</li>
+<li>Manage and provide support for GPU as a service for external customers on bare metal hardware and virtualized platforms</li>
+<li>Design, validate, and productize solutions for AI clusters (100k+ GPU scale)</li>
+<li>Develop automation to deploy and manage on-premise Kubernetes\AI clusters, and operating systems</li>
+<li>Deploy and manage core infrastructure such as databases, monitoring and distributed storage</li>
+<li>Closely collaborate with AI engineers to create highly scalable, operable, and maintainable products</li>
+<li>Engage in and improve the whole lifecycle of services -- from inception and design, through deployment, operation and refinement</li>
+<li>Monitoring and alerting supporting systems to have high availability</li>
+<li>Identify areas for improvement and create innovative solutions that enable high system availability</li>
+<li>Mentor and train junior engineers</li>
+<li>As a senior engineer you must lead the team to technical excellence – your decisions guide the team</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in computer science, information systems/IT, or an engineering discipline and 5+ years of professional experience with Linux operating systems; OR 7+ years of professional experience in software, DevOps, or site reliability engineering in lieu of a degree</li>
+<li>5+ year of experience with Kubernetes</li>
+<li>5+ year of experience managing Linux operating systems</li>
+<li>Experience with Terraform, Ansible, or other infrastructure tools</li>
+<li>Experience with containerization technologies (i.e. OCI containers, Kubernetes)</li>
+<li>Experience scripting in Bash, Python, or other similar languages</li>
+<li>Development experience in Python, C++, or Go</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>5+ years of experience with Python and Python-based development frameworks</li>
+<li>Experience managing Kubernetes clusters, not just using them</li>
+<li>Knowledge of Linux boot process and systems configuration</li>
+<li>Deep understanding of testing, continuous integration, build, deployment &amp; continuous monitoring</li>
+<li>Understanding of relevant build technologies, such as Bazel and Makefiles</li>
+<li>Focus on performance bottlenecks and performance improvement techniques</li>
+<li>Understanding of distributed databases and data modeling</li>
+<li>Experience with automatically managing thousands of servers (eg: Terraform or Ansible)</li>
+<li>Strong networking knowledge of TCP/IP</li>
+<li>Cloud virtualization experience (as the cloud provider)</li>
+<li>Experience using NVIDIA GPU deployment stacks (Blackwell/Rubin)</li>
+<li>Excellent communications skills with the ability to communicate with customers, peers, management etc. in both formal and informal situations</li>
+<li>Active Top Secret, Top Secret SCI, or DOE Level Q clearance</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed</li>
+<li>Must be willing to travel domestically and globally in the future when needed</li>
+<li>This position requires successfully obtaining and maintaining a Top Secret Security Clearance as a condition of employment. While the clearance may not be immediately necessary upon hire, we encourage you to initiate the application process promptly upon accepting this offer. Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role. Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $165,000.00 - $270,000.00</p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p>
+<p>Those with an active clearance will receive a 10% differential, up to an additional $20,000 annually, once officially briefed into a classified program.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8861751002?gh_jid=8861751002,,,,,,false,false,30,published,2026-10-01,
+Staff Product Designer - Okta Identity Governance,fulltime,Okta,,,onsite,"Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>At Okta, we're building a world where anyone can safely use any technology, and we're specifically focused on protecting the future of work. We bring simple and secure access to people and organizations everywhere, promising to not only protect the identities of our customers' workforce and users, but to ask, “what more can we make possible?” This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.</p>
+<p>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p>
+<p>We are looking for a talented Staff Product Designer who can help shape Okta’s expansive product portfolio by bringing exceptional craft and fresh perspective to the world of identity and security.</p>
+<p><strong>Finer print</strong></p>
+<p>You will be designing the user experience for <strong>Okta Identity Governance</strong>. Large companies need to know who should have access to what and prove it to auditors. We build the tools for requesting, reviewing, and managing that access. At our customers' scale, one review can involve the whole company. Making that feel simple and intuitive is your job.</p>
+<p>&nbsp;</p>
+<p><strong>What you will do</strong></p>
+<ul>
+<li>Own the long-term design strategy for your product area, shaping where it goes across multiple releases, not just the roadmap in front of you.</li>
+<li>Partner with design leadership to define the patterns and standards other designers build on, and raise the quality bar in your area.</li>
+<li>Lead through influence, aligning product, engineering, research, and content partners around a direction without relying on authority.</li>
+<li>Design end-to-end journeys that span the Okta portfolio and multiple personas: IT and security admins, compliance owners, resource owners, approving managers, and end users.</li>
+<li>Bring a systems-thinking lens, connecting user insights to business goals to create experiences that keep millions of users safe every day.</li>
+<li>Facilitate co-creation workshops with Product Management and Engineering to frame opportunities and shape what's worth building.</li>
+<li>Mentor senior designers by guiding them on their projects and supporting their growth and career development.</li>
+<li>Present ideas and concepts to adjacent teams and senior leadership to drive alignment and influence product decisions.</li>
+<li>Advocate and encourage thoughtful use of AI for researching, brainstorming, iterating on potential solutions, prototyping, and collaborating with team members.</li>
+</ul>
+<p><strong>What we are looking for</strong></p>
+<ul>
+<li>You have experience leading cross-discipline teams and see design as a partner with PM and Engineering in shaping strategic and operational product and UX outcomes.</li>
+<li>You move easily between big-picture thinking and detail, and create clarity in ambiguity for your team and partners, not just yourself.</li>
+<li>You have the heart of a teacher and can help mentor and train people.</li>
+<li>You are a thought leader, undertaking explorations into new technologies and territories while also delivering practical designs.</li>
+<li>You are passionate about crafting and sharing product and design UX principles to help teams deliver cohesive user experiences.</li>
+<li>You work AI into your design process — building tools and reusable prompts — and you vet its output for accuracy, design system fit, and usability before it ships.</li>
+<li>You keep user goals at the heart of your solutions, building and sharing empathy to deeply understand people's needs, while balancing business objectives and engineering considerations.</li>
+<li>You are comfortable owning all stages of design within a given product area.</li>
+<li>You showcase storytelling skills to communicate your design ideas to a variety of stakeholders.</li>
+<li>Your portfolio will show that you've worked on complex and challenging technical projects across all aspects of the design process (generative and evaluative research, discovery, interaction design, information architecture, visual design, etc.)</li>
+<li>You share our values, and work in accordance with those values.</li>
+</ul>
+<p><strong>Qualifications</strong></p>
+<ul>
+<li>Degree in a related field or relevant work experience as a Product Designer or UX Designer.</li>
+<li>Proficient in Figma or similar design tools.</li>
+<li>At least a basic understanding of HTML, CSS, and JavaScript.</li>
+<li>A digital portfolio showing depth across a variety of projects, including work that shipped and was used in real products. (Portfolio link required when applying.)</li>
+<li>7+ years of experience as Product Designer</li>
+</ul>
+<p>**This person must attend in person orientation the first week of employment in either San Francisco or Chicago.<br>**This person must go into the office 2 days a week.&nbsp;</p>
+<p>#LI-MM<br>#LI-Hybrid</p>
+<p>P25932_3568279</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$156,000</span><span class=""divider"">&mdash;</span><span>$215,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8247059?gh_jid=8247059,,156000,215000,USD,yearly,false,false,30,published,2026-10-01,
+Embedded software automation Engineer,fulltime,Axon,,,onsite,"Seattle, Washington, United States",,"<div class=""content-intro""><h4><strong>Join Axon and be a Force for Good.</strong></h4>
+<p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.<br><br>Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.</p></div><h4><br>Your Impact</h4>
+<p>As a senior engineer on Axon’s Connected Devices Cloud team, you will drive the architecture and evolution of cloud services that power the next generation of connected devices for first responders. You live and breathe highly-available, low-latency systems and excel at turning complex, data-intensive challenges into elegant, reliable solutions. Your technical leadership will influence multiple teams, and your passion for our mission will shape products that truly matter in the field. You love working with the latest open source technologies, and can leverage your system design skills to make the right technical decisions on a system that needs to be bullet-proof.<br><br>Not only can you drive decisions among competing engineering trade-offs, your empathy with customers allows you to intuit innovative solutions for our customer problems. You will be working closely with product managers and designers to ensure we are building the right solution for our customers. You also enjoy mentoring other engineers, and love to be a hands-on teacher helping to up level the engineers around you.<br><br>Join us to work with a passionate, mission-driven group of folks who want to positively impact the lives of first responders and those that they serve.</p>
+<h4><strong>What You’ll Do</strong></h4>
+<p>Location: Seattle, WA<br>Reports to: Engineering Manager<br>Direct reports: 0</p>
+<ul>
+<li><strong>Lead system design &amp; architecture</strong> for large-scale, Kubernetes-based services, owning decisions on deployment patterns, auto-scaling, resource orchestration, and operational automation.</li>
+<li><strong>Set the technical bar</strong>: write well-tested, maintainable code; conduct rigorous code and design reviews; and champion engineering best practices across Axon.</li>
+<li><strong>Guide cross-team initiatives: </strong>facilitating design/spec reviews, mentoring engineers, and driving pillar-wide improvements in reliability, performance, and operational efficiency.</li>
+<li><strong>Own availability &amp; performance</strong>: shape service capacity planning, resource tuning (CPU/memory), SLO/SLA definition, and resilience patterns for mission-critical workloads.</li>
+<li><strong>Advance our DevOps stack</strong>: evolve secure, repeatable CI/CD pipelines with ArgoCD, Terraform, and Kubernetes; and integrate robust observability.</li>
+<li><strong>Collaborate deeply</strong> with Product, Design, and partner engineering groups to craft integrated solutions that delight customers in public safety and beyond.</li>
+<li><strong>Act as a culture carrier: </strong>model growth mindset, inclusive collaboration, and relentless pursuit of Axon’s mission to Protect Life, while leveraging modern AI tools such as Cursor, GitHub Copilot, and ChatGPT to accelerate development workflows, enhance productivity, and support decision‑making, documentation, and problem‑solving.</li>
+</ul>
+<h3><strong>What You Bring</strong></h3>
+<h4><strong>Required Skills</strong></h4>
+<ul>
+<li>Bachelor’s degree in Computer Science, Engineering, or related field.</li>
+<li>6+ years designing, building, and operating distributed, highly-available cloud systems.</li>
+<li>Proven mastery of backend service development in managed languages such as Go, Java, Scala, or C#.</li>
+<li>Hands-on expertise with Kubernetes, Docker, and at least one IaC tool (Terraform preferred).</li>
+<li>Deep knowledge of SQL and/or NoSQL datastores and data-intensive system patterns.</li>
+<li>Demonstrated ability to influence technical direction across multiple teams and mentor senior engineers.</li>
+</ul>
+<h4><strong>Preferred Qualification</strong></h4>
+<ul>
+<li>Production experience with ArgoCD, and k8s autoscaling strategies.</li>
+<li>Track record of driving CI/CD excellence and secure software supply-chain practices.</li>
+<li>Familiarity with connected-device ecosystems or edge-to-cloud data pipelines.</li>
+<li>Strong communication skills and the discernment to balance innovation with pragmatic delivery.</li>
+</ul>
+<h4><strong>Benefits that Benefit You</strong></h4>
+<ul>
+<li>Competitive salary and 401k with employer match</li>
+<li>Discretionary time off</li>
+<li>Paid parental leave for all</li>
+<li>Medical, Dental, Vision plans</li>
+<li>Fitness Programs</li>
+<li>Emotional &amp; Development Programs</li>
+<li>And yes, we have snacks in our offices</li>
+</ul>
+<p><strong>The Pay:&nbsp;</strong></p>
+<p><em>The Pay: Axon is a total compensation company, meaning compensation is made up of base pay, bonus, and stock awards. The starting base pay for this role is between USD 141,000 in the lowest geographic market and USD 225,600 in the highest geographic market. The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business needs, geographic market, and often a combination of all these factors. Our benefits offer an array of options to help support you physically, financially and emotionally through the big milestones and in your everyday life. To see more details on our benefits offerings please visit <a href=""http://www.axon.com/careers/benefits"">www.axon.com/careers/benefits</a>.</em></p>
+<p>&nbsp;</p>
+<p><span class="" WLN2 "">This role is based out of our Seattle office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.</span></p>
+<p><em>Benefits listed herein may vary depending on the nature of your employment and the location where you work.</em></p>
+<p>&nbsp;</p>
+<p>#LI-Hybrid</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Axon is a total compensation company, meaning compensation is made up of base pay, bonus, and stock awards. The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business needs, geographic market, and often a combination of all these factors. Our benefits offer an array of options to help support you physically, financially and emotionally through the big milestones and in your everyday life. To see more details on our benefits offerings please visit <a href=""https://www.axon.com/careers"" target=""_blank"">https://www.axon.com/careers</a>.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$141,000</span><span class=""divider"">&mdash;</span><span>$225,600 USD</span></div></div></div><div class=""content-conclusion""><p>Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.</p>
+<p>Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</p>
+<p><strong>Important Notes</strong></p>
+<p><em>The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.</em></p>
+<p><em>Some roles may also require legal eligibility to work in a firearms environment.</em></p>
+<p><em>We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;<strong data-stringify-type=""bold""><a class=""c-link c-link--underline"" href=""mailto:axongreenhousesupport@axon.com"" target=""_blank"" data-stringify-link=""mailto:axongreenhousesupport@axon.com"" data-sk=""tooltip_parent"">axongreenhousesupport@axon.com</a></strong>&nbsp;or via our&nbsp;<a class=""c-link c-link--underline"" href=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" target=""_blank"" data-stringify-link=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" data-sk=""tooltip_parent"">Axon Privacy Web Form</a>. For more information, please see the Your California Privacy Rights section of our&nbsp;<a class=""c-link c-link--underline"" href=""https://www.axon.com/candidateprivacypolicy"" target=""_blank"" data-stringify-link=""https://www.axon.com/candidateprivacypolicy"" data-sk=""tooltip_parent"">Applicant and Candidate Privacy Notice.</a></em></p>
+<p><em>Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.</em></p>
+<p><em>We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com. </a>&nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.</em></p>
+<p>Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at <a href=""https://www.axon.com/careers"">https://www.axon.com/careers</a>. &nbsp;If you receive a suspicious offer or outreach from an email address that is not <strong>@axon.com</strong>, or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com</a>.</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/axon/jobs/7750157003,,141000,225600,USD,yearly,false,false,30,published,2026-09-30,
+"Software Engineer, Machine Learning (All Levels / All Teams)",fulltime,DoorDash USA,,,onsite,"Sunnyvale, CA; San Francisco, CA; Seattle, WA; New York, NY",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h1><strong>About the Role</strong></h1>
+<p>DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally! We are looking for Software Engineers, Machine Learning to build and maintain a large scale 24x7 global infrastructure system that powers DoorDash's 3-sided marketplace of Consumers, Merchants and Dashers.</p>
+<p>As a Software Engineer, Machine Learning, you’ll be conceptualizing, designing, implementing, and validating algorithmic improvements to the catalog system and our product knowledge graph at the heart of our fast-growing grocery and retail delivery business.&nbsp; You will use our robust data and machine learning infrastructure to implement new ML solutions to make our product knowledge graph accurate, standardized, semantically rich, easily discoverable, and extensible. We’re looking for someone with a command of production-level machine learning and experience with solving end-user problems who enjoys collaborating with multi-disciplinary teams.</p>
+<p>This role is hybrid with some in-office time expected and will report to an Engineering Manager.&nbsp;<span style=""font-weight: 400;""><br></span></p>
+<h1><strong>You're excited about this opportunity because you will...</strong></h1>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Develop advanced machine learning models to improve ads efficiency and quality.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Design and build optimization algorithms for budget pacing and automated bidding to achieve various advertising goals.&nbsp;</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Establish a data-driven framework to understand how the bid density and market competitiveness would affect advertising value and platform revenue.&nbsp;</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Develop new data solutions (eg. embeddings and consumer profiles) to target the relevant audience.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Be responsible for the end-to-end ML lifecycle, including ideation, offline model training, online shadowing/deployment, experimentation, and post-launch monitoring/measurement.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Build and extend the current data/ML infrastructure to empower Ads data applications including data analysis, ML modeling, and experimentation.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Scale our systems and services to fuel the growth of our business.</span></li>
+</ul>
+<h1><strong>We're excited about you because you have...</strong></h1>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">M.S., or PhD. in a technical field such as computer science, mathematics, statistics, physics or equivalent.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">3+ years ML industry experience with a solid understanding of machine learning algorithms and fundamentals.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Experience building data/feature engineering pipelines at scale using Pyspark and Snowflake SQL.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Experience with building machine learning systems in production by using frameworks such as PyTorch, Keras, lightgbm, scikit-learn, Spark ML, or related.</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Experiences in any of the following areas are preferred but not required:</span></li>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Online advertising</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Search relevance &amp; ranking</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Recommendation system</span></li>
+</ul>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation<br></strong></span></p>
+<p>The successful candidate's starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions.&nbsp; Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul>
+<p><strong>The national base pay ranges for this position within the United States, including Illinois and Colorado.</strong></p></div><div class=""title"">I4</div><div class=""pay-range""><span>$137,100</span><span class=""divider"">&mdash;</span><span>$201,600 USD</span></div></div><div class=""pay-input""><div class=""title"">I5</div><div class=""pay-range""><span>$167,800</span><span class=""divider"">&mdash;</span><span>$246,800 USD</span></div></div><div class=""pay-input""><div class=""title"">I6</div><div class=""pay-range""><span>$203,500</span><span class=""divider"">&mdash;</span><span>$299,300 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br><br></strong></p>
+<p>Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only</p>
+<p>We used Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provided Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023.&nbsp; We resumed using Covey Scout for Inbound again on June 29, 2024, and ceased using Covey Scout for Inbound on April 30, 2026.</p>
+<p>The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here:<strong>&nbsp;<a href=""https://getcovey.com/nyc-local-law-144"">https://getcovey.com/nyc-local-law-144</a>.<br></strong><em>Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at <span class=""_80om1qgj _1e0c1nu9"" data-testid=""smart-link-draggable-inline""><span class=""loader-wrapper""><span class=""hover-card-trigger-wrapper"" data-testid=""hover-card-trigger-wrapper""><a class=""_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1 _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw _1di615s3"" href=""https://careersatdoordash.com/recruitment-scam-awareness"" data-testid=""inline-card-resolved-view""><span class=""_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66"" data-testid=""inline-card-icon-and-title""><span class=""_19itglyw _vchhusvi _r06hglyw"">Recruitment Scam Awareness - DoorDash</span></span></a></span></span></span> .</em></p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/5635021,,137100,201600,USD,yearly,false,false,30,published,2026-09-30,
+"Staff Product Designer, Agentic Coding",fulltime,Databricks,,,onsite,"Mountain View, California; San Francisco, California; Seattle, Washington",,"<p data-renderer-start-pos=""1648"">RDQ427R613</p>
+<h2>About Databricks</h2>
+<p>Databricks is the Data and AI company. More than 10,000 organizations worldwide rely on the Databricks Data Intelligence Platform to unify and democratize data, analytics, and AI. As agents move from demos to real production work, Databricks is building the platform that lets enterprises <strong>create, govern, and collaborate with coding agents safely</strong> and at scale.</p>
+<h2>Team &amp; Product</h2>
+<p><strong>Omnigent</strong> is Databricks' platform for building, composing, governing, and sharing AI coding agents. It lets people create and coordinate agents across different model providers and execution environments - from the CLI and IDE to desktop, mobile, and managed enterprise surfaces. Users can watch agents work live, jump in to co-drive or fork a session, and package and share reusable agents.</p>
+<p>This is a rare chance to define and refine interaction patterns at enterprise scale: how people supervise fleets of agents, intervene at the right moment, understand risk, and build trust in autonomous work - starting with coding, review, and exploration workflows. The hard design problem isn't just showing what agents are doing; it's helping people know <strong>when to trust, when to step in, and how to recover when work goes off track</strong> - across a high-density desktop workspace and lightweight mobile moments.</p>
+<p>You'll design for two audiences at once: an open-source community shaping the future of agent workflows, and enterprise teams adopting agents in governed production.</p>
+<h2>Role</h2>
+<p>You'll be the IC design lead for how humans and fleets of agents work together on Omnigent - leading through product strategy, systems thinking, craft, and cross-functional collaboration. You're equally comfortable <strong>shipping small design changes directly in the codebase</strong> and <strong>prototyping your way through big, ambiguous problems</strong> that don't have a spec yet.</p>
+<p>You'll own the design direction across desktop and mobile, partner deeply with engineering and product, and translate the frontier of what agents can do into experiences that feel clear, controllable, trustworthy, and surprisingly effortless.</p>
+<h2>What you'll do</h2>
+<ul>
+<li><strong>Own the desktop and mobile experience for live agent sessions</strong> end to end - from strategy and interaction models to visual polish and shipped detail. Shape the high-density orchestration workflows on desktop and the lightweight monitoring, review, approval, and intervention moments on mobile.</li>
+<li><strong>Design directly in the codebase</strong> for well-scoped changes, working alongside engineers to ship real improvements rather than handing off static mocks.</li>
+<li><strong>Use prototypes as a primary thinking tool.</strong> For large, vague problems, build interactive prototypes to explore, de-risk, and align the team on a direction.</li>
+<li><strong>Invent the interaction language for agentic work:</strong> real-time multi-agent sessions, watch/co-drive/fork flows, human-in-the-loop approvals, agent status and transparency, error and recovery states, and trust.</li>
+<li><strong>Define durable UX principles and interaction frameworks</strong> for agent collaboration, approvals, observability, and recovery that other teams reuse across Omnigent surfaces.</li>
+<li><strong>Drive cross-platform consistency</strong> with a strong, scalable design system spanning desktop and mobile.</li>
+<li><strong>Ground decisions in evidence</strong> - use research instincts and real usage to pressure-test ideas and know what to build next.</li>
+</ul>
+<h2>What we're looking for</h2>
+<ul>
+<li><strong>A builder-designer who works fluently with AI tools.</strong> You can make small design changes directly in a codebase, and you use prototypes - and the agents themselves - to explore larger, ambiguous problems. You regularly use AI tools in your own design and build workflow.</li>
+<li><strong>A portfolio of strong end-to-end craft</strong> - interaction design, visual/UI polish, and design-systems thinking - ideally on developer tools, AI/ML products, enterprise software, or other products for technical users.</li>
+<li><strong>Staff-level scope and impact.</strong> A track record of shipping complex, high-quality developer products and leading design direction on hard problems.</li>
+<li><strong>Self-directed, and comfortable in ambiguity</strong> - you help shape product direction when the path isn't defined.</li>
+<li><strong>A strong collaborator</strong> who raises the level of high-quality critique, clear decision-making, and tight partnership with engineering and product.</li>
+</ul>
+<h2>Nice to have</h2>
+<ul>
+<li>Experience designing coding tools, IDEs, agent frameworks, or developer platforms.</li>
+<li>Familiarity with multi-agent systems, LLM harnesses, or governance/observability tooling.</li>
+</ul>
+<p data-renderer-start-pos=""2729"">&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Zone 1 Pay Range</div><div class=""pay-range""><span>$166,600</span><span class=""divider"">&mdash;</span><span>$229,150 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 Pay Range</div><div class=""pay-range""><span>$158,300</span><span class=""divider"">&mdash;</span><span>$217,700 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 Pay Range</div><div class=""pay-range""><span>$128,400</span><span class=""divider"">&mdash;</span><span>$179,700 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8854693002,,166600,229150,USD,yearly,false,false,30,published,2026-09-29,
+Principal Product Manager,fulltime,SoFi,,,onsite,CA - San Francisco; NY - New York City; WA - Seattle,,"<div class=""content-intro""><p><a href=""https://www.sofi.com/sofi-employee-applicant-privacy-notice/"" target=""_blank""><strong>Employee Applicant Privacy Notice</strong></a></p>
+<p><strong>Who we are:</strong></p>
+<div>
+<p>Shape a brighter financial future with us.</p>
+<p>Together with our members, we’re changing the way people think about and interact with personal finance.</p>
+<p>We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. <strong>Join us to invest in yourself, your career, and the financial world.</strong></p>
+</div></div><p><strong>The Role</strong></p>
+<p>SoFi is looking for a Principal Product Manager to lead one of our most strategic product areas. As a senior individual contributor and product leader, you'll set vision, define strategy, and drive execution on complex, high-impact initiatives that shape how our members borrow, save, spend, invest, and protect their money.</p>
+<p>This role is inherently cross-functional. You will work closely with engineering, design, data science, marketing, operations, finance, risk, legal, compliance, and executive leadership to set strategy, prioritize features, secure resources, and execute. You'll bridge technical and business worlds to drive profitable business growth while managing risk, and you'll influence broader company strategy well beyond the boundaries of your immediate team.</p>
+<p>As a product leader in our organization, you'll be expected to inspire with your vision and roadmap, set ambitious goals, be gritty, and be accountable to results. The specific team and product area will be scoped during the hiring process based on business needs and your background.</p>
+<p><strong>What you’ll do</strong></p>
+<ul>
+<li>
+<p>Own and evolve the product vision, strategy, and multi-year roadmap for your product area.</p>
+</li>
+<li>
+<p>Break vision into phases, prioritize, and drive backlogs for launch with your dedicated engineering teams.</p>
+</li>
+<li>
+<p>Drive platform and product strategy focused on scalability, reliability, security, and regulatory compliance.</p>
+</li>
+<li>
+<p>Partner deeply with engineering to make critical architectural decisions and guide long-term investments.</p>
+</li>
+<li>
+<p>Engage with risk, compliance, legal, and security teams to align product capabilities with regulatory requirements.</p>
+</li>
+<li>
+<p>Define success metrics and rigorously measure performance, member impact, and business outcomes.</p>
+</li>
+<li>
+<p>Lead complex build-vs-buy evaluations, including vendor assessments and technology trade-offs.</p>
+</li>
+<li>
+<p>Lead experiments to validate hypotheses and measure impact on key outcomes like member outcomes, engagement, and revenue.</p>
+</li>
+<li>
+<p>Influence broader company strategy, mentor other product managers, and raise the bar for product craft across the organization.</p>
+</li>
+<li>
+<p>Communicate the vision, strategy, execution plan, and customer impact to all stakeholders, including the highest levels of leadership in the company.</p>
+</li>
+</ul>
+<p><strong>What you’ll need</strong></p>
+<ul>
+<li>
+<p>Bachelor's degree or higher, ideally in a technical, finance, or quantitative field.</p>
+</li>
+<li>
+<p>8+ years of product management experience.</p>
+</li>
+<li>
+<p>Proven track record leading technically complex or highly strategic products at scale.</p>
+</li>
+<li>
+<p>Deep technical fluency and ability to collaborate with engineers, data scientists, and architects on trade-offs and design decisions.</p>
+</li>
+<li>
+<p>Demonstrated ability to balance long-term platform and product investments with near-term delivery needs.</p>
+</li>
+<li>
+<p>Strong cross-functional leadership skills, particularly with engineering, design, data science, security, compliance, legal, and analytics.</p>
+</li>
+<li>
+<p>Exceptional written and verbal communication skills, with the ability to simplify complexity for diverse stakeholders and present to C-level leadership.</p>
+</li>
+<li>
+<p>Experience owning end-to-end product delivery and P&amp;L or key business outcomes.</p>
+</li>
+<li>
+<p>Comfort navigating ambiguity, trade-offs, and evolving constraints in a fast-paced environment.</p>
+</li>
+</ul>
+<p><strong>Nice to have</strong></p>
+<ul>
+<li>
+<p>MBA or advanced degree in a technical, business, or quantitative field.</p>
+</li>
+<li>
+<p>Experience in fintech, financial services, payments, or other highly regulated industries.</p>
+</li>
+<li>
+<p>Experience with data-driven, personalized, or AI-powered consumer products.</p>
+</li>
+<li>
+<p>Experience building and mentoring high-performing product teams.</p>
+</li>
+<li>
+<p>Passion for helping members achieve financial independence and get their money right.</p>
+</li>
+</ul><div class=""content-conclusion""><div class=""gmail_default""><strong>Compensation and Benefits</strong></div>
+<div class=""gmail_default"">The base pay range for this role is listed below. Final base pay offer will be determined based on individual factors such as the candidate’s experience, skills, and location.&nbsp;</div>
+<div class=""gmail_default"">&nbsp;</div>
+<div class=""gmail_default"">To view all of our comprehensive&nbsp;and competitive&nbsp;benefits, visit our&nbsp;<strong><a href=""https://sofietyinfo.sofi.com/sofi-benefits"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://sofietyinfo.sofi.com/sofi-benefits&amp;source=gmail&amp;ust=1667318410571000&amp;usg=AOvVaw0ZqbRtznVe1JsWWUOWQUnN"">Benefits at SoFi</a>&nbsp;</strong>page!</div>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion (including religious dress and grooming practices), sex (including pregnancy, childbirth and related medical conditions, breastfeeding, and conditions related to breastfeeding), gender, gender identity, gender expression, national origin, ancestry, age (40 or over), physical or medical disability, medical condition, marital status, registered domestic partner status, sexual orientation, genetic information, military and/or veteran status, or any other basis prohibited by applicable state or federal law.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">The Company hires the best qualified candidate for the job, without regard to protected characteristics.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</span></h5>
+<h5 style=""text-align: center;""><a href=""https://dol.ny.gov/system/files/documents/2022/02/ls740_1.pdf"" target=""_blank""><span style=""font-weight: 400;"">New York applicants: Notice of Employee Rights</span></a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi is committed to an inclusive culture. As part of this commitment, </span><span style=""font-weight: 400;"">SoFi </span><span style=""font-weight: 400;"">offers reasonable accommodations to candidates with physical or mental disabilities. If you need accommodations to participate in the job application or interview process, please let your recruiter know or email </span><a href=""mailto:accommodations@sofi.com"" target=""_blank"">accommodations@sofi.com.</a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">We are unable to accommodate remote work from Hawaii, Alaska or Puerto Rico at this time.</span></h5>
+<div class=""gmail_default""><strong>Internal Employees</strong></div>
+<div class=""gmail_default"">If you are a current employee, do not apply here - please navigate to our Internal Job Board in Greenhouse to apply to our open roles.</div></div>",https://sofi.com/careers/job/8008432003?gh_jid=8008432003,,,,,,false,false,30,published,2026-09-29,

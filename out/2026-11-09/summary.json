@@ -1,0 +1,654 @@
+{
+ "seattletechjobs.com": [
+  [
+   "Senior Staff AI Enablement Engineer",
+   "SoFi",
+   "WA - Seattle; CA - San Francisco"
+  ]
+ ],
+ "newyorktechjobs.com": [
+  [
+   "Software Data Engineer",
+   "The Walt Disney Company (Corporate)",
+   "New York, NY"
+  ],
+  [
+   "Engineering Manager, Order Platform Checkout",
+   "DoorDash USA",
+   "New York, NY"
+  ]
+ ],
+ "latechjobs.com": [
+  [
+   "Senior Software Engineer in Test",
+   "Disney Entertainment and ESPN Product & Technology",
+   "Santa Monica, CA"
+  ],
+  [
+   "Sr. Full Stack Engineer, Fight Software",
+   "SpaceX",
+   "Hawthorne, CA"
+  ],
+  [
+   "Full Stack Software Engineer, Internal Platforms",
+   "SpaceX",
+   "Hawthorne, CA"
+  ]
+ ],
+ "houstonjobboard.com": [
+  [
+   "Billing Office Specialist",
+   "RoadSafe Traffic Systems",
+   "Humble, TX"
+  ],
+  [
+   "Estate Administration & Probate Paralegal",
+   "Carolina Estate Planning",
+   "Houston, TX"
+  ],
+  [
+   "Travel Audio Visual Installation Technician",
+   "Inter Technologies Corporation",
+   "Houston, TX"
+  ],
+  [
+   "Regional Class A CDL Driver | $7,500 Sign Up Bonus | Req# 4358",
+   "Denali Water Solutions LLC",
+   "Houston, TX"
+  ],
+  [
+   "Carpenter",
+   "Southwest Shipyard Lp",
+   "Houston, TX"
+  ],
+  [
+   "Electrical Technician / Maintenance",
+   "Southwest Shipyard Lp",
+   "Houston, TX"
+  ],
+  [
+   "Molder",
+   "Altamira Material Solutions",
+   "Houston, TX"
+  ],
+  [
+   "Ford Certified Technician",
+   "Chastang Enterprises",
+   "Houston, TX"
+  ],
+  [
+   "Retail Sales Associate",
+   "Chastang Enterprises",
+   "Houston, TX"
+  ],
+  [
+   "Lead Barista - Memorial",
+   "Merit Coffee LLC",
+   "Houston, TX"
+  ],
+  [
+   "Family Law Attorney",
+   "Kamal Law Firm, PLLC",
+   "Houston, TX"
+  ],
+  [
+   "CNC Machinist II",
+   "Altamira Material Solutions",
+   "Houston, TX"
+  ],
+  [
+   "Home Health Nurse RN or LVN",
+   "Connect Pediatrics",
+   "Houston, TX"
+  ],
+  [
+   "Staff Pharmacist (7on/7off)",
+   "Central Admixture Pharmacy",
+   "Houston, TX"
+  ],
+  [
+   "Infusion Care Specialist I",
+   "B. BRAUN MEDICAL (US) INC",
+   "Houston, TX"
+  ]
+ ],
+ "sanfranciscojobboard.com": [
+  [
+   "Case Manager (Brandy Moore House)",
+   "Rafiki Coalition",
+   "San Francisco, CA"
+  ],
+  [
+   "Seasonal Support Driver - Increased Pay Rate",
+   "United Parcel Service",
+   "San Francisco, CA"
+  ],
+  [
+   "Server",
+   "San Ho Won",
+   "San Francisco, CA"
+  ],
+  [
+   "Food Runner",
+   "San Ho Won",
+   "San Francisco, CA"
+  ],
+  [
+   "Communications Manager",
+   "Rafiki Coalition",
+   "San Francisco, CA"
+  ],
+  [
+   "Personal Trainer",
+   "Live Fit Gym",
+   "San Francisco, CA"
+  ],
+  [
+   "Special Needs Attendant",
+   "Vivalon",
+   "San Francisco, CA"
+  ],
+  [
+   "Bus Operator",
+   "Vivalon",
+   "San Francisco, CA"
+  ],
+  [
+   "Clinical Support Technicians - San Francisco, CA",
+   "Quadrant Health Group",
+   "San Francisco, CA"
+  ],
+  [
+   "Sr. Account Executive Commercial Print",
+   "Canon U.S.A., Inc.",
+   "San Francisco, CA"
+  ],
+  [
+   "Executive Director, Sponsored Projects Office (0383U) #89660",
+   "University of California, Berkeley",
+   "Berkeley, CA"
+  ],
+  [
+   "Operations Specialist - Office Coordinator",
+   "DoorDash USA",
+   "San Francisco, CA"
+  ],
+  [
+   "Research Engineer, Cybersecurity RL",
+   "Anthropic",
+   "San Francisco, CA | New York City, NY"
+  ],
+  [
+   "Outpatient Psychiatrist (Adult or Child & Adolescent)",
+   "LifeStance Health",
+   "San Francisco, CA"
+  ],
+  [
+   "Legal Specialist, Law Enforcement",
+   "Anthropic",
+   "San Francisco, CA | New York City, NY"
+  ]
+ ],
+ "medicaljobboard.com": [
+  [
+   "Nurse Practitioner",
+   "X-Ray Associates of New Mexico",
+   "Albuquerque, United States"
+  ],
+  [
+   "Family Nurse Practitioner",
+   "Sierra Health and Wellness Centers",
+   "Oroville, United States"
+  ],
+  [
+   "Nurse Practitioner \u2013 Neurology",
+   "Tidewater Neurologists, Inc. & Sleep Disorders Specialists",
+   "Hampton, United States"
+  ],
+  [
+   "Weekend Nurse Practitioner",
+   "Invictus Management Solutions LLC",
+   "Columbia, United States"
+  ],
+  [
+   "Physician Assistant",
+   "PRECISION HEALTHCARE SPECIALISTS  LLC",
+   "Wellington, United States"
+  ],
+  [
+   "Physician Assistant \u2013 Neurology",
+   "Tidewater Neurologists, Inc. & Sleep Disorders Specialists",
+   "Virginia Beach"
+  ],
+  [
+   "Physician Internal Medicine",
+   "PEOPLE'S HEALTH CENTERS",
+   "Florissant, United States"
+  ],
+  [
+   "Physician Assistant",
+   "Albany ENT & Allergy Services P C",
+   "Albany, United States"
+  ],
+  [
+   "STAFF PHYSICIAN",
+   "Comprehensive Community Health Centers Inc.",
+   "Highland Park, United States"
+  ],
+  [
+   "Specialty Physician",
+   "University Health",
+   "Hondo, United States"
+  ],
+  [
+   "Registered Nurse RN",
+   "Health Systems Management",
+   "Statesville, United States"
+  ],
+  [
+   "Registered Nurse (RN)",
+   "Queens Blvd Extended Care Facility",
+   "New York"
+  ],
+  [
+   "Registered Nurse (RN)",
+   "A.G. Rhodes",
+   "Atlanta, United States"
+  ],
+  [
+   "Registered Nurse (RN)",
+   "Nexus Family Healing",
+   "Rochester, United States"
+  ],
+  [
+   "Registered Nurse RN",
+   "Resolve Solutions-Diamondback",
+   "Phoenix, United States"
+  ]
+ ],
+ "remote.biz": [
+  [
+   "Sales Specialist, Fully Remote || Self Employed",
+   "MITRU & PARTNERS AGENCY",
+   "Remote"
+  ],
+  [
+   "Remote Sales \u2013 Flexible Schedule",
+   "PSI Groups",
+   "Remote, Waukesha"
+  ],
+  [
+   "Remote Sales Associate - Work From Home",
+   "PSI Groups",
+   "Remote"
+  ],
+  [
+   "Project Engineer \"Remote\"",
+   "BlackRock Resources LLC",
+   "Remote"
+  ],
+  [
+   "Software Development  Project Manager, Remote",
+   "Confidential Company",
+   "Remote"
+  ],
+  [
+   "Director, Regional Sales",
+   "GitLab",
+   "Remote, Japan"
+  ],
+  [
+   "Senior Solutions Architect",
+   "GitLab",
+   "Remote, India"
+  ],
+  [
+   "Senior Manager, Strategic Accounts",
+   "Twilio",
+   "Remote - Japan"
+  ],
+  [
+   "Account Executive, Majors - NYC",
+   "Zscaler",
+   "Remote - Massachusetts, USA; Remote - New York, USA"
+  ],
+  [
+   "Solutions Lead, International Upmarket",
+   "Toast",
+   "Remote, USA"
+  ],
+  [
+   "Senior Tax Accountant",
+   "Samsara",
+   "Remote - US"
+  ],
+  [
+   "Director, Product Management (Consumer)",
+   "Affirm",
+   "Remote US"
+  ],
+  [
+   "Senior Product Manager",
+   "Coinbase",
+   "Remote - USA"
+  ],
+  [
+   "Sr. Firmware Engineer II",
+   "Samsara",
+   "Remote - US"
+  ],
+  [
+   "FinOps Engineer III",
+   "ZoomInfo Technologies LLC",
+   "Remote - Canada; Remote-Ireland"
+  ]
+ ],
+ "softwareengineeringjobs.com": [
+  [
+   "Sr. Software Engineer",
+   "Phillip Capital Inc.",
+   "Chicago"
+  ],
+  [
+   "C++ Software Engineer",
+   "Paragon Alpha - Hedge Fund Talent Business",
+   "Chicago"
+  ],
+  [
+   "Software Engineer in Test",
+   "Smart IT Frame LLC",
+   "Jersey City"
+  ],
+  [
+   "Software Engineer",
+   "Lumicity",
+   "Seattle"
+  ],
+  [
+   "Optical Test Engineer, AI Satellites (Starmind)",
+   "SpaceX",
+   "Bastrop, TX"
+  ],
+  [
+   "Sr. Full Stack Software Engineer, Manufacturing Systems",
+   "SpaceX",
+   "Bastrop, TX"
+  ],
+  [
+   "Staff Security Engineer",
+   "Mixpanel",
+   "San Francisco"
+  ],
+  [
+   "Security Engineer",
+   "Mixpanel",
+   "San Francisco"
+  ],
+  [
+   "Staff Software Engineer, Integration Network (OIN)",
+   "Okta",
+   "Toronto, Ontario, Canada"
+  ],
+  [
+   "Software Engineer II, Backend",
+   "Affirm",
+   "Remote US"
+  ],
+  [
+   "Senior Machine Learning Engineer",
+   "Coinbase",
+   "Remote - USA"
+  ],
+  [
+   "Infrastructure Software Engineer",
+   "Dropbox",
+   "Remote - Mexico"
+  ],
+  [
+   "Analytics Lead, Full Stack",
+   "Affirm",
+   "Remote US"
+  ],
+  [
+   "Staff Software Engineer - Backend (Consumer - Agentic Trading)",
+   "Coinbase",
+   "Remote - Canada"
+  ],
+  [
+   "Senior Software Engineer, Business Map",
+   "Toast",
+   "Remote USA "
+  ]
+ ],
+ "programmingjobboard.com": [
+  [
+   "Oracle EBS Programmer Analyst",
+   "Accylerate",
+   "Richmond, United States"
+  ],
+  [
+   "Oracle eBusiness Suite - Programmer Analyst 3 - 26-01291",
+   "Datasoft Technologies, Inc.",
+   "Richmond, United States"
+  ],
+  [
+   "Senior Programmer Analyst",
+   "TM Floyd & Company (TMF)",
+   "Richmond, United States"
+  ],
+  [
+   "Information Technology Programmer",
+   "LHH",
+   "Tomahawk, United States"
+  ],
+  [
+   "Senior Programmer Analyst - .NET",
+   "Pinnacle Group, Inc.",
+   "Richmond, United States"
+  ],
+  [
+   "CAD Designer/Programmer - Steel Rule Die",
+   "Milwaukee Steel Rule Dies",
+   "Menomonee Falls, United States"
+  ],
+  [
+   "Android Developer",
+   "Cierti",
+   "Miami, United States"
+  ],
+  [
+   "Web Developer",
+   "WellnessSpace Brands",
+   "Clearwater, United States"
+  ],
+  [
+   "Golang Developer",
+   "Ampcus Inc",
+   "Jersey City"
+  ],
+  [
+   "Senior Full-Stack Software Developer & AI Technology Lead",
+   "360X Staffing",
+   "Phoenix, United States"
+  ],
+  [
+   "SQL Developer",
+   "Insight Global",
+   "Fort Mill, United States"
+  ],
+  [
+   "Application Developer",
+   "Spearhead Labs, Inc",
+   "Cincinnati, United States"
+  ],
+  [
+   "C++ Developer",
+   "NLB Services",
+   "Parsippany, United States"
+  ],
+  [
+   "Software Developer",
+   "SoTalent",
+   "McLean, United States"
+  ],
+  [
+   "Application Developer",
+   "I3 INFOTEK INC",
+   "Phoenix, United States"
+  ]
+ ],
+ "businessjobboard.com": [
+  [
+   "Sr. Financial Analyst - FP&A",
+   "Turtle Beach",
+   "San Diego Country Estates, United States"
+  ],
+  [
+   "Financial Analyst - Investment Management",
+   "Lenmar Consulting Inc",
+   "Baltimore, United States"
+  ],
+  [
+   "PMO Financial Analyst",
+   "TekWissen \u00ae",
+   "Lake Forest, United States"
+  ],
+  [
+   "Senior Financial Analyst/Accountant",
+   "Bell & Associates, Inc.",
+   "Denver"
+  ],
+  [
+   "Financial Analyst II",
+   "ATI | Advanced Technology International",
+   "Summerville, United States"
+  ],
+  [
+   "Senior Financial Analyst",
+   "Connect Search, LLC",
+   "Oak Brook, United States"
+  ],
+  [
+   "Financial Analyst",
+   "AIR (Advanced Inhalation Rituals)",
+   "Charlotte, United States"
+  ],
+  [
+   "Financial Analyst",
+   "MERCER MANAGEMENT & DEVELOPMENT INC",
+   "Hamilton Township, United States"
+  ],
+  [
+   "Senior Financial Analyst",
+   "Addison Group",
+   "Palatine, United States"
+  ],
+  [
+   "Financial Analyst",
+   "Harmer",
+   "Frederick, United States"
+  ],
+  [
+   "Senior Financial Analyst",
+   "Korn Ferry",
+   "Charlotte, United States"
+  ],
+  [
+   "Operations Specialist/Account Manager",
+   "UCW Logistics",
+   "Savannah, United States"
+  ],
+  [
+   "Account Manager",
+   "Darwill",
+   "Il"
+  ],
+  [
+   "Strategic Account Manager",
+   "OneRange",
+   "New York"
+  ],
+  [
+   "Commercial Insurance Account Manager",
+   "Winters-Oliver Insurance Agency",
+   "Richmond, United States"
+  ]
+ ],
+ "find.work": [
+  [
+   "Group Leader - Microbiology",
+   "Eurofins USA BioPharma Services",
+   "Portage, United States"
+  ],
+  [
+   "Microbiology Group Leader",
+   "Eurofins USA BioPharma Services",
+   "Portage, United States"
+  ],
+  [
+   "Service Desk Analyst",
+   "Altarum",
+   "Novi, United States"
+  ],
+  [
+   "Seasonal Support Driver",
+   "United Parcel Service",
+   "Saddle Brook, United States"
+  ],
+  [
+   "Seasonal Support Driver - Increased Pay Rate",
+   "United Parcel Service",
+   "Waterville, United States"
+  ],
+  [
+   "Senior Payroll Operations and Tax Analyst - Woodland Hills, 91367",
+   "Universal Music Group",
+   "Woodland Hills, United States"
+  ],
+  [
+   "Senior Manager, Audio Visual - Nashville, 37203",
+   "Universal Music Group",
+   "Nashville, United States"
+  ],
+  [
+   "EMS Helicopter Pilot (Rotor Wing) - Brainerd, MN",
+   "North Memorial Healthcare",
+   "Brainerd, United States"
+  ],
+  [
+   "Ready Mix Driver",
+   "OZARK READY-MIX COMPANY INC",
+   "Sunrise Beach, United States"
+  ],
+  [
+   "CDL Driver/Field Technician",
+   "McCutcheon Enterprises, Inc. (MEI)",
+   "Apollo, United States"
+  ],
+  [
+   "Field Service Technician \u2013 O&M Solar",
+   "Otovo",
+   "Springfield, United States"
+  ],
+  [
+   "Traveling Lead Composite Blade Technician Level 4 (USA)",
+   "GEV Wind Power",
+   "Abilene, United States"
+  ],
+  [
+   "Project Manager / Estimator",
+   "Yellowstone Local",
+   "Horn Lake, United States"
+  ],
+  [
+   "Account Executive - Sterling Technology",
+   "TransPerfect",
+   "New York"
+  ],
+  [
+   "Social Media Growth & Influencer",
+   "AP Corp",
+   "Sykesville, United States"
+  ]
+ ]
+}

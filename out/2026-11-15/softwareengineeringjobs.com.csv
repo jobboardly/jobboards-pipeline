@@ -1,0 +1,718 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Full Stack Software Engineer (Starlink),fulltime,SpaceX,,,onsite,"Palo Alto, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>FULL STACK SOFTWARE ENGINEER (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for best-in-class engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+<p>As a Full Stack Engineer, you will work closely with a mix of both external customers and internal partners across all engineering disciplines here at SpaceX to bring observability to a rapidly expanding network of millions of assets. The tools and applications you build will empower Starlink customers to manage their deployed assets in aviation, maritime, and enterprise environments while also bringing enhanced development to key features across various internal and external platforms. On this team, we will rely on you to be a key figure in the successful development of mission critical, high performance web applications. Our full stack engineers can work on a variety of sub teams, a few of which are included below:</p>
+<ul>
+<li>Internal Tooling &amp; Development</li>
+<li>Web Application Development</li>
+<li>Consumer Platform Development</li>
+</ul>
+<p><strong>RESPONSIBILITIES:&nbsp;</strong></p>
+<ul>
+<li>Develop well-architected, responsive, and performant web applications</li>
+<li>Develop highly reliable and available software systems for Starlink</li>
+<li>Design and implement highly available, fault-tolerant networks that operates for long periods of time with minimal maintenance at scale</li>
+<li>Deliver expert level Typescript, HTML, and CSS code for modern browsers</li>
+<li>Full stack application development (our system is a .NET Core micro-service architecture running in Kubernetes with a React and Angular frontend)</li>
+<li>Craft aesthetically and functionally flawless user experiences</li>
+<li>Collaborate with peers on architecture, design, and code reviews</li>
+<li>Deep dive into your users’ problems to find and create efficient solutions</li>
+<li>Bring your voice to the table in team collaborations on architecture, design, and code reviews</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in a STEM discipline and 1+ years of software development experience (internship and/or project experience is acceptable); OR 3+ years of professional experience building full stack software in lieu of a degree</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Programming experience in Python, C#, .NET, Go, Scala, Java, or similar object-oriented language</li>
+<li>Production experience with Docker and Kubernetes</li>
+<li>Front-end experience in React, Angular, or similar JavaScript framework</li>
+<li>Database experience with PostgreSQL, SQL Server, or similar database technologies</li>
+<li>Experience with version control, continuous integration, and continuous delivery concepts.</li>
+<li>Expertise in profiling and improving application performance</li>
+<li>Experience with build systems (Make, Bazel/Pants/Buck, Gradle) and package management tools (pip, npm)</li>
+<li>Strong attention to detail</li>
+<li>Experience with UNIX-like operating systems and CI/CD tools</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 1: $150,000.00 - $175,000.00<br>Level 2: $175,000.00 - $210,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002,,150000,210000,USD,yearly,false,false,30,published,2026-11-14,
+Sr. Full Stack Software Engineer (Starlink),fulltime,SpaceX,,,onsite,"Palo Alto, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. FULL STACK SOFTWARE ENGINEER (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for best-in-class engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+<p>As a Sr. Full Stack Engineer, you will work closely with a mix of both external customers and internal partners across all engineering disciplines here at SpaceX to bring observability to a rapidly expanding network of millions of assets. The tools and applications you build will empower Starlink customers to manage their deployed assets in aviation, maritime, and enterprise environments while also bringing enhanced development to key features across various internal and external platforms. On this team, we will rely on you to be a key figure in the successful development of mission critical, high performance web applications. Our full stack engineers can work on a variety of sub teams, a few of which are included below:</p>
+<ul>
+<li>Internal Tooling &amp; Development</li>
+<li>Web Application Development</li>
+<li>Consumer Platform Development</li>
+</ul>
+<p><strong>RESPONSIBILITIES:&nbsp;</strong></p>
+<ul>
+<li>Develop well-architected, responsive, and performant web applications</li>
+<li>Develop highly reliable and available software systems for Starlink</li>
+<li>Design and implement highly available, fault-tolerant networks that operates for long periods of time with minimal maintenance at scale</li>
+<li>Deliver expert level Typescript, HTML, and CSS code for modern browsers</li>
+<li>Full stack application development (our system is a .NET Core micro-service architecture running in Kubernetes with a React and Angular frontend)</li>
+<li>Craft aesthetically and functionally flawless user experiences</li>
+<li>Collaborate with peers on architecture, design, and code reviews</li>
+<li>Deep dive into your users’ problems to find and create efficient solutions</li>
+<li>Bring your voice to the table in team collaborations on architecture, design, and code reviews</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science or a STEM discipline and 5+ years of professional experience in software development; OR 7+ years of professional experience in software development in lieu of a degree</li>
+<li>Experience with full stack software development</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Programming experience in Python, C#, .NET, Go, Scala, Java, or similar object-oriented language</li>
+<li>Production experience with Docker and Kubernetes</li>
+<li>Front-end experience in React, Angular, or similar JavaScript framework</li>
+<li>Database experience with PostgreSQL, SQL Server, or similar database technologies</li>
+<li>Experience with version control, continuous integration, and continuous delivery concepts</li>
+<li>Expertise in profiling and improving application performance</li>
+<li>Experience with build systems (Make, Bazel/Pants/Buck, Gradle) and package management tools (pip, npm)</li>
+<li>Strong attention to detail</li>
+<li>Experience with UNIX-like operating systems and CI/CD tools</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $200,000.00 - $280,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8943684002?gh_jid=8943684002,,200000,280000,USD,yearly,false,false,30,published,2026-11-14,
+"Sr Software Engineer I/II, Operational AI",fulltime,Samsara,,,remote,Remote - Canada,Canada,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif;""><strong>Who we are</strong></span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.</span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term.</span></p></div><h3><strong>About the role</strong></h3>
+<p>Samsara builds software that helps organizations run safer, more efficient physical operations. Our products connect data from vehicles, equipment, and cameras to the people who use it.</p>
+<p>The Operational AI team is turning Samsara's safety cameras into tools for understanding everyday operations. Our AI-powered products help customers observe the work, conditions, and events that matter to them, wherever their vehicles travel or their teams operate.</p>
+<p>As a senior engineer, you will build agentic solutions that let customers create their own custom detections and workflows. You will own work from the first customer conversation through design, implementation, and production operation. You will work across backend services and customer-facing software, partnering with platform and machine learning engineers on AI capabilities in the cloud and on devices.</p>
+<p>This role offers room to shape both the product and its technical direction. You will help decide what to build, learn from customers, and turn early ideas into software they can rely on.</p>
+<p>Open to candidates residing in the US and Canada.</p>
+<h3>You should apply if</h3>
+<ul>
+<li>You want to work directly with customers and use their feedback to decide what to build next.</li>
+<li>You enjoy working through ambiguity, defining the problem and deciding what to build rather than waiting for a detailed specification.</li>
+<li>You work backward from business goals and move across the stack to solve the problem.&nbsp;</li>
+<li>You know when a one-off solution is enough and when a reusable platform is worth building.</li>
+<li>You experiment with AI to improve your own workflows and use what you learn to shape the next generation of products.</li>
+<li>You want to make a meaningful impact on the industries that keep the world running and help workers return home safely.</li>
+</ul>
+<h3>In this role, you will</h3>
+<ul>
+<li>Turn customer needs into a clear engineering plan. Define useful first releases, explain tradeoffs, and adjust the plan as you learn.</li>
+<li>Design and ship features across backend services, APIs, and customer-facing experiences. Build reusable capabilities where they solve recurring customer needs.</li>
+<li>Partner with platform, machine learning, product, and design teams to connect AI detections and agents with operational workflows.</li>
+<li>Earn customer trust through accurate, consistent, and transparent AI detections, recommendations, and actions. Measure detection quality and customer impact to guide improvements.</li>
+<li>Improve reliability, response time, and compute cost so the product works well as usage grows.</li>
+<li>Own the production systems you build, including monitoring, troubleshooting, and improvements after launch.</li>
+<li>Shape architecture and technical priorities, balancing new features with reliability, maintainability, and future growth. Support other engineers through design discussions, code reviews, and mentorship.</li>
+<li>Put Samsara's principles into practice. Focus on customer success, build for the long term, adopt a growth mindset, be inclusive, and win as a team.</li>
+</ul>
+<h3>Minimum qualifications</h3>
+<ul>
+<li>Strong programming and system design fundamentals, with experience owning software in production, making technical tradeoffs, and diagnosing complex issues.</li>
+<li>Proficiency using AI coding agents across the software lifecycle, including brainstorming, design, implementation, testing, rollout, and production support.</li>
+<li>Strong communication and collaboration skills, with the ability to explain technical tradeoffs and build alignment across engineering, product, and design.</li>
+</ul>
+<h3>Helpful experience</h3>
+<ul>
+<li>Experience building agentic products, developing hybrid cloud and edge solutions, or applying computer vision or large language models.</li>
+</ul>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;"">The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed.</span></p>
+<p><span style=""font-size: 16px;"">The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below.</span></p></div><div class=""title"">Annual Base Salary</div><div class=""pay-range""><span>$142,800</span><span class=""divider"">&mdash;</span><span>$184,800 CAD</span></div></div></div><div class=""content-conclusion""><p><strong>Total Rewards</strong></p>
+<p>At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why <a href=""https://www.samsara.com/company/careers/benefits"">our rewards</a> are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.</p>
+<p>Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here.</p>
+<p><strong>Flexible Working&nbsp;</strong></p>
+<p><span style=""font-weight: 400;"">At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.</span></p>
+<p><strong>Belonging at Samsara</strong></p>
+<p>At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.</p>
+<p><strong>Accommodations&nbsp;</strong></p>
+<p>Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email <a href=""mailto:accessibleinterviewing@samsara.com"">accessibleinterviewing@samsara.com</a> or <a href=""https://forms.gle/DrM6DFQUiSgfPtCVA"">click here</a> if you require any reasonable accommodations throughout the recruiting process.</p>
+<p><strong>Our Commitment to Authenticity</strong></p>
+<p>We use <a href=""https://hiretofu.com/privacyPolicy"">Tofu</a>, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara’s <a href=""https://www.samsara.com/legal/candidate-privacy-notice"">Candidate Privacy Notice</a> for more information.</p>
+<p><strong>Fraudulent Employment Offers</strong></p>
+<p>Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our&nbsp;<a href=""https://samsara.com/blog/avoiding-fake-job-offers"">blog post here</a>.</p></div>",https://www.samsara.com/company/careers/roles/8387609?gh_jid=8387609,,142800,184800,CAD,yearly,false,false,30,published,2026-11-14,
+"Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",fulltime,Samsara,,,remote,Remote - US,United States,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif;""><strong>Who we are</strong></span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.</span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term.</span></p></div><p><strong>About the role</strong></p>
+<p>AI is changing how our R&amp;D organization builds and runs software. This is a new role: one leader for Samsara's AI bets across the software development lifecycle. You'll own two efforts that started and whatever comes next.</p>
+<p><strong>Dev Agents</strong> builds in-house and integrates vendors such as Claude and Codex. That includes an Agent Gateway that serves internal MCPs, managed access to skills, and cloud runners that fan work out to cloud agents.&nbsp;</p>
+<p><strong>SRE AI</strong> is an agent that does the first-line work of an on-call engineer. It already runs on real incidents in production: it writes a root cause analysis, escalates severity when it has proof, and can roll back the deployment it identified as the cause.</p>
+<p>This is a new role. You'll lead a team of five to 10 senior engineers, from Senior to Staff. You'll work directly with every R&amp;D leader and with the developers who use what you build.</p>
+<p>This is a remote position open to candidates based in North America.&nbsp;</p>
+<p><strong>What makes this unique</strong></p>
+<ul>
+<li><strong>One leader across the lifecycle.</strong> You own AI for the whole software development lifecycle, for our R&amp;D organization.&nbsp;</li>
+<li><strong>Room to try things.</strong> Try, fail, learn. One bet in five landing is a good outcome.</li>
+<li><strong>Already in production.</strong> SRE AI runs on live incidents today, and two teams use it as first responder.</li>
+<li><strong>A senior team.</strong> Principal, senior staff, staff and senior engineers who work without a roadmap.</li>
+<li><strong>Build, don't hand off.</strong> This is hands-on leadership. You'll work from the details, not from a PRD.</li>
+</ul>
+<p><strong>Why this role matters</strong></p>
+<p><strong>Real-world impact at scale</strong></p>
+<ul>
+<li>Engineers on every team take turns on-call, which costs roughly 10 to 15 percent of headcount. The goal is an agent that is first responder to every page, so people are only woken up when a human is needed, and arrive with the root cause in hand.</li>
+<li>Make SRE AI first responder for five teams, and the default for every team by the end of 2027.</li>
+<li>Within 12 months, the median developer ships as fast as today's 90th percentile.</li>
+</ul>
+<p><strong>Unique technical challenges</strong></p>
+<ul>
+<li>Choose which experiments to run for a root cause analysis agent when no playbook exists.</li>
+<li>Decide when to build, integrate or buy as model prices and capabilities shift roughly every quarter.</li>
+<li>Earn trust for automated actions, such as severity escalation and rollbacks.</li>
+<li>Raise output without raising load on engineers, with cost per pull request (token spend plus infrastructure) as the measure.</li>
+<li>Be on the founding team of AI agent factories: Within three months, stand up an end-to-end system for campaign-style work: backfilling tests, fixing recurring logging problems, and drive changes, etc.</li>
+</ul>
+<p><strong>You should apply if:</strong></p>
+<ul>
+<li><strong>You want to own an AI bet at scale.</strong> You'd like one leader's view across how an entire R&amp;D organization builds, ships and runs software.</li>
+<li><strong>You build to learn.</strong> You'd rather try the latest technology than read about it, and you can say what failed.</li>
+<li><strong>You like working without a roadmap.</strong> You set direction yourself, and you move when nobody has told you to.</li>
+<li><strong>You lead senior engineers by earning their trust.</strong> Principal and staff engineers follow you because you're in the details with them.</li>
+<li><strong>You care what things cost.</strong> Tokens and infrastructure are part of the design, not an afterthought.</li>
+</ul>
+<p><strong>In this role, you will:</strong></p>
+<ul>
+<li>Lead Dev Agents and SRE AI, and decide what comes next.</li>
+<li>Set direction and choose the experiments for agent infrastructure: the gateway, internal MCPs, skills and cloud runners.</li>
+<li>Make build, integrate and buy calls across vendors such as Claude and Codex as models change.</li>
+<li>Drive cost per pull request down while output goes up.</li>
+<li>Take SRE AI from two teams to every team, and build the trust that lets it take more automated actions.</li>
+<li>Work directly with every R&amp;D leader and with the developers who use what you build, without a product manager.</li>
+<li>Champion, role model, and embed Samsara's cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices</li>
+<li>Manage and grow a team of five to 10 senior engineers, from senior to principal, setting a high bar and clear priorities without a roadmap.</li>
+<li>Hire, develop and lead an inclusive, engaged, and high performing team</li>
+</ul>
+<p><strong>Minimum requirements for the role</strong></p>
+<p><strong>Experience:</strong></p>
+<ul>
+<li>8+ years of software engineering experience.</li>
+<li>5+ years of people management experience.</li>
+<li>Has led a team of about six to 10 engineers. Scope matters more than title.</li>
+<li>Has led senior and staff-level engineers.</li>
+<li>Has built something with current AI tools or agents, at work or at home.</li>
+<li>Has set direction where no playbook existed, without a product manager.</li>
+<li>BS or MS in Computer Science or another technical degree.</li>
+</ul>
+<p><strong>An ideal candidate also has:</strong></p>
+<ul>
+<li><strong>A methodical, systems-level mind.</strong> You work through problems nobody has solved, with a clear view of which experiments to run.</li>
+<li><strong>A connection to what industry leaders build.</strong> You follow it closely and apply it.</li>
+<li><strong>Relevant background.</strong> Developer productivity, agentic AI, incident response or on-call tooling.</li>
+<li><strong>Cost awareness.</strong> You can reason about token spend and infrastructure as models and prices change.</li>
+<li><strong>An advanced degree.</strong> MS or PhD in Computer Science or a related technical field.</li>
+</ul>
+<p><strong>What makes Samsara different:</strong></p>
+<ul>
+<li><strong>Mission-driven impact.</strong> We improve safety, efficiency and sustainability for the industries that power the global economy.</li>
+<li><strong>A unique data advantage.</strong> IoT data at a scale few companies can match: 10+ trillion data points a year.</li>
+<li><strong>Fast decisions, limited bureaucracy.</strong> Work directly with senior leadership and ship solutions that matter.</li>
+<li><strong>Growth and learning.</strong> Work alongside talented engineers, scientists and operators. We invest heavily in R&amp;D and in building for the long term.</li>
+<li><strong>Scale with startup energy.</strong> A public company (NYSE: IOT) with the resources and reach of scale, and the agility and pace of a high-growth technology company.</li>
+</ul>
+<p><strong>See Samsara in action</strong></p>
+<p>If you like, we would like to invite you to spend ten minutes getting to know us.</p>
+<ul>
+<li>A quick video introducing our business (click <span style=""color: rgb(53, 152, 219);""><a style=""color: rgb(53, 152, 219);"" href=""https://www.youtube.com/watch?v=Mw1DX-iQBCg"" target=""_blank"">here</a> </span>for the Youtube Video).</li>
+<li>2026 Agent Studio reveal at Beyond, our annual customer event (click <a href=""https://www.youtube.com/watch?v=ECmPuuUWe2k"" target=""_blank""><span style=""color: rgb(53, 152, 219);"">here</span></a> for the Youtube Video and fast forward to 59:36)</li>
+</ul>
+<p><strong>Ready to lead AI across the software development lifecycle?</strong></p>
+<p><strong>We would love to hear from you.</strong></p>
+<p><br><br></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;"">The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed.</span></p>
+<p><span style=""font-size: 16px;"">The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below.</span></p></div><div class=""title"">Annual Base Salary</div><div class=""pay-range""><span>$162,400</span><span class=""divider"">&mdash;</span><span>$290,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Total Rewards</strong></p>
+<p>At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why <a href=""https://www.samsara.com/company/careers/benefits"">our rewards</a> are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.</p>
+<p>Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here.</p>
+<p><strong>Flexible Working&nbsp;</strong></p>
+<p><span style=""font-weight: 400;"">At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.</span></p>
+<p><strong>Belonging at Samsara</strong></p>
+<p>At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.</p>
+<p><strong>Accommodations&nbsp;</strong></p>
+<p>Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email <a href=""mailto:accessibleinterviewing@samsara.com"">accessibleinterviewing@samsara.com</a> or <a href=""https://forms.gle/DrM6DFQUiSgfPtCVA"">click here</a> if you require any reasonable accommodations throughout the recruiting process.</p>
+<p><strong>Our Commitment to Authenticity</strong></p>
+<p>We use <a href=""https://hiretofu.com/privacyPolicy"">Tofu</a>, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara’s <a href=""https://www.samsara.com/legal/candidate-privacy-notice"">Candidate Privacy Notice</a> for more information.</p>
+<p><strong>Fraudulent Employment Offers</strong></p>
+<p>Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our&nbsp;<a href=""https://samsara.com/blog/avoiding-fake-job-offers"">blog post here</a>.</p></div>",https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911,,162400,290000,USD,yearly,false,false,30,published,2026-11-14,
+"Senior Machine Learning Engineer, Behavioral Detection",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>As a Senior Machine Learning Engineer on the Engine Security Behavioral Detection team, you will focus on building scalable ML systems to detect malicious behavior, automated play, and exploits using real-time or offline analysis to ensure platform safety and integrity. You will be at the forefront of protecting the Roblox community, developing sophisticated models that distinguish between legitimate player interactions and adversarial activities in a massive, dynamic 3D ecosystem. You will own the lifecycle of detection models, from identifying emerging threat patterns to deploying high-throughput inference services. Your work will bridge the gap between complex behavioral analysis and system-wide mitigation, ensuring that Roblox remains a safe and fair environment for millions of creators and players globally.</p>
+<p>You Will:</p>
+<ul>
+<li>Design and implement end-to-end ML pipelines for anomaly detection and behavior analysis.</li>
+<li>Develop and deploy models that can identify complex, adversarial bot patterns and game exploits.</li>
+<li>Work on real-time or offline inference systems that can mitigate malicious activity without disrupting user experience.</li>
+<li>Collaborate with security teams, data scientists, and backend engineers to harden the platform against evolving threats.</li>
+</ul>
+<p>You Have:</p>
+<ul>
+<li>PhD or Master’s in Computer Science, Data Science, or related field.</li>
+<li>4+ years of experience in ML engineering, specifically in behavior modeling, anomaly detection, or fraud detection.</li>
+<li>Proficiency with time-series analysis, neural networks, or large-scale classification systems.</li>
+<li>Experience training and deploying models on high-throughput, low-latency production systems.</li>
+<li>Proficiency in Python (PyTorch/TensorFlow) and familiarity with big data processing frameworks (e.g., Spark, Flink, or similar).</li>
+<li>Strong problem-solving skills and a passion for platform integrity and security.</li>
+</ul>
+<p>Job Expectations:</p>
+<ul>
+<li>Deliver high-impact ML solutions that directly improve platform security and trust.</li>
+<li>Take ownership of model monitoring and retuning strategies to counter adaptive adversary tactics.</li>
+<li>Provide technical guidance on best practices for feature engineering in adversarial domains.</li>
+<li>Maintain operational excellence, ensuring reliability and scalability of detection services.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$295,250</span><span class=""divider"">&mdash;</span><span>$345,040 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8311549?gh_jid=8311549,,295250,345040,USD,yearly,false,false,30,published,2026-11-13,
+"Senior Software Engineer, Backend (ML Training and Serving)",fulltime,Affirm,,,remote,Remote US,United States,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>About the team</p>
+<p><br><span style=""color: #3a3b41;"">Machine Learning is central to how Affirm delivers on its mission, powering decisions across underwriting, fraud, servicing, and personalization. We are seeking a&nbsp; Senior Software Engineer to join our ML Training &amp; Serving engineering team, the team that builds and operates the critical infrastructure that enables models to be trained and served across Affirm.&nbsp;</span></p>
+<p>&nbsp;</p>
+<p><span style=""color: #3a3b41;"">This role sits at the intersection of distributed systems, ML infrastructure, and platform engineering. We value engineers who listen closely, invite feedback, and work effectively across organizational boundaries, while maintaining a high bar for ownership, technical judgment, and execution. Strong candidates care about building reliable shared platforms, improving developer velocity, and creating durable systems that enable teams across the company to move faster with confidence.</span><br><br><strong>What You'll Do</strong><br><br><br>· You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.<br>· You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.<br>· You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them.<br>· You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” &amp; on-call efforts.<br>· You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.<br>· You will help develop talent on your team by providing feedback and guidance, and leading by example.<br><br><br><strong>What We Look For</strong><br><br><br>· You have 4+ years of experience designing, developing and launching backend systems at scale using languages like Python or Kotlin.<br>· You have a track record of developing highly available distributed systems using technologies like AWS, MySQL and Kubernetes.<br>· You have experience defining a technical plan for the delivery of a significant feature or system component with an elegant, simple and extensible design. You write high quality code that is easily understood and used by others.<br>· You are proficient at making significant changes in a large code base, and have developed a suite of tools and practices that enable you and your team to do so safely.<br>· Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.<br>· You have strong verbal and written communication skills that support effective collaboration with our global engineering team.<br>· This position requires either equivalent practical experience or a Bachelor’s degree in a related field.<br>·&nbsp;<span style=""color: #000000;"">Experience training and deploying models for production is a nice to have.</span><br><br></p>
+<p><span style=""color: #000000;"">Base Pay Grade - N</span></p>
+<p><span style=""color: #000000;"">Equity Grade - 9</span></p>
+<p><span style=""color: #000000;"">Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</span></p>
+<p><span style=""color: #000000;"">Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)</span></p>
+<p><span style=""color: #000000;"">USA base pay range (CA, WA, NY, NJ, CT) per year: $195,000 - $225,000</span></p>
+<p><span style=""color: #000000;"">USA base pay range (all other U.S. states) per year: $173,000 - $233,000</span></p>
+<p><span style=""color: #060809;"">#LI-Remote</span></p><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8201463003,,173000,233000,USD,yearly,false,false,30,published,2026-11-12,
+"Senior Software Engineer, Backend (ML Feature Platform)",fulltime,Affirm,,,remote,Remote US,United States,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><h3><span style=""color: #000000;""><strong>About the Engineering team&nbsp;</strong></span></h3>
+<p><span style=""color: #000000;"">The Engineering team builds systems that power Affirm’s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we’re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.</span></p>
+<h3><span style=""color: #000000;""><strong>About the team</strong></span></h3>
+<p><span style=""color: #000000;"">ML Feature Platform is one of the two teams that compose the ML Platform at Affirm, the other team being ML Training &amp; Serving Platform. The two platform teams work closely together to create the ML + Data flywheel that empowers Affirm.&nbsp;</span></p>
+<p><span style=""color: #000000;"">ML Feature Platform’s mission is to: Grow Affirm’s business by building a delightful, self-serve platform for developing and serving data for machine learning and decisioning.</span></p>
+<p><span style=""color: #000000;"">As the feature platform team, we own multiple artifacts that in aggregate own the end-to-end flows for features. This includes:&nbsp;</span></p>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Feature creation, exploration, and serving</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Data storage, availability, and visibility</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Offline backfilling infrastructure and platform improvements</span></li>
+</ul>
+<p><span style=""color: #000000;"">This scope means your work will have a direct impact on the everyday lives and capabilities for our end users: MLEs, Analysts, and decisioning teams. Additionally as the primary data source for ML and online decisioning, our platform’s performance is critical to Affirm’s availability and latency goals.</span></p>
+<p><span style=""color: #000000;"">We’re looking for engineers who are passionate about ML enablement and believe that platform level improvements can bring snowball effects across the company.</span></p>
+<p>&nbsp;</p>
+<h3><span style=""color: #000000;""><strong>What you’ll do</strong></span></h3>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” &amp; on-call efforts.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You will help develop talent on your team by providing feedback and guidance, and leading by example.</span></li>
+</ul>
+<h3><span style=""color: #000000;""><strong>What we look for</strong></span></h3>
+<p>&nbsp;</p>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have 4+ years of experience designing, developing and launching backend systems at scale using languages like Python or Kotlin.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have a track record of developing highly available distributed systems using technologies like AWS, MySQL and Kubernetes.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have experience defining a technical plan for the delivery of a significant feature or system component with an elegant, simple and extensible design. You write high quality code that is easily understood and used by others.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You are proficient at making significant changes in a large code base, and have developed a suite of tools and practices that enable you and your team to do so safely.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">· Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">This position requires either equivalent practical experience or a Bachelor’s degree in a related field.</span></li>
+</ul>
+<p>&nbsp;</p>
+<p><span style=""color: #000000;"">Base Pay Grade - N</span></p>
+<p><span style=""color: #000000;"">Equity Grade - 9</span></p>
+<p><span style=""color: #000000;"">Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</span></p>
+<p><span style=""color: #000000;"">Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)</span></p>
+<p><span style=""color: #000000;"">USA base pay range (CA, WA, NY, NJ, CT) per year: $195,000 - $225,000</span></p>
+<p><span style=""color: #000000;"">USA base pay range (all other U.S. states) per year: $173,000 - $233,000</span></p>
+<p><span style=""color: #060809;"">#LI-Remote</span></p>
+<p><br><br></p><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8199419003,,173000,233000,USD,yearly,false,false,30,published,2026-11-12,
+Contract Student Worker - Machine Learning Engineer,contract,Zoox,,,onsite,"Boston, MA",,"<div>
+<p><strong>About Zoox</strong></p>
+<p>Zoox is an autonomous ridehailing company building the world's first purpose-built robotaxi — fully electric, bidirectional, with no steering wheel or driver's seat. Backed by Amazon and founded to make transportation safer, cleaner, and more accessible, Zoox designs its vehicles entirely around the rider. We're currently operating in Las Vegas and San Francisco, with Austin and Miami on the horizon, and testing underway across seven U.S. markets.</p>
+<p><strong>About Our Contract Student Worker Program</strong></p>
+<p>Zoox's contract student worker program puts you at the center of one of the most ambitious challenges in transportation. You'll contribute to real projects, work alongside engineers and researchers pushing the boundaries of autonomous technology, and gain experience that goes well beyond the classroom. We're looking for students who bring strong academic foundations, curiosity that doesn't stop at coursework, and a drive to be part of something that matters.</p>
+</div><h3>Role Overview</h3><ul><div>
+<div>
+<div aria-busy=""false"" aria-live=""polite"" dir=""ltr"" id=""model-response-message-contentr_71e1dbf21604e0ff"">
+<p data-path-to-node=""0"" dir=""ltr"">In this role, you will collaborate closely with the cross-functional engineering team to prepare and refine raw datasets, ensuring high data quality and pipeline integrity. You will assist in training and fine-tuning machine learning models using industry-standard frameworks and modern architectures. Additionally, you will validate model performance against rigorous benchmarks to ensure production readiness, reliability, and accuracy before deployment.</p>
+</div>
+</div>
+</div></ul><h3>Responsibilities</h3><ul><div>
+
+<li>Review data labeling quality</li>
+<li>Help other engineers on model training experiments</li>
+<li>Validate the model results with detailed triages</li>
+
+</div></ul><h3>Required Qualifications</h3><ul><div>
+
+<li>Python proficiency&nbsp;</li>
+<li>Machine learning</li>
+<li>Computer vision&nbsp;</li>
+<li>Robotics</li>
+
+</div></ul><h3>Bonus Qualifications</h3><ul><div>C++</div></ul><h3>Program Requirements</h3><ul><div>
+
+<li>Currently enrolled in a B.S. or M.S. program in a relevant discipline.</li>
+<li>Available to commit to a minimum three-month assignment.</li>
+<li>Able to commit a minimum of 20 hours per week.</li>
+<li>Able to work on-site at one of our office locations.</li>
+<li>Must adhere with Zoox confidentiality requirements, including refraining from using or sharing proprietary company information outside of Zoox, such as in academic research, theses, publications, or presentations.</li>
+
+</div></ul><div>We want to be transparent: this is not an internship. The Contract Student Worker Program is designed to complement your academic experience by providing meaningful, ongoing work alongside your studies. Rather than participating in a cohort-based program, you'll join a team directly and contribute to real projects with real impact. While the program does not include structured intern programming or a pathway to full-time employment, it offers valuable opportunities to learn, develop new skills, and gain hands-on experience in a professional environment.</div>
+<div>&nbsp;</div>
+<div>Compensation for this role is $30/hour.</div>
+<div>&nbsp;</div>
+<div>This is a contract position; employment will be through a vendor contracted with Zoox. The hourly rate is as posted, and benefits eligibility is determined by the vendor.</div><div><br></div><div><b>About Zoox</b></div><div>Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.</div><div><br></div><div><a class=""postings-link"" href=""https://www.linkedin.com/company/zoox-inc"">Follow us on LinkedIn</a></div><div><br></div><div><b>Accommodations</b></div><div>If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.</div><div><br></div><div><i><b>A Final Note:</b></i></div><div><i>You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.</i></div>",https://jobs.lever.co/zoox/79cd1de5-c540-4917-8820-960f65fb8f9e,,,,,,false,false,30,published,2026-11-12,
+Senior Software Engineer - Fullstack with Rust,fulltime,Veeva,,,remote,Ohio - Columbus,United States,"<div>Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.</div>
+<div>&nbsp;</div>
+<div>At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a&nbsp;<a href=""https://medium.com/@peter.gassner/public-benefit-corporation-pbc-486e1e9508a6"">public benefit corporation</a>&nbsp;(PBC), legally bound to balancing the interests of customers, employees, society, and investors.</div>
+<div>&nbsp;</div>
+<div>As a&nbsp;<a href=""https://careers.veeva.com/work-anywhere/"">Work Anywhere</a>&nbsp;company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.</div>
+<div>&nbsp;</div>
+<div>Join us in&nbsp;<a href=""https://www.youtube.com/watch?v=TaPSP8cCSKY&amp;ab_channel=Forbes"">transforming the life sciences industry</a>, committed to making a positive impact on its customers, employees, and communities.</div><div><br></div><h3>The Role</h3>
+<div>We are looking for a Fullstack Sr. Software Engineer who is energized by building a new agent first CRM platform from 0 to 1. You will have a high degree of ownership over the entire stack: from crafting responsive, component-driven interfaces in React to architecting robust, scalable backend logic in Rust. We need a builder who enjoys the challenge of creating a clean, scalable application from the ground up.</div><h3>What You'll Do</h3><ul><div>
+
+<li>You will be part of a small group of engineers building an AI-first CRM platform</li>
+<li>End-to-End Development: Take full ownership of features by writing clean, maintainable code across the entire stack</li>
+<li>Frontend Excellence: Translate UI/UX designs into high-performance user interfaces using React</li>
+<li>Backend Logic: Build efficient and accurate server-side logic and APIs powered by Rust running in our platform environment</li>
+<li>Platform Integrations: Build highly scalable integrations to common applications that integrate with CRM</li>
+
+</div></ul><h3>Requirements</h3><ul><div>
+
+<li>We need good team players</li>
+<li>7+ years of fullstack development experience</li>
+<li>Proficiency with Rust and server side languages</li>
+<li>Experience with SQL</li>
+<li>Applicants must have the unrestricted right to work in the United States. Veeva will not provide sponsorship at this time</li>
+
+</div></ul><h3>Interviewing with Veeva</h3><ul><div>
+<p>We value your time and believe in a transparent hiring process. Here is the process you can expect.</p>
+
+<li>Follow the application process and submit your resume.</li>
+<li>Within 3 days, you will receive a link to a personality assessment administered by a third party<span data-token-index=""0"" data-notion-highlight=""red"">, unless you have already completed it with Veeva previously</span>.</li>
+<li>Once you complete the assessment, our team will review your full application package and follow up via email with our decision.</li>
+<li>If moving to the interview stage, the process is as follows:
+<ol>
+<li>A conversation with the hiring manager</li>
+<li>
+<div>A technical/coding skills exercise</div>
+</li>
+<li>
+<div>A final panel interview with team members and senior leaders</div>
+</li>
+</ol>
+</li>
+<li>Once all interviews are complete, the manager will be in touch with a final decision.</li>
+
+</div></ul><h3>Perks & Benefits</h3><ul><div>
+
+<li>Medical, dental, vision, and basic life insurance</li>
+<li>Flexible PTO and company paid holidays</li>
+<li>Retirement programs</li>
+<li>1% charitable giving program</li>
+
+</div></ul><h3>Compensation</h3><ul><div>
+
+<li>Base pay: $110,000 - $270,000</li>
+<li>The salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.</li>
+
+</div></ul><h6>#LI-Remote</h6>
+<h6>#LI-MidSenior</h6><div><br></div><div>Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.</div>
+<div>&nbsp;</div>
+<div>Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at&nbsp;<a href=""mailto:talent_accommodations@veeva.com"">talent_accommodations@veeva.com</a>.</div>",https://jobs.lever.co/veeva/b5095b5d-a849-4f83-ac1b-427c511136c1,,110000,270000,USD,yearly,false,false,30,published,2026-11-04,
+Senior Machine Learning Engineer (Growth),fulltime,Discord,,,onsite,San Francisco Bay Area,,"<div class=""content-intro""><p>Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: <strong>play video games.</strong> Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.</p></div><p>We're looking for a Senior Machine Learning Engineer to join our Engagement ML team, working as part of the cross-functional Onboarding squad in Discord's Growth organization. <span class=""discussion-id-408f46fd-48aa-808b-8ff0-001c1d5946dc notion-enable-hover"" data-token-index=""1"">You'll design and build </span><span class=""discussion-id-408f46fd-48aa-808b-8ff0-001c1d5946dc discussion-id-408f46fd-48aa-80d4-bb65-001c0859f981 notion-enable-hover"" data-token-index=""2"">0→1 end-to-end ML solutions</span><span class=""discussion-id-408f46fd-48aa-808b-8ff0-001c1d5946dc notion-enable-hover"" data-token-index=""3""> that help brand-new users find their place on Discord: the servers, people, and content that turn a first session into a long-term connection to the product.</span> If this excites you, keep reading!</p>
+<p><strong>What You'll Be Doing</strong></p>
+<ul>
+<li>Design, build, and scale the recommendation systems that connect new users to communities and content, from candidate generation and ranking through to online serving.</li>
+<li>Solve cold-start personalization for users with little or no history on Discord, turning the limited signals available into recommendations for servers, communities, and content.</li>
+<li>Build and deploy ML models that lift new-user retention, combining purpose-built approaches with shared foundations such as user and server embeddings.</li>
+<li>Collaborate cross-functionally to shape the Onboarding roadmap, balancing fast learning experiments with the long-term complexity and scalability of the systems behind them</li>
+</ul>
+<p><strong>What you should have</strong></p>
+<ul>
+<li>5+ years of experience in Machine Learning, Data Science, or Applied Science, with a track record of shipping recommendation or personalization systems end to end.</li>
+<li>Hands-on experience building modern recommendation systems: retrieval and ranking pipelines, embedding-based retrieval (e.g. two-tower models), and deep learning models (e.g. transformers, multi-task learning).</li>
+<li>Strong proficiency in Python and ML frameworks such as PyTorch, JAX, or TensorFlow.</li>
+<li>Experience taking ML systems from ideation to production at scale, including feature pipelines, model serving, monitoring, and online experimentation.</li>
+<li>Strong product intuition and a passion for building 0→1 ML applications grounded in user feedback and real-world impact.</li>
+<li>Excellent communication and collaboration skills, able to serve as the ML voice on a cross-functional squad and keep stakeholders aligned on trade-offs, priorities, and progress.</li>
+<li>The ability to thrive in ambiguous environments, energized by tackling open-ended, technically challenging problems</li>
+</ul>
+<p>Bonus Points If You Have:</p>
+<ul>
+<li>Experience with cold-start or new-user personalization, onboarding flows, or preference elicitation.</li>
+<li>Built user representation models or applied social-graph signals to recommendation problems.</li>
+<li>Worked on growth or engagement problems for consumer products, such as community and content recommendations, user activation, or retention.</li>
+<li>Experience with large-scale recommendation systems, data infrastructure, distributed computing, and vector search.</li>
+</ul>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><em>The base salary range for this full-time position is listed below. This position will also be eligible for equity and benefits. Benefits include medical, dental, and vision insurance; a 401(k) plan; life and disability insurance; paid time off; and paid parental leave. Our salary ranges are determined by role and level. Within the range, individual pay is determined by additional factors, including job-related skills, experience, and relevant education or training. Please note that the compensation details listed in role postings reflect the base salary only, and do not include equity, or benefits. Applications for this role are accepted on an ongoing basis.</em></p></div><div class=""title"">Base Salary</div><div class=""pay-range""><span>$220,000</span><span class=""divider"">&mdash;</span><span>$275,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Why Discord?&nbsp;</strong><br><br>Discord plays a uniquely important role in the future of gaming. We're a multiplatform, multigenerational and multiplayer platform that helps people deepen their friendships around games and shared interests, and helps developers build and grow their businesses. We believe games give us a way to have fun with our favorite people, whether listening to music together or grinding in competitive matches for diamond rank. <strong>Join us in our mission! Your future is just a click away!</strong></p>
+<p><strong>Discord is committed to inclusion and providing reasonable accommodations during the interview process. </strong>We want you to feel set up for success, so if you are in need of reasonable accommodations, please let your recruiter know.</p>
+<p><em><strong>Please see our Applicant and Candidate Privacy Policy for details regarding Discord’s collection and usage of personal information relating to the application and recruitment process by clicking&nbsp;<a href=""https://discord.com/terms/applicant-candidate-privacy-policy"">HERE.</a></strong></em></p></div>",https://job-boards.greenhouse.io/discord/jobs/8910013002,,220000,275000,USD,yearly,false,false,30,published,2026-11-04,
+"Principal AI Infrastructure Engineer, Build Platform",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>As a Principal AI Infrastructure Engineer on the Build Platform team, you will set the technical direction for the infrastructure behind AI-powered creation on Roblox. Build lets anyone make a game by describing it, on mobile and in Studio. Our team owns the platform underneath: the cloud-hosted agent harness, tools and skills, and evaluation framework. You'll be the senior technical leader shaping its architecture.</p>
+<p>This role spans the full agent stack: orchestrating long-running, multi-step workflows; model integration and routing across providers; tool and skill execution; sandboxed game environments; evals at scale; and the reliability, safety, and cost systems that let us grow to millions of creators.</p>
+<p><strong>You Have:</strong></p>
+<ul>
+<li>8+ years of experience building and operating large-scale distributed systems, including technical leadership across multiple teams.</li>
+<li>Deep experience designing backend platforms used by other engineering teams.</li>
+<li>Hands-on experience with production AI/ML systems, such as model serving, orchestration, LLM integration, or agentic execution loops (planning, tool use, recovery, long-running workflows).</li>
+<li>A strong understanding of tool and skill design and structured evaluation for AI systems.</li>
+<li>The judgment to weigh tradeoffs and make pragmatic calls under ambiguity.</li>
+<li>A BS in Computer Science or a related field, or equivalent professional experience.</li>
+</ul>
+<p><strong>You Are:</strong></p>
+<ul>
+<li>Excited to define how AI agents create at scale, and to stay hands-on while doing it.</li>
+<li>A clear communicator who can explain complex technical direction to engineers, product, and leadership.</li>
+<li>Experienced with workflow engines (e.g., Temporal), multi-provider model routing, or AI cost management (bonus).</li>
+</ul>
+<p><strong>You Will:</strong></p>
+<ul>
+<li>Own the technical architecture and long-term roadmap for the Build agent platform.</li>
+<li>Design for reliability, safety, observability, and cost efficiency in production AI workloads, including usage metering and model-routing strategy.</li>
+<li>Define how we measure agent quality and build the evaluation infrastructure that drives model, prompt, and skill decisions.</li>
+<li>Partner with Build product teams, ML infrastructure, and Safety to ship new capabilities quickly and safely.</li>
+<li>Raise the engineering bar through design reviews, mentorship, and hands-on technical leadership.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$345,040</span><span class=""divider"">&mdash;</span><span>$399,420 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8221568?gh_jid=8221568,,345040,399420,USD,yearly,false,false,30,published,2026-11-04,
+Site Reliability Engineer II,fulltime,Axon,,,onsite,"Boston, Massachusetts, United States",,"<div class=""content-intro""><h4><strong>Join Axon and be a Force for Good.</strong></h4>
+<p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.<br><br>Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.</p></div><h3>Your Impact</h3>
+<p>As a Site Reliability Engineer on the Kubernetes team in Axon's Compute Platform Engineering (CPE) organization, you'll help run and evolve the platform that Axon's products run on: a large, global fleet of Azure AKS and Amazon EKS clusters across commercial and government clouds. You care about system stability, clear documentation, and tools that make the platform easy and safe for engineering teams to use. You'll own platform features end to end, from design through rollout.</p>
+<p><strong>Location:</strong> This role is based out of our Boston, MA, Atlanta, GA, or Seattle, WA office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation.</p>
+<p><strong>Reports to:</strong> Engineering Manager, Compute Platform Engineering</p>
+<h3>What You'll Do</h3>
+<ul>
+<li>Own platform features and components end to end, including design docs and rollout plans.</li>
+<li>Review teammates' changes and share operational knowledge across the team and with partner teams.</li>
+<li>Build and operate robust, easy-to-use Kubernetes platforms and tooling that let engineering teams provision and run services rapidly, consistently, and securely.</li>
+<li>Automate cluster provisioning, bootstrapping, upgrades, and day-2 operations with infrastructure as code and GitOps.</li>
+<li>Continually improve reliability, operability, and cost efficiency across the fleet, including node autoscaling and right-sizing.</li>
+<li>Keep the platform secure and compliant through policy enforcement, vulnerability remediation, and government-cloud requirements such as FIPS.</li>
+<li>Debug problems in cloud-native distributed systems, and take part in the team's on-call rotation.</li>
+<li>Write code that is performant, maintainable, clear, and concise.</li>
+<li>Write documentation and guides that let engineers self-serve.</li>
+<li>Use agentic AI tooling to automate platform operations and accelerate the team's engineering work.</li>
+<li>Take calculated risks, champion new ideas, and cultivate your craft.</li>
+</ul>
+<h3>What You Bring</h3>
+<ul>
+<li>3+ years of experience in platform engineering, SRE, or infrastructure engineering</li>
+<li>Experience building and operating Kubernetes platforms such as AKS, EKS, or similar in production</li>
+<li>Experience building platforms on Azure or AWS</li>
+<li>Experience with a programming language such as Python, Go, C#, Java, or similar</li>
+<li>Experience with CI/CD and Git-based workflows to automate infrastructure provisioning, builds, tests, and releases</li>
+<li>Experience with infrastructure as code (Terraform, Pulumi, or similar), including flexible, testable modules</li>
+<li>Experience using observability tools (metrics, logs, traces, APM) to debug issues</li>
+<li>Experience designing tooling that simplifies the operation of SaaS/PaaS systems</li>
+<li>Hands-on experience applying AI and agentic tooling to engineering or operations work</li>
+<li>Empathy for the needs of software engineers</li>
+<li>United States citizenship, required to obtain CJIS clearance for full access to US production environments</li>
+</ul>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>Experience with GitOps using ArgoCD and Helm</li>
+<li>Experience with cluster autoscaling and cost optimization (Karpenter, Vertical Pod Autoscaler, or similar)</li>
+<li>Experience with Kubernetes policy and security tooling (Kyverno, OPA/Gatekeeper, or similar)</li>
+<li>Experience in government or regulated cloud environments (Azure Government, FedRAMP/GovRAMP, CJIS)</li>
+<li>Exposure to 24/7 high-volume systems with formal SLA requirements</li>
+</ul>
+<h3>Benefits that Benefit You</h3>
+<ul>
+<li>Competitive salary and 401k with employer match</li>
+<li>Discretionary paid time off</li>
+<li>Paid parental leave for all</li>
+<li>Medical, Dental, Vision plans</li>
+<li>Fitness Programs</li>
+<li>Emotional &amp; Mental Wellness support</li>
+<li>Learning &amp; Development programs</li>
+<li>Employee Resource Groups (ERGs)</li>
+<li>And yes, we have snacks in our offices</li>
+</ul>
+<p><em>Benefits listed herein may vary depending on the nature of your employment and the location where you work.</em></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Axon is a total compensation company, meaning compensation is made up of base pay, bonus, and stock awards. The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business needs, geographic market, and often a combination of all these factors. Our benefits offer an array of options to help support you physically, financially and emotionally through the big milestones and in your everyday life. To see more details on our benefits offerings please visit <a href=""https://www.axon.com/careers"" target=""_blank"">https://www.axon.com/careers</a>.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$115,500</span><span class=""divider"">&mdash;</span><span>$184,800 USD</span></div></div></div><div class=""content-conclusion""><p>Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.</p>
+<p>Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</p>
+<p><strong>Important Notes</strong></p>
+<p><em>The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.</em></p>
+<p><em>Some roles may also require legal eligibility to work in a firearms environment.</em></p>
+<p><em>We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;<strong data-stringify-type=""bold""><a class=""c-link c-link--underline"" href=""mailto:axongreenhousesupport@axon.com"" target=""_blank"" data-stringify-link=""mailto:axongreenhousesupport@axon.com"" data-sk=""tooltip_parent"">axongreenhousesupport@axon.com</a></strong>&nbsp;or via our&nbsp;<a class=""c-link c-link--underline"" href=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" target=""_blank"" data-stringify-link=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" data-sk=""tooltip_parent"">Axon Privacy Web Form</a>. For more information, please see the Your California Privacy Rights section of our&nbsp;<a class=""c-link c-link--underline"" href=""https://www.axon.com/candidateprivacypolicy"" target=""_blank"" data-stringify-link=""https://www.axon.com/candidateprivacypolicy"" data-sk=""tooltip_parent"">Applicant and Candidate Privacy Notice.</a></em></p>
+<p><em>Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.</em></p>
+<p><em>We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com. </a>&nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.</em></p>
+<p>Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at <a href=""https://www.axon.com/careers"">https://www.axon.com/careers</a>. &nbsp;If you receive a suspicious offer or outreach from an email address that is not <strong>@axon.com</strong>, or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com</a>.</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/axon/jobs/8195568003,,115500,184800,USD,yearly,false,false,30,published,2026-11-04,
+"Engineering Manager, Machine Learning, Ranking",fulltime,ZipRecruiter,,,remote,Remote,United States,"<div class=""content-intro""><p><span style=""font-weight: 400;"">We offer a hybrid work environment. Most US-based positions can also</span><strong> </strong><span style=""font-weight: 400;"">be</span><strong> </strong><span style=""font-weight: 400;"">performed remotely (any exceptions will be noted in the Minimum Qualifications below.)</span></p></div><p><strong>Job description</strong></p>
+<p>We offer a hybrid work environment. Most US-based positions can also be performed remotely (any exceptions will be noted in the Minimum Qualifications below.)</p>
+<p><strong>Our Mission:</strong>&nbsp;</p>
+<p>To actively connect people to their next great opportunity.&nbsp;</p>
+<p><strong>Who We Are:&nbsp;</strong></p>
+<p>ZipRecruiter is a leading online employment marketplace. Powered by AI-driven smart matching technology, the company actively connects millions of all-sized businesses and job seekers through innovative mobile, web, and email services, as well as through partnerships with the best job boards on the web. ZipRecruiter has the #1 rated job search app on iOS &amp; Android.</p>
+<p><strong>Summary:</strong></p>
+<p>Our marketplace team builds the specialized products, platforms, and intelligence systems that power our Enterprise customer segment:</p>
+<ul>
+<li>Marketplace Optimization: We use machine-learning and AI techniques to optimize our job marketplace to show jobseekers the right job at the right time, and satisfying the employers who expect results for the job listings they sponsor. Four out of five employers who post a job on ZipRecruiter get a qualified candidate within the first day, and it’s our team’s responsibility to make sure that continues to be true.</li>
+</ul>
+<p><strong>Key Focuses:</strong></p>
+<p>We are seeking an Engineering Manager to lead our Ranking team within our Marketplace organization. This is a high-priority, high-impact role where you will lead a highly capable, senior team of Data Scientists and Machine Learning Engineers. We're looking for engineering managers who can own entire (or even multiple) product lines, drive business value while investing in their team's/tech stack's health, and coach engineers to build a strong culture of excellence, ownership, and personal and professional growth.</p>
+<ul>
+<li>Lead and support a senior team (Data Scientists, Generalists, and MLEs), driving career development, workload balancing, and growth opportunities.</li>
+<li>Partner closely with Product Management and Decision Science to shape the product roadmap, define metrics, and establish success criteria for marketplace balancing tests.</li>
+<li>Evaluate day-to-day technical work, ensuring effective use of ML and AI, and providing a strong technical voice in cross-functional discussions.</li>
+<li>Design, build, and deploy machine-learning pipelines for modeling jobseeker behavior and job marketplace dynamics.</li>
+<li>Monitor the performance of our models for speed and accuracy.</li>
+</ul>
+<p><strong>Minimum Qualifications:</strong></p>
+<ul>
+<li>6+ years of experience in a fast-paced software development environment at scale</li>
+<li>2+ years of experience as a software engineering leader</li>
+<li>Proven experience either as an experienced Machine Learning manager or as a Senior/Staff Data Scientist or MLE looking to transition into management.</li>
+<li>Ability to assess technical value, speak the language of ML engineers, and evaluate if AI is being used effectively in day-to-day work.</li>
+<li>Strong communication skills to collaborate effectively with leadership, product, and data science teams.</li>
+<li>Deep experience with ML algorithms, techniques, and best practices.</li>
+<li>Strong CS fundamentals (data structures, algorithms) and coding skills.</li>
+<li>ML frameworks (TensorFlow, PyTorch, or scikit-learn)</li>
+<li>Python instead of R</li>
+<li>Java/Scala</li>
+<li>Applied experience with Embeddings and/or vectors (the focus is on applying proven techniques, using established tools, frameworks, and models) to solve real business problems efficiently.</li>
+<li>Demonstrated ability to build reproducible ML pipelines: including experiment tracking, data and model versioning, and environment management to ensure consistent, reliable results across runs and deployments.</li>
+<li>Have worked through multiple versions of the same product&nbsp;</li>
+<li>Experience working on a B2C or B2B Product</li>
+</ul>
+<p><strong>Preferred Qualifications:</strong></p>
+<ul>
+<li>BS/MS/PhD in Mathematics, Computer Science, Physics, related technical field</li>
+<li>3+ years of engineering management experience&nbsp;</li>
+<li>Demonstrated experience innovating novel approaches and solutions to ambiguous problems</li>
+</ul>
+<p></p>
+<p><strong>As part of our team you’ll enjoy:</strong></p>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Competitive compensation</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Exceptional benefits package</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Flexible Vacation &amp; Paid Time Off</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Employer-matched 401(k) plan&nbsp;</span></li>
+</ul>
+<p>The US base salary range for this full-time position is $200,000 - $265,000. Our salary ranges are determined by role, level, and location, and the range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations. Within the range, individual pay is determined by work location, role-related knowledge and skills, depth of experience, relevant education or training, and additional role-related considerations.</p>
+<p>Depending on the position offered, equity, bonuses, commission, or other forms of compensation may also be provided as part of a total compensation package, in addition to a full range of medical, financial, and other benefits.</p>
+<p>#LI-Remote</p><div class=""content-conclusion""><p><span style=""font-weight: 400;"">ZipRecruiter is proud to be an equal opportunity employer and provides equal employment opportunities (EEO) to all employees and applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity or genetics.</span></p>
+<p><strong data-stringify-type=""bold"">Privacy Notice:&nbsp;</strong>For information about ZipRecruiter's collection and processing of job applicant personal data for this job, please see our Privacy Notice at:&nbsp;<a class=""c-link"" href=""https://www.ziprecruiter.com/careers/job-applicant-privacy-notice"" target=""_blank"" data-stringify-link=""https://www.ziprecruiter.com/careers/job-applicant-privacy-notice"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">https://www.ziprecruiter.com/careers/job-applicant-privacy-notice</a></p></div>",https://job-boards.greenhouse.io/ziprecruiter/jobs/8348000,,200000,265000,USD,yearly,false,false,30,published,2026-11-04,
+Staff / Senior Staff Machine Learning Engineer - Collision Avoidance System,fulltime,Zoox,,,hybrid,"Foster City, CA",,"<div>The Collision Avoidance System (CAS) is Zoox's independent safety layer. It runs alongside our main autonomy stack, constantly watches for imminent collisions, and reacts within milliseconds to prevent or reduce them. By using different methods and data paths than the main stack, CAS gives our robotaxi a second, diverse line of defense in the most challenging dense urban environments.</div>
+<div><br>As a Staff or Senior Staff engineer, you will be the technical lead for CAS algorithms, with a focus on CAS perception. You will shape how CAS sees the world, combining interpretable geometric methods with machine learning, and you will own the architecture and roadmap that take these capabilities from idea to safe, real-time deployment on our fleet. Your work will directly affect the safety of every rider and road user around our vehicles.</div><h3>In this role, you will: </h3><ul>
+<li>Serve as the technical lead and architect for CAS perception, defining how lidar, radar, and camera data become reliable obstacle detection, tracking, and collision-risk estimates under tight latency and compute budgets</li>
+<li>Design, implement, and ship both machine learning and classical perception algorithms (e.g., point-cloud geometry, ground estimation, clustering, state estimation and tracking, learned detection and segmentation, sensor fusion) in production-quality, safety-critical C++</li>
+<li>Own the end-to-end CAS algorithm architecture and multi-release technical roadmap, making clear trade-offs between safety, performance, latency, compute, and ML vs. non-ML approaches</li>
+<li>Partner across CAS perception, behavior and planning, and validation to define interfaces, requirements, metrics, and evaluation strategies that show the system is safe and ready to launch</li>
+<li>Work with sensor, system performance, safety strategy, and main autonomy teams to drive cross-team technical decisions, while mentoring engineers and raising the technical bar across CAS</li>
+</ul><h3>Qualifications</h3><ul>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">BS, MS, or PhD in Computer Science, Electrical Engineering, Robotics, or a related field, or equivalent experience</span></p>
+</li>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">At least 10 years of experience developing perception or related algorithms for robotics, autonomous vehicles, or other real-time systems</span></p>
+</li>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">Deep expertise in 3D perception from lidar, radar, and/or camera, with hands-on experience in both machine learning (detection, segmentation, fusion) and classical methods (geometry, state estimation, tracking)</span></p>
+</li>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">Strong C++ or Python skills and a track record of shipping efficient, reliable real-time software to production</span></p>
+</li>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">Experience leading the architecture and technical roadmap of a complex production system across multiple teams</span></p>
+</li>
+</ul><h3>Bonus Qualifications</h3><ul>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">Conference or Journal publications in Machine Learning or Robotics-related venues</span></p>
+</li>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">Experience with safety-critical systems or functional safety practices (e.g., ISO 26262, SOTIF), collision avoidance, emergency braking, prediction, or planning systems for autonomous vehicles</span></p>
+</li>
+<li style=""font-size: 9pt; font-family: Rajdhani, sans-serif; font-weight: 500;"">
+<p style=""margin-top: 0pt; margin-bottom: 0pt;""><span style=""font-size: 9pt;"">Experience optimizing and deploying models or algorithms on onboard compute (e.g., GPU / CUDA, TensorRT)</span></p>
+</li>
+</ul>",https://jobs.lever.co/zoox/01ff8f1c-eda8-4c45-9cca-b4461d8757d5,,291000,409000,USD,yearly,false,false,30,published,2026-11-04,
+Senior ML Engineer,fulltime,Sword,,,remote,Remote - Europe,United States,"<div class=""content-intro""><p>At Sword, we’re building AI to heal billions and unlock humanity’s full potential. In doing so, we’re pioneering AI Care, a fundamentally new approach to healthcare built for medical reasoning, safety, and real-time treatment, not generic technology applied after the fact. As both a clinical-centric frontier AI lab and an applied AI platform, Sword is reimagining how care is delivered at scale, removing traditional barriers like appointments, waiting rooms, and stigma so more people can access the care they need—and ultimately get back to lives lived in full.</p>
+<p>Since 2020, Sword has expanded across physical therapy, women’s health, cardiometabolic, and mental health, and is now moving beyond the session to a fully AI-native, 24/7 care program that brings physical activity, therapeutic exercise, psychotherapy, nutrition, and behavior change into one connected experience. More than 700,000 members across three continents have completed over 10 million AI sessions, helping 1,000+ enterprise clients avoid more than $1 billion in unnecessary healthcare costs. Backed by 42 clinical studies, 44+ patents, and more than $500 million raised from leading investors including Khosla Ventures, General Catalyst, and Founders Fund, Sword is defining a new standard for healthcare.</p>
+<p>&nbsp;</p>
+<h4>AI&nbsp;Proficiency at Sword</h4>
+<p>AI fluency is a core expectation at Sword. Every candidate is assessed against our three-level framework — be ready to share real examples of how AI is already part of how you work.</p>
+<ul>
+<li>
+<p>Explorer (Level 1) — Uses AI daily to boost personal productivity</p>
+</li>
+<li>
+<p>Builder (Level 2) — Creates workflows and tools that elevate the whole team</p>
+</li>
+<li>
+<p>Integrator (Level 3) — Embeds AI into products and processes at scale</p>
+</li>
+</ul>
+<p>Every hire must demonstrate at least Level 1. The expected level will vary depending on the seniority of the role.</p>
+<p>&nbsp;</p></div><h4><strong>What you’ll be doing:</strong></h4>
+<ul>
+<li>Own ML projects end-to-end: take problems from exploration through production deployment and keep iterating once real users are on them;</li>
+<li>Build agentic LLM systems: design multi-step workflows with tool use, retrieval, and orchestration, and make them reliable enough for clinical settings;</li>
+<li>Treat evaluation as core engineering work: build eval sets, offline and online harnesses, LLM-as-judge pipelines with human review, and regression tests that catch quality drops before they reach users;</li>
+<li>Improve model quality with whatever fits the problem: prompting, retrieval, distillation, or fine-tuning, chosen on evidence rather than habit;</li>
+<li>Work across the full AI stack: data prep, model adaptation, serving, monitoring, and the feedback loops that keep systems improving in production;</li>
+<li>Partner with Product, Clinical, and Engineering: translate clinical requirements into technical decisions and surface tradeoffs early;</li>
+<li>Help the team get better: review code, share what you learn, and mentor engineers earlier in their careers.</li>
+</ul>
+<p>&nbsp;</p>
+<h4><strong>What you need to have:</strong></h4>
+<ul>
+<li>Experience shipping ML systems to production that people actually depend on;</li>
+<li>Hands-on LLM work in production: prompting, retrieval, tool calling, and agent-style workflows;</li>
+<li>A rigorous approach to evaluation: you've built eval datasets and frameworks, and you can tell a real improvement from noise;</li>
+<li>Strong ML fundamentals: you know which approach fits which problem and can reason clearly about tradeoffs;</li>
+<li>Comfort with ambiguity: you've taken loosely defined problems and turned them into something running in production;</li>
+<li>Solid engineering skills: production-quality code, familiarity with distributed systems, and the patience to debug messy ML pipelines;</li>
+<li>Clear communication with both technical and clinical stakeholders.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Experience with fine-tuning or preference optimization (RLHF, DPO, or similar);</li>
+<li>Healthcare AI, or other high-stakes domains where errors carry real cost;</li>
+<li>Built agent frameworks or evaluation tooling from scratch;</li>
+<li>Open source contributions, technical writing, or other knowledge sharing.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p class=""font-claude-response-body break-words whitespace-normal"" style=""text-align: left;""><span style=""font-size: 14px;"">*The range below reflects base, variable, and equity for this role.</span></p>
+<p class=""font-claude-response-body break-words whitespace-normal"" style=""text-align: left;""><span style=""font-size: 14px;"">This is a starting point, not a ceiling — once someone joins and proves they're outlier talent, we adjust quickly to make sure their compensation matches their impact.</span></p>
+<p class=""font-claude-response-body break-words whitespace-normal"" style=""text-align: left;""><span style=""font-size: 14px;"">Job titles may span more than one career level, so actual pay depends on skills, qualifications, experience, location, and market demand, among other factors. The range reflects base salary plus any variable, bonus, or sales incentives, and our estimate of the value of private company stock options where applicable. It's subject to change, and future stock value isn't guaranteed. Sword also offers additional benefits beyond total compensation.</span></p></div><div class=""title"">Total Compensation Range</div><div class=""pay-range""><span>€66.500</span><span class=""divider"">&mdash;</span><span>€104.500 EUR</span></div></div></div><div class=""content-conclusion""><div>&nbsp;</div>
+<div>&nbsp;</div>
+<div><sup>Country-specific benefits may vary and will be detailed separately.</sup></div>
+<div><sup>Sword Health complies with applicable Federal and State civil rights laws and does not discriminate on the basis of Age, Ancestry, Color, Citizenship, Gender, Gender expression, Gender identity, Gender information, Marital status, Medical condition, National origin, Physical or mental disability, Pregnancy, Race, Religion, Caste, Sexual orientation, and Veteran status.</sup></div></div>",https://job-boards.greenhouse.io/swordhealth/jobs/4479086009,,,,,,false,false,30,published,2026-11-04,

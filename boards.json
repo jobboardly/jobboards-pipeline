@@ -1,0 +1,62 @@
+{
+ "seattletechjobs.com": {
+  "kind": "city_tech",
+  "tagline": "Tech jobs in Seattle, Washington: programming, software engineering, DevOps, robotics, AI, design",
+  "category": "Software Engineering",
+  "city_re": "seattle|bellevue|redmond|kirkland|bothell|everett|tacoma|renton|issaquah|lynnwood|sammamish|woodinville|kent, wa|tukwila|mercer island|shoreline|federal way|auburn, wa|puget sound"
+ },
+ "newyorktechjobs.com": {
+  "kind": "city_tech",
+  "tagline": "Tech jobs in New York: programming, software engineering, DevOps, AI, robotics, design, cloud",
+  "category": "Software Engineering",
+  "city_re": "new york|\\bnyc\\b|brooklyn|manhattan|queens|bronx|staten island|long island city|jersey city|hoboken|newark|white plains|yonkers|stamford"
+ },
+ "latechjobs.com": {
+  "kind": "city_tech",
+  "tagline": "Tech jobs in Los Angeles: software engineering, programming, design, AI, robotics, ML",
+  "category": "Software Engineering",
+  "city_re": "los angeles|santa monica|culver city|hawthorne|pasadena(?!,? *(tx|texas))|el segundo|playa vista|burbank|long beach|glendale|torrance|marina del rey|venice|west hollywood|beverly hills|sherman oaks|van nuys|santa clarita|manhattan beach|redondo beach|carson|inglewood|north hollywood|studio city|calabasas|thousand oaks|woodland hills|encino|downey|\\bLA\\b,? ?CA|los angeles county"
+ },
+ "sanfranciscojobboard.com": {
+  "kind": "city_any",
+  "tagline": "Jobs in San Francisco, California",
+  "category": null,
+  "city_re": "san francisco|\\bSF\\b|bay area|oakland|berkeley|emeryville|san mateo|burlingame|daly city|south san francisco|redwood city|menlo park|palo alto|mountain view|sunnyvale|santa clara|san jose|fremont|san bruno|millbrae|foster city|san rafael|sausalito|alameda|silicon valley"
+ },
+ "houstonjobboard.com": {
+  "kind": "city_any",
+  "tagline": "Jobs in Houston, Texas",
+  "category": null,
+  "city_re": "houston|katy|sugar land|the woodlands|spring, tx|^spring$|pasadena, tx|pearland|cypress|humble|baytown|league city|conroe|tomball|friendswood|missouri city|bellaire|kingwood|stafford, tx"
+ },
+ "medicaljobboard.com": {
+  "kind": "medical",
+  "tagline": "Healthcare and medical jobs: nurse, physician, doctor",
+  "category": "Healthcare"
+ },
+ "remote.biz": {
+  "kind": "remote",
+  "tagline": "Remote jobs, work from home",
+  "category": null
+ },
+ "softwareengineeringjobs.com": {
+  "kind": "swe",
+  "tagline": "Software engineering: programming, AI, ML, web development, DevOps, cloud",
+  "category": "Software Engineering"
+ },
+ "programmingjobboard.com": {
+  "kind": "prog",
+  "tagline": "Programming / coding jobs at fast-growing tech companies",
+  "category": "Programming"
+ },
+ "businessjobboard.com": {
+  "kind": "business",
+  "tagline": "Business and management jobs: sales management, admin, finance and more",
+  "category": "Business"
+ },
+ "find.work": {
+  "kind": "general",
+  "tagline": "General job board, all jobs",
+  "category": null
+ }
+}

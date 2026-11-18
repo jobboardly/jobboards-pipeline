@@ -1,0 +1,629 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Software Engineer / Application Developer,fulltime,American Operations Corporation,,,onsite,"Montgomery 36114, United States",,"Job Description Job Description <p>Designs, develops, tests, sustains, and modernizes BMx software capabilities supporting FMxC2, IMDS/IMDS-MSM, FEM, and PAMS operational workflows. Software Engineers support Agile sprint execution across cloud-native, web, middleware, API, database, and legacy application environments while ensuring code changes align to operational mission requirements, cybersecurity controls, DevSecOps governance, and release-readiness standards.</p><p>Software Engineers work closely with Product Owners, Scrum Masters, Functional SMEs, System Architects, Enterprise Integration personnel, and Independent Test Teams to implement backlog items supporting sustainment, modernization, technical debt reduction, cloud migration, operational reporting, and workflow automation. These personnel participate directly in Agile ceremonies, code reviews, CI/CD execution, troubleshooting, and deployment support activities.</p><p>Within BMx, Software Engineers must understand the operational sensitivity of maintenance scheduling, discrepancy tracking, PMEL operations, TMDE visibility, aircraft history management, readiness reporting, and logistics support workflows. Development activities are therefore coordinated carefully to preserve operational continuity during modernization and sustainment execution.</p><p><strong>Requirements</strong></p><p>Must possess DoD Secret Clearance.</p>Technical Skills <p> Java</p><p> C#/.NET</p><p> Python</p><p> REST APIs</p><p> SQL</p><p> Web services</p><p> CI/CD integration</p><p> Automated testing support</p><p> Agile development</p>Certifications <p>Preferred:</p><p> Security+</p><p> Cloud certifications (AWS/Azure)</p>Education <p> Bachelor's degree in Computer Science, Engineering, or related field.</p>Experience <p> 5+ years software development experience.</p><p> Experience supporting enterprise systems.</p><p> DevSecOps pipeline integration experience preferred.</p><p><strong>Benefits</strong></p><ul><li>Health Care Plan (Medical, Dental & Vision)</li><li>Retirement Plan (401k)</li><li>Life Insurance (Basic, Voluntary & AD&D)</li><li>Paid Time Off (Vacation, Sick & Public Holidays)</li><li>Short Term & Long Term Disability</li></ul>",https://www.whatjobs.com/pub_api__cpl__3267413465__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=618,,,,,,false,false,30,published,2026-11-12,
+Software Engineer 3,fulltime,MongoDB,,,onsite,New York City,,"<p>Atlas Agent Engine is an agent development platform built on Atlas. It lets enterprises build, deploy, and govern AI agents in production on top of their real-time operational data. Many agents stall between demo and production because of gaps in memory, governance, and security. Agent Engine addresses these natively, as one foundation for execution, memory, and governance, instead of a stack of separate tools.</p>
+<p>We are seeking a Software Engineer to join the Atlas Agent Engine team to build and scale the core of this platform. You will work on the developer CLI, SDKs, and distributed systems that run agents reliably at scale: the runtime, memory, retrieval, identity, and governance layers. You’ll take on challenging, high-visibility projects that improve the performance, scalability, and reliability of a new product. MongoDB engineering teams pride themselves on building high-quality software and living our cultural values every day. We value intellectual curiosity and honesty, and building together in an environment that prioritizes collaboration over competition.</p>
+<p>We are looking to speak to candidates who are based in New York City for our hybrid working model.</p>
+<h3><strong>Position Expectations</strong></h3>
+<ul>
+<li>Work closely with research, product management, product engineering, product design, peers as well as other teams within the company to implement the first version and future evolution of the service&nbsp;</li>
+<li>Design, build and deliver well-tested core pieces of the platform in collaboration with other vested parties</li>
+<li>Contribute to shaping architecture, code reviews and development practices, developer experience as the teams and product grow&nbsp;</li>
+<li>Mentor fellow engineers and assume ownership and accountability of projects</li>
+</ul>
+<h3><strong>Qualifications</strong></h3>
+<ul>
+<li>Strong background in building core components for high scale compute and data distributed systems</li>
+<li>3+ years experience of building distributed systems, and/or foundational cloud services at scale and an interest in working with Go, Python, and Typescript</li>
+<li>Proven success in designing, writing, testing, debugging, performance tuning, possessing a strong grip on the foundational materials of computer science and maintaining distributed and/or highly concurrent software systems in large, long-lived code bases</li>
+<li>Track record of identifying problems, implementing solutions and delivering complex projects in distributed systems or databases</li>
+<li>Good verbal and written technical communication skills, desire to collaborate with colleagues</li>
+<li>Bonus: Experience with AI frameworks and tools, open standards such as MCP, A2A, multi-tenant security, enterprise authentication and identity management.</li>
+<li>Eager to learn, with a strong technical background</li>
+</ul>
+<h3>About MongoDB</h3>
+<p>MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.</p>
+<p>With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.</p>
+<p>Our compass at MongoDB is our <a href=""https://www.mongodb.com/company"">Leadership Commitment,</a> guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.&nbsp;</p>
+<p>To drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. <a href=""https://www.mongodb.com/company/blog/culture/employee-benefits-that-make-a-difference-at-mongodb"">From employee affinity groups, to fertility assistance and a generous parental leave policy</a>, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys.<a href=""https://www.mongodb.com/blog/channel/culture""> Learn more about what it’s like to work at MongoDB</a>, and help us make an impact on the world!</p>
+<p>MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.</p>
+<p>MongoDB, Inc. provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type and makes all hiring decisions without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.</p>
+<p>Req ID: 4273615111</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>MongoDB’s base salary range for this role is posted below. Compensation at the time of offer is unique to each candidate and based on a variety of factors such as skill set, experience, qualifications, and work location. Salary is one part of MongoDB’s total compensation and benefits package. Other benefits for eligible employees may include: equity, participation in the employee stock purchase program, flexible paid time off, 20 weeks fully-paid gender-neutral parental leave, fertility and adoption assistance, 401(k) plan, mental health counseling, access to transgender-inclusive health insurance coverage, and health benefits offerings. Please note, the base salary range listed below and the benefits in this paragraph are only applicable to U.S.-based candidates.</p></div><div class=""title"">MongoDB’s base salary range for this role in the U.S. is:</div><div class=""pay-range""><span>$106,000</span><span class=""divider"">&mdash;</span><span>$209,000 USD</span></div></div></div>",https://www.mongodb.com/careers/job/?gh_jid=8366703,,106000,209000,USD,yearly,false,false,30,published,2026-11-11,
+"Engineering Manager, Quality & Developer Experience - LUS",fulltime,Lyft,,,onsite,"Montreal, Canada",,"<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p>
+<p>Lyft Urban Solutions powers the bike-share and scooter-share systems that move millions of people in more than 60 cities worldwide. We built North America's first automated bike-share system and continue to lead the micromobility revolution across the Americas, Europe, and the Middle East. We're not just a technology provider: we build the software and hardware, and in many cities we run the operations that make urban micromobility work at scale.</p>
+<p>We're looking for an engineering manager to lead the team that makes it possible for every LUS engineering team to ship with speed and confidence. This team owns how we build quality into the development lifecycle, how we certify and release software across the systems we operate directly and those run by our enterprise partners, how production issues are triaged and resolved end to end, and how our engineers develop and test day to day. You'll bring an engineering mindset to quality and reliability, using tooling, automation, and data to make releases more predictable and production issues faster to resolve.</p>
+<p>You'll manage a team of 11 engineers based in Montreal: 5 software engineers in test, 4 quality assurance engineers, and 2 senior software engineers who own end-to-end troubleshooting of complex production issues. This role is a great fit for a manager with a strong software engineering background who wants to multiply the impact of an entire engineering organization.</p>
+<h2><strong>Responsibilities:</strong></h2>
+<ul>
+<li>Team Leadership &amp; Development
+<ul>
+<li>Manage, mentor, and grow a multidisciplinary team of engineers, providing career development, honest feedback, and growth opportunities tailored to each person's skills and goals</li>
+<li>Build a collaborative, inclusive team with a strong sense of ownership, where everyone has space to go deep in their domain</li>
+<li>Provide continuous feedback, address performance issues, and recognize individual contributions</li>
+<li>Partner with recruiting to hire high-potential candidates from diverse backgrounds</li>
+</ul>
+</li>
+<li>Quality Engineering
+<ul>
+<li>Set the technical direction for test automation, test coverage of product features, and the internal tools that support them, and drive adoption across product engineering teams</li>
+<li>Advocate for quality throughout the development lifecycle, partnering with engineering teams on testability, automated coverage, and CI/CD integration</li>
+<li>Own release certification, bug bashes, and the production and management of test artifacts and assets, continuously finding ways to automate and streamline them</li>
+</ul>
+</li>
+<li>Release Management &amp; Production Support
+<ul>
+<li>Own the release management process, ensuring predictable, high-quality releases across operated and enterprise environments</li>
+<li>Lead the engineering support function, including intake of issues escalated through Zendesk, defect management, root-cause analysis, and resolution of complex production issues</li>
+<li>Turn support data into insight, identifying systemic issues and driving fixes with the owning engineering teams</li>
+</ul>
+</li>
+<li>Developer Experience
+<ul>
+<li>Improve the day-to-day development and testing experience for LUS engineers, with a focus on the differences between our operated and enterprise deployments</li>
+<li>Partner with Infrastructure to own and evolve test environment management</li>
+<li>Stay technically engaged: review technical specifications, challenge estimates, and contribute to solving hard engineering problems</li>
+</ul>
+</li>
+<li>Operational Excellence
+<ul>
+<li>Balance the competing demands of a broad charter, keeping urgent release and production work on track while protecting time for long-term investments in automation and tooling</li>
+<li>Define, maintain, and evolve processes and metrics across quality, release, and support, keeping them lean and using data to measure impact and guide investment</li>
+<li>Collaborate with engineering managers, product managers, and operations partners to maintain a prioritized backlog</li>
+</ul>
+</li>
+</ul>
+<h2><strong>Experience:</strong></h2>
+<ul>
+<li>Leadership
+<ul>
+<li>3+ years managing software engineering teams</li>
+<li>Proven track record of mentorship and career development for engineers</li>
+<li>Strategic mindset: you can define a multi-quarter vision for your team, connect it to business goals, and translate it into clear, actionable plans</li>
+<li>Experience establishing processes and operating models from the ground up, and evolving them as the team and organization grow</li>
+<li>Ability to set clear goals, expectations, and guardrails that give engineers the autonomy to own their work and make decisions, while keeping the team aligned and on target</li>
+<li>Demonstrated ability to manage several workstreams at once, each with different priorities, cadences, and stakeholders, and to shift focus quickly without losing track of the bigger picture</li>
+<li>Sound judgment and a calm, steady presence during incidents, escalations, and shifting priorities</li>
+<li>High degree of ownership, accountability, and emotional intelligence; you build trust with your team and partners and handle difficult conversations with professionalism and care</li>
+<li>Experience driving change across an engineering organization, influencing teams you don't directly manage (preferred)</li>
+</ul>
+</li>
+<li>Technical Foundation
+<ul>
+<li>Bachelor's degree in Computer Science, a related field, or equivalent practical experience</li>
+<li>Strong hands-on software engineering background in backend, mobile, or web; you stay close enough to the code to guide technical decisions, not just manage from a distance</li>
+<li>Experience designing or building test automation frameworks, CI/CD pipelines, or developer tooling</li>
+<li>Experience operating and troubleshooting distributed systems in production</li>
+<li>Familiarity with release engineering and incident or defect management practices</li>
+</ul>
+</li>
+<li>Communication
+<ul>
+<li>Fluent in English and French, written and spoken</li>
+<li>Communicate effectively across technical and business contexts, through technical documents, discussions, and presentations, adapting your style to different audiences</li>
+</ul>
+</li>
+</ul>
+<h2><strong>Benefits:</strong></h2>
+<ul>
+<li>Extended health and dental coverage options, along with life insurance and disability benefits</li>
+<li>Mental health benefits</li>
+<li>Family building benefits</li>
+<li>Pet benefits</li>
+<li>Access to a Lyft funded Health Care Savings Account</li>
+<li>RRSP plan with company match to help save for your future</li>
+<li>In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with an additional day for each year of service&nbsp;</li>
+<li>Lyft is proud to support new parents with 18 weeks of paid time off, designed as a top-up plan to complement provincial programs. Biological, adoptive, and foster parents are all eligible.</li>
+<li>Subsidized commuter benefits and Lyft ride credits</li>
+</ul>
+<p>Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.&nbsp; Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.</p>
+<p>Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid</p>
+<p>The expected base pay range for this position in the Montreal area is CAD $140,000 - CAD $175,000, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.</p>",https://app.careerpuck.com/job-board/lyft/job/8917641002?gh_jid=8917641002,,140000,175000,CAD,yearly,false,false,30,published,2026-11-11,
+"Senior Software Engineer, Engine Infrastructure",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>As a Senior Software Engineer on our Systems team, you will have an immediate impact on the building blocks of Roblox itself. The software you build is a very large application that empowers our global community of 2M+ developers to push the boundaries of interactive gaming. Your work will touch every part of the engine, from threading and memory management to physics and scripting. If you enjoy working on C++ software and have a passion for working on high-performance real-time applications alongside experienced and passionate engineers, you will be right at home on our growing Game Engine team.</p>
+<p><strong>You will:</strong></p>
+<ul>
+<li>Develop engine code in C++ for sub-systems critical to the Roblox game engine</li>
+<li>Work on sub-systems that handle data syncing between server and client, game-aware data streaming, and harmonizing resource usage to ensure gameplay works on various devices with varying CPU and memory capabilities</li>
+<li>Work on every application Roblox develops, from mobile phone clients to cloud-based servers</li>
+</ul>
+<p><strong>You have:</strong></p>
+<ul>
+<li>4+ years of experience and you've worked on deep and challenging problems in large and complex C++ codebases.</li>
+<li>System-level pointers, templates, and raw blocks of memory are tools to write code, not your enemies</li>
+<li>Experience working in the guts of game engine or passion for learning it</li>
+<li>Built systems that work and keep on working reliably</li>
+<li>A curiosity to want to learn and stay up-to-date on technology development</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$243,290</span><span class=""divider"">&mdash;</span><span>$295,250 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8346849?gh_jid=8346849,,243290,295250,USD,yearly,false,false,30,published,2026-11-11,
+Software Engineer (Starship),fulltime,SpaceX,,,onsite,"Starbase, TX",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong><span data-contrast=""auto"">SOFTWARE ENGINEER (STARSHIP)</span></strong><span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></p>
+<p>The Starship Supply Chain team is building the machine that builds the machine. We are engineering a supply chain to feed Starfactory and support thousands of Starship launches per year. Our team spans planning, procurement, supplier development, quality, material flow, and inventory.</p>
+<p>At the heart of this effort is the Data and Operations Engineering team. We build data pipelines, improve processes, and develop tools and automation that inform, accelerate, and focus the organization.</p>
+<p>Aerospace experience is not required to succeed here. Instead, we look for smart, motivated, and collaborative engineers who love solving problems and want to make a meaningful impact on an inspiring mission. You will own challenging problems end-to-end, working alongside a team of enthusiastic engineers to design and deliver solutions that help SpaceX move toward its goals at a rapid pace.</p>
+<p><strong><span data-contrast=""auto"">RESPONSIBILITIES:</span></strong></p>
+<ul>
+<li>Be the extreme owner of automations, applications, and data pipelines</li>
+<li>Own projects throughout their entire lifecycle: problem identification, solution ideation, architecting, implementation, adoption, monitoring, and iteration</li>
+<li>Query, clean, and transform data to inform and focus all levels of supply chain—from individual contributors to senior executives.</li>
+<li>Collaborate with central software teams on a shared vision for the software ecosystem, project requirements, roadmaps, and implementation details.</li>
+<li>Develop, standardize, and continuously improve key process indicators and other operational metrics</li>
+</ul>
+<p><strong><span data-contrast=""auto"">BASIC QUALIFICATIONS:</span></strong></p>
+<ul>
+<li>Bachelor's degree in computer science, data science, engineering, math, physics, or scientific discipline; OR 2+ years of professional experience building software or data pipelines in lieu of a degree</li>
+<li>1+ years of experience doing data engineering, data science, full stack development, or software engineering via project team, research, internships, and/or professional experience</li>
+</ul>
+<p><strong><span data-contrast=""auto"">PREFERRED SKILLS AND EXPERIENCE:</span></strong><span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></p>
+<ul>
+<li>Experience managing UNIX-like operating systems via the command line</li>
+<li>Strong proficiency with SQL and experience designing and querying relational databases</li>
+<li>Experience building and maintaining data pipelines and ETL processes</li>
+<li>Experience with data orchestration tools (e.g., Airflow, Prefect, or dbt)</li>
+<li>Programming experience in Python, C#, or similar languages</li>
+<li>Experience with data analysis and machine learning libraries such as Pandas, NumPy, and PyTorch</li>
+<li>Experience with data visualization and business intelligence tools (e.g., Power BI, Grafana, Metabase, or Tableau)</li>
+<li>Experience developing web apps, dashboards, or self-service platforms for non-technical stakeholders</li>
+<li>Experience with version control (Git), CI/CD, testing, and monitoring</li>
+<li>Strong understanding of data quality, statistical analysis, and data visualization best practices</li>
+</ul>
+<p><strong><span data-contrast=""auto"">ADDITIONAL REQUIREMENTS:</span></strong><span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span data-contrast=""auto"">Must be able to work extended hours and/or weekends as needed to meet major milestones</span></li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1"">Must be able to travel - up to 10% work week travel may be required to other sites</li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1"">This position is based in Starbase, TX and requires being onsite - remote work not considered<span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></li>
+</ul><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002,,,,,,false,false,30,published,2026-11-11,
+Data Engineer (Starship),fulltime,SpaceX,,,onsite,"Starbase, TX",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong><span data-contrast=""auto"">DATA ENGINEER (STARSHIP)</span></strong><span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></p>
+<p>The Starship Supply Chain team is building the machine that builds the machine. We are engineering a supply chain to feed Starfactory and support thousands of Starship launches per year. Our team spans planning, procurement, supplier development, quality, material flow, and inventory.</p>
+<p>At the heart of this effort is the Data and Operations Engineering team. We build data pipelines, improve processes, and develop tools and automation that inform, accelerate, and focus the organization.</p>
+<p>Aerospace experience is not required to succeed here. Instead, we look for smart, motivated, and collaborative engineers who love solving problems and want to make a meaningful impact on an inspiring mission. You will own challenging problems end-to-end, working alongside a team of enthusiastic engineers to design and deliver solutions that help SpaceX move toward its goals at a rapid pace.</p>
+<p><strong><span data-contrast=""auto"">RESPONSIBILITIES:</span></strong></p>
+<ul>
+<li>Be the extreme owner of automations, applications, and data pipelines</li>
+<li>Own projects throughout their entire lifecycle: problem identification, solution ideation, architecting, implementation, adoption, monitoring, and iteration</li>
+<li>Query, clean, and transform data to inform and focus all levels of supply chain—from individual contributors to senior executives.</li>
+<li>Collaborate with central software teams on a shared vision for the software ecosystem, project requirements, roadmaps, and implementation details.</li>
+<li>Develop, standardize, and continuously improve key process indicators and other operational metrics</li>
+</ul>
+<p><strong><span data-contrast=""auto"">BASIC QUALIFICATIONS:</span></strong></p>
+<ul>
+<li>Bachelor's degree in computer science, data science, engineering, math, physics, or scientific discipline; OR 2+ years of professional experience building software or data pipelines in lieu of a degree</li>
+<li>1+ years of experience doing data engineering, data science, full stack development, or software engineering via project team, research, internships, and/or professional experience</li>
+</ul>
+<p><strong><span data-contrast=""auto"">PREFERRED SKILLS AND EXPERIENCE:</span></strong><span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></p>
+<ul>
+<li>Experience managing UNIX-like operating systems via the command line</li>
+<li>Strong proficiency with SQL and experience designing and querying relational databases</li>
+<li>Experience building and maintaining data pipelines and ETL processes</li>
+<li>Experience with data orchestration tools (e.g., Airflow, Prefect, or dbt)</li>
+<li>Programming experience in Python, C#, or similar languages</li>
+<li>Experience with data analysis and machine learning libraries such as Pandas, NumPy, and PyTorch</li>
+<li>Experience with data visualization and business intelligence tools (e.g., Power BI, Grafana, Metabase, or Tableau)</li>
+<li>Experience developing web apps, dashboards, or self-service platforms for non-technical stakeholders</li>
+<li>Experience with version control (Git), CI/CD, testing, and monitoring</li>
+<li>Strong understanding of data quality, statistical analysis, and data visualization best practices</li>
+</ul>
+<p><strong><span data-contrast=""auto"">ADDITIONAL REQUIREMENTS:</span></strong><span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span data-contrast=""auto"">Must be able to work extended hours and/or weekends as needed to meet major milestones</span></li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1"">Must be able to travel - up to 10% work week travel may be required to other sites</li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1"">This position is based in Starbase, TX and requires being onsite - remote work not considered<span data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}"">&nbsp;</span></li>
+</ul><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8938027002?gh_jid=8938027002,,,,,,false,false,30,published,2026-11-11,
+"Senior Software Engineer, Catalog Store",fulltime,Instacart,,,remote,"Canada - Remote (ON, AB, BC, or NS Only)",Canada,"<div class=""content-intro""><p><strong>We're transforming the grocery industry</strong></p>
+<p><span class=""im"">At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</span></p>
+<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>
+<p><strong>Instacart is a Flex First team </strong></p>
+<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=""https://www.instacart.careers/flex-first"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://instacart.careers/remote/&amp;source=gmail&amp;ust=1651869232122000&amp;usg=AOvVaw37OlxP8hAKN7nq4YwHQH7e"">Learn more about our flexible approach to where we work.</a></p></div><h2><strong>Overview</strong></h2>
+<p>Instacart is powered by a robust set of cloud services, and every product a customer searches for, browses, or adds to their cart is served from storage systems the Catalog Store team builds and runs. We own the low-latency, application-facing storage and retrieval platform behind Instacart's product catalog, serving Search, Ads, shopper and customer apps, and AI systems across the company. Our platform includes sharded self-hosted PostgreSQL clusters, a high-frequency Go RPC service, Temporal-based ingestion pipelines, and a new in-house in-memory key-value store built for read-heavy workloads. This role is based in Canada (Toronto preferred) and is open to remote work in Ontario, Alberta, British Columbia and Nova Scotia.</p>
+<h2><strong>About the Job</strong></h2>
+<p>If you're excited by distributed systems at scale, real-time data challenges, and opportunities to shape the future of AI-powered commerce, this team offers a chance for outsized impact in a fast-paced environment:</p>
+<ul>
+<li>You will be a senior engineer on a small team with a large amount of ownership and autonomy, reporting to an engineering manager and partnering closely with the team's tech lead on technical direction.</li>
+<li>You will work in an AI-empowered environment, using and helping to shape the latest AI tools for research, development and operations.</li>
+<li>You will lead projects end to end, from ambiguous problem to design, implementation, production rollout and operation, across Catalog Store services and datastores, including critical Go RPCs, PostgreSQL, in-memory key-value stores, and distributed datastore technologies.</li>
+<li>You will own the health and evolution of our self-hosted PostgreSQL fleet on AWS EC2: sharding and replica topology, capacity planning, backups and restores, schema and index tuning, upgrades, and retiring legacy clusters.</li>
+<li>You will drive new datastore systems to production, from ingestion and data freshness to migrating APIs onto them with shadow testing, staged rollouts and clear deprecation plans.</li>
+<li>You will optimize and harden our Temporal-based ingestion workflows that keep catalog data fresh, reliable and observable.</li>
+<li>You will write and review design documents, make sound technical trade-offs, and drive alignment with partner teams across other Instacart pillars.</li>
+<li>You will raise the bar for reliability through strong observability, SLOs, automation and runbooks, take part in the team's on-call rotation, and lead incident response and follow-up for systems you own.</li>
+<li>You will mentor other engineers, raise code quality through thoughtful review, and help onboard new teammates.</li>
+</ul>
+<p>Instacart's technology is constantly changing and adapting. Some of the technologies you would use at Instacart include:</p>
+<ul>
+<li>Languages: Go (primary), Python, Rust and Ruby</li>
+<li>Datastores &amp; Platforms: PostgreSQL (self-hosted on EC2), key-value stores like Redis, Valkey and Memcached, distributed databases like Yugabyte, and other software platform systems such as Temporal, Snowflake, S3, Terraform</li>
+<li>Observability and Analytics: Datadog, Sentry and Snowflake</li>
+</ul>
+<p>If you have experience with these technologies, you will have the opportunity to dive deeper. If you haven't used these technologies you will have the chance to learn from the collective experience of our team.</p>
+<h2><strong>About You</strong></h2>
+<h3><strong>Minimum Qualifications</strong></h3>
+<ul>
+<li>5+ years of professional software engineering experience building and operating backend services or distributed systems in large-scale cloud environments</li>
+<li>Strong production experience in Go, or deep production experience in another backend or systems language (e.g., Java, C++, Rust) and willingness to work primarily in Go</li>
+<li>Deep hands-on experience with PostgreSQL or another relational database in production, such as data modeling &amp; lifecycle, schema and index design, query performance tuning, replication, backups and restores</li>
+<li>Experience designing for scale, reliability and performance in distributed systems, including low-latency services and caching</li>
+<li>Track record of independently leading projects end to end, from an ambiguous problem through design, implementation, rollout and operation, including work that involves other engineers or teams</li>
+<li>Bachelor's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field, or equivalent practical experience</li>
+</ul>
+<h3><strong>Preferred Qualifications</strong></h3>
+<ul>
+<li>Experience operating services on AWS (e.g., EC2, S3) or another major cloud, including infrastructure-as-code tools such as Terraform</li>
+<li>Production operations experience: observability (metrics, logs, traces), on-call participation, incident response and postmortems</li>
+<li>Experience building or operating low-latency, high-throughput RPC services (gRPC or similar)</li>
+<li>Experience self-hosting databases or other core infrastructure, including sharded or replicated clusters and fleet automation</li>
+<li>Experience mentoring engineers and raising the bar on code quality and best practices through code and design reviews</li>
+<li>Clear written and verbal communication, including design documents, with a demonstrated ability to drive alignment across teams and stakeholders</li>
+<li>An ability to balance a sense of urgency with shipping high quality, pragmatic solutions</li>
+<li>Experience leading datastore or similar platform transformation initiatives with zero downtime, such as dual writes, shadow reads, backfills and staged traffic ramps</li>
+<li>Familiarity with key-value or in-memory datastores (e.g., Valkey, Redis, Memcached) or distributed SQL databases (e.g., Yugabyte, CockroachDB)</li>
+<li>Experience with workflow orchestration (e.g., Temporal) or data pipelines from warehouses like Snowflake</li>
+<li>A track record of measurable impact on latency, availability or cloud cost</li>
+<li>Experience applying AI tools to speed up development and operations, or building AI-assisted tooling for your team</li>
+</ul>
+<p>#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=""https://instacart.careers/flex-first/"">here</a>. Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.</p>
+<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=""https://instacart.careers/taste-of-instacart/"">here</a>.</p>
+<p>For Canadian based candidates, the base pay ranges for a successful candidate are listed below.</p></div><div class=""title"">CAN</div><div class=""pay-range""><span>$168,000</span><span class=""divider"">&mdash;</span><span>$177,500 CAD</span></div></div></div>",https://instacart.careers/job/?gh_jid=8379682,,168000,177500,CAD,yearly,false,false,30,published,2026-11-11,
+Senior Staff AI Engineer,fulltime,Zscaler,,,onsite,"Santa Clara, California, USA",,"<div class=""content-intro""><p data-pm-slice=""1 1 []"">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>
+<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong></p>
+<p>We are looking for a Senior Staff AI Engineer to join our Information Technology Artificial Intelligence and Machine Learning Engineering team, reporting directly to the Senior Manager, AI Engineering, based out of our Santa Clara, CA office on a 3-day hybrid schedule. In this hands-on leadership role, you will serve as the technical lead across two high-impact organizations—the AI Platform group and the AI Solutions and Support group—defining architectural vision, establishing core enterprise infrastructure, such as model gateways and context management, and driving production-grade AI applications and operational workflows across global teams.</p>
+<p><strong>What you'll do</strong></p>
+<ul>
+<li>Architect and scale enterprise AI platform capabilities, including model gateways, intelligent routing, cost governance, LLM observability, evaluation pipelines, and long-term agent memory</li>
+<li>Direct technical execution for AI solutions and support, spearheading enterprise AI platform administration, intelligent search experiences, and scalable L2 operational support frameworks</li>
+<li>Lead distributed engineering teams across the US and India, aligning roadmap priorities, conducting technical reviews, and fostering seamless communication across time zones</li>
+<li>Establish engineering excellence and production AI quality gates, overseeing hands-on code development, CI/CD pipelines, regression suites, and latency and cost optimization</li>
+<li>Partner with cross-functional stakeholders in Security, Legal, Privacy, and enterprise business units to ensure compliant, secure, and impactful AI enablement</li>
+</ul>
+<p><strong>Who You Are</strong></p>
+<ul>
+<li>You are a seasoned technical leader who thrives at the intersection of enterprise architecture, distributed team leadership, and hands-on software engineering.</li>
+<li>You possess deep technical breadth in architecting production-grade LLM applications, retrieval-augmented generation systems, and comprehensive AI evaluation frameworks.</li>
+<li>You are an operational driver with a proven track record of reducing systemic friction, resolving production incidents, and automating support processes.</li>
+<li>You excel at bridging time zones and cultures, empowering both internal engineers and external partners through empathetic mentorship and clear technical guidance.</li>
+<li>You are an articulate communicator and collaborative partner who seamlessly aligns technical strategy with executive stakeholders across business, security, and governance functions.</li>
+</ul>
+<p><strong>What We're Looking for</strong></p>
+<ul>
+<li>Demonstrated hands-on experience building and deploying production-grade AI/LLM applications, including prompt engineering, retrieval-augmented generation (RAG), agents, function calling/MCP, and model evaluation or observability frameworks</li>
+<li>8+ years of professional software engineering experience, with a Bachelor's or Master's degree in Computer Science, Engineering, or equivalent practical experience</li>
+<li>3+ years of technical leadership experience guiding distributed engineering teams and external contractors across multiple time zones</li>
+<li>Proficiency in full-stack development utilizing Python, TypeScript/Node.js (or Java/Go), modern front-end frameworks like React, and robust API design</li>
+<li>Hands-on expertise in cloud and containerized infrastructure, including AWS (or GCP/Azure), Docker, Kubernetes, and automated CI/CD deployment pipelines</li>
+<li>Proven background operating production enterprise services, including incident response, on-call management, runbook development, and SLA governance</li>
+</ul>
+<p><strong>What Will Make You Stand Out</strong></p>
+<ul>
+<li>Advanced expertise administering enterprise AI platforms (such as OpenAI, Anthropic Claude, Amazon Bedrock, or Google Vertex AI) with comprehensive cost governance, security controls, and usage optimization</li>
+<li>Experience architecting vector and graph database solutions, semantic caching, and dynamic long-term agent memory management</li>
+<li>Proven success deploying intelligent conversational bots, search experiences, and Slack integrations within enterprise workflows, alongside familiarity with model fine-tuning, open-weight model serving, or compliance standards in regulated environments such as FedRAMP</li>
+</ul>
+<p>#LI-YC2 #LI-Hybrid</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>
+<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$180,000</span><span class=""divider"">&mdash;</span><span>$225,000 USD</span></div></div></div><div class=""content-conclusion""><p data-pm-slice=""1 3 []"">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>
+<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<ul>
+<li>Various health plans</li>
+<li>Time off plans for vacation and sick time</li>
+<li>Parental leave options</li>
+<li>Retirement options</li>
+<li>Education reimbursement</li>
+<li>In-office perks, and more!</li>
+</ul>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<p data-pm-slice=""1 1 []"">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=""https://www.zscaler.com/candidate-resource-hub"" target=""_blank"">here</a>.</p>
+</div>
+</div>
+<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>
+<p class=""p1"">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>
+<p>Pay Transparency</p>
+<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>
+<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",https://job-boards.greenhouse.io/zscaler/jobs/5278553007,,180000,225000,USD,yearly,false,false,30,published,2026-11-11,
+"Principal Software Engineer, Infrastructure",fulltime,Reddit,,,remote,Remote - United States,United States,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p>The Infrastructure organization has the mission of building and delivering the compute orchestration environment, storage and data systems, and essential platform services behind all of Reddit.&nbsp;</p>
+<p>The Infrastructure organization is looking to hire a backend software engineer to work collaboratively on a team dedicated to building out Reddit’s multi-cloud compute infrastructure. This is a high impact role where you will contribute to design, implementation, and operations for one of the largest sites in the world. The Infrastructure team’s mission is to provide a platform for teams to independently and effectively run their compute workloads in a performant, reliable, and secure way.</p>
+<p>The position is a mix of software engineering and devops; a lot of the time, we are writing software to improve our compute infrastructure. But there is a substantial amount of troubleshooting and analysis to understand the real problems we face as we scale, and our customer’s workloads change.</p>
+<p><strong>What you’ll do:</strong></p>
+<ul>
+<li>Work collaboratively with a team of software engineers and systems engineers to create and maintain the foundational platform for running Reddit’s infrastructure.</li>
+<li>Design, write, and deliver software to improve the availability, scalability, latency, and efficiency of Reddit’s products in Go and sometimes Python.</li>
+<li>Guide and contribute feedback to the technical and strategic direction of the compute platform</li>
+<li>Automate critical aspects of the development process such as service creation and management, as well as critical infrastructure operations.</li>
+<li>Mentor backend developers across the company.</li>
+<li>Be the go-to person for developers on complex problems</li>
+</ul>
+<p><strong>Who you might be:</strong></p>
+<ul>
+<li>
+<ul>
+<li>10+ years of experience developing internet-scale software, preferably in infrastructure roles.</li>
+<li>8+ years experience with cloud infrastructure systems is a plus (Kubernetes, AWS / GCE ecosystems).</li>
+<li>Experience in influencing larger (500+ engineers) organizations on technical direction/best practices.</li>
+<li>Experience working with cross-functional teams such as design, product, data teams to deliver great user experiences.</li>
+<li>Strong focus on user experience, usability, scalability, and quality. You are an undying advocate for the user, and you have a deep intuition for how people think and how they interact with software at scale.</li>
+<li>Software development experience in one or more general purpose programming languages; Python, Go, Rust, Java, C++.</li>
+<li>Excellent communication skills to collaborate with a service-oriented team and company.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Comprehensive Healthcare Benefits and Income Replacement Programs</li>
+<li>401k with Employer Match</li>
+<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>
+<li>Family Planning Support</li>
+<li>Gender-Affirming Care</li>
+<li>Mental Health &amp; Coaching Benefits</li>
+<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>
+<li>Generous Paid Parental Leave&nbsp;</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$286,700</span><span class=""divider"">&mdash;</span><span>$401,400 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8350761,,286700,401400,USD,yearly,false,false,30,published,2026-11-11,
+"Engineering Manager, Ranking Platform",fulltime,Reddit,,,remote,Remote - United States,United States,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p>The Ranking Platform team builds and runs the services that coordinate contextualized and personalized ranking on Reddit. We build infrastructure, including a scatter-gather ranking coordination service, feature indexes, and scalable data pipelines that power personalized feeds, search, and other Reddit products. We partner closely with machine learning engineers who develop and productionize models, and with ML Platform teams that build inference and training services and feature stores.</p>
+<p>Our team mantra is “Intention over Attention.” We help users fulfill their intention for visiting Reddit by connecting them with relevant content and communities. We are a team of builders who value impact, personal growth, openness, and kindness.</p>
+<h2>How You’ll Have Impact</h2>
+<p>As Engineering Manager for Ranking Platform, you will lead the team building a robust, scalable, reliable, and performant ranking and indexing platform. You will partner with senior engineers, backend architects, product managers, and ML leaders to translate product needs into a clear platform strategy and deliver it from ideation through production.</p>
+<p>You will be accountable for the team’s health, growth, execution, and operational excellence. Working with technical leaders, you will guide architecture and investment decisions, improve the experience of teams building on the platform, and balance new capabilities with reliability, latency, and infrastructure cost.</p>
+<h2>What You’ll Do</h2>
+<ul>
+<li>Lead: Set the team’s direction and roadmap with senior engineers and partner teams. Select, scope, and deliver high-impact initiatives that evolve the ranking coordination services, ML indexes, and data pipelines supporting Reddit’s feeds and discovery experiences.</li>
+<li>Build: Hire, onboard, and develop a high-performing engineering team. Set clear expectations, provide actionable feedback, manage performance, and create growth opportunities for engineers at different career stages. Maintain direct feedback loops with engineers using the platform, and use their feedback and adoption patterns to guide investment.</li>
+<li>Amplify: Coach engineers and technical leaders, delegate meaningful ownership, and build a culture of technical excellence, inclusion, and knowledge sharing. Protect engineers’ focus time by removing blockers, reducing unnecessary interruptions and keeping processes lightweight.</li>
+<li>Deliver: Turn multi-quarter platform investments into achievable milestones. Manage dependencies and risks, communicate tradeoffs and progress, and adapt priorities as partner and business needs evolve.</li>
+<li>Operate: Drive operational excellence through incident response, blameless postmortems, observability, safe rollouts, and proactive system hardening. Establish clear reliability and performance goals and use them to guide investment. Plan realistically for on-call work and unexpected requests, make reprioritization explicit and address unsustainable operational load.</li>
+<li>Collaborate: Build strong partnerships with Feed, Search, Ads, ML Platform, and infrastructure teams. Align roadmaps, resolve competing requirements, and make platform capabilities easier to adopt and operate.</li>
+<li>Evolve: Guide architectural improvements and engineering best practices that make ranking systems more efficient, maintainable, and scalable. Create space for experimentation and continuous learning while holding a high bar for production readiness, spotting unnecessary complexity and recognizing where simplification or consolidation would improve maintainability and help teams work more effectively.</li>
+</ul>
+<h2>What We’re Looking For</h2>
+<ul>
+<li>
+<ul>
+<li>5+ years of people management experience leading high-performing engineering teams, including hiring, coaching, career development, and performance management.</li>
+<li>7+ years of experience building large-scale backend distributed systems, including substantial experience developing and shipping production software.</li>
+<li>Experience leading teams or major initiatives in ML infrastructure, recommendation or ranking systems, indexing, or streaming and batch data pipelines.</li>
+<li>Strong technical judgment in high-throughput platform services and APIs, with the ability to guide tradeoffs among reliability, latency, scalability, data freshness, and cost alongside senior engineers.</li>
+<li>A track record of defining technical direction and delivering platform initiatives across multiple quarters and teams, with clear prioritization and measurable outcomes.</li>
+<li>Experience improving production operations through deployment automation, monitoring, system diagnosis, incident management, and reliability engineering.</li>
+<li>High empathy, excellent organizational and communication skills, and the ability to build consensus across engineering and product teams. You can explain complex technical decisions to technical and non-technical audiences and lead effectively in a distributed environment.</li>
+<li>Experience with Go or Python; Kubernetes, Docker, AWS, or GCP; data systems such as Redis, Postgres, Memcached, Solr, or Milvus; and streaming frameworks such as Apache Beam or Flink is a plus.</li>
+<li>BS degree in Computer Science, a similar technical field, or equivalent practical experience.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Comprehensive Healthcare Benefits and Income Replacement Programs</li>
+<li>401k with Employer Match</li>
+<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>
+<li>Family Planning Support</li>
+<li>Gender-Affirming Care</li>
+<li>Mental Health &amp; Coaching Benefits</li>
+<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>
+<li>Generous Paid Parental Leave&nbsp;</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$230,000</span><span class=""divider"">&mdash;</span><span>$322,000 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8379092,,230000,322000,USD,yearly,false,false,30,published,2026-11-11,
+"Software Engineering Manager, Forward Deployed Engineering",fulltime,Axon,,,onsite,"Sterling, Virginia, United States",,"<div class=""content-intro""><h4><strong>Join Axon and be a Force for Good.</strong></h4>
+<p>At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.<br><br>Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.</p></div><h4><strong>Your Impact </strong></h4>
+<p>Dedrone protects airspace from drone threats. Each deployment combines our software, our own and partner sensors, and a networking stack that connects the site to DedroneC2 in the cloud. As Engineering Manager for Forward Deployed Engineering, you lead the team that owns the technical outcome at our most critical customer sites.</p>
+<p>Your team takes each problem from live triage to a fix in the product. You have the authority to raise defects and to join design reviews with our product teams, based on what your team sees first-hand in the field. One question guides the work: how do we leave the product better than we found it, so nobody has to work this issue again?</p>
+<h4><strong>What You’ll Do&nbsp;</strong></h4>
+<p><strong>Location:&nbsp;</strong>Onsite at our Sterling, Virginia office 4 days a week, and on the road 50% of time<br><strong>Reports to: </strong>Senior Engineering Manager<br><strong>Direct Reports: </strong>3</p>
+<ul>
+<li>Hire, coach, and develop software engineers and systems specialists across the US and Europe.</li>
+<li>Lead a team that resolves live site problems with customers and installers as they come in, and plan its workload and its place on the engineering on-call rota.</li>
+<li>Run strong operational practices: incident response, root-cause analysis, reviews after incidents, and risk reduction.</li>
+<li>Drive field escalations to resolution with product engineering teams, and make sure each root cause is fixed in the product.</li>
+<li>Own and improve the runbooks, checklists, and acceptance tests that make deployments repeatable.</li>
+<li>Work with sales, services, and support teams on customer deployments.</li>
+<li>Travel to customer sites and events when the work needs it.</li>
+<li>Use AI-assisted engineering tools in your daily work, and help the team adopt them well.</li>
+<li>Measure the technical results of the team and report them to senior leaders.</li>
+</ul>
+<h4><strong>What You Bring</strong></h4>
+<ul>
+<li>5+ years of software development experience, or an equivalent engineering background</li>
+<li>2+ years in an engineering leadership role, hiring, managing, and developing engineers</li>
+<li>Technical judgment to review designs and code, and to work hands-on during a live incident</li>
+<li>Production operations experience, such as incident response, root-cause analysis, runbooks, and monitoring</li>
+<li>Linux and networking depth to lead live triage and to judge root-cause analysis</li>
+<li>Hands-on experience with AI-assisted engineering tools and workflows</li>
+<li>Clear communication with customers, installers, and senior leaders during live incidents, and experience of work across teams without direct authority</li>
+</ul>
+<h4><strong>Benefits that Benefit You</strong></h4>
+<ul>
+<li>Competitive salary and 401k with employer match</li>
+<li>Discretionary paid time off</li>
+<li>Paid parental leave for all</li>
+<li>Medical, Dental, Vision plans</li>
+<li>Fitness Programs</li>
+<li>Emotional &amp; Mental Wellness support</li>
+<li>Learning &amp; Development programs</li>
+<li>Employee Resource Groups (ERGs)</li>
+<li>And yes, we have snacks in our offices</li>
+</ul>
+<p><em>Benefits listed herein may vary depending on the nature of your employment and the location where you work.</em></p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Axon is a total compensation company, meaning compensation is made up of base pay, bonus, and stock awards. The actual base pay is dependent upon many factors, such as: level, function, training, transferable skills, work experience, business needs, geographic market, and often a combination of all these factors. Our benefits offer an array of options to help support you physically, financially and emotionally through the big milestones and in your everyday life. To see more details on our benefits offerings please visit <a href=""https://www.axon.com/careers"" target=""_blank"">https://www.axon.com/careers</a>.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$150,000</span><span class=""divider"">&mdash;</span><span>$240,000 USD</span></div></div></div><div class=""content-conclusion""><p>Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.</p>
+<p>Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</p>
+<p><strong>Important Notes</strong></p>
+<p><em>The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.</em></p>
+<p><em>Some roles may also require legal eligibility to work in a firearms environment.</em></p>
+<p><em>We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;<strong data-stringify-type=""bold""><a class=""c-link c-link--underline"" href=""mailto:axongreenhousesupport@axon.com"" target=""_blank"" data-stringify-link=""mailto:axongreenhousesupport@axon.com"" data-sk=""tooltip_parent"">axongreenhousesupport@axon.com</a></strong>&nbsp;or via our&nbsp;<a class=""c-link c-link--underline"" href=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" target=""_blank"" data-stringify-link=""https://privacyportal.onetrust.com/webform/0efc1702-9321-4119-bc9d-a06c3a1d3e4e/ca57cc26-a159-4193-9f6e-58ffe3fd2509"" data-sk=""tooltip_parent"">Axon Privacy Web Form</a>. For more information, please see the Your California Privacy Rights section of our&nbsp;<a class=""c-link c-link--underline"" href=""https://www.axon.com/candidateprivacypolicy"" target=""_blank"" data-stringify-link=""https://www.axon.com/candidateprivacypolicy"" data-sk=""tooltip_parent"">Applicant and Candidate Privacy Notice.</a></em></p>
+<p><em>Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.</em></p>
+<p><em>We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com. </a>&nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.</em></p>
+<p>Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at <a href=""https://www.axon.com/careers"">https://www.axon.com/careers</a>. &nbsp;If you receive a suspicious offer or outreach from an email address that is not <strong>@axon.com</strong>, or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to <a href=""mailto:recruitingops@axon.com"">recruitingops@axon.com</a>.</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/axon/jobs/7804565003,,150000,240000,USD,yearly,false,false,30,published,2026-11-11,
+"Software Engineer II, Platform Infrastructure - Control",fulltime,Okta,,,onsite,"Toronto, Ontario, Canada",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>The Platform Infrastructure, Control Team</strong></p>
+<p>The Auth0 platform secures more than 100 million logins each day for customers all around the world - and we're growing fast! The Platform Control team enables Auth0 engineers to move faster by giving them tools to easily deploy and manage their services on AWS and Azure. This is a role with a huge impact. You will get to work with engineers throughout the organization and what you build will be a foundational piece of the infrastructure that allows Auth0 to scale for years to come.</p>
+<p><strong>Software Engineer II, Platform Infrastructure - Control</strong></p>
+<p>We are looking for an Engineer who is passionate about building robust orchestration systems, idempotent APIs, and high-quality developer tooling. Because we build the ""brain"" of the platform - handling everything from environment provisioning to emergency rollbacks, the ideal candidate is someone who is obsessed with system state consistency and creating a seamless, self-service experience for other engineers.</p>
+<p><strong>What you’ll be doing&nbsp;</strong></p>
+<ul>
+<li>Help build, maintain, and scale the Control Server, API, and CLI tools that manage the lifecycle of our environments, from provisioning to decommissioning.</li>
+<li>Contribute to backend logic powering automated rollbacks, hotfixes, and release patching to keep deployments safe and predictable.</li>
+<li>Enhance automated provisioners that enable product teams to self-serve high-fidelity test environments without friction.</li>
+<li>Implement and maintain event publishing pipelines to broadcast environment state changes reliably across platform services.</li>
+<li>Improve the developer experience by contributing to well-documented, intuitive CLI and API interfaces with actionable error messaging.</li>
+<li>Collaborate with Product, Security, and Quality Engineering teams to execute complex lifecycle workflows while adhering to platform standards.</li>
+<li>Participate in the team’s goalie rotation to support build and production operations when issues arise.</li>
+</ul>
+<p><strong>What you’ll bring to the role</strong></p>
+<ul>
+<li>Have 3+ years of software development experience, with a focus on building APIs, CLI tools, or backend services.</li>
+<li>Have a solid understanding of backend and distributed systems fundamentals (e.g., RESTful APIs, state management, basic idempotency, and asynchronous workflows).</li>
+<li>Have hands-on experience with Go (or Rust/C++/Java) and a pragmatic approach to using AI coding tools to explore new patterns, write clean code, and speed up day-to-day execution.</li>
+<li>Have practical experience provisioning or managing cloud infrastructure (AWS or Azure) programmatically or via Infrastructure as Code (Terraform, Pulumi).</li>
+<li>Have foundational knowledge of identity and access concepts (e.g., IAM, OAuth2, OIDC).</li>
+<li>Care deeply about developer experience, understand why clear CLI outputs, fast auth flows, and good documentation matter.</li>
+<li>Write reliable, well-tested code that anticipates common failure modes, network timeouts, and edge cases.</li>
+<li>Work well incrementally, seeking feedback early and iterating on technical solutions with senior team members.</li>
+</ul>
+<p><strong>And extra credit if you have experience in any of the following!&nbsp;</strong></p>
+<ul>
+<li>Working knowledge of PostgreSQL or other relational databases for managing application state.</li>
+<li>Exposure to Kubernetes internals (custom controllers/operators) or Terraform provider development.</li>
+<li>Familiarity with gRPC or Protocol Buffers for inter-service communication.</li>
+</ul>
+<p>P-2370_3602374</p>
+<p>#LI-Hybrid</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program, please visit:&nbsp;<a href=""https://rewards.okta.com/can"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://rewards.okta.com/can&amp;source=gmail&amp;ust=1705181614985000&amp;usg=AOvVaw29oi6BOXve4rhySFpzzvao"">https://rewards.okta.com/can</a>.</p></div><div class=""title"">The annual base salary range for this position for candidates located in Canada is between:</div><div class=""pay-range""><span>$114,000</span><span class=""divider"">&mdash;</span><span>$157,300 CAD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8333990?gh_jid=8333990,,114000,157300,CAD,yearly,false,false,30,published,2026-11-10,
+Data Engineer,fulltime,Lyft,,,onsite,"Toronto, Canada",,"<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p>
+<p>Lyft is looking for experienced software engineers from a scope of disciplines. We are growing our team with people who want to build, improve and incorporate technologies that make the lives of our community more enriched. As an engineer at Lyft, you'll collaborate with teams like product, data science, analytics, and operations on code that empower us to iterate quickly, while focusing on delighting our riders and drivers.</p>
+<p>As a Software Engineer for Lyft Ads - you will work on one of Lyft’s newest lines of business focused on building the world’s largest transportation media network. We build products that allow brands to engage with our unique audience throughout their transportation journeys and beyond. For this role we are seeking software engineers who are passionate about <strong>backend and data engineering</strong>. You will join our Ad Infra Engineering team and contribute to building the systems and pipelines powering our ad-serving, measurement and audience platform. We work on technologies that let brands engage with our unique audience throughout their transportation journeys. This role is a great opportunity for an early-career engineer to gain experience working with distributed backend systems and large-scale data workflows, collaborating closely with product, analytics, and data science teams.</p>
+<h2>Responsibilities:</h2>
+<ul>
+<li>Develop and maintain backend systems that support real-time ad serving, campaign management, and reporting.</li>
+<li>Design and implement scalable data models to support analytics, targeting, and measurement use cases.</li>
+<li>Build and maintain data pipelines that handle ingestion, transformation, and distribution of large volumes of advertising data.</li>
+<li>Work with orchestration frameworks (e.g., Airflow) to schedule and monitor reliable, production-grade data workflows.</li>
+<li>Collaborate with cross-functional partners to integrate internal and third-party systems via APIs and batch data feeds.</li>
+<li>Write clean, maintainable, and testable code following best practices (CI/CD, observability, code reviews).</li>
+<li>Participate in architecture discussions and design reviews with an emphasis on performance and reliability.</li>
+<li>Learn and grow through mentorship, documentation, and regular team collaboration.</li>
+</ul>
+<h2>Experience:</h2>
+<ul>
+<li>BSc/MSc in Computer Engineering, Computer Science, related field or relevant work experience</li>
+<li>2+ years of industry experience in backend or data engineering roles</li>
+<li>Proficiency in at least one backend programming language (e.g., Python, Go, Java)</li>
+<li>Good understanding of distributed systems, microservices, and database design (SQL and NoSQL).</li>
+<li>Exposure to orchestration tools (e.g., Airflow, Prefect) and data distribution technologies (e.g., Kafka, Pub/Sub).</li>
+<li>Experience working with relational and non-relational databases (e.g., PostgreSQL, BigQuery, DynamoDB).</li>
+<li>Experience with Linux.</li>
+</ul>
+<h2><strong>Benefits:</strong></h2>
+<ul>
+<li>Extended health and dental coverage options, along with life insurance and disability benefits</li>
+<li>Mental health benefits</li>
+<li>Family building benefits</li>
+<li>Child care and pet benefits</li>
+<li>Access to a Lyft funded Health Care Savings Account</li>
+<li>RRSP plan with company match to help save for your future</li>
+<li>In addition to provincial observed holidays, salaried team members are covered under Lyft's flexible paid time off policy. The policy allows team members to take off as much time as they need (with manager approval). Hourly team members get 15 days paid time off, with an additional day for each year of service&nbsp;</li>
+<li>Lyft is proud to support new parents with 18 weeks of paid time off, designed as a top-up plan to complement provincial programs. Biological, adoptive, and foster parents are all eligible.</li>
+<li>Subsidized commuter benefits and Lyft ride credits</li>
+</ul>
+<p>Lyft is committed to creating an inclusive workforce that fosters belonging. Lyft believes that every person has a right to equal employment opportunities without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status, disability, pardoned record of offences, or any other basis protected by applicable law or by Company policy. Lyft also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.&nbsp; Accommodation for persons with disabilities will be provided upon request in accordance with applicable law during the application and hiring process. Please contact your recruiter if you wish to make such a request.</p>
+<p>Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office at least 3 days per week, including on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid</p>
+<p>The expected base pay range for this position in the Toronto area is CAD $108,000 - CAD $135,000, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.</p>
+<p>Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.</p>
+<p>This job fills an existing vacancy.</p>",https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002,,108000,135000,CAD,yearly,false,false,30,published,2026-11-10,
+"Software Engineer, Wallets, Liquidity and Bridging Team",fulltime,Coinbase,,,remote,Remote - USA,United States,"<div class=""content-intro""><p>Ready to do the most impactful work of your career? At&nbsp;<a href=""https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase"">Coinbase</a>, we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for ""good enough,"" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.”&nbsp;<a href=""https://www.coinbase.com/careers"">Learn more about working at Coinbase</a>.</p>
+<div id=""fortidlp-input-element-parent""></div></div><p>This is a unique opportunity to reimagine and implement how Coinbase interfaces with high throughput blockchains, serving millions of daily users. The Wallets team enables Coinbase users globally to interface with 50+ blockchains. Our backend systems have already powered billions of crypto addresses and requests. Our team is continuing to develop new ways to scale for the next billion.&nbsp;</p>
+<p>At a high level, our team owns the set of services that powers all of the sends and receives for Coinbase's custodial products. These distributed backend systems help construct, sign, broadcast, and ingest onchain transactions.&nbsp;Come work with a team of brilliant and passionate engineers on building the next generation of Wallet products!</p>
+<p>What you'll do:</p>
+<ul>
+<li>Design, develop, and maintain the future of our wallet systems</li>
+<li>Collaborate with teams across the company on integrations with our services&nbsp;</li>
+<li>Participate in code reviews and provide constructive feedback to maintain high code quality standards</li>
+<li>Troubleshoot and debug complicated problems</li>
+</ul>
+<p>Required Skills and Experience:</p>
+<ul>
+<li>You have at least 2+ years of experience in software engineering</li>
+<li>Familiarity with GoLang and/or Ruby is a plus</li>
+<li>You’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture</li>
+<li>Experience with decomposing large software systems is a plus</li>
+<li>Excellent communication and collaboration skills, with the ability to work closely with other team members and stakeholders</li>
+<li>You have a strong attention to detail</li>
+<li>You’re passionate about building an open financial system that brings the world together</li>
+<li><em>You take ownership of well-scoped problems from investigation through implementation, rollout, and production support</em></li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency Notice:</strong><strong><em> </em></strong>Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).&nbsp;</p>
+<p>&nbsp;</p></div><div class=""title"">Annual base salary range (excluding equity and bonus):</div><div class=""pay-range""><span>$152,405</span><span class=""divider"">&mdash;</span><span>$179,300 USD</span></div></div></div><div class=""content-conclusion""><ul>
+<li style=""font-style: italic; font-size: 8pt;""><strong><em>Application Limit: </em></strong>Candidates may submit a maximum of 3 applications within a 6-month period.</li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Equal Opportunity Employer: </strong>Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>US Applicants: </strong>View<a href=""https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf""> Employee Rights</a>,<a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf""> Know Your Rights</a>, and<a href=""https://static-assets.coinbase.com/e-verify.pdf""> E-Verify</a> Notice of Participation.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Accommodations: </strong>If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&nbsp;Need screen reading technology?<a href=""https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn""> Click here</a> to download a free compatible screen reader and view the<a href=""http://www.chromevox.com/tutorial/""><strong> </strong>tutorial</a>.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Data Privacy &amp; Arbitration: </strong>By submitting your application, you agree to our<a href=""https://www.coinbase.com/legal/applicant_privacy_notice""> Candidate Privacy Notice</a>. US applicants: By submitting your application, you agree to<a href=""https://www.coinbase.com/legal/application-arbitration-agreement""> Arbitration of Disputes</a>.<br></em></span></li>
+</ul>
+<div id=""fortidlp-input-element-parent""></div></div>",https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750,,,,,,false,false,30,published,2026-11-09,
+"Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",fulltime,Coinbase,,,remote,Remote - Canada,Canada,"<div class=""content-intro""><p>Ready to do the most impactful work of your career? At&nbsp;<a href=""https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase"">Coinbase</a>, we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for ""good enough,"" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.”&nbsp;<a href=""https://www.coinbase.com/careers"">Learn more about working at Coinbase</a>.</p>
+<div id=""fortidlp-input-element-parent""></div></div><p>We're hiring a Staff Software Engineer to join Coinbase's Consumer Agentic Finance team. We're building the most trusted financial agent on the most trusted financial exchange: one agent that watches a user's money and the markets, answers any question about their portfolio and trades on their behalf. As the team's frontend technical lead, you'll set the direction for every interface that brings it to users.</p>
+<p><strong>What you'll do:</strong></p>
+<ul>
+<li>Own frontend experiences for the user's agent end to end across mobile and web, including the conversational interface, the trading ideas experience and the entry points that bring users to their agent from across the app</li>
+<li>Build real-time, streaming interfaces for AI-driven advice, one-tap trade approvals and autonomous execution that keeps the agent's reasoning legible</li>
+<li>Set frontend architecture and technical direction across our agentic surfaces (streaming state, real-time market data and conversational UX), and raise the bar through design reviews, standards and mentorship</li>
+<li>Shape agent behavior directly through prompt engineering, evals and conversation analysis</li>
+<li>Partner with design, backend engineering and our registered investment adviser to take features from concept to launch inside regulatory guardrails</li>
+</ul>
+<p><strong>Required Skills and Experience:</strong></p>
+<ul>
+<li>8+ years of professional engineering experience shipping consumer-facing products at scale</li>
+<li>Expert-level mobile experience in React Native and native iOS (Swift) or Android (Kotlin) development (experience across both platforms a plus) and proficiency in TypeScript and React</li>
+<li>Demonstrated technical leadership of frontend architecture across multiple product areas or a platform, including state management, API integration patterns and performance work that measurably improved latency or reliability, while guiding other engineers through it</li>
+<li>Experience building with LLMs in production: agentic systems, tool calling, streaming responses or conversational interfaces</li>
+<li>Proven track record driving projects from zero to production with minimal oversight, owning both product and technical decisions</li>
+<li>Backend experience (Go preferred) and familiarity with crypto, trading or financial products are a plus</li>
+<li>Obsessed with figuring out how you can improve your productivity and code quality leveraging the latest AI-driven coding best practices</li>
+</ul>
+<p><em>Position ID: </em><em>P79042</em></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency Notice:</strong> The target annual <strong>base</strong> salary for this position can range as detailed below. Total compensation may<strong> </strong>also include equity and bonus eligibility and benefits (including medical, dental, and vision).</p></div><div class=""title"">Annual base salary range (excluding equity and bonus):</div><div class=""pay-range""><span>$217,900</span><span class=""divider"">&mdash;</span><span>$217,900 CAD</span></div></div></div><div class=""content-conclusion""><ul>
+<li style=""font-style: italic; font-size: 8pt;""><strong><em>Application Limit: </em></strong>Candidates may submit a maximum of 3 applications within a 6-month period.</li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Equal Opportunity Employer: </strong>Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>US Applicants: </strong>View<a href=""https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf""> Employee Rights</a>,<a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf""> Know Your Rights</a>, and<a href=""https://static-assets.coinbase.com/e-verify.pdf""> E-Verify</a> Notice of Participation.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Accommodations: </strong>If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&nbsp;Need screen reading technology?<a href=""https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn""> Click here</a> to download a free compatible screen reader and view the<a href=""http://www.chromevox.com/tutorial/""><strong> </strong>tutorial</a>.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Data Privacy &amp; Arbitration: </strong>By submitting your application, you agree to our<a href=""https://www.coinbase.com/legal/applicant_privacy_notice""> Candidate Privacy Notice</a>. US applicants: By submitting your application, you agree to<a href=""https://www.coinbase.com/legal/application-arbitration-agreement""> Arbitration of Disputes</a>.<br></em></span></li>
+</ul>
+<div id=""fortidlp-input-element-parent""></div></div>",https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446,,,,,,false,false,30,published,2026-11-06,

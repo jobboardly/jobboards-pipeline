@@ -1,0 +1,723 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Staff Software Engineer, Backend (Fraud Decisioning)",fulltime,Affirm,,,remote,Remote Canada,Canada,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice=""1 3 []"">We are looking for a Staff Engineer to lead projects and initiatives on the Fraud Decisioning team. You’ll be responsible for building tools and systems that empower Affirm fraud fighting capabilities, work with cross-functional teams to adopt and monitor those and use analytics and data driven decisions to further improve the performance and quality of fraud deciders. Our mission is to drive growth while protecting Affirm, buyers, and merchants. We achieve this by leveraging data to evaluate risk at critical points in the user journey, adapting to the ever-changing fraud landscape, and by introducing new fraud-fighting capabilities..</p>
+<p><strong>What You’ll Do</strong></p>
+<ul>
+<li>Work across the org to plan and execute large, cross-functional initiatives, including: project definition, technical specification, task break-down, delivery, monitoring, and maintenance.</li>
+<li>Generate simple and elegant designs that are easily deployed and debugged, but anticipate the unhappy path. Write high-quality code that can be easily understood and leveraged by others.</li>
+<li>Review others’ work and provide constructive feedback in order to maintain high and consistent quality standards across teams.</li>
+<li>Lead and mentor engineers to help them succeed and grow. Provide the right context to engineers and train them to take ownership of their respective pieces of the initiative.&nbsp;</li>
+<li>Effectively incorporate needs and opinions from stakeholders, advocate for ideas and initiatives, and create a common understanding where all voices are heard.</li>
+<li>Conduct technical and soft skill evaluations to inform and influence the hiring decisions. Develop and review the technical content and requirements of the interview process.</li>
+</ul>
+<p><strong>What We Look For</strong></p>
+<ul>
+<li>6-10+ years of experience as a software engineer with leadership responsibilities and experience mentoring junior engineers.</li>
+<li>Prior experience architecting, building, launching, coding and maintaining complex systems.</li>
+<li>Passion for working with cross-functional teams including Product, ML,Analytics and Business teams.</li>
+<li>A technical leader and team builder who can mentor the team in software development best practices.</li>
+<li>Expert at synthesizing complex business, product, and technical requirements to consistently produce high quality system designs and software.</li>
+<li>A system architect who can see the big picture and envision how business and product requirements can be broken up into system modules or components.</li>
+<li>This position requires either equivalent practical experience or a Bachelor’s degree in a related field.</li>
+</ul>
+<div>
+<p class=""p-small"" data-pm-slice=""1 1 []""><span data-formula-id=""_c_f_XmzqP5rAqa_0"" data-error=""false"" data-placeholder=""false"" data-loading=""false"" data-recalculating=""false"" data-inactive=""false"">Base Pay Grade - P</span></p>
+<p class=""p-small""><span data-formula-id=""_c_f_XmzqP5rAqa_1"" data-error=""false"" data-placeholder=""false"" data-loading=""false"" data-recalculating=""false"" data-inactive=""false"">Equity Grade - Canada 7</span></p>
+<p>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</p>
+<p>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)</p>
+<p>CAN base pay range per year:<span style=""font-weight: 400;""> </span><span data-formula-id=""_c_f_k_P5xGmz9k_0"" data-error=""false"" data-placeholder=""false"" data-loading=""false"" data-recalculating=""false"" data-inactive=""false"">$181,000 - $241,000</span></p>
+</div>
+<div>
+<div>
+<p><strong>Location - Remote Canada<br></strong>This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.</p>
+</div>
+<div><strong><span style=""font-weight: 400;"">#LI-Remote</span></strong></div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/7995361003,,,,,,false,false,30,published,2026-10-09,
+"Software Engineer II, Backend (Batch Developer Experience)",fulltime,Affirm,,,remote,Remote US,United States,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice=""1 1 []"">The Engineering team builds systems that power Affirm’s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we’re enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering.</p>
+<p>The Batch Developer Experience team makes batch development and testing faster and more reliable at Affirm.&nbsp; As a developer on this team you will partner with product and infrastructure engineers to build the tools and systems that streamline workflows, strengthen testing and ultimately improve the reliability of Affirm’s critical batch workloads.</p>
+<p><strong>What you'll do</strong></p>
+<ul>
+<li>With the support of your team’s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.</li>
+<li>You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li>
+<li>You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” &amp; on-call efforts.</li>
+<li>You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.</li>
+</ul>
+<p><strong>What we look for</strong></p>
+<ul>
+<li data-pm-slice=""1 1 [&quot;bullet_list&quot;,{&quot;tight&quot;:false},&quot;list_item&quot;,{&quot;style&quot;:null}]"">You have a total of 1.5+ years of experience as a software engineer.</li>
+<li>You have experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin.</li>
+<li>You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.</li>
+<li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li>
+<li>You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li>
+<li>Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li>
+<li>You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</li>
+<li data-pm-slice=""1 1 [&quot;bullet_list&quot;,{&quot;tight&quot;:false},&quot;list_item&quot;,{&quot;style&quot;:null}]"">This position requires either equivalent practical experience or a Bachelor’s degree in a related field.</li>
+</ul>
+<div>
+<div>
+<div>
+<p data-pm-slice=""1 1 []"">Base Pay Grade - L</p>
+<p data-pm-slice=""1 1 []"">Equity Grade - USA 6</p>
+<p>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</p>
+<p>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)</p>
+<p>USA base pay range (CA, WA, NY, NJ, CT) per year: $165,000 - $225,000</p>
+<p>USA base pay range (all other U.S. states) per year: $146,000 - $206,000</p>
+</div>
+<div>&nbsp;</div>
+</div>
+<div><strong><span style=""font-weight: 400;"">#LI-Remote</span></strong></div>
+<div>&nbsp;</div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8003028003,,,,,,false,false,30,published,2026-10-09,
+"Software Engineer, Data Model",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>We’re looking for an outstanding Software Engineer to join our Game Engine Data Model team. As a member of this team, you will innovate on the core data structures that form the backbone of Roblox’s platform. In this role you will have first hand opportunity to design and build one of the core technologies that makes the Roblox game engine special.</p>
+<p>The Data Model is the object hierarchy that is analogous to a scene graph or entity system, powering all our experiences by exposing an interface between core engine capabilities and our creators. It also acts as a fabric to core technologies, such as networking, scripting, Studio, rendering and physics which are essential to the high performance of the Roblox game engine.</p>
+<p><strong>You Will:</strong></p>
+<ul>
+<li>Develop engine code that performs well for user-created games on the Roblox platform.</li>
+<li>Work cross-functionally with other teams to deliver high-quality functionality.</li>
+<li>Improve product quality by writing automated tests for your code.</li>
+<li>Take ownership of features and projects, from design through launch.</li>
+<li>Build and test code that runs across supported devices, including desktop, mobile, and console.</li>
+</ul>
+<p><strong>You Have:</strong></p>
+<ul>
+<li>2+ years of software engineering experience, with hands-on experience developing in C++.</li>
+<li><strong>Knowledge:</strong> You are proficient in one or more programming languages (C++, C#, Go, Python or similar programming language). Familiarity with game engines, real-time systems, large-scale simulations or entity component systems is a plus</li>
+<li><strong>Curiosity:</strong> Strong willingness to learn, take on unfamiliar problems, and stay current with evolving technologies.</li>
+<li><strong>Strong Teamwork:</strong> You are able to collaborate in cross-functional and cross team projects to deliver the most curated technical solution.</li>
+<li><strong>Long-term Mindset:</strong> You are willing to take the long view to drive the collaboration and build the system.</li>
+</ul>
+<p>Please note the Company may not be able to employ candidates who have United States work authorization related to certain U.S. visa categories, or support future F-1 or H-1B sponsorship at this time.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$168,680</span><span class=""divider"">&mdash;</span><span>$212,490 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8159857?gh_jid=8159857,,168680,212490,USD,yearly,false,false,30,published,2026-10-08,
+"Staff Security Engineer, Incident Response",fulltime,Databricks,,,remote,Remote - California,United States,"<p data-pm-slice=""1 1 []"">RDQ227R1180</p>
+<p data-renderer-start-pos=""1648"">While candidates in the listed location(s) are encouraged for this role, candidates in other locations (US based)&nbsp; will be considered.</p>
+<p>The Incident Response team's mission is to respond to security threats, incidents and investigations to protect our customers, employees and enterprise data in a fast, efficient and standardised manner. We're a tight-knit team of security incident responders and incident handlers doing ""Security for Databricks on Databricks"", using our own platform to create near-real-time log analytics, alerting and forensics.</p>
+<p>You will be an individual contributor on the security Incident Response (IR) team at Databricks, reporting to the regional IR manager. You will be responsible for conducting security analysis and forensics, responding to high-priority alerts and contributing to automations and agentic capabilities. You will be a security multiplier and help the team scale security incident response at Databricks.</p>
+<p><strong>The impact you will have:</strong></p>
+<ul>
+<li>You will respond to incidents as part of a distributed 24x7 operations and on-call schedule.</li>
+<li>You will triage and respond to security events and alerts, ensuring quick and effective containment.</li>
+<li>You will conduct analysis and forensics across a range of data sources to determine the timeline and impact of security events.</li>
+<li>You will provide technical leadership and influence team direction.</li>
+<li>You will develop solutions, including leveraging AI and agentic platforms, to deliver autonomous capabilities, expedite your work and scale the impact of the team.</li>
+<li>You will communicate technical decisions through design docs and tech talks, and mentor junior security responders via security guidance, design reviews and code reviews.</li>
+</ul>
+<p><strong>What we look for:</strong></p>
+<ul>
+<li>Must have an active or current US GOV Secret clearance eligibility; Top Secret preferred.</li>
+<li>Bachelor's Degree AND 7+ years experience in Incident Response work OR Master's Degree AND 5+ years experience.</li>
+<li>Cloud security expertise in at least 1 of AWS, GCP or Azure, and proficiency in the others.</li>
+<li>Proficiency in AI/LLM and agentic capabilities. Prefer experience with building and operating agentic systems in a security setting.</li>
+<li>Broad security subject matter expertise.</li>
+<li>Expertise in a few core IR skills (DFIR , Reverse Engineering, Traditional Network Security, Storage and access security, Sandboxing, Compute security, etc.).</li>
+<li>Experience with Enterprise Security and SaaS applications.</li>
+<li>Working knowledge of a SIEM and SOAR.</li>
+<li>Experience building Incident Response Tooling, scripting language skills and experience with AI coding tools.</li>
+</ul><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8841960002,,,,,,false,false,30,published,2026-10-08,
+"Site Reliability Engineer, Data Center Infrastructure",fulltime,SpaceX,,,onsite,"Bastrop, TX",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SITE RELIABILITY ENGINEER, DATA CENTER INFRASTRUCTURE</strong></p>
+<p>The application software team is the central nervous system of SpaceX. Manufacturing is how SpaceX turns designs into hardware. The compute, storage, and networking that run our factories must be as reliable as the products we build. This team owns infrastructure supporting Starship, Starlink, Starshield, and Terafab. This position will have a direct impact on factory uptime, throughput, and production scale across programs.</p>
+<p>The ideal candidate has strong software engineering fundamentals and a passion for infrastructure: reliability, stability, proactive maintenance, and scalability. You understand the system before you change it, solve hard problems, communicate clearly with stakeholders and teammates, and take ownership of work that manufacturing depends on.</p>
+<p>Aerospace experience is not required. We value smart, motivated, collaborative engineers who treat teammates with fairness, respect, and support, and who want to take full ownership of challenging problems to help make humanity multi-planetary.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Deploy, upgrade, operate, maintain, and scale compute, storage, and networking for manufacturing systems across Starship, Starlink, Starshield, and Terafab</li>
+<li>Manage infrastructure as code and use observability to provide a complete picture of platform health</li>
+<li>Design for reliability, stability, and scale; find and remove bottlenecks with measurement and engineering</li>
+<li>Practice proactive maintenance: capacity planning, lifecycle management, and reducing toil before it becomes an incident</li>
+<li>Partner with software engineers, manufacturing stakeholders, and site teams to build operable, maintainable systems</li>
+<li>Improve the full lifecycle—from design through deployment, operation, and continuous refinement</li>
+<li>Practice sustainable incident response and blameless postmortems</li>
+<li>Provide high-quality support to manufacturing and engineering users</li>
+<li>Communicate clearly with stakeholders and teammates</li>
+<li>Participate in on-call and travel to sites as needed for deployments, incidents, and cross-site reliability</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in computer science, information systems, or an engineering discipline; OR 3+ years of professional experience in SRE or DevOps in lieu of a degree</li>
+<li>1+ years of software development experience&nbsp;</li>
+<li>Experience with Linux operating systems</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Experience with compute, storage, and/or networking infrastructure in production</li>
+<li>Infrastructure as code (Terraform, Ansible, Puppet, or similar)</li>
+<li>Containers and virtualization (Docker, Kubernetes, vSphere, QEMU, KVM, etc.)</li>
+<li>Databases and data modeling (Postgres, Clickhouse, etc.)</li>
+<li>Ability to translate high-level requirements into implementations from first principles</li>
+<li>Comfort with mission-critical systems and appropriate urgency and care</li>
+<li>Skillful communication with customers, peers, and management</li>
+<li>Comfort operating across multiple sites and manufacturing programs</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be able to work extended hours and weekends as needed</li>
+<li>Must be able to travel to different sites (Hawthorne, CA; Redmond, WA; Cape Canaveral, FL; Starbase, TX)</li>
+<li>Ability to pass Air Force background check for Cape Canaveral&nbsp;</li>
+<li>This role requires you to be onsite. Remote and/or hybrid work will not be considered&nbsp;</li>
+</ul><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8880672002?gh_jid=8880672002,,,,,,false,false,30,published,2026-10-08,
+"Software Engineer, Engine Systems",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>As a Software Engineer on the Engine Systems team, you will help build the core diagnostic instrumentation for Roblox’s engine. In this role, support and build the systems that allow us to monitor and analyze Roblox from the hardware level all the way up to end user experience to improve Roblox for our millions of concurrent users.</p>
+<p>You will contribute to platform-level systems that help Roblox understand hangs, crashes, performance regressions, and session health across our supported clients. This work requires navigating hardware and vendor-specific limitations across devices, while building reliable systems that help engineering teams safely ship weekly binary updates to Roblox at global scale.</p>
+<h3>You Will</h3>
+<ul>
+<li>Build and maintain components of the (predominantly C++) systems that report stability, reliability, and performance signals across Roblox clients, working from defined designs and contributing to technical decisions within your area.</li>
+<li>Write well-instrumented, production-quality code across supported platforms, including mobile, desktop, and major consoles, with guidance on complex systems-level work.</li>
+<li>Deliver the tools and signals engineers use to detect, understand, and resolve disruptions to the user experience, and help improve them based on feedback from those teams.</li>
+</ul>
+<h3>You Have</h3>
+<ul>
+<li>1+ years of professional software engineering experience, with strong ownership of complex technical systems.</li>
+<li>Knowledge: You are comfortable working with systems level programming languages (C++, C#, Objective C, Rust, or similar programming language).&nbsp;</li>
+<li>Curiosity: You are eager to work across a wide range of systems and understand the engine end to end</li>
+<li>Long-term Mindset: You are considerate of how your work impacts the team/users over time, not just getting the green checkmark on a deliverable</li>
+</ul>
+<p>&nbsp;</p>
+<p>Please note the Company may not be able to employ candidates who have United States work authorization related to certain U.S. visa categories, or support future F-1 or H-1B sponsorship at this time.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$168,680</span><span class=""divider"">&mdash;</span><span>$212,490 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8159854?gh_jid=8159854,,168680,212490,USD,yearly,false,false,30,published,2026-10-08,
+Sr Offensive AI Security Engineer II,fulltime,Samsara,,,remote,Remote - MA,United States,"<div class=""content-intro""><p><span style=""font-family: arial, helvetica, sans-serif;""><strong>Who we are</strong></span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale.</span></p>
+<p><span style=""font-weight: 300; font-family: arial, helvetica, sans-serif;"">Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term.</span></p></div><p><strong>About the role:</strong></p>
+<p>Samsara is building a new role at the intersection of security engineering and applied AI. You'll be the most AI-forward technologist on our Application Security team. You'll use frontier AI models to find vulnerabilities across our cloud, software, and firmware before attackers do. You'll also evaluate each new model for security use and help build the guardrails for adopting AI safely. This role reports into our AppSec team and has a clear path to shape Samsara's AI security strategy.</p>
+<p>This role is open to candidates residing in the US <strong>except</strong> the San Francisco Bay Metro Area, NYC Metro Area, and Washington, D.C. Metro Area.</p>
+<p><strong>You should apply if:</strong></p>
+<ul>
+<li><strong>You want to impact the industries that run our world:</strong> Your efforts will result in real-world impact – helping to keep the lights on, get food into grocery stores, reduce emissions, and most importantly, ensure workers return home safely.</li>
+<li><strong>You are the architect of your own career:</strong> If you put in the work, this role won’t be your last at Samsara. We set up our employees for success and have built a culture that encourages rapid career development, countless opportunities to experiment and master your craft in a hyper growth environment.</li>
+<li><strong>You’re energized by our opportunity:</strong> The vision we have to digitize large sectors of the global economy requires your full focus and best efforts to bring forth creative, ambitious ideas for our customers.</li>
+<li><strong>You want to be with the best:</strong> At Samsara, we win together, celebrate together and support each other. You<strong> </strong>will be surrounded by a high-calibre team that will encourage you to do your best.&nbsp;</li>
+</ul>
+<p><strong>In this role, you will:</strong></p>
+<ul>
+<li>Deliver accurate, consistent security assessments of Samsara's software, code,&nbsp; and firmware, evaluating their resilience against AI-driven/adversarial attacks, and implementing fixes.&nbsp;</li>
+<li>Create and translate&nbsp; general AI security findings into Samsara-specific fixes for our application security layer— including adapting techniques built for software to apply to hardware and embedded firmware.</li>
+<li>Find both AI-specific and traditional vulnerabilities (e.g., injection, IDOR) using AI-driven offensive validation.</li>
+<li>Build and pressure-test novel AI-enabled security tooling and workflows, then drive adoption of what proves valuable across the broader security org.</li>
+<li>Benchmark each new frontier model against the previous one for security tasks, and build the release criteria and guardrails for adopting it.</li>
+<li>Support AppSec vulnerability triage through an office-hours rotation, and help run our bug bounty program, with potential expansion to hardware.</li>
+<li>Partner cross-functionally with engineering, hardware, and leadership.&nbsp; Present findings to security and executive leadership&nbsp; as Samsara's go-to expert on AI-related security risk.</li>
+<li>Help define &amp; drive&nbsp; Samsara's medium- and long-term strategy for adopting AI safely and effectively within security operations.</li>
+<li>Use frontier AI/LLM tools (e.g., Anthropic's and OpenAI's cybersecurity-specific programs) hands-on for both offensive validation (red-teaming our own systems) and defensive tooling — required experience integrating, securing, or red-teaming AI-enabled systems (e.g., LLMs, agentic workflows, prompt injection/adversarial testing) is essential to this role.</li>
+<li>Champion, role model, and embed Samsara’s cultural principles (Focus on Customer Success, Build for the Long Term, Adopt a Growth Mindset, Be Inclusive, Win as a Team) as we scale globally and across new offices</li>
+</ul>
+<p><strong>Minimum requirements for the role:</strong></p>
+<ul>
+<li>8+ years of experience in application security, vulnerability management, threat modeling, offensive security, or a closely related discipline, with demonstrated application fix impact and influence across a large part of an organization.</li>
+<li>Hands-on experience building AI or agentic workflows for security use cases.</li>
+<li>Experience conducting technical security assessments (e.g. offensive security or validation exercises) across both software and hardware/firmware environments.</li>
+<li>Experience in creating solutions for secure code with engineers using languages such as GoLang.&nbsp;</li>
+<li>Experience developing AI and agentic solutions using Github, and developing within AWS cloud.&nbsp;</li>
+</ul>
+<p><strong>An ideal candidate also has:</strong></p>
+<ul>
+<li>Experience with AI-specific attack techniques (prompt injection, jailbreaks, model/agent abuse) for vulnerability management and application security.</li>
+<li>Experience building or validating security controls for agentic AI, RAG systems, or LLM-integrated platforms.</li>
+<li>Experience red-teaming LLM-enabled systems (prompt injection, agent abuse).</li>
+<li>Experience evaluating or benchmarking LLMs.</li>
+<li>Bug bounty platform experience (e.g., Bugcrowd).</li>
+<li>Experience in federal or FedRAMP-style environments.</li>
+<li>A track record of driving org-wide security strategy or presenting technical findings to senior/executive stakeholders.</li>
+<li>Relevant industry certifications (e.g., OSCP, GIAC, CISSP) or AWS certifications.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;"">The compensation range shown spans approved pay zones for this role. Your primary work location determines the range applicable to you, which may be narrower than the full range displayed.</span></p>
+<p><span style=""font-size: 16px;"">The range of annual base salary for full-time employees for this position is below. Please note that base pay offered may vary depending on factors including your city of residence, job-related knowledge, skills, and experience. This role is also eligible for an initial RSU grant with no vesting cliff, and ongoing refresh opportunities tied to performance, subject to plan terms and conditions. Learn more about our total rewards and benefits below.</span></p></div><div class=""title"">Annual Base Salary</div><div class=""pay-range""><span>$157,675</span><span class=""divider"">&mdash;</span><span>$238,500 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Total Rewards</strong></p>
+<p>At Samsara, we build for the people who keep the global economy moving. We want owners, not passengers, which is why <a href=""https://www.samsara.com/company/careers/benefits"">our rewards</a> are designed to fuel high-impact builders. Our compensation program delivers above-market total compensation through a combination of base salary, performance-based bonus/variable pay, and equity (for eligible roles) in a high-growth public company. We meaningfully differentiate pay for our top performers, who have the opportunity to earn above-market compensation that can outpace the broader market over time.</p>
+<p>Beyond compensation, we provide the foundations that enable long-term success: a flexible, employee-led remote model, a professional development stipend, comprehensive health and parental leave plans, and more. If you’re ready to build for the long term and own the outcome, your journey starts here.</p>
+<p><strong>Flexible Working&nbsp;</strong></p>
+<p><span style=""font-weight: 400;"">At Samsara, we embrace a flexible working model that caters to the diverse needs of our teams. Our offices are open for those who prefer to work in-person and we also support remote work where it aligns with our operational requirements. For certain positions, being close to one of our offices or within a specific geographic area is important to facilitate collaboration, access to resources, or alignment with our service regions. In these cases, the job description will clearly indicate any working location requirements. Our goal is to ensure that all members of our team can contribute effectively, whether they are working on-site, in a hybrid model, or fully remotely. All offers of employment are contingent upon an individual’s ability to secure and maintain the legal right to work at the company and in the specified work location, if applicable.</span></p>
+<p><strong>Belonging at Samsara</strong></p>
+<p>At Samsara, we welcome everyone regardless of their background. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender, gender identity, sexual orientation, protected veteran status, disability, age, and other characteristics protected by law. We depend on the unique approaches of our team members to help us solve complex problems and want to ensure that Samsara is a place where people from all backgrounds can make an impact.</p>
+<p><strong>Accommodations&nbsp;</strong></p>
+<p>Samsara is an inclusive work environment, and we are committed to ensuring equal opportunity in employment for qualified persons with disabilities. Please email <a href=""mailto:accessibleinterviewing@samsara.com"">accessibleinterviewing@samsara.com</a> or <a href=""https://forms.gle/DrM6DFQUiSgfPtCVA"">click here</a> if you require any reasonable accommodations throughout the recruiting process.</p>
+<p><strong>Our Commitment to Authenticity</strong></p>
+<p>We use <a href=""https://hiretofu.com/privacyPolicy"">Tofu</a>, a fraud detection tool, to validate the authenticity of applications and protect against identity fraud. This ensures we are connecting with real people and allows us to prioritize genuine candidates. Please see Samsara’s <a href=""https://www.samsara.com/legal/candidate-privacy-notice"">Candidate Privacy Notice</a> for more information.</p>
+<p><strong>Fraudulent Employment Offers</strong></p>
+<p>Samsara is aware of scams involving fake job interviews and offers. Please know we do not charge fees to applicants at any stage of the hiring process. Official communication about your application will only come from emails ending in @samsara.com, @us-greenhouse-mail.io or @mail3.guide.co. For more information regarding fraudulent employment offers, please visit our&nbsp;<a href=""https://samsara.com/blog/avoiding-fake-job-offers"">blog post here</a>.</p></div>",https://www.samsara.com/company/careers/roles/8264748?gh_jid=8264748,,157675,238500,USD,yearly,false,false,30,published,2026-10-08,
+"Software Engineer, AI Teammates Experience",fulltime,Asana,,,onsite,San Francisco,,"<p>Asana is seeking an experienced and empathetic Software Engineer to join our AI Teammates Experience team. Asana’s AI Teammates are fundamentally changing the way teams collaborate in and outside of Asana by giving teams access to AI agents that can take on tasks and collaboratively work with human colleagues to complete them.&nbsp;You’ll be building engaging experiences that enable our customers to work effectively with their AI Teammates. You’ll build the interaction and product surfaces for teams, users, and admins, working closely with foundation teams on prompting systems, evaluation/testing infrastructure, and agent capabilities. We’re looking for an engineer who is passionate about AI, curious to learn about everything from how people interact with agents to prompt engineering.</p>
+<p>This role can be based in our San Francisco offices with an office-centric hybrid schedule. The standard in-office days are Monday, Tuesday, and Thursday. Most Asanas have the option to work from home on Wednesdays. Working from home on Fridays depends on the type of work you do and the teams with which you partner. If you're interviewing for this role, your recruiter will share more about the in-office requirements.</p>
+<p><strong>About the team</strong></p>
+<p>AI Teammates Experience owns the end-to-end user-facing experience of AI Teammates, from first discovery and adoption through ongoing collaboration. We build for three core audiences: teams, admins, and individual users. We help teams create, discover, interact with, and manage their AI Teammates; help admins deploy AI Teammates successfully in their organization; and help users discover and work with their Personal Teammates.</p>
+<p><strong>About Asana AI Teammates</strong></p>
+<p>AI teammates are autonomous, specialized AI agents designed to work alongside human teams, handling complex, multi-step workflows like product management, customer service, and sales. They can help teams make progress across workflows around the clock, share context to boost productivity, and act as collaborators rather than just chatbots.</p>
+<p><strong>What you’ll achieve</strong></p>
+<ul>
+<li>Drive full-stack development of robust systems and product surfaces that enable users to guide and work alongside their AI Teammates.</li>
+<li>Collaborate with cross-functional product, design, and platform teams to turn cutting-edge AI capabilities into intuitive product surfaces that provide clear value for teams.</li>
+<li>Contribute to the next generation of interaction patterns for AI, from conversational flows and human-in-the-loop workflows to experiences that maintain context over time and build user trust.</li>
+<li>Apply empathetic product judgment and rapid experimentation to iterate on features, ensuring high quality, usability, and measurable impact.</li>
+</ul>
+<p>We're building teams that include a variety of backgrounds, perspectives, and skills, as this is critical to helping us achieve our mission. If you're interested in this role and don't meet every listed requirement, we still encourage you to apply.</p>
+<p><strong>About you</strong></p>
+<ul>
+<li>Have 3+ years experience working across the stack within large, well-maintained codebases.</li>
+<li>Have experience building product features in complex technical domains; experience with applied AI, prompting systems, evaluation/testing infrastructure, or agent-style workflows is a plus.</li>
+<li>Have a track record of working with your team to scope and deliver impactful features.</li>
+<li>Are able to bring structure, judgment, and collaboration to evolving AI/product challenges.</li>
+<li>Enjoy working in a highly cross-functional environment with product, design, and other engineering partners.</li>
+<li>Engage with your colleagues in a spirit of openness and curiosity.</li>
+<li>Find AI fascinating and are excited about its potential to improve how people work.</li>
+<li>Communicate clearly and collaborate effectively across functions.</li>
+<li>Demonstrates curiosity about AI tools and emerging technologies, with a willingness to learn and leverage them to enhance productivity, collaboration, or decision-making</li>
+</ul>
+<p><strong>What we’ll offer</strong></p>
+<p>Our comprehensive compensation package plays a big part in how we recognize you for the impact you have on our path to achieving our mission. We believe that compensation should be reflective of the value you create relative to the market value of your role. To ensure pay is fair and not impacted by biases, we're committed to looking at market value which is why we check ourselves and conduct a yearly pay equity audit.</p>
+<p>For this role, the estimated base salary range is between $202,000 - $299,000. The actual base salary will vary based on various factors, including market and individual qualifications objectively assessed during the interview process. The listed range above is a guideline, and the base salary range for this role may be modified.</p>
+<p>In addition to base salary, your compensation package may include additional components such as equity, sales incentive pay (for most sales roles), and benefits. If you're interviewing for this role, speak with your Talent Acquisition Partner to learn more about the total compensation and benefits for this role.</p>
+<p>We strive to provide equitable and competitive benefits packages that support our employees worldwide and include:</p>
+<ul>
+<li>Mental health, wellness &amp; fitness benefits</li>
+<li>Career coaching &amp; support</li>
+<li>Inclusive family building benefits</li>
+<li>Long-term savings or retirement plans</li>
+<li>In-office culinary options to cater to your dietary preferences&nbsp;</li>
+</ul>
+<p>These are just some of the benefits we offer, and benefits may vary based on role, country, and local regulations. If you're interviewing for this role, speak with your Talent Acquisition Partner to learn more about the total compensation and benefits for this role.</p>
+<p><strong>About us</strong></p>
+<p>Our comprehensive compensation package plays a big part in how we recognize you for the impact you have on our path to achieving our mission. We believe that compensation should be reflective of the value you create relative to the market value of your role. To ensure pay is fair and not impacted by biases, we're committed to looking at market value which is why we check ourselves and conduct a yearly pay equity audit.</p>
+<p>For this role, the estimated base salary range is between $180,500 - $185,250. The actual base salary will vary based on various factors, including market and individual qualifications objectively assessed during the interview process. The listed range above is a guideline, and the base salary range for this role may be modified.</p>
+<p>In addition to base salary, your compensation package may include additional components such as equity, sales incentive pay (for most sales roles), and benefits. If you're interviewing for this role, speak with your recruiter to learn more about the total compensation and benefits for this role.</p>
+<p>We strive to provide equitable and competitive benefits packages that support our employees worldwide and include:</p>
+<ul>
+<li>Mental health, wellness &amp; fitness benefits</li>
+<li>Career coaching &amp; support</li>
+<li>Inclusive family building benefits</li>
+<li>Long-term savings or retirement plans</li>
+<li>In-office culinary options to cater to your dietary preferences&nbsp;</li>
+</ul>
+<p>These are just some of the benefits we offer, and benefits may vary based on role, country, and local regulations. If you're interviewing for this role, speak with your recruiter to learn more about the total compensation and benefits for this role.</p>
+<p>#LI-Hybrid</p><div class=""content-conclusion""><p><strong>About us</strong></p>
+<p data-pm-slice=""1 1 []"">Asana is a leading platform for human + AI collaboration. Millions of teams around the world rely on Asana to achieve their most important goals, faster. Asana has been named to Fortune's Best Workplaces for 7+ years and recognized by Fast Company, Forbes, and Gartner for excellence in workplace culture and innovation. We offer an exceptional office-centric culture while adopting the best elements of hybrid models to ensure that every one of our global team members can work together effortlessly. With 13+ offices all over the world, we are always looking for individuals who care about building technology that drives positive change in the world and a culture where everyone feels that they belong.</p>
+<div class=""TypographyPresentation_31345133_root TypographyPresentation_31345133_root--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol_1625403506_highlightSol HighlightSol_1625403506_buildingBlock"" style=""text-align: left;"">We believe in supporting people to do their best work and thrive. Our goal is to ensure that Asana upholds an environment where all people feel that they are respected and valued, whether they are applying for an open position or working at the company. We provide equal employment opportunities to all applicants without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by law.</div>
+<p data-pm-slice=""1 1 []""><strong><a class=""LinkThemeablePresentation LinkPrimaryPresentation LinkPrimaryPresentation--sentimentSelected PrimaryLink HighlightSol HighlightSol--core HighlightSol--buildingBlock"" href=""https://www.gem.com/form?formID=fbcdec8c-3442-43b9-9b45-d2b5f4ea25db"" target=""_blank"">Join Asana’s Talent Network</a></strong>&nbsp;to stay up to date on job opportunities and life at Asana.</p></div>",https://www.asana.com/jobs/apply/8227390?gh_jid=8227390,,,,,,false,false,30,published,2026-10-08,
+"Software Engineer, Agentic Discovery",fulltime,Cloudflare,,,onsite,In-Office,,"<div class=""content-intro""><h3>About Us</h3>
+<p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p>
+<p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a ""normalized"" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><h3><strong>Available Locations: Lisbon, or London (Hybrid)</strong></h3>
+<div class=""container"">
+<div id=""model-response-message-contentr_ccb59069932b9a6f"" class=""markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color stronger tutor-markdown-rendering"">
+<h3>About the Department</h3>
+<p>Emerging Technologies &amp; Incubation (ETI) is where new and bold products are built and released within Cloudflare. Rather than being constrained by the structures which make Cloudflare a hugely successful business, we are able to leverage them to deliver entirely new tools and products to our customers. Cloudflare’s edge and network make it possible to solve problems at massive scale and efficiency which would be impossible for almost any other organization.</p>
+<h3>About the Team</h3>
+<p>We build the products that enable the next era of the Internet: making domains <strong>Readable</strong>, <strong>Discoverable</strong>, and <strong>Callable</strong> for autonomous AI agents.</p>
+<p>Here at Cloudflare, agentic discovery is a core part of our vision for the&nbsp;<a href=""https://blog.cloudflare.com/the-agentic-internet/"">Agentic Internet</a>. As AI agents change how humans and machines find, evaluate, and act on information, businesses need tools to control how they are represented and reached. We build capabilities that enable website owners to prepare their sites for agent interaction, test and observe how agents read their content, establish open interaction standards (like WebMCP and MCP), and create entirely new channels to reach agentic audiences.</p>
+<p>We are a cross functional group that communicates and collaborates regularly. We celebrate our achievements, support each other when we make mistakes, and hold each other and our work to a high standard.</p>
+<h3>About the Role</h3>
+<p>We are looking for a Software Engineer to join our Agentic Discovery team to build the core systems, protocols, and customer-facing tools powering agent-web interactions.</p>
+<p>In this role, you will design and ship scalable software across edge infrastructure, data pipelines, protocol layers, and developer tooling. You will work on cutting-edge standards like WebMCP, MCP, AEO, and agent-native controls that enable content owners to manage how autonomous AI agents find, parse, and safely execute tasks on their digital properties.</p>
+<h3>What you'll do</h3>
+<ul>
+<li>Design and ship production-ready services that enable customers to evaluate, test, observe, and measure how AI agents read, represent, and interact with their websites and applications.</li>
+<li>Build and maintain support for emerging agent protocols and integrations (MCP, MCP Apps, UCP, MPP, WebMCP).</li>
+<li>Implement fine-grained content controls (access management, licensing, auditing) and agent-native audience/business models (attribution, monetization, and analytics).</li>
+<li>Write clean, secure, well-tested code, advocate for end-user privacy, and help maintain high system reliability, performance, and documentation.</li>
+<li>Partner with software engineers, researchers, product managers, design engineers, and cross-Cloudflare stakeholders to take capabilities from concept to production.</li>
+</ul>
+<h3>Desirable Skills, Knowledge, and Experience</h3>
+<ul>
+<li>Strong software engineering and distributed systems fundamentals.</li>
+<li>Experience building and operating reliable, high-throughput production services.</li>
+<li>Solid understanding of HTTP, APIs, proxies, caching, web security, and web performance.</li>
+<li>Hands-on experience or deep interest in AI agents, tool calling, Model Context Protocol (MCP), or agent harnesses.</li>
+<li>Ability to rapidly prototype, evaluate architectural trade-offs, and ship solutions in a fast-moving, emerging technical domain.</li>
+<li>Strong written and verbal communication skills.</li>
+</ul>
+<h3>Bonus Points</h3>
+<ul>
+<li>Fluency in Rust (with a big plus for experience in async Rust) or TypeScript/JavaScript edge runtimes (e.g., Cloudflare Workers).</li>
+<li>Hands-on experience with search, Answer Engine Optimization (AEO), web crawling, or RAG platform engineering.</li>
+<li>Open-source contributions to agent frameworks, protocols, web standards, browser engines, or distributed systems projects.</li>
+<li>Past experience contributing to a major web framework, proxy, CDN infrastructure, or bare-metal backend cloud provider.</li>
+<li>Proven track record of debugging and resolving network-level and application-level performance bottlenecks.</li>
+<li>Understanding of cryptographic concepts (public-key encryption, digital signatures, hash functions) or privacy-preserving web protocols.</li>
+</ul>
+</div>
+</div>
+<h3><strong>Compensation</strong></h3>
+<p><strong>Compensation may be adjusted depending on work location.</strong></p>
+<p data-path-to-node=""1"">● For Portugal based hires: Estimated annual salary is between €54,000 - €75,000.</p>
+<ul data-path-to-node=""2"">
+<li>
+<p data-path-to-node=""2,0,0"">The final offer will be inclusive of time exemption, in alignment with the applicable law and collective bargaining agreements.</p>
+</li>
+</ul>
+<h3 data-path-to-node=""3""><strong data-path-to-node=""3"" data-index-in-node=""0"">Equity</strong></h3>
+<p data-path-to-node=""4"">This role is eligible to participate in Cloudflare’s equity plan.</p>
+<p>&nbsp;</p><div class=""content-conclusion""><h3>What Makes Cloudflare Special?</h3>
+<p><span style=""font-weight: 400;"">We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet.</span></p>
+<p><a href=""https://blog.cloudflare.com/protecting-free-expression-online/""><strong>Project Galileo</strong></a><span style=""font-weight: 400;"">: Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost.</span></p>
+<p><strong><a href=""https://www.cloudflare.com/athenian/"">Athenian Project</a></strong><span style=""font-weight: 400;"">: In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states.</span></p>
+<p><a href=""https://1.1.1.1/""><strong>1.1.1.1</strong></a><span style=""font-weight: 400;"">: We released</span><a href=""https://1.1.1.1/""> <span style=""font-weight: 400;"">1.1.1.1</span></a><span style=""font-weight: 400;""> to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our</span><a href=""https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver""> privacy commitment</a><span style=""font-weight: 400;""> and ensure that no user data is sold to advertisers or used to target consumers.</span></p>
+<p><span style=""font-weight: 400;"">Sound like something you’d like to be a part of? We’d love to hear from you!</span></p>
+<p><span style=""font-weight: 400;"">Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process.</span></p>
+<p><span style=""font-weight: 400;"">This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license.</span></p>
+<p><span style=""font-weight: 400;"">Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual</span> <span style=""font-weight: 400;"">race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. </span><span style=""font-weight: 400;"">We are an AA/Veterans/Disabled Employer.</span></p>
+<p><span style=""font-weight: 400;"">Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at </span><span style=""font-weight: 400;"">hr@cloudflare.com</span><span style=""font-weight: 400;""> or via mail at 101 Townsend St. San Francisco, CA 94107.</span></p></div>",https://boards.greenhouse.io/cloudflare/jobs/8264687?gh_jid=8264687,,,,,,false,false,30,published,2026-10-08,
+Senior Software Engineer,fulltime,ZoomInfo Technologies LLC,,,onsite,"Toronto, Ontario, Canada",,"<div class=""content-intro""><p>ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen–fast.</p></div><p>&nbsp;</p>
+<p>As a Senior Software Engineer, you will design, build, and operate software that solves complex business problems through thoughtful use of data, AI, and experimentation. You will turn ambiguous needs into reliable applications, services, and platforms that support teams across Sales, Marketing, Finance, HR, and related functions.</p>
+<p>You will have opportunities to explore emerging technologies, develop prototypes, and bring promising AI and data science capabilities into production. You will partner with engineers, data scientists, and business stakeholders to evaluate technical approaches, define success criteria, and deliver maintainable solutions with measurable impact.</p>
+<p>You will independently lead substantial technical projects within your team’s scope, contribute to system design and engineering standards, and provide guidance to other engineers. Success requires sound engineering judgment, comfort with uncertainty, and the ability to balance experimentation with dependable delivery.</p>
+<p><strong>&nbsp;</strong></p>
+<h2>What You’ll Do:</h2>
+<ul>
+<li>Own software delivery from problem definition through production. Translate business needs into technical requirements, designs, and implementation plans; build, deploy, and maintain solutions; and take responsibility for their ongoing performance and reliability.</li>
+<li>Design maintainable systems. Build applications, APIs, services, and data processing components with clear interfaces, appropriate abstractions, and reusable code.</li>
+<li>Apply AI and machine learning to practical problems. Partner with data scientists and other specialists to integrate models, AI services, and analytical capabilities into software products and business workflows.</li>
+<li>Explore and validate new approaches. Develop prototypes and proofs of concept, test technical feasibility, and evaluate emerging tools and techniques. Use evidence to recommend whether to advance, revise, or discontinue an approach.</li>
+<li>Build reliable data integrations and pipelines. Work with structured and unstructured data, establish data quality checks, and develop components that support applications, analytics, and model inference.</li>
+<li>Define and measure success. Establish metrics for software reliability, performance, AI output quality, and business impact. Use experiments and statistical analysis where appropriate to evaluate outcomes and guide improvements.</li>
+<li>Make sound technical tradeoffs. Assess architecture options, implementation complexity, operating costs, and build-versus-buy decisions. Communicate recommendations clearly to technical and non-technical partners.</li>
+<li>Maintain a high engineering quality bar. Write readable, tested, and documented code; participate in code and design reviews; and use version control, automated testing, and CI/CD practices.</li>
+<li>Operate and improve production systems. Diagnose failures, address performance bottlenecks, and improve monitoring and recovery processes. Incorporate appropriate safeguards for sensitive data and AI-enabled workflows.</li>
+<li>Strengthen the team’s technical capabilities. Contribute to shared tooling and engineering practices, share findings from experiments, and mentor colleagues through design discussions, code reviews, and collaborative problem-solving.</li>
+</ul>
+<p><strong>&nbsp;</strong></p>
+<p>The information in this job description represents a summary of the role and is not intended to be a comprehensive list of job duties. Responsibilities and duties of the position may change without notice at the Company’s discretion.</p>
+<p>&nbsp;</p>
+<h2>What You Bring:&nbsp;</h2>
+<ul>
+<li>Bachelor’s degree in computer science, engineering, or a related technical field, or equivalent practical experience.</li>
+<li>5+ years of professional software engineering experience, including substantial ownership of software deployed and maintained in production.</li>
+<li>Demonstrated ability to independently deliver complex technical projects, navigate ambiguous requirements, and make thoughtful design and implementation decisions.</li>
+<li>Strong proficiency in Python and SQL, with experience building maintainable software beyond exploratory scripts or notebooks.</li>
+<li>Solid understanding of software design, APIs, data structures, automated testing, version control, and CI/CD.</li>
+<li>Experience building and operating cloud-based applications, services, or data-intensive systems, including troubleshooting production issues and improving reliability.</li>
+<li>Experience working with data pipelines, databases, and integrations, with attention to data quality, performance, and access controls.</li>
+<li>Working knowledge of applied AI, machine learning, or statistical methods, including how to evaluate their suitability, limitations, and performance in a software solution.</li>
+<li>Ability to explain technical decisions and tradeoffs, collaborate across disciplines, and provide constructive guidance to other engineers.</li>
+</ul>
+<p><strong>&nbsp;</strong></p>
+<h2>Preferred Qualifications</h2>
+<ul>
+<li>Master’s degree in computer science, engineering, or a related technical field, or equivalent practical experience.</li>
+<li>Familiarity with MLOps practices - model versioning, monitoring, drift detection, CI/CD for ML.</li>
+<li>Experience designing and maintaining dashboards for operational or executive audiences.</li>
+<li>Experience presenting analyses to senior technical and non-technical audiences.</li>
+<li>Exposure to Sales, Marketing, Finance, or HR analytics domains.</li>
+</ul>
+<p>#LI-JH1&nbsp;#LI-Remote</p><div class=""content-conclusion""><p><strong>About us:</strong>&nbsp;</p>
+<p>ZoomInfo (NASDAQ: GTM) is the Go-To-Market Intelligence Platform that empowers businesses to grow faster with AI-ready insights, trusted data, and advanced automation. Its solutions provide more than 35,000 companies worldwide with a complete view of their customers, making every seller their best seller.</p>
+<p>ZoomInfo is committed to protecting your privacy when you apply for jobs with us. Please review our Job Applicant <a href=""https://drive.google.com/file/d/1yiG-k0YX_sW10PiJk_xliDc3W-veJCrK/view?usp=drive_link"" target=""_blank"">Privacy Notice</a> for more details on how we handle your personal information.</p>
+<p>ZoomInfo may use a software-based assessment as part of the recruitment process. More information about this tool, including the results of the most recent bias audit, is available <a href=""https://www.zoominfo.com/legal/nyc-local-law-144-notice"" target=""_blank"">here</a>.</p>
+<p>ZoomInfo is proud to be an equal opportunity employer, hiring based on qualifications, merit, and business needs, and does not discriminate based on protected status. We welcome all applicants and are committed to providing equal employment opportunities regardless of sex, race, age, color, national origin, sexual orientation, gender identity, marital status, disability status, religion, protected military or veteran status, medical condition, or any other characteristic protected by applicable law. We also consider qualified candidates with criminal histories in accordance with legal requirements.</p>
+<p>For Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. ZoomInfo does not administer lie detector tests to applicants in any location.</p></div>",https://www.zoominfo.com/careers?gh_jid=8858349002,,,,,,false,false,30,published,2026-10-08,
+"Senior Software Engineer, OIG",fulltime,Okta,,,onsite,"Toronto, Ontario, Canada",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>Okta Identity Governance (OIG) organization is looking for a <strong>Senior Engineer</strong> to join our team — OIG is Okta’s Identity Governance and Administration solution that is directly responsible for one of the most critical and visible workflows in enterprise identity: how employees request, approve, and gain access to the resources they need.&nbsp;</p>
+<p><strong>Opportunity</strong></p>
+<p>As a Senior Engineer on the OIG team, you will be involved into development, design, and maintenance of our product to serve enterprise customers at scale. You will involve the architecture and evolution of our product features — spanning the across different access governance personas — and work collaboratively across engineering, product, and design to deliver features that are secure, scalable, and delightful to use.</p>
+<p>This is a role for someone who thinks in systems, leads with craft, and is energized by the challenge of building enterprise-grade software that millions of users depend on.</p>
+<p>This is a rare opportunity to join a team where your technical decisions will directly shape how thousands of enterprises manage access governance at scale, where the technical challenges are genuinely hard, and where the work you ship will be seen and felt by real users every day.</p>
+<p>&nbsp;</p>
+<p><strong>Job Duties And Responsibilities</strong></p>
+<ul>
+<li>Take end-to-end ownership of feature areas — from technical design through implementation, testing, deployment, and post-launch monitoring</li>
+<li>Design, build, and ship high-quality, production-ready features across the OIG system, with a focus on correctness, reliability, and performance</li>
+<li>Quickly deliver high-quality bug fixes and handle customer-reported issues</li>
+<li>Write clean, well-tested, maintainable code and hold yourself and teammates to a high bar for engineering quality</li>
+<li>Partner with our Product Development, QA, and Site Reliability Engineering teams for scoping the development and deployment work</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Required Knowledge, Skills, And Abilities</strong></p>
+<ul>
+<li><strong>5+ years</strong> of software engineering experience, with a demonstrated ability to independently own and deliver complex features in a production environment&nbsp;</li>
+<li>Proven track record of <strong>architecting and delivering large-scale, distributed systems</strong> in production environments serving enterprise customers</li>
+<li>Deep expertise in microservices, event-driven architectures, APIs, and data modeling at scale</li>
+<li>Strong proficiency in one or more of: <strong>Java, Kotlin, Go</strong>, or equivalent JVM/cloud-native languages used in Okta's backend stack</li>
+<li>Demonstrated ability to <strong>influence without authority</strong> — driving technical alignment across multiple teams and stakeholders</li>
+<li>Experience designing systems that meet <strong>enterprise reliability, scalability, and security requirements</strong> (think: multi-tenancy, high availability, audit logging, RBAC/ABAC)</li>
+<li>Excellent written and verbal communication skills, with the ability to make complex technical topics accessible to both engineers and non-engineers</li>
+</ul>
+<p>&nbsp;</p>
+<h3><strong>Preferred if you have experience in any of the following!</strong></h3>
+<ul>
+<li>Experience building <strong>identity, access management, or governance (IAM/IGA)</strong> products or platforms</li>
+<li>Familiarity with workflow engines or approval/routing systems (e.g., finite state machines, BPM-style systems)</li>
+<li>Experience with <strong>enterprise SaaS platforms</strong> serving large, complex customer organizations</li>
+<li>Hands-on experience with <strong>cloud infrastructure</strong> (AWS, GCP, or Azure) and modern observability tooling</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Education</strong>&nbsp;</p>
+<ul>
+<li>B.S. Computer Science or equivalent</li>
+</ul>
+<p>&nbsp;</p>
+<p>#P25887_3575906</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program, please visit:&nbsp;<a href=""https://rewards.okta.com/can"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://rewards.okta.com/can&amp;source=gmail&amp;ust=1705181614985000&amp;usg=AOvVaw29oi6BOXve4rhySFpzzvao"">https://rewards.okta.com/can</a>.</p></div><div class=""title"">The annual base salary range for this position for candidates located in Canada is between:</div><div class=""pay-range""><span>$136,000</span><span class=""divider"">&mdash;</span><span>$187,000 CAD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8264443?gh_jid=8264443,,136000,187000,CAD,yearly,false,false,30,published,2026-10-08,
+"Senior Software Engineer, Agentic Discovery",fulltime,Cloudflare,,,onsite,In-Office,,"<div class=""content-intro""><h3>About Us</h3>
+<p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company.</p>
+<p>At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a ""normalized"" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in.</p></div><h3><strong>Available Locations: Lisbon, or London (Hybrid)</strong></h3>
+<div class=""container"">
+<div id=""model-response-message-contentr_ccb59069932b9a6f"" class=""markdown markdown-main-panel md-content enable-luminous-fast-follows enable-updated-hr-color stronger tutor-markdown-rendering"">
+<h3>About the Department</h3>
+<p>Emerging Technologies &amp; Incubation (ETI) is where new and bold products are built and released within Cloudflare. Rather than being constrained by the structures which make Cloudflare a hugely successful business, we are able to leverage them to deliver entirely new tools and products to our customers. Cloudflare’s edge and network make it possible to solve problems at massive scale and efficiency which would be impossible for almost any other organization.</p>
+<h3>About the Team</h3>
+<p>We build the products that enable the next era of the Internet: making domains <strong>Readable</strong>, <strong>Discoverable</strong>, and <strong>Callable</strong> for autonomous AI agents.</p>
+<p>Here at Cloudflare, agentic discovery is a core part of our vision for the <a href=""https://blog.cloudflare.com/the-agentic-internet/"">Agentic Internet</a>. As AI agents change how humans and machines find, evaluate, and act on information, businesses need tools to control how they are represented and reached. We build capabilities that enable website owners to prepare their sites for agent interaction, test and observe how agents read their content, establish open interaction standards (like WebMCP and MCP), and create entirely new channels to reach agentic audiences.</p>
+<p>We are a cross functional group that communicates and collaborates regularly. We celebrate our achievements, support each other when we make mistakes, and hold each other and our work to a high standard.</p>
+<h3>About the Role</h3>
+<p>We are looking for a Senior Software Engineer to serve as a technical anchor and become a subject matter expert on our Agentic Discovery team. In this role, you will define the architecture, core protocols, and multi-team standards powering the next generation of agent-web interactions.</p>
+<p>As a senior technical leader, you will shape product roadmaps, mentor engineers across Cloudflare, and write technical specifications that drive execution across multiple teams. You will drive engineering excellence across edge infrastructure, data pipelines, protocol layers, and developer tooling, ensuring systems are resilient and complexity is reduced for your peers.</p>
+<h3>What You'll Do</h3>
+<ul>
+<li><strong>Architect and ship high-throughput, resilient production services </strong>that make web properties Readable (structured content transformation), Discoverable (indexing and AEO), and Callable (WebMCP, tool-calling APIs, Generative UI) for autonomous agents.</li>
+<li><strong>Define emerging agent protocols and integrations</strong> (MCP, MCP Apps, UCP, MPP, WebMCP). Author architectural specifications and technical designs that guide engineering work both within and outside the ETI team.</li>
+<li><strong>Partner directly with Product Management, customers and stakeholders</strong> to translate customer needs into technical requirements, clarify KPIs, and shape engineering roadmaps.</li>
+<li><strong>Drive improvements in system health and observability. </strong>Lead complex incident responses, conduct post-incident retrospectives, and rearchitect systems to eliminate failure modes and minimize customer-escalation issues.</li>
+<li><strong>Elevate the engineering process across Cloudflare</strong> through code reviews, technical mentorship, architectural governance, and candidate evaluation for engineering hiring.</li>
+</ul>
+<h3>Desirable Skills, Knowledge, and Experience</h3>
+<ul>
+<li>Experience designing scalable system architecture and setting performance metrics in a distributed environment.</li>
+<li>Experience writing technical specifications and leading cross-functional technical initiatives to completion.</li>
+<li>Deep understanding of HTTP, APIs, proxies, caching, web security, and performance bottlenecks spanning multi-service architectures.</li>
+<li>Hands-on experience and deep conceptual understanding of AI agents, tool calling, Model Context Protocol (MCP), or agent harnesses.</li>
+<li>Ability to partner with product managers and customers to navigate ambiguous problem spaces and iteratively deliver large-scale architecture.</li>
+<li>Experience mentoring junior and mid-level engineers, contributing to hiring, and driving improvements to engineering processes and incident response workflows.</li>
+</ul>
+<h3>Bonus Points</h3>
+<ul>
+<li>Fluency in async Rust or TypeScript/JavaScript edge runtimes (e.g., Cloudflare Workers) at scale.</li>
+<li>Active contributions to or leadership in open-source agent frameworks, protocols (e.g., MCP), web standards bodies, browser engines, or network proxies.</li>
+<li>Track record of resolving complex, multi-team production incidents and driving post-mortem recommendations to completion.</li>
+<li>Background in search engines, Answer Engine Optimization (AEO), web crawling at scale, or RAG platform engineering.</li>
+<li>Expertise in cryptographic protocols (public-key encryption, digital signatures) or privacy-preserving web architectures.</li>
+</ul>
+</div>
+</div>
+<h3><strong>Compensation</strong></h3>
+<p><strong>Compensation may be adjusted depending on work location.</strong></p>
+<p data-path-to-node=""1"">● For Portugal based hires: Estimated annual salary is between €66,000 - €91,000.</p>
+<ul data-path-to-node=""2"">
+<li>
+<p data-path-to-node=""2,0,0"">The final offer will be inclusive of time exemption, in alignment with the applicable law and collective bargaining agreements.</p>
+</li>
+</ul>
+<h3 data-path-to-node=""3""><strong data-path-to-node=""3"" data-index-in-node=""0"">Equity</strong></h3>
+<p data-path-to-node=""4"">This role is eligible to participate in Cloudflare’s equity plan.</p>
+<p>&nbsp;</p><div class=""content-conclusion""><h3>What Makes Cloudflare Special?</h3>
+<p><span style=""font-weight: 400;"">We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet.</span></p>
+<p><a href=""https://blog.cloudflare.com/protecting-free-expression-online/""><strong>Project Galileo</strong></a><span style=""font-weight: 400;"">: Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost.</span></p>
+<p><strong><a href=""https://www.cloudflare.com/athenian/"">Athenian Project</a></strong><span style=""font-weight: 400;"">: In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states.</span></p>
+<p><a href=""https://1.1.1.1/""><strong>1.1.1.1</strong></a><span style=""font-weight: 400;"">: We released</span><a href=""https://1.1.1.1/""> <span style=""font-weight: 400;"">1.1.1.1</span></a><span style=""font-weight: 400;""> to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our</span><a href=""https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver""> privacy commitment</a><span style=""font-weight: 400;""> and ensure that no user data is sold to advertisers or used to target consumers.</span></p>
+<p><span style=""font-weight: 400;"">Sound like something you’d like to be a part of? We’d love to hear from you!</span></p>
+<p><span style=""font-weight: 400;"">Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process.</span></p>
+<p><span style=""font-weight: 400;"">This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license.</span></p>
+<p><span style=""font-weight: 400;"">Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual</span> <span style=""font-weight: 400;"">race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. </span><span style=""font-weight: 400;"">We are an AA/Veterans/Disabled Employer.</span></p>
+<p><span style=""font-weight: 400;"">Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at </span><span style=""font-weight: 400;"">hr@cloudflare.com</span><span style=""font-weight: 400;""> or via mail at 101 Townsend St. San Francisco, CA 94107.</span></p></div>",https://boards.greenhouse.io/cloudflare/jobs/8262000?gh_jid=8262000,,,,,,false,false,30,published,2026-10-08,
+"Android Software Engineer, Consumer Engineering",fulltime,Reddit,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p>The <strong>Reddit Consumer Engineering</strong> organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Android Software Engineers in Consumer Engineering work with Product Managers, Designers, Data Scientists, ML Engineers, Backend Engineers, and other mobile engineers to build, experiment with, and scale the experiences that help hundreds of millions of users discover, join, navigate, and engage with Reddit.</p>
+<p>This centralized role hires across several high-impact consumer teams, including:</p>
+<ul>
+<li>
+<p><strong>Core Product &amp; Feeds:</strong> Home Experience, Recommendations &amp; Content Discovery, Contribution</p>
+</li>
+<li>
+<p><strong>Community &amp; Presence:</strong> Reddit Pro, Youth Experience &amp; Teen Safety, Creator Tools</p>
+</li>
+<li>
+<p><strong>Growth &amp; Engagement:</strong> Authentication, Notifications, Social Sharing, SEO, Onboarding</p>
+</li>
+<li>
+<p><strong>Monetization &amp; Conversion:</strong> Paid User Acquisition, Conversion Funnel Optimization</p>
+</li>
+<li>
+<p><strong>Identity &amp; Security:</strong> Account Management, Trust &amp; Safety</p>
+</li>
+</ul>
+<h2><strong>What You’ll Do</strong></h2>
+<ul>
+<li>
+<p>Build and evolve user-facing Android experiences that help people discover, consume, create, and engage with content and communities.</p>
+</li>
+<li>
+<p>Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement.</p>
+</li>
+<li>
+<p>Partner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact.</p>
+</li>
+<li>
+<p>Improve Android architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives.</p>
+</li>
+</ul>
+<h2><strong>Who You Might Be</strong></h2>
+<ul>
+<li>
+<p>An experienced Android engineer who has built and shipped consumer-facing native applications at scale using Kotlin.</p>
+</li>
+<li>
+<p>A strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambiguity.</p>
+</li>
+<li>
+<p>A clear and collaborative communicator who can explain complex tradeoffs, influence stakeholders, and build alignment across teams.</p>
+</li>
+<li>
+<p>A curious, adaptable, and ownership-oriented teammate who embraces experimentation, learns from setbacks, improves processes, and helps others succeed.</p>
+</li>
+</ul>
+<h2><strong>Technical Qualifications</strong></h2>
+<ul>
+<li>
+<p>Professional experience developing native Android applications with Kotlin and a strong understanding of Android frameworks and application architecture.</p>
+</li>
+<li>
+<p>Ability to write idiomatic, readable, reusable, and testable code, with strong skills in debugging, performance optimization, reliability, and maintainability.</p>
+</li>
+<li>
+<p>Experience designing mobile systems and interfaces, evaluating architectural tradeoffs, and building scalable features from APIs through user-facing UI.</p>
+</li>
+<li>
+<p>Experience with experimentation, feature flags, instrumentation, analytics, and product or quality-of-experience metrics. Familiarity with Jetpack Compose, Android accessibility, Media3 or ExoPlayer, MediaCodec, HLS or DASH, recommendation systems, or ML-integrated products is a plus.</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$164,200</span><span class=""divider"">&mdash;</span><span>$229,900 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8263406,,164200,229900,USD,yearly,false,false,30,published,2026-10-07,
+"Senior iOS Software Engineer, Consumer Engineering",fulltime,Reddit,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p>The <strong>Reddit Consumer Engineering</strong> organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Backend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit.</p>
+<p>This centralized role hires across several high-impact consumer teams, including:</p>
+<ul>
+<li><strong>Core Product &amp; Feeds:</strong> Home Experience, Recommendations &amp; Content Discovery, Contribution</li>
+<li><strong>Community &amp; Presence:</strong> Reddit Pro, Youth Experience &amp; Teen Safety, Creator Tools</li>
+<li><strong>Growth &amp; Engagement:</strong> Authentication, Notifications, Social Sharing, SEO, Onboarding.</li>
+<li><strong>Monetization &amp; Conversion:</strong> Paid User Acquisition, Conversion Funnel Optimization</li>
+<li><strong>Identity &amp; Security:</strong> Account Management, Trust &amp; Safety</li>
+</ul>
+<h2><strong>What You’ll Do</strong></h2>
+<ul>
+<li>Build and evolve user-facing iOS experiences that help people discover, consume, create, and engage with content and communities.</li>
+<li>Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement.</li>
+<li>Partner with product, design, data science, ML, backend, and platform teams to shape strategy, translate technical capabilities into intuitive experiences, and deliver measurable user impact.</li>
+<li>Improve iOS architecture, performance, reliability, accessibility, developer workflows, and engineering standards while mentoring teammates and driving cross-functional technical initiatives.</li>
+</ul>
+<h2><strong>Who You Might Be</strong></h2>
+<ul>
+<li>An experienced iOS engineer who has built and shipped consumer-facing native applications at scale using Swift.</li>
+<li>A strategic, product-minded partner who connects technical decisions to user and business outcomes and can lead through ambiguity.</li>
+<li>A clear and collaborative communicator who can explain complex tradeoffs, influence stakeholders, and build alignment across teams.</li>
+<li>A curious, adaptable, and ownership-oriented teammate who embraces experimentation, learns from setbacks, improves processes, and helps others succeed.</li>
+</ul>
+<h2><strong>Technical Qualifications</strong></h2>
+<ul>
+<li>Professional experience developing native iOS applications with Swift and a strong understanding of iOS frameworks and application architecture.</li>
+<li>Ability to write idiomatic, readable, reusable, and testable code, with strong skills in debugging, performance optimization, reliability, and maintainability.</li>
+<li>Experience designing mobile systems and interfaces, evaluating architectural tradeoffs, and building scalable features from APIs through user-facing UI.</li>
+<li>Experience with experimentation, feature flags, instrumentation, analytics, and product or quality-of-experience metrics; familiarity with AVFoundation, VideoToolbox, HLS, media playback, recommendation systems, accessibility, or ML-integrated products is a plus.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$190,800</span><span class=""divider"">&mdash;</span><span>$267,100 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8263374,,190800,267100,USD,yearly,false,false,30,published,2026-10-07,
+Staff Software Engineer - Core Identity,fulltime,Okta,,,onsite,"San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Staff Software Engineer, Device Identity (Java)</strong></p>
+<p><strong>Device Identity and Access Organization</strong></p>
+<p>The Device Identity and Access organization is at the forefront of Okta’s Zero Trust vision. As a foundational pillar within Okta Research and Development (ORD), our mission is to transform the device itself into a secure, trusted, and effortless identity factor. We are the teams responsible for ensuring users can seamlessly interact with their work from any endpoint, anywhere in the world.</p>
+<p>We engineer the end-to-end device experience—from our flagship <a href=""https://www.okta.com/products/fastpass/"">FastPass</a>, <a href=""https://www.okta.com/products/device-access/"">Okta Device Access</a> (ODA), and <a href=""https://help.okta.com/oie/en-us/content/topics/identity-engine/devices/device-assurance.htm"">Device Assurance</a>. Our teams own the continuous authentication pipeline, device lifecycle management, and the sophisticated cloud services that analyze real-time trust and assurance signals to make frictionless, passwordless access a reality across Windows, macOS, iOS, Linux and Android.</p>
+<p>Our organization is comprised of engineers who thrive at the intersection of deep client-side platform engineering and massive-scale distributed systems. The work we do secures millions of enterprise endpoints globally, prevents modern identity attacks, and fundamentally changes how people work by making world-class security completely invisible to the end user.</p>
+<p>Explore our culture and technical innovations on the <a href=""https://www.okta.com/blog/topic/engineering/"">Okta Engineering Blog</a>.</p>
+<p><strong>The Staff Software Engineer Opportunity</strong></p>
+<p>We seek a dynamic and influential Staff Software Engineer to join our Device Identity engineering team. The ideal candidate will leverage their deep Java experience to architect, build, and scale the critical server-side software and services at the heart of our security and identity platform. This is a high-visibility, hands-on opportunity to design solutions for current and emerging industry challenges.</p>
+<p>You will not only demonstrate an aptitude for software engineering excellence but also act as a player-coach, mentoring other engineers and elevating the team's capabilities. You will join an engineering team that shares a passion for elegant solutions and believes in designing for scale, rigorous code reviews, automated testing, and an iterative process to build high-quality enterprise software.</p>
+<p>&nbsp;</p>
+<p><strong>What you’ll be doing&nbsp;</strong></p>
+<ul>
+<li><strong>Drive cross-functional collaboration</strong> with Product, Design, and QA to ensure the seamless delivery of our most critical engineering initiatives.</li>
+<li><strong>Lead the design and implementation</strong> of new features and services within our core Java platform, taking ownership from conception to deployment.</li>
+<li><strong>Define and champion engineering best practices</strong>, and make critical contributions to technical designs, proposals, and long-term architectural decisions.</li>
+<li><strong>Mentor and coach</strong> other engineers through code reviews, technical guidance, and by setting a high bar for quality and security.</li>
+<li><strong>Develop high-quality, maintainable software</strong> with comprehensive test coverage and drive improvements to our testing and CI/CD strategies.</li>
+<li><strong>Create and maintain high-quality technical documentation</strong> and foster a culture of knowledge sharing within the team and the broader organization.</li>
+<li><strong>Champion the adoption of AI-native engineering practices</strong> within our Product Development Lifecycle (PDLC), utilizing AI coding assistants to accelerate delivery while ensuring rigorous security and code quality standards.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>What you’ll bring to the role</strong></p>
+<ul>
+<li>7+ years of software development experience, with a proven track record of designing and building scalable, high-performance server-side features using Java and Spring.</li>
+<li>Deep expertise with high-performance Postgres or MySQL environments, including schema design and query optimization.</li>
+<li>Extensive experience designing, building, and securing RESTful APIs for large-scale systems.</li>
+<li>Expert knowledge of server-side technologies, including caching, asynchronous processing, and multi-threading.</li>
+<li>A deep understanding of design patterns, scalability patterns, security engineering, and object-oriented principles.</li>
+<li>Experience in fast-paced agile environments, with a strong understanding of CI/CD and automated testing.</li>
+<li>Excellent communication skills with the ability to articulate complex technical concepts to diverse audiences and influence technical direction.</li>
+<li>Proficiency in leveraging AI coding assistants (e.g., GitHub Copilot) to accelerate the development lifecycle, with a focus on maintaining high standards for code quality and security.</li>
+</ul>
+<p><strong>Nice-to-haves</strong></p>
+<ul>
+<li>Understanding of Identity and Access Management protocols and technologies (FIDO, U2F, WebAuthn, SSO, SAML, OAuth, Federation, etc.)</li>
+<li>Knowledge of cybersecurity principles, secure coding practices, and certifications like CISSP or Security+.</li>
+<li>Experience with UI technologies such as ReactJS</li>
+<li>Exposure to gRPC API development</li>
+<li>Exposure to microservice architecture &nbsp;</li>
+</ul>
+<p><strong>Education:</strong></p>
+<p>Bachelor’s degree in Computer Science or equivalent experience.</p>
+<p>#LI-Hybrid</p>
+<p>#LI-MA1</p>
+<p>P25586_3575286</p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program, please visit:&nbsp;<a href=""https://rewards.okta.com/can"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://rewards.okta.com/can&amp;source=gmail&amp;ust=1705181614985000&amp;usg=AOvVaw29oi6BOXve4rhySFpzzvao"">https://rewards.okta.com/can</a>.</p></div><div class=""title"">The annual base salary range for this position for candidates located in Canada is between:</div><div class=""pay-range""><span>$160,000</span><span class=""divider"">&mdash;</span><span>$220,000 CAD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963,,160000,220000,CAD,yearly,false,false,30,published,2026-10-07,

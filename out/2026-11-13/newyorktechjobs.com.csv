@@ -1,0 +1,501 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Senior Software Engineer, Trump Accounts",fulltime,Robinhood,,,onsite,"Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h3>About the team + role</h3>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>Robinhood has been tapped as the brokerage and initial trustee for Trump Accounts, and is working alongside BNY and The U.S. Department of Treasury to develop and operate the program, which aims to expand market access for the next generation of Americans. In this role, you will help build a world-class, intuitive platform, leveraging Robinhood’s industry-leading financial technology to deliver a standalone web and app experience for this historic national initiative.<br><br>The <strong>Government Products </strong>team focuses on building and scaling systems that support long-term investing and account management for millions of customers. This team works closely with product, data, and infrastructure partners to deliver reliable, secure, and intuitive&nbsp; experiences. You will help shape systems that enable customers to plan for their financial future with confidence!</p>
+<p>As a <strong>Senior Software Engineer</strong>, you will design and build large-scale distributed systems that support real-time trading, balances, and platform capabilities. You will lead technically complex projects, contribute to architectural decisions, and collaborate with frontend and data partners to deliver well-structured APIs. Your work will directly influence system performance, operational safety, and long-term maintainability across core Robinhood products.</p>
+<p>This role is based in our <strong>Menlo Park, CA</strong> and <strong>New York, NY</strong> offices, with hybrid attendance expected at least&nbsp;<strong>3 days per week.</strong></p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h3>What you’ll do</h3>
+<ul>
+<li>
+<p>Build and evolve scalable backend systems, balancing performance, reliability, and long-term maintainability.</p>
+</li>
+<li>
+<p>Design, implement, test, and release product-facing features with strict correctness and availability requirements.</p>
+</li>
+<li>
+<p>Partner with frontend and data engineers to define and refine REST APIs that serve millions of customers.</p>
+</li>
+<li>
+<p>Lead large, technically complex projects from design through execution.</p>
+</li>
+<li>
+<p>Mentor junior engineers through code reviews, design discussions, and hands-on technical guidance.</p>
+</li>
+<li>
+<p>Identify opportunities to improve system performance, developer productivity, and operational risk.</p>
+</li>
+</ul>
+<h3>What you bring</h3>
+<ul>
+<li>
+<p>5+ years of professional software development experience.</p>
+</li>
+<li>
+<p>3+ years of experience building low-latency, large-scale distributed systems in production environments.</p>
+</li>
+<li>
+<p>Experience designing and operating highly concurrent systems and well-structured REST APIs.</p>
+</li>
+<li>
+<p>Demonstrated ownership of large projects with sustained impact on a system or team.</p>
+</li>
+<li>
+<p>Strong technical judgment and the ability to prioritize work aligned with business and reliability goals.</p>
+</li>
+<li>
+<p>Ability to break down complex problems and deliver practical, high-quality solutions.</p>
+</li>
+<li>
+<p>Experience mentoring other engineers and contributing to technical direction on new initiatives.</p>
+</li>
+</ul>
+<h3>What we offer</h3>
+<ul>
+<li>
+<p>Challenging, high-impact work to grow your career</p>
+</li>
+<li>
+<p>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</p>
+</li>
+<li>
+<p>Best in class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</p>
+</li>
+<li>
+<p>Lifestyle wallet — a highly flexible benefits spending account for wellness, learning, and more</p>
+</li>
+<li>
+<p>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</p>
+</li>
+<li>
+<p>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</p>
+</li>
+<li>
+<p>Exceptional office experience with catered meals, events, and comfortable workspaces<br><br></p>
+</li>
+</ul>
+<p><strong data-path-to-node=""12,0"" data-index-in-node=""0"">Position Restriction:</strong> This position is restricted to US citizens or lawful permanent residents</p>
+<hr>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$230,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$172,000</span><span class=""divider"">&mdash;</span><span>$202,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$153,000</span><span class=""divider"">&mdash;</span><span>$179,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669,,153000,230000,USD,yearly,false,false,30,published,2026-11-12,
+"Staff Product Designer, Financial Products",fulltime,Faire,,,onsite,"New York City, NY; San Francisco, CA",,"<div class=""content-intro""><p><span style=""font-weight: 400;""><strong>About Faire</strong></span></p>
+<p>Faire is a technology wholesale platform built on the belief that the future is local. Independent retailers around the globe collectively represent a multi-hundred-billion-dollar wholesale market that has historically been fragmented and offline. At Faire, we're using the power of tech, data, and machine learning to connect this thriving community of entrepreneurs across the globe. Picture your favorite boutique in town — we help them discover the best products from around the world to sell in their stores. With the right tools and insights, we believe that we can level the playing field so businesses can grow and local communities can thrive.</p>
+<p>We’re looking for smart, resourceful and passionate people to join us as we power the shop local movement. If you believe in community, come join ours.</p></div><p><strong>About this Role</strong></p>
+<p>Faire is a company invested in the importance of design—the Design team at Faire plays a central role in identifying and solving meaningful problems for our customers, designing for thousands of independent retailers and maker brands growing their businesses in our marketplace. As a Staff Product Designer on the Value pillar, you’ll join a close-knit, collaborative team that cares deeply about creating beautiful, intuitive experiences.</p>
+<p>The Value team is hard at work creating the benefits, programs, and tools that help the small businesses who use Faire save time, save money, and get access to capital that they otherwise couldn’t get as independents.</p>
+<p>This role will be leading <strong>Financial Products</strong>, the team responsible for Faire’s portfolio of financial benefits across both our retailer and brand audiences. Faire's financial products are among the most consequential and differentiated value props we offer our customers. We extend net-60 and net-90 payment terms to retailers on behalf of brands, offer our own payment method to retailers buying on Faire, and give financing to brands who are looking to expand their product lines. These products offer value that many independents simply cannot get on their own.</p>
+<p>In this role, you’ll own this suite of product benefits and work closely with your PM, engineering, and DS partners, as well as our leadership and exec team, to shape the vision of what’s next for the evolution of our financial products. We're looking for a product designer who can not only drive adoption of our financial products ecosystem on the day-to-day, but also help develop the longer-term strategic roadmap for how financial products evolve as a core business line. The ideal candidate is excited about how to take complex and ambiguous problem spaces and turn them into meaningful customer experiences that drive real outcomes for real small businesses.</p>
+<p>We're looking for candidates open to working in San Francisco, CA or New York City, NY.</p>
+<p><strong>What You’ll Do</strong></p>
+<ul>
+<li><strong>Define the vision and roadmap for Faire's financial products.</strong> Set the multi-year direction for how Faire Pay, net terms, brand financing, and future financial products evolve, and partner with your team to shape the roadmap to get there.</li>
+<li><strong>Lead end-to-end design</strong>: from deep customer discovery and rapid prototyping through polished execution and production.</li>
+<li><strong>Collaborate cross-functionally</strong> with Product, Engineering, Data Science, Finance, Risk, Legal, and Marketing to deliver benefits and tools that customers love and drive measurable business impact.</li>
+<li><strong>Simplify complexity for a wide range of customers:</strong> turn complex financial concepts into clear and cohesive customer experiences that speak to a broad range of customers—from first time shop owners to enterprise brands.</li>
+<li><strong>Prototype fearlessly</strong> using modern tools to explore new ideas, test assumptions, and accelerate innovation.</li>
+<li><strong>Mentor and elevate</strong> other designers—sharing your craft, process, and storytelling approach to raise the bar across the org.</li>
+</ul>
+<p><strong><span class=""notion-enable-hover"" data-token-index=""0"">What You’ll Bring</span></strong></p>
+<ul>
+<li><strong>10+ years of experience</strong> designing complex, high-impact digital products</li>
+<li><strong>A proven track record of driving customer outcomes through complexity,</strong> including navigating deep tradeoff decisions and connecting design work to business metrics and team goals.</li>
+<li>Deep expertise in <strong>interaction design, visual craft, and systems thinking.</strong> Experience working on financial products or marketplace dynamics is a plus, but not required.</li>
+<li>A <strong>portfolio</strong> that shows strong craft, product thinking, and clear impact.</li>
+<li>Ability to set a vision, tell a compelling story, and align cross-functional partners and strategy around it.</li>
+<li>Curiosity for experimenting with <strong>new tools and workflows</strong>, including AI-integrated design and rapid prototyping</li>
+<li>A passion for collaboration, mentoring, and driving a culture of excellence in design</li>
+</ul>
+<p>We value candidates that bring a range of experience from different industries and a variety of creative influences. If you’re a maker or retailer yourself and can bring first-hand experience and empathy for the small business and entrepreneurial journey, tell us your story!</p>
+<p><strong>Salary Range</strong></p>
+<p>San Francisco, CA and New York City, NY: the pay range for this role is <span data-sheets-value=""{&quot;1&quot;:2,&quot;2&quot;:&quot;$122,500  - $168,500 &quot;}"" data-sheets-userformat=""{&quot;2&quot;:451,&quot;3&quot;:{&quot;1&quot;:0},&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:11982760},&quot;9&quot;:0,&quot;10&quot;:0,&quot;11&quot;:4}"">$216,000 - $297,000 </span>per year.&nbsp;</p>
+<p>This role will also be eligible for equity and benefits. Actual base pay will be determined based on permissible factors such as transferable skills, work experience, market demands, and primary work location. The base pay range provided is subject to change and may be modified in the future.&nbsp;</p><div class=""content-conclusion""><p><em><span style=""font-weight: 400;""><em data-stringify-type=""italic"">Hybrid Faire employees currently go into the office 3 days per week on Tuesdays, Thursdays, and a third flex day of their choosing (Monday, Wednesday, or Friday).</em> Additionally, hybrid in-office roles will have the flexibility to work remotely up to 4 weeks per year. Specific Workplace and Information Technology positions may require onsite attendance 5 days per week as will be indicated in the job posting.&nbsp;<br></span></em></p>
+<p><strong>Why you’ll love working at Faire</strong></p>
+<ul>
+<li>Flexible paid time off, plus company-wide recharge days</li>
+<li>Paid parental leave up to 16 weeks</li>
+<li>Comprehensive health coverage, with options varying by location</li>
+<li>Fertility and family-building benefits through Carrot, including a lifetime reimbursement allowance</li>
+<li>Mental health support and coaching through Modern Health</li>
+<li>Stipends to support your professional development, wellness, and work from home needs</li>
+<li>Employer-sponsored retirement plan, dependent on country of employment</li>
+</ul>
+<p>Faire was founded in 2017 by a team of early product and engineering leads from Square. We’re backed by some of the top investors in retail and tech including: Y Combinator, Lightspeed Venture Partners, Forerunner Ventures, Khosla Ventures, Sequoia Capital, Founders Fund, and DST Global. We have headquarters in San Francisco and Kitchener-Waterloo, and a global employee presence across offices in Toronto, London, and New York. To learn more about Faire and our customers, you can read more on our <a href=""https://blog.faire.com/"">blog</a>.</p>
+<p>&nbsp;</p>
+<p>Faire provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability, genetics, sexual orientation, gender identity or gender expression.</p>
+<p>Faire is committed to providing access, equal opportunity and reasonable accommodation for individuals with disabilities in employment, its services, programs, and activities. Accommodations are available throughout the recruitment process and applicants with a disability may request to be accommodated throughout the recruitment process. We will work with all applicants to accommodate their individual accessibility needs.&nbsp; To request reasonable accommodation, please fill out our <a href=""https://docs.google.com/forms/d/e/1FAIpQLSczpI9me7nYKhunSC6AlagHKv75LHqfi-Qi2TP_3dpin0Uc9Q/viewform"">Accommodation Request Form</a> (<a href=""https://bit.ly/faire-form)"">https://bit.ly/faire-form)</a></p>
+<p><strong data-stringify-type=""bold"">Privacy</strong></p>
+<p>For information about the type of personal data Faire collects from applicants, as well as your choices regarding the data collected about you, please visit Faire’s <a class=""c-link"" href=""https://www.faire.com/privacy"" target=""_blank"" data-stringify-link=""https://www.faire.com/privacy"" data-sk=""tooltip_parent"">Privacy Notice (https://www.faire.com/privacy)</a></p></div>",https://boards.greenhouse.io/faire/jobs/8940599002?gh_jid=8940599002,,216000,297000,USD,yearly,false,false,30,published,2026-11-12,
+"Senior Product Designer, Personalization",fulltime,Oscar Health,,,onsite,"New York, New York, United States",,"<p>Hi, we're Oscar. We're hiring a Senior Product Designer, Personalization to join our Clinical Product team.</p>
+<p>&nbsp;</p>
+<p>Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family.</p>
+<p>&nbsp;</p>
+<p><strong>About the role:</strong></p>
+<p>&nbsp;</p>
+<p>Design trustworthy personalized experiences that help members and Oscar teammates understand context, consider recommendations, and take the next useful action.&nbsp;</p>
+<p>l<br>A Senior Product Designer explores, designs, shapes and reimagines the vision for tools that empower Oscar to deliver best in class care to our Members. The role generates and explores ideas, designs, with hypothesis based testing and experimentation producing high quality features. The Senior Product Designer plays an active role in defining the vision for the product area they support, partnering with cross-functional colleagues to define goals, contribute to roadmaps, identify opportunities, and imagine the path towards a future vision. &nbsp;</p>
+<p>As a Senior Product Designer, personalization, you will help build Oscar Health’s personalization platform, using longitudinal member context, real-time behavioral signals, predictive models, and LLMs to forecast what is likely to happen for each member and identify the most useful next action. We combine longitudinal member context with real-time behavioral signals to forecast what is likely to happen for a member and determine the most useful next action for the member to engage across web and app, our member facing health AI agent (Oscar), tools used by Oscar teammates during member conversations, and intentional outbound engagement. The work includes predictive modeling; creating a catalogue of action and journey options to engage members with; recommendation and ranking systems; experimentation and measurement; and practical use of AI and LLMs to interpret context, support recommendations, and generate tailored experiences. We are looking for people who have built and operated personalization, recommender, ranking, predictive-modeling, search, decisioning, or applied-AI systems at meaningful scale. This is a unique opportunity to build an advanced platform leveraging the latest capabilities at an AI-forward company that owns its technology stack, with tangible benefits for members’ health and lives.</p>
+<p>&nbsp;</p>
+<p>You will report into the Director, Product Design.</p>
+<p>&nbsp;</p>
+<p><strong>Work Location: </strong>This position is based in our New York City office, requiring a hybrid work schedule with 3 days of in-office work per week. Thursdays are a required in-office day for team meetings and events, while your other two office days are flexible to suit your schedule. #LI-Hybrid</p>
+<p>&nbsp;</p>
+<p><strong>Pay Transparency: </strong>The base pay for this role is: $149,040.00 - $195,615.00 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, company equity grants and annual performance bonuses.</p>
+<p>&nbsp;</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Own the end-to-end design process (from blue sky thinking to quality specs), balancing polish with speed to execution, with minimal oversight, across various Oscar surfaces.&nbsp;&nbsp;</li>
+<li>Develop an expert understanding of the users and business domain, informing product strategy and solutions throughout the design process.&nbsp;&nbsp;</li>
+<li>Collaborate closely with other product designers, product managers, marketers, brand designers, engineers, researchers and others.&nbsp;</li>
+<li>Play a large role in defining team goals and strategy, connecting the dots between user and business needs .&nbsp;</li>
+<li>Manage stakeholder relationships, driving towards clarity around decision making.&nbsp;</li>
+<li>Lead workshops, vision activities or presentations as needed.&nbsp;</li>
+<li>Bring strong visual and interaction design craft, setting a new quality bar for experiences, the wider team, and our design systems.</li>
+<li>Weave the Oscar brand across product experiences.</li>
+<li>Compliance with all applicable laws and regulations.&nbsp;</li>
+<li>Other duties as assigned.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>6+ years of experience in Product/UX Design.</li>
+<li>Concrete examples of designing and shipping complex interfaces.</li>
+<li>3+ years managing stakeholders directly.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Experience designing and shipping search, recommendation, AI-assisted, or complex decision-support interfaces.</li>
+<li>Experience with the healthcare space.</li>
+<li>Storytelling techniques such as animated prototypes or user flow diagrams.</li>
+<li>Interest in design ethics, accessibility, and other topics relevant to the healthcare space.</li>
+<li>Genuine and inquisitive, humble yet determined.</li>
+<li>Evidence of design contributions across high-performing web, mobile, or internal tool products.</li>
+<li>Excitement in elevating team through thoughtful coaching and collaboration.</li>
+<li>Proven record of navigating technical constraints to deliver design solutions.</li>
+<li>Experience with user research and prototyping.</li>
+<li>Ability to translate requirements, goals, and research into simple and useful UI.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p><div class=""content-conclusion""><p><span style=""font-weight: 400;"">This is an authentic Oscar Health job opportunity.</span></p>
+<p><span style=""font-weight: 400;"">At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.</span></p>
+<p><strong>Pay Transparency:&nbsp; </strong><span style=""font-weight: 400;"">Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. </span><span style=""font-weight: 400;"">Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.</span></p>
+<p><span style=""font-weight: 400;""><strong>Artificial Intelligence (AI): </strong>Our <a href=""https://oscarhealth.com/careers/ai-guidelines"" target=""_blank"">AI Guidelines</a> outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.</span></p>
+<p><strong>Reasonable Accommodation: </strong><span style=""font-weight: 400;"">Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.</span></p>
+<p><span style=""font-weight: 400;""><strong>California Residents:</strong> For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our <a href=""https://oscarhealth.com/privacy-policy"" target=""_blank"">Privacy Policy</a>.</span></p></div>",https://oscarhealth.com/careers/jobs?gh_jid=8356531,,149040,195615,USD,yearly,false,false,30,published,2026-11-12,
+"Product Manager, Consumer Bank Network",fulltime,Stripe,,,onsite,"SF, SEA, NYC, Chicago, Toronto",,"<h1><strong>Who we are</strong></h1>
+<h2><strong>About Stripe</strong></h2>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h2><strong>About the team</strong></h2>
+<p>The Consumer Bank Network team helps people do more with their bank accounts. We build consumer experiences for connecting financial accounts and making payments across Stripe, spanning <a href=""https://stripe.com/financial-connections"">Financial Connections</a> and <a href=""https://link.com/"">Link</a>. We make these experiences simple, secure, and trustworthy.</p>
+<p>The team owns the user experience for one of the highest-traffic products at Stripe. Our work spans onboarding, authentication, checkout, and returning user experiences. We combine product design, experimentation, and personalization to reduce friction, improve conversion, and help consumers discover and adopt payment methods that meet their needs. For businesses, this means easier customer onboarding and better payment experiences. This is both an application and platform team: in addition to the thousands of merchants integrating the Financial Connections UX, more than a dozen teams across Stripe also rely on Financial Connections to serve their users.&nbsp;</p>
+<p>Link is used by <a href=""https://link.com/"">more than 300 million consumers</a>. You’ll build consumer experiences within that ecosystem, where small improvements in conversion can help more people connect accounts, make purchases, and get paid.</p>
+<h1><strong>What you’ll do</strong></h1>
+<p>You’ll own the strategy and roadmap for consumer growth, conversion, and payment method adoption across Financial Connections and Link. You’ll work across the consumer journey, from connecting a financial account to completing a purchase, setting up a subscription, managing your finances with your agent of choice, or receiving a payout.</p>
+<p>This role combines a high bar for consumer product craft with a disciplined approach to growth. You’ll turn user research and funnel analysis into ideas, work closely with Engineering, Design, and Data Science to test them, and scale what works. You’ll shape both the everyday details of the experience and larger changes to how people discover and use financial products.</p>
+<h2><strong>Responsibilities</strong></h2>
+<ul>
+<li>Set the product strategy and priorities for consumer conversion, growth, and payment method adoption across Financial Connections and Link.</li>
+<li>Build a steady pipeline of experiments, from targeted UX improvements to new growth opportunities. Define hypotheses, success measures, and guardrails, then use results to decide what to ship, change, or stop.</li>
+<li>Partner closely with Design and User Research to understand consumer behavior and create clear, intuitive experiences across consent, authentication, bank selection, and error recovery.</li>
+<li>Partner with Engineering and Data Science to build personalized consumer experiences using machine learning and adaptive experimentation, improving conversion and payment method adoption while balancing user value, business outcomes, and consumer trust.</li>
+<li>Own measurement of conversion, activation, and payment method adoption. Understand differences across consumer cohorts and use cases, and distinguish product impact from changes in traffic mix.</li>
+<li>Work with Engineering to improve reliability and experience quality, resolve friction, and make it easier to deliver and evaluate product changes.</li>
+<li>Lead work across Link, Payments, Financial Connections, and cross-functional teams such as Partnerships, Risk, and Legal. Address important merchant needs while keeping the team focused on its highest-impact opportunities.</li>
+<li>Be the face of the product for Stripe’s users and external partners, showcasing and building demos and prototypes in collaboration with Engineering, Design, and Go-to-Market teams.</li>
+</ul>
+<h1><strong>Who you are</strong></h1>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h2><strong>Minimum requirements</strong></h2>
+<ul>
+<li>A track record of growing consumer products, with direct ownership of measurable improvements in activation, conversion, adoption, or repeat use.</li>
+<li>Experience leading an experimentation program, including forming hypotheses, interpreting results, and adapting your approach when the evidence challenges your assumptions.</li>
+<li>Strong consumer product judgment and UX instincts. You work closely with designers, care about the details, and can make complex or unfamiliar tasks feel simple and trustworthy.</li>
+<li>Strong analytical skills and a practical understanding of statistics. You can design and interpret experiments, reason about statistical power and confidence intervals, and use funnel and cohort analysis to make sound product decisions.</li>
+<li>Experience partnering with engineers and data scientists on technically complex products, with the judgment to balance growth, quality, and implementation cost.</li>
+<li>The autonomy and persistence to turn an ambiguous problem into shipped improvements, align teams around clear priorities, and communicate your reasoning in writing and conversation.</li>
+</ul>
+<h2><strong>Preferred qualifications</strong></h2>
+<ul>
+<li>Experience with payments, wallets, consumer fintech, marketplaces, or subscription products.</li>
+<li>Experience with personalization, recommendation systems, or incentive programs, including evaluating their long-term impact and economics.</li>
+<li>Experience building consumer and B2B2C products, where consumer needs, merchant requirements, and platform constraints all shape the user experience.</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8384438,,,,,,false,false,30,published,2026-11-12,
+"Software Engineer, Full Stack",fulltime,Stripe,,,onsite,"New York, NY",,"<h2><strong>Who we are</strong></h2>
+<h3><strong>About Stripe</strong><strong>&nbsp;</strong></h3>
+<p>Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>
+<h2><strong>What you’ll do</strong></h2>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Scope, design, build, and maintain APIs, services, and large-scale systems that reliably and efficiently handle billions of money movement requests.</li>
+<li>Debug and solve critical production issues across services and multiple levels of the stack.</li>
+<li>Collaborate with stakeholders across the company to build new features at large scale while improving internal engineering standards, tooling, and processes.</li>
+<li>Extend balance management platform and build out new fund accessibility platforms leveraged by enterprises and SMBs.</li>
+<li>Collaborate cross-functionally across infrastructure and product teams to deliver innovative solutions that address evolving user needs.</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<h3><strong>Minimum requirements</strong></h3>
+<p>Must have a Bachelor's degree or foreign equivalent in Engineering, Computer Science, Mathematics, or a related field, plus five (5) years of progressive, post-baccalaureate related work experience in software engineering.</p>
+<p>Must also have five (5) years of experience in each of the following:</p>
+<ul>
+<li>Large-scale financial tracking systems;</li>
+<li>Cloud-based services including: gRPC, GraphQL, Docker/Kubernetes, or AWS;</li>
+<li>Design, development, and operation of mission-critical gRPC services; and</li>
+<li>Software Architecture and system design, debugging/troubleshooting, and API development and design.</li>
+</ul>
+<p>Must have one (1) year of experience in the following:</p>
+<ul>
+<li>Design, development, and operation of public web APIs.</li>
+</ul>
+<p>Salary: $193,461 - $285,600/yr.</p>
+<p>This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary.</p>
+<p>40 hrs/week</p>
+<p>50% Telecommuting permitted.</p>
+<p>Multiple Positions Available.&nbsp;</p>
+<p>Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends.<strong><em> NY74</em></strong></p>
+<h3><strong>#LI-DNI</strong></h3>",https://stripe.com/jobs/search?gh_jid=8384287,,193461,285600,USD,yearly,false,false,30,published,2026-11-12,
+"Software Engineer II, Frontend (Banking)",fulltime,Brex,,,onsite,"New York, New York, United States",,"<div class=""content-intro""><p><strong>Why join us</strong></p>
+<p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p>
+<p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Engineering at Brex</strong></p>
+<p>Engineering at Brex is about building systems that scale with speed and intention. Our teams span Software, Data, Security, and IT, and operate with high autonomy and deep collaboration. We tackle hard technical problems, own our outcomes, and push for excellence at every level - from architecture to deployment. It’s an environment where engineering is a craft, and builders become leaders.</p>
+<p><strong>What you’ll do</strong></p>
+<p>As a Frontend Engineer on the Banking Experience team, you’ll build and scale the web and mobile features our banking customers rely on every day. We’re a customer-obsessed, full-stack team: you’ll own features from user experience through data models and metrics, working closely with Product, Design and various platform teams. You’ll use data to decide what to build, advocate for customers, and help us launch into new markets. We’re looking for engineers who care as much about the product as the code, and who want to drive direct business impact with a high quality bar.</p>
+<p><strong>Where you’ll work</strong></p>
+<p>This role will be based in our New York office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We currently require a minimum of three coordinated days in the office per week, Mondays, Wednesdays, and Thursdays. As a perk, we also have up to four weeks per year of fully remote work!</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Work with engineers across the company to build new features and products.</li>
+<li>Work side-by-side with user facing teams (Sales, Support) to best understand the needs of our customers.&nbsp;</li>
+<li>Design and implement experiments to improve our customer’s experiences.</li>
+<li>Own problems end-to-end, thinking through everything from user experience, data models, scalability, operability and ongoing metrics.</li>
+<li>Tune and polish features to a high-degree of excellence</li>
+<li>Data driven outcomes</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>4+ years of professional experience architecting, developing, and testing client-side code end to end</li>
+<li>Experience developing software for the Web platform, including cross-browser compatibility</li>
+<li>Experience with modern tools like ES6+, React, GraphQL, &amp; Webpack, Vite, React Native (not a hard requirement)</li>
+<li>Uphold our high engineering standards</li>
+<li>Strong communication and interpersonal skills.</li>
+</ul>
+<p><strong>Compensation:</strong></p>
+<p>The expected salary range for this role is $152,000 - $190,000. However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package.</p><div class=""content-conclusion""><p><em>Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a&nbsp;<a class=""c-link"" href=""http://brex.com/"" target=""_blank"" data-stringify-link=""http://brex.com"" data-sk=""tooltip_parent"">brex.com</a>&nbsp;domain. Any outreach claiming to be from Brex via other sources should be ignored.</em></p></div>",https://www.brex.com/careers/8928935002?gh_jid=8928935002,,152000,190000,USD,yearly,false,false,30,published,2026-11-12,
+"Senior AI Engineer, People",fulltime,Justworks,,,onsite,"New York, New York",,"<div class=""content-intro""><h1><strong>Who We Are</strong></h1>
+<p><span style=""font-weight: 400;"">At Justworks, you’ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our most prized asset - our people.</span></p>
+<p><span style=""font-weight: 400;"">We’re helping businesses get off the ground by enabling them to focus on running their business. We solve HR issues. We’re data-driven and never stop iterating. If you’d like to work in a supportive, entrepreneurial environment, are interested in building something meaningful and having fun while doing it, we’d love to hear from you.</span></p>
+<p><span style=""font-weight: 400;"">We're united by shared goals and shared motivations at Justworks. These are best summed up in our company values, which are reflected in our product and in our team.</span></p>
+<p><a href=""https://www.justworks.com/careers#values""><span style=""font-weight: 400;"">Our Values</span></a></p>
+<p><span style=""font-weight: 400;"">If this sounds like you, you’ll fit right in.</span></p></div><h1><strong>Department</strong></h1>
+<p>People</p>
+<h1><strong>Who You Are</strong></h1>
+<p>Reporting to the Senior Manager, People Strategy Operations, the Senior AI Engineer, People, is a technical founder embedded within the People function.&nbsp;</p>
+<p>You have a track record of shipping internal tools and AI-powered workflows that people actually use. You're as comfortable mapping a team’s AI gaps and designing a solution as you are vibe-coding a working prototype with an AI agent. You're insatiably curious and never satisfied with the status quo — you operate with urgency and agency, center the customer in every decision, and make every team you join better. You think in systems, move fast, and know how to bring people along without manufacturing consensus. You don’t need to come from HR. You need to care about building tools that make people’s work lives better.</p>
+<p>This is a true engineering role. We are looking for someone with production experience shipping AI systems — not someone who uses AI tools, but someone who builds them. Senior here means senior by organizational reach and shipped impact, not by years of CS experience.&nbsp;</p>
+<h1><strong>Your Success Profile</strong></h1>
+<h2><strong>What You Will Work On</strong></h2>
+<ul>
+<li><strong>Building the Core AI &amp; Automation Layer (~50%)</strong>
+<ul>
+<li>Drive the technical execution of the People team's AI transformation roadmap—architecting, building, and maintaining intelligent solutions around our prioritized operational workflows.</li>
+<li>Build agentic workflows, RAG pipelines, and system integrations required to scale workflows from ‘Human + AI handoffs’ to ‘AI as a system’ level maturity.</li>
+<li>Scan externally for emerging AI capabilities and market patterns; translate signal into written briefs that inform what the team experiments on next.</li>
+<li>Embed long-term operational success by creating reproducible blueprints, demos, and guides that naturally transfer expertise and cultivate sustainable AI ownership across the People team.</li>
+</ul>
+</li>
+<li><strong>Data Layer &amp; AI Reliability (~25%)</strong>
+<ul>
+<li>Partner with the People Analyst and Senior Manager of Data Management &amp; Governance to deeply understand the existing Snowflake data model to identify what is trusted, what is fragile, and what the AI layer can reliably consume.</li>
+<li>Assess the custom Workday-to-Snowflake pipeline to understand its architecture and engineering limitations, ensuring any AI tools built on top of it are designed to handle data quirks reliably.</li>
+<li>Design evaluation frameworks to measure the accuracy, latency, and real-world utility of AI tools, including hallucination rates, retrieval precision, and user satisfaction, to iterate based on those signals.</li>
+<li>Implement data privacy and access controls appropriate to highly sensitive people data, including PII handling, role-based access, and audit trails in close coordination with the Data Governance team.</li>
+</ul>
+</li>
+<li><strong>Technical Partnership &amp; Responsible AI (~25%)</strong>
+<ul>
+<li>Serve as the primary technical thought partner to the Senior Manager of Strategy Operations to translate People strategy and operational pain points into scoped, sequenced engineering work.</li>
+<li>Collaborate with core engineering and data teams to align on infrastructure, security posture, and standards to ensure People-built systems are enterprise-grade and maintainable by others.&nbsp;</li>
+<li>Proactively surface risks, limitations, and failure modes in AI systems before they impact employees by building with an explicit lens on fairness, auditability, and responsible deployment in a workforce context.</li>
+<li>Stay current on the AI engineering landscape by evaluating new models, frameworks, and tooling as they become relevant while bringing a strong point of view on when to adopt versus wait.&nbsp;</li>
+</ul>
+</li>
+</ul>
+<p>In this role, success means delivering reliable, production-grade AI tools that reduce manual work, unlock better workforce insights, and create a more seamless experience for every Justworks employee. Through end-to-end technical ownership and thoughtful partnership, this engineer will build the foundation for the People team to use AI responsibly, confidently, and at scale.</p>
+<h2><strong>How You Will Do Your Work</strong></h2>
+<p>Success in this role is defined not only by what you ship, but how you ship it. Core capabilities include:</p>
+<ul>
+<li><strong>Technical Craft</strong> — writing clean, tested, maintainable code; making sound architectural decisions; and building systems that hold up in production, not just in a demo.</li>
+<li><strong>Problem Translation</strong> — taking ambiguous People team needs and converting them into well-scoped technical solutions with clear success criteria and measurable outcomes.</li>
+<li><strong>Plans and Aligns</strong> — breaking down complex builds into sequenced milestones; communicating progress and blockers proactively to non-technical stakeholders without being asked.</li>
+<li><strong>Initiative and Motivation</strong> — identifying what needs to be built before being asked, and driving it from whiteboard to production without heavy supervision.</li>
+<li><strong>Teamwork and Communication</strong> — documenting systems thoroughly, collaborating across engineering and People, and explaining technical trade-offs in plain language to people who don’t write code.</li>
+</ul>
+<p>In addition, all Justworkers focus on aligning their behaviors to our core values, known as COGIS:</p>
+<ul>
+<li><strong>Camaraderie</strong> — Day-to-day, you can be seen working together toward a higher purpose. You like to have fun. You’re an active listener, treat people respectfully, and have a strong desire to know and help others.</li>
+<li><strong>Openness</strong> — Your default is to be open. You’re willing to share information, understand other perspectives, and consider new possibilities. You’re curious, ask open questions, and are receptive to thoughts and feedback from others.</li>
+<li><strong>Grit</strong> — You demonstrate grit by having the courage to commit and persevere. You’re committed, earnest, and dive in to get the job done well with a positive attitude.</li>
+<li><strong>Integrity</strong> — Simply put, do what you say and say what you’ll do. You’re honest and forthright, have a strong moral compass, and strive to match your words with your actions while leading by example.</li>
+<li><strong>Simplicity</strong> — Be like Einstein: “Everything should be made as simple as possible, but no simpler.”</li>
+</ul>
+<h2><strong>Qualifications</strong></h2>
+<ul>
+<li>6+ years of professional, hands-on builder/software engineering experience.</li>
+<li>2+ years of hands-on experience building with LLMs and AI tooling in production: agent frameworks, pipelines, retrieval systems, or AI-integrated workflows that real users depend on.</li>
+<li>Familiarity with LLM observability tooling (LangSmith, Datadog LLM monitoring, or equivalent): you instrument what you build and use signal to improve it</li>
+<li>Systems-level understanding of data retrieval with comfort working with vector embeddings and combining structured data, such as Snowflake tables, with unstructured text to power intelligent, context-aware internal tools.&nbsp;</li>
+<li>Strong working knowledge of data privacy standards, including experience building audit trails, role-based permissions, and robust access controls for highly confidential datasets.</li>
+<li>Familiarity with HR/People systems such as Workday or Greenhouse is a meaningful plus, but not required.</li>
+<li>Strong communication skills — able to present technical options, trade-offs, and progress to non-technical People and business stakeholders.</li>
+<li>Demonstrated ability to work independently in ambiguous, greenfield environments: defining scope, sequencing work, and driving to production without heavy oversight.</li>
+</ul>
+<p><span data-sheets-root=""1"">The base wage range for this position based in our New York City Office is targeted at <span class=""collapsed-field-text"">$166,000.00 - $214,000.00</span>&nbsp;per year.</span><br><br></p><div class=""content-conclusion""><p><span style=""font-weight: 400;"">Actual compensation is based on multiple factors that are unique to each candidate, including and not limited to skill set, level of relevant experience, and specific work location.&nbsp; </span><span style=""font-weight: 400;"">Salary ranges for positions based in other locations may differ based on the cost of labor in that location.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">For more information about Justworks’ Total Reward Philosophy, including all of the perks and benefits we are proud to offer our team members, please visit </span><a href=""https://www.justworks.com/careers#total-reward-philosophy"">Total Rewards @ Justworks</a><span style=""font-weight: 400;"">.&nbsp;</span></p>
+<h1><strong>Diversity At Justworks</strong></h1>
+<p><span style=""font-weight: 400;"">Justworks is committed to maintaining a workplace where diversity of identity, culture, and life experience is the norm and is celebrated authentically and respected consistently. Diversity in our work, our people, and our product drives creativity and innovation, entrepreneurial leadership and integrity, competitiveness, and collaboration throughout our business and in the market. We depend on our differences to make our team stronger, our workplace more dynamic, and our product accessible to all of our customers.</span></p>
+<p>We’re proud to be an equal opportunity employer open to all qualified applicants regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital or familial status, disability, pregnancy, gender identity or expression, veteran status, genetic information, or any other legally protected status. Justworks is fully dedicated to providing necessary support to candidates with disabilities who may require reasonable accommodations. We also provide reasonable accommodations to employees based on their sincerely held religious beliefs, as well as for other covered reasons consistent with applicable federal, state, and local laws. If you're in need of a reasonable accommodation, please reach out to us at <a href=""mailto:accommodations@justworks.com"">accommodations@justworks.com</a>. Your comfort and success matter to us, and we're here to ensure an inclusive experience.</p>
+<p><a href=""https://www.justworks.com/press/company-news/justworks-impact-report-2024"" target=""_blank""><span style=""font-weight: 400;"">Our DEIB Report&nbsp;</span></a></p></div>",https://boards.greenhouse.io/justworks/jobs/8383665?gh_jid=8383665,,166000,214000,USD,yearly,false,false,30,published,2026-11-12,
+"Staff Product Manager, Personalization",fulltime,Oscar Health,,,onsite,"New York, New York, United States",,"<p>Hi, we're Oscar. We're hiring a Staff Product Manager, Personalization to join our Clinical Product team.</p>
+<p>Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves—one that behaves like a doctor in the family.</p>
+<p>&nbsp;</p>
+<p><strong>About the role:</strong></p>
+<p>Oscar is hiring a Staff Product Manager to join our Clinical Product team and build the shared platform behind personalized care guidance and navigation. Come help members make informed decisions about their health and follow through on the care they need.</p>
+<p>As a Staff Product Manager, Personalization, you will help build Oscar Health’s personalization platform, using longitudinal member context, real-time behavioral signals, predictive models, and LLMs to forecast what is likely to happen for each member and identify the most useful next action. We combine longitudinal member context with real-time behavioral signals to forecast what is likely to happen for a member and determine the most useful next action for the member to engage across web and app, our member facing health AI agent (Oscar), tools used by Oscar teammates during member conversations, and intentional outbound engagement. The work includes predictive modeling; creating a catalogue of action and journey options to engage members with; recommendation and ranking systems; experimentation and measurement; and practical use of AI and LLMs to interpret context, support recommendations, and generate tailored experiences. We are looking for people who have built and operated personalization, recommender, ranking, predictive-modeling, search, decisioning, or applied-AI systems at meaningful scale. This is a unique opportunity to build an advanced platform leveraging the latest capabilities at an AI-forward company that owns its technology stack, with tangible benefits for members’ health and lives.</p>
+<p>You will report into a Director of Product.</p>
+<p><strong>Work Location: </strong>This position is based in our New York City office, requiring a hybrid work schedule with 3 days of in-office work per week. Thursdays are a required in-office day for team meetings and events, while your other two office days are flexible to suit your schedule. #LI-Hybrid</p>
+<p><strong>Pay Transparency: </strong>The base pay for this role is: $180,504.00 - $236,911.50 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, company equity grants, and annual performance bonuses.</p>
+<p>&nbsp;</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Own the catalog of care options that powers personalized recommendations for members. Drive adoption across Oscar teams and measure the impact on member outcomes.</li>
+<li>Define, prioritize, and execute on the most impactful problems to solve for a portfolio of product investments, informed by member research and analysis of care journeys, ensuring alignment with Oscar’s overall business goals, market demands, and competitive landscape.</li>
+<li>Conduct thorough and continuous market and competitive analysis to identify new opportunities, anticipate industry trends, and translate these insights into actionable outcomes.</li>
+<li>Oversee the entire product lifecycle for multiple product lines, including the personalization platform and its first clinical journeys, from ideation and conception through development, launch, and post-launch optimization, ensuring impact is delivered on multiple cross-company business objectives.</li>
+<li>Serve as the primary communication link and strategic partner between product teams and business leadership, ensuring clear, consistent updates, strategic alignment, and effective two-way communication regarding product plans, progress, and strategic direction.</li>
+<li>Define, track, and report on Key Performance Indicators (KPIs) for the entire product portfolio, including affordability, care completion and member experience, analyzing performance data and customer feedback to drive continuous improvement and data-driven decision-making.</li>
+<li>Independently identify, diagnose, and resolve complex strategic or executional challenges across teams and domains, demonstrating exceptional problem-solving, negotiation, and influencing skills.</li>
+<li>Compliance with all applicable laws and regulations.&nbsp;</li>
+<li>Other duties as assigned.&nbsp;</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>7+ years of experience collaborating cross-functionally among engineers, designers, operations experts, and others in a Product Management or Product Management-adjacent role.&nbsp;</li>
+</ul>
+<p><strong>Bonus points:</strong></p>
+<ul>
+<li>Familiarity with healthcare claims, clinical workflows, care navigation, or health insurance economics, including how coverage, cost and access barriers affect members’ ability to get appropriate care and follow through on treatment.</li>
+<li>Experience owning recommender, search, ads, ML-platform, or applied-AI product capabilities.</li>
+<li>Comfort in working in highly collaborative environments while ensuring the team is always driving towards a decision.</li>
+<li>Excellent analytical and quantitative skills; proven experience using data to identify opportunities, test hypotheses and evaluate success, including investigating individual member experiences and broader population patterns.</li>
+<li>Experience as an end-to-end thinker; the ability to look at a problem and create a solution all the way from top-level goals to smaller details.</li>
+<li>Ability to influence and manage stakeholders at all levels and experience working across all levels of leadership using strong communication and structured thinking.</li>
+</ul>
+<p>&nbsp;</p><div class=""content-conclusion""><p><span style=""font-weight: 400;"">This is an authentic Oscar Health job opportunity.</span></p>
+<p><span style=""font-weight: 400;"">At Oscar, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to change health care -- an experience made whole by our unique backgrounds and perspectives.</span></p>
+<p><strong>Pay Transparency:&nbsp; </strong><span style=""font-weight: 400;"">Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. </span><span style=""font-weight: 400;"">Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements.</span></p>
+<p><span style=""font-weight: 400;""><strong>Artificial Intelligence (AI): </strong>Our <a href=""https://oscarhealth.com/careers/ai-guidelines"" target=""_blank"">AI Guidelines</a> outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts.</span></p>
+<p><strong>Reasonable Accommodation: </strong><span style=""font-weight: 400;"">Oscar applicants are considered solely based on their qualifications, without regard to applicant’s disability or need for accommodation. Any Oscar applicant who requires reasonable accommodations during the application process should contact the Oscar Benefits Team (accommodations@hioscar.com) to make the need for an accommodation known.</span></p>
+<p><span style=""font-weight: 400;""><strong>California Residents:</strong> For information about our collection, use, and disclosure of applicants’ personal information as well as applicants’ rights over their personal information, please see our <a href=""https://oscarhealth.com/privacy-policy"" target=""_blank"">Privacy Policy</a>.</span></p></div>",https://oscarhealth.com/careers/jobs?gh_jid=8379628,,180504,236912,USD,yearly,false,false,30,published,2026-11-12,
+"Staff Machine Learning Engineer, Ads Foundational Representations",fulltime,Reddit,,,onsite,"New York City, NY",,"<div class=""content-intro""><div class=""c-message_kit__blocks c-message_kit__blocks--rich_text"">
+<div class=""c-message__message_blocks c-message__message_blocks--rich_text"" data-qa=""message-text"">
+<div class=""p-block_kit_renderer"" data-qa=""block-kit-renderer"">
+<div class=""p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first"">
+<div class=""p-rich_text_block"">
+<div class=""p-rich_text_section"">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=""c-link"" href=""http://www.redditinc.com/"" target=""_blank"" data-stringify-link=""http://redditinc.com"" data-sk=""tooltip_parent"">www.redditinc.com</a>.</div>
+</div>
+</div>
+</div>
+</div>
+</div></div><p><strong>Location: </strong>Reddit has a flexible-first workforce. Don't live near our New York office? No worries: you can work remotely from anywhere on the US East Coast (Eastern Time).</p>
+<p>The <strong>Ads Foundational Representations (AFR)</strong> team develops signals and representations of Reddit’s core entities (ads, posts, users, and so on), capturing the semantic, contextual, and behavioral information that Reddit Ads needs. We work on building embeddings to understand content and users' interests based on the content they engage with.&nbsp;</p>
+<p>Our team has the potential to highlight one of Reddit's biggest differentiators: genuinely curated, high-quality, extremely relevant, and daily updated organic content. We are a Machine Learning/Data heavy team with a focus on the following areas:</p>
+<ul>
+<li><strong>Multimodal &amp; Content Embeddings</strong> - Make sense of organic (posts, comments, subreddits) and promoted (ads, shopping products, their landing pages) text and media content by embedding them into a shared space.&nbsp;</li>
+<li><strong>Contextual and Behavioral Relevance </strong>- Working with Product &amp; Data Science, establishing definitions of what ads are relevant to users and the content we show them next to, building metrics and fine-tuning embeddings to better reflect relevance.</li>
+<li><strong>Knowledge Graph Embeddings - </strong>Building representations for the Knowledge graph entities, e.g., intellectual properties/brands, to be used for high-precision targeting &amp; business insights.&nbsp;</li>
+<li><strong>User Intent Modeling -</strong> Leveraging various techniques to introduce user representations based on the content they interact with: batch &amp; real-time sequence modeling, LLM summarization, etc.&nbsp;</li>
+<li><strong>LLM-based Representations</strong> - Leveraging LLMs, VLMs, and foundational models to build complex representations of Reddit entities that improve ranking outcomes</li>
+</ul>
+<p>The signals and features we create become a key piece in the Ads Delivery funnel, from targeting to the auction, as well as the Business Insights product and other advertiser-facing products such as Creative generation and optimization.</p>
+<p>As a <strong>Staff ML Engineer</strong>, you’ll be in charge of setting the technical direction of multiple pillars the team owns. You will lead cross-functional ML projects end to end - from high-level business gap analysis to engineering execution.&nbsp;</p>
+<p>Roughly 50% of your time will be spent on technical leadership and mentorship (driving strategy &amp; designs, cross-functional collaboration, raising the quality bar), another 50% being individual hands-on work (data analysis &amp; engineering, modeling &amp; automation).&nbsp;&nbsp;</p>
+<p><strong>Responsibilities</strong></p>
+<ul>
+<li>Providing technical leadership and mentorship to MLEs in the team: driving designs &amp; their review, establishing best practices in analysis, modeling and engineering, keeping the bar high.&nbsp;</li>
+<li>Working closely with team/org leadership developing technical strategy for content-based embeddings &amp; relevance for Ads.</li>
+<li>Developing new or iterating on existing embedding models for advertising use cases, ranging from aggregation pipelines to two-tower architectures and sequence models.&nbsp;&nbsp;</li>
+<li>Working with local and 3rd-party LLMs/VLMs: extract representations, develop evaluation methodologies, prompt tune and fine-tune large models to build state-of-the-art embeddings.&nbsp;</li>
+<li>Building data processing and inference pipelines for the models we develop.&nbsp;</li>
+<li>Qualitative and quantitative evaluation of the various features we develop, end-to-end experimentation from internal benchmarks to downstream recommender system offline metrics to online experiments.&nbsp;</li>
+<li>Ensuring the reliability, scalability, and performance of the ML systems by writing automated tests, monitoring performance, and implementing best practices for model management.</li>
+<li>Participating in modeling and coding reviews: You will review work by other team members and provide feedback to ensure that it meets the team's standards for quality and performance.</li>
+<li>Collaborating with cross-functional teams to understand business requirements and translate them into technical solutions.</li>
+</ul>
+<p><strong>Required Qualifications:</strong></p>
+<ul>
+<li>7+ years of hands-on experience with the full lifecycle of designing, training, evaluating, testing, and deploying industry-level models.</li>
+<li>Demonstrated Staff-level technical leadership: mentoring engineers, driving standards and bar raising, leading complex cross-functional projects: from requirements, design to cross-team/functional alignment and execution without direct people-management authority.&nbsp;</li>
+<li>Excellent communication skills, with the ability to translate complex technical concepts to different audiences, both verbally and in writing.&nbsp;</li>
+<li>Strong track record of working on content rich NLP/CV problems at scale, and using embeddings as a tool to solve them.&nbsp;</li>
+<li>Established data-driven approach for ML system development. Excitement about working with data and readiness to look behind the metric numbers.&nbsp;</li>
+<li>Familiarity with the Ads domain and/or Search/Recommender systems.</li>
+<li>Experience with mainstream DL frameworks: PyTorch or TensorFlow.</li>
+</ul>
+<p><strong>Preferred Qualifications:</strong></p>
+<ul>
+<li>Experience with our stack (Python, Pytorch, Airflow, BigQuery, Ray, k8s, kafka, GCP)</li>
+<li>Tech leadership experience: mentoring junior engineers and leading complex projects.&nbsp;</li>
+<li>Hands-on experience with using/fine-tuning/building LLMs.</li>
+</ul>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li data-renderer-start-pos=""5217"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Comprehensive Healthcare Benefits and Income Replacement Programs</li>
+<li data-renderer-start-pos=""5286"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">401k with Employer Match</li>
+<li data-renderer-start-pos=""5314"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>
+<li data-renderer-start-pos=""5431"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Family Planning Support</li>
+<li data-renderer-start-pos=""5458"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Gender-Affirming Care</li>
+<li data-renderer-start-pos=""5483"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Mental Health &amp; Coaching Benefits</li>
+<li data-renderer-start-pos=""5520"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Flexible Vacation &amp; Paid Volunteer Time Off</li>
+<li data-renderer-start-pos=""5567"" data-local-id=""7a8141b5-f7ba-4353-bdee-caf575fee079"">Generous Paid Parental Leave</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency:</strong></p>
+<p>This job posting may span more than one career level.</p>
+<p>In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit <a href=""https://www.redditinc.com/careers/"" target=""_blank"">https://www.redditinc.com/careers/</a>.</p>
+<p>To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.</p></div><div class=""title"">The base salary range for this position is:</div><div class=""pay-range""><span>$230,000</span><span class=""divider"">&mdash;</span><span>$322,000 USD</span></div></div></div><div class=""content-conclusion""><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>
+<p><span style=""font-weight: 400;"">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=""https://redditinc.com/policies/candidate-privacy-policy"">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>
+<p><em><span style=""font-weight: 400;"">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",https://job-boards.greenhouse.io/reddit/jobs/8382925,,230000,322000,USD,yearly,false,false,30,published,2026-11-12,
+"Product Manager, Seller Experience",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>As a Product Manager in the Internal Products and Technologies organization, you'll own the experiences our sales teams use to configure, price, quote, approve, and close deals. You’ll partner with Engineering, Sales, Deal Operations, Finance, and Legal to shape how customers buy from Anthropic. You’ll balance a fast, simple seller experience with rigorous governance.</p>
+<h2>Responsibilities</h2>
+<ul>
+<li>Deeply understand sellers, Deal Desk, Legal, and Order Management workflows and how tooling can improve their impact.</li>
+<li>Own product strategy and roadmap for quoting, approvals, and deal execution, using AI wherever it makes the experience meaningfully better.</li>
+<li>Partner with engineering to design and ship the systems behind quoting, pricing, and approvals, and own adoption as well as launch.</li>
+<li>Make prioritization calls across competing stakeholder needs.</li>
+</ul>
+<h2>You might be a good fit if you have</h2>
+<ul>
+<li>8+ years in product management, including ownership of complex internal or enterprise products.</li>
+<li>Experience building or scaling CPQ (configure, price, quote), pricing, or approval systems for complex enterprise deals.</li>
+<li>Experience shipping AI-powered workflows that people relied on in production.</li>
+<li>Experience with products where financial controls and auditability matter.</li>
+<li>A record of resolving conflicting priorities across functions without direct authority.</li>
+</ul>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$305,000</span><span class=""divider"">&mdash;</span><span>$385,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5477601008,,305000,385000,USD,yearly,false,false,30,published,2026-11-10,

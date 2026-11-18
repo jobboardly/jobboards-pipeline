@@ -1,0 +1,313 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Software Engineer, ML Infrastructure (MDX)",fulltime,DoorDash USA,,,onsite,"San Francisco, CA; Sunnyvale, CA; Seattle, WA",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h2><strong>About the Team</strong></h2>
+<p>DoorDash's MDX team sits within Machine Learning Platform and builds the shared foundation that ML engineers across DoorDash, Wolt, and Deliveroo rely on to build and run ML-powered products. We work across the full ML lifecycle: feature engineering, training, evaluation, deployment, serving, and monitoring. Our mission is to increase the velocity and reliability of ML-driven business impact across the company. A central pillar of that work is agentic infrastructure. We are building systems that let agents accelerate and operate the ML workflow itself, including auto research, where agents explore and iterate on modeling ideas, and self-healing systems that detect, diagnose, and remediate failures in ML pipelines and production models with minimal human intervention.</p>
+<h2><strong>About the Role</strong></h2>
+<p>You will join a small, high-leverage team building the agentic layer of DoorDash's ML infrastructure. You'll design and build the systems that let agents accelerate how ML engineers across DoorDash, Wolt, and Deliveroo develop, ship, and operate models. That includes auto research systems that explore and iterate on modeling ideas, and agentic developer support that helps ML engineers move through training, evaluation, deployment, and debugging faster. You'll own well-scoped components end to end, from design through production, working across agent orchestration, tooling and integrations with our ML platform, evaluation of agent behavior, and observability. This role is ideal for an engineer with a strong backend foundation who is excited to apply AI agents to real engineering workflows, learns quickly, and wants to grow into technical leadership in a fast-moving area where model capabilities, tooling, and best practices change month to month.</p>
+<h2><strong>You're excited about this opportunity because you will…</strong></h2>
+<ul>
+<li>Build agentic systems that increase the velocity of ML development across DoorDash, Wolt, and Deliveroo, helping ML engineers get from idea to production model faster.</li>
+<li>Design and implement infrastructure that lets agents propose, run, and evaluate modeling experiments.</li>
+<li>Build agentic developer support for the ML lifecycle, such as agents that help engineers set up training jobs, debug failing pipelines, review model deployments, and navigate our platform.</li>
+<li>Develop evaluation and observability for agent behavior, so we can measure whether agents are actually helping, catch regressions early, and build the trust needed to give them more autonomy.</li>
+<li>Work with production standards in mind, including reliability, safety guardrails, cost controls, monitoring, and clear playbooks, so that agentic workflows can run against real ML systems.</li>
+<li>Partner closely with ML engineers, data scientists, and platform teams to understand where their time goes and turn those workflows into durable, reusable platform capabilities.</li>
+<li>Grow quickly in a fast-moving area, with the chance to shape how agents are used to build and operate ML systems at a company of this scale.</li>
+</ul>
+<h2><strong>We're excited about you because…</strong></h2>
+<ul>
+<li>B.S., M.S., or PhD in Computer Science or equivalent</li>
+<li>2+ years of industry experience in software engineering</li>
+<li>Hands-on experience building ML infrastructure in production including feature engineering and feature stores, data pipelines for ML, training and experimentation platforms, model evaluation, deployment, serving and inference, or monitoring</li>
+<li>Strong backend engineering fundamentals, especially in Python and distributed systems</li>
+<li>Experience operating systems in production, including testing, observability, debugging, and reliability</li>
+<li>A good understanding of how ML engineers and data scientists work, and a track record of building platforms, tools, or services that make them more productive</li>
+<li>Ability to take ambiguous, well-scoped problems from idea to production, and to learn quickly in a fast-moving technical area</li>
+<li>Proficiency in using AI coding tools (e.g., Claude Code, Codex, Cursor) across the software development lifecycle, including designing, generating code, testing, monitoring, and releasing software</li>
+</ul>
+<h3><strong>Nice To Haves</strong></h3>
+<ul>
+<li>Experience building LLM-powered applications or AI agents, including tool use, orchestration, or MCP servers, in production or on substantial projects</li>
+<li>Experience with agent evaluation, LLM observability, tracing, or building eval harnesses</li>
+<li>Experience with ML platforms or MLOps tooling (e.g., Kubeflow, MLflow, Ray, Airflow)</li>
+<li>Experience with Kubernetes and cloud infrastructure (AWS/GCP)</li>
+<li>Experience building developer tools, internal platforms, or self-serve infrastructure</li>
+<li>Experience with guardrails, safety, or cost controls for LLM systems</li>
+</ul>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation</strong></span></p>
+<p>The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul></div><div class=""title"">The national base pay range for this position within the United States, including Illinois and Colorado.</div><div class=""pay-range""><span>$130,600</span><span class=""divider"">&mdash;</span><span>$192,000 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br><br></strong></p>
+<p>Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only</p>
+<p>We used Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provided Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023.&nbsp; We resumed using Covey Scout for Inbound again on June 29, 2024, and ceased using Covey Scout for Inbound on April 30, 2026.</p>
+<p>The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here:<strong>&nbsp;<a href=""https://getcovey.com/nyc-local-law-144"">https://getcovey.com/nyc-local-law-144</a>.<br></strong><em>Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at <span class=""_80om1qgj _1e0c1nu9"" data-testid=""smart-link-draggable-inline""><span class=""loader-wrapper""><span class=""hover-card-trigger-wrapper"" data-testid=""hover-card-trigger-wrapper""><a class=""_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1 _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw _1di615s3"" href=""https://careersatdoordash.com/recruitment-scam-awareness"" data-testid=""inline-card-resolved-view""><span class=""_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66"" data-testid=""inline-card-icon-and-title""><span class=""_19itglyw _vchhusvi _r06hglyw"">Recruitment Scam Awareness - DoorDash</span></span></a></span></span></span> .</em></p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/8283735,,130600,192000,USD,yearly,false,false,30,published,2026-10-14,
+"Sr. Manager, People Data Infrastructure & Platforms",fulltime,Zscaler,,,onsite,"Bellevue, Washington, USA; Santa Clara, California, USA",,"<div class=""content-intro""><p data-pm-slice=""1 1 []"">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>
+<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p>We are looking for a <strong>Sr. Manager, People Data Infrastructure and Platforms</strong> to join our team. This is a Hybrid role located at our Santa Clara, CA HQ or Bellevue, WA office, reporting to the VP, People &amp; Culture AI and Data. In this role, you will lead the evolution of our workforce data ecosystem by establishing a trusted, governed data foundation and scaling intuitive analytics products across the enterprise. You will bridge technical architecture and business execution, partnering with cross-functional teams to eliminate manual reporting dependencies and enable AI-powered workforce intelligence.</p>
+<p><strong>What you’ll do (Role Expectations)</strong></p>
+<ul>
+<li>Manage and scale the People data foundation across our enterprise data ecosystem, overseeing workforce data models, pipelines, and data quality on Snowflake to deliver certified, trusted workforce data</li>
+<li>Establish and enforce data governance and metric certification standards, driving alignment toward single-source-of-truth definitions for core People metrics across the enterprise</li>
+<li>Lead the development, delivery, and adoption of scaled workforce analytics products on platforms like Visier and Snowflake, shifting recurring reporting away from spreadsheets and into intuitive self-service experiences</li>
+<li>Partner closely with People AI and technology teams to build governed data layers and semantic architectures that enable AI models and agents to reliably generate workforce insights</li>
+<li>Lead, mentor, and develop a high-performing team of data and analytics professionals, cultivating a product-oriented mindset focused on measurable usage, operational rigor, and business impact</li>
+</ul>
+<p><strong>Who You Are (Success Profile)</strong></p>
+<ul>
+<li>You are a pragmatic builder who balances technical excellence with rapid delivery, rolling up your sleeves to turn complex architectural concepts into reliable, production-ready data pipelines and analytics products.</li>
+<li>You are data-driven and anchor your decisions in rigorous evidence, using analytics to uncover the truth, establish metric integrity, and eliminate inconsistencies across workforce data.</li>
+<li>You champion simplicity by distilling complex technical architectures and sprawling reporting demands into streamlined, intuitive data products and self-service solutions.</li>
+<li>You are a high-trust collaborator who communicates with clarity, candor, and respect, building strong cross-functional partnerships across People, IT, and enterprise data teams.</li>
+<li>You think at scale, designing resilient data foundations, governance models, and team practices that are built to support a high-growth global organization and evolving AI capabilities.</li>
+</ul>
+<p><strong>What We’re Looking for (Minimum Qualifications)</strong></p>
+<ul>
+<li>Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain</li>
+<li>8+ years of experience across People Analytics, workforce analytics, data engineering, BI, or analytics products, including 3+ years of direct people management experience leading technical and analytics talent</li>
+<li>Strong technical background in modern cloud data architecture, including hands-on experience designing and operating workforce data models and pipelines on Snowflake</li>
+<li>Proven track record building, scaling, or managing People Analytics platforms and tools such as Visier, Workday, Tableau, or Power BI</li>
+<li>Demonstrated success improving data quality, establishing metric governance frameworks, and creating certified semantic layers in complex enterprise environments</li>
+<li>Strong product mindset with demonstrated experience simplifying large reporting portfolios and transitioning organizations from manual reporting toward scalable self-service analytics</li>
+</ul>
+<p><strong>What Will Make You Stand Out (Preferred Qualifications)</strong></p>
+<ul>
+<li>Experience architecting semantic data layers and governance frameworks specifically designed to support generative AI tools, LLMs, or autonomous agents</li>
+<li>Deep expertise in workforce data privacy, role-based access controls (RBAC), and regulatory compliance within enterprise HR environments</li>
+<li>Proven success leading large-scale dashboard rationalization programs that effectively retired legacy reporting and drove measurable self-service adoption</li>
+</ul>
+<p>#LI-RL2 #LI-Hybrid</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>
+<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$172,000</span><span class=""divider"">&mdash;</span><span>$215,000 USD</span></div></div></div><div class=""content-conclusion""><p data-pm-slice=""1 3 []"">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>
+<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<ul>
+<li>Various health plans</li>
+<li>Time off plans for vacation and sick time</li>
+<li>Parental leave options</li>
+<li>Retirement options</li>
+<li>Education reimbursement</li>
+<li>In-office perks, and more!</li>
+</ul>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<p data-pm-slice=""1 1 []"">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=""https://www.zscaler.com/candidate-resource-hub"" target=""_blank"">here</a>.</p>
+</div>
+</div>
+<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>
+<p class=""p1"">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>
+<p>Pay Transparency</p>
+<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>
+<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",https://job-boards.greenhouse.io/zscaler/jobs/5261844007,,172000,215000,USD,yearly,false,false,30,published,2026-10-14,
+"Sr. Product Manager, Ads Quality Delivery",fulltime,Pinterest,,,remote,"Palo Alto, CA, US; Seattle, WA, US; Remote, CA, US",United States,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p>The Ads Quality team helps Pinners move from inspiration to action by showing the right ad at the right time.&nbsp; We are at the core of the entire ads system optimizing for Pinner, Advertiser, and Pinterest value.&nbsp; The output of this work will both be highly impactful (driving measurable value for Pinners and Advertisers) and highly visible (your launches will change the way the app looks and feels), and will critically contribute to our mission of helping hundreds of millions of people find the inspiration to create a life they love.&nbsp;</p>
+<p><br><br></p>
+<p>The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.&nbsp; In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams, and PMM and understand&nbsp; the interaction effects of introducing qualitatively different content onto the page, and tradeoff dynamics of the ads marketplace.&nbsp;&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>What you’ll do:&nbsp;</strong></p>
+<ul>
+<li><strong>Own</strong> a vision for new and existing capabilities that help match the right ad to the right Pinner at the right time, and translate problem statements into clear business and technical requirements through focused business requirements documents (BRDs) and product requirement documents (PRDs), including epics, user stories, and acceptance criteria, for your area. Create and maintain a clear, prioritized roadmap and requirements backlog, track requirement status from discovery through GA, and ensure traceability from business goals to shipped features. Plan and deliver a sequenced roadmap, aligning with partner teams on architecture, guardrails, and experimentation so launches drive measurable advertiser and Pinner outcomes. Coordinate changes to well-defined components within back-end ads delivery systems (e.g., parts of retrieval, ranking, pacing/budgeting, auction/bidding, quality/diversity guardrails, conversion visibility, forecasting, modeling, or measurement) to meet product requirements.</li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Partner</strong> day-to-day with engineering, ML, data science/analytics, design, and research to deliver high-quality features; collaborate with PMM, sales, and policy/integrity as needed for launches. Work closely with PM peers across Ads Quality (e.g., retrieval, ranking, pacing/budgeting, measurement/incrementality, integrity) and with PMs on front-end presentation/components (e.g., modules, formats, surfaces) to manage dependencies, define APIs/contracts for your area, align on experiment design and guardrails, and coordinate GTM and feedback loops. Facilitate roadmap and requirements reviews, keep shared artifacts (roadmap, PRDs, dependency trackers) up to date, and proactively surface risks, decisions, and changes.</li>
+</ul>
+<p>&nbsp;</p>
+<ul>
+<li><strong>Build</strong> features within our ads bidding and optimization solutions that help advertisers clearly express objectives and align budgets to their business needs, while maintaining a safe, delightful Pinner experience. Deliver scoped improvements from discovery through launch and adoption, instrumenting metrics, writing documentation, and incorporating learnings into subsequent iterations. Define success metrics and acceptance criteria up front, track requirement completion and quality signals post-launch, and use insights to update the roadmap and next set of requirements.</li>
+</ul>
+<p><br><br></p>
+<p><strong>What we’re looking for:</strong></p>
+<ul>
+<li>Minimum 4 years of experience working as a Product Manager, Engineering Manager, Data Scientist, or related role.&nbsp;</li>
+<li>Strong evidence of the ability to review and define new products and strategies with back-end products in an ambiguous space and to execute from ideation, roadmaps, to go-to-market.</li>
+<li>Experience working with Engineering, data, or PMM cross functional teams and a strong ability to empathize with, anticipate the needs of, and effectively collaborate with a diverse set of stakeholders.&nbsp;</li>
+<li>Deep understanding of business metrics and tradeoffs in the contexts of online marketplaces</li>
+<li>Experience with Ads Marketplace and/or Ads Formats&nbsp;</li>
+<li>Preferred but not required: Direct experience with and fundamental understanding of ads delivery systems.&nbsp;</li>
+<li>Preferred but not required: Design, run, or analyze marketplace experiments.</li>
+<li>Bachelor’s degree in a relevant field such as Computer Science, or equivalent experience</li>
+</ul>
+<div class=""p-rich_text_section""><strong data-stringify-type=""bold"">We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</strong></div>
+<div class=""p-rich_text_section"">&nbsp;</div>
+<div class=""p-rich_text_section""><strong data-stringify-type=""bold"">In-Office Requirement Statement:</strong></div>
+<div class=""p-rich_text_section"">
+<ul>
+<li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.</li>
+</ul>
+</div>
+<p>This position is not eligible for relocation assistance.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>#LI-REMOTE<br>#LI-REX</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$139,764</span><span class=""divider"">&mdash;</span><span>$287,749 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=7770970,,139764,287749,USD,yearly,false,false,30,published,2026-10-14,
+"Product Manager, Sandboxes",fulltime,Stripe,,,onsite,"Seattle, San Francisco",,"<h2>Who we are</h2>
+<h3>About Stripe</h3>
+<p><span style=""font-weight: 400;"">Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</span></p>
+<h3>About the team</h3>
+<p>AI agents are increasingly building Stripe integrations alongside professional developers and vibe coders. To build and test these integrations safely, without affecting live accounts or moving real funds, agents require isolated sandbox environments.</p>
+<p>In this role, you will own the end-to-end product experience for Stripe Sandboxes and the broader testing platform, guiding the journey from a developer's first sandbox creation to an agent validating complex payment flows at scale. Because this role touches the testing workflow of every Stripe product, your work will have company-wide impact.</p>
+<p>You will collaborate closely with external developers and internal Stripe teams to translate user feedback into intuitive developer experiences and platform capabilities. Partnering with engineering, design, and user research, you will deliver features that enable every developer on Stripe to build faster and with greater confidence.</p>
+<h2>What you’ll do</h2>
+<p>You'll be responsible for product management of Stripe Sandboxes and the testing platform that every developer building on Stripe depends on. You'll deliver platform features that give developers the isolation, simulation, and observability they need to test their integrations with confidence. You'll define the vision and roadmap for how the testing platform evolves to support new use cases, including agentic tooling and new Stripe products.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Interact daily with users, Stripe developers, and internal product teams to validate product ideas, requirements, and prototypes</li>
+<li>Partner with engineering and design to ship functionality that delights developers testing their Stripe integrations, balances impact with engineering cost, and delivers measurable results</li>
+<li>Develop the vision, strategy, and roadmap for Stripe Sandboxes and the testing platform</li>
+<li>Define key success metrics</li>
+<li>Work closely with user researchers to test hypotheses and understand user pain points</li>
+<li>Shape how testing and developer experiences adapt with agentic tooling</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p><span style=""font-weight: 400;"">We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</span></p>
+<h3>Minimum requirements</h3>
+<ul>
+<li>5+ years of product management experience, with a track record of shipping products that solve real user problems</li>
+<li>Technical expertise gained through building and owning technical, developer-facing products or tools</li>
+<li>Demonstrated ability to define strategy, set goals, and drive execution across cross-functional teams</li>
+<li>Strong written and verbal communication skills, with the ability to structure ambiguous concepts clearly and from first principles</li>
+<li>Ability to thrive in a collaborative environment involving different functions, stakeholders, and subject matter experts</li>
+</ul>
+<h3><strong>Preferred qualifications</strong></h3>
+<ul>
+<li>You enjoy using social media to interact directly with customers for feedback</li>
+<li>You've founded a business or startup, taking a product from 0 to 1</li>
+<li>You only ship functionality after you've personally test-driven it and made substantial edits to the documentation</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8275556,,,,,,false,false,30,published,2026-10-14,
+"Sr. Staff Product Manager, Adversarial Actors",fulltime,Pinterest,,,remote,"San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",United States,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p>As a Senior Staff Product Manager for Adversarial Actors, you'll own the end-to-end strategy for inauthentic behavior on Pinterest. This includes detection and enforcement for bots, account takeovers, and spam across the entire Pinterest funnel. You’ll partner closely with teams across Pinterest, including Policy, Operations, Engineering, and Data Science to protect Pinners, advertisers, and the business.&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>What you'll do:</strong></p>
+<p>&nbsp;</p>
+<ul>
+<li>Define and deliver Pinterest's company-wide adversarial strategy spanning pre-authentication, login/signup, and post-authentication surfaces — setting multi-year vision, aligning executive stakeholders, and driving coordinated investment across Policy, Ops, MLE, Integrity Analytics, Data Science, Security, and Identity.</li>
+<li>Develop and execute on the post-authentication roadmap, including measurement, detection signals, and enforcement actions. Support the Bots &amp; ATO PM on pre-authentication roadmap.</li>
+<li>Partner with Data Science and Engineering to build spam account and domain signals, including network-based detection, ML models, and heuristic-based rules.&nbsp;</li>
+<li>Partner with the Enforcement Systems team to develop the associated suite of spam account and domain enforcement actions such as warnings, rate limits, feature restrictions, deactivations, and domain-level actions.</li>
+<li>Set the metrics and measurement strategy for post-authentication spam prevalence, detection quality, and enforcement effectiveness.</li>
+<li>Anticipate emerging adversarial patterns and continuously reprioritize investments to stay ahead of evolving abuse.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>What we're looking for:</strong></p>
+<ul>
+<li>Minimum 10 years of product management experience, with deep expertise in trust &amp; safety, account integrity, anti-abuse, or adversarial domains</li>
+<li>Proven track record owning ML-powered detection products and shipping enforcement systems at scale</li>
+<li>Strong data fluency — comfortable with precision/recall/FPR, prevalence measurement, and reasoning about adversarial dynamics</li>
+<li>SQL proficiency — able to self-serve data investigation and analysis</li>
+<li>Demonstrated systems thinking — experience navigating complex, interconnected detection and enforcement infrastructure</li>
+<li>Exceptional cross-functional leadership and executive-level communication — proven ability to drive alignment and decisions across functions, and present strategy and recommendations to all levels of leadership.&nbsp;</li>
+<li>Strong judgment on policy and enforcement tradeoffs, balancing enforcement with false-positive user impact</li>
+<li>Excellent written and verbal communication of complex adversarial, ML, and policy concepts to both technical and non-technical audiences.&nbsp;</li>
+<li>Bachelor’s degree in a relevant field such as Computer Science, or equivalent experience</li>
+</ul>
+<div class=""p-rich_text_section"">&nbsp;</div>
+<div class=""p-rich_text_section""><strong data-stringify-type=""bold"">In-Office Requirement Statement:</strong></div>
+<div class=""p-rich_text_section"">
+<ul>
+<li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.</li>
+</ul>
+</div>
+<p>This position is not eligible for relocation assistance.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>#LI-REMOTE<br>#LI-REX</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$195,738</span><span class=""divider"">&mdash;</span><span>$402,990 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=8145923,,195738,402990,USD,yearly,false,false,30,published,2026-10-14,
+"Software Engineering, Android (All Teams)",fulltime,DoorDash USA,,,onsite,"San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h2><strong>About the Team</strong></h2>
+<p>DoorDash is building the world's most reliable on-demand, logistics engine for delivery! We're looking for experienced engineers to join our fast-growing engineering team to help us develop a 24x7, global infrastructure system that powers DoorDash’s three-sided marketplace of consumers, merchants, and dashers.</p>
+<h2><strong>About the Role</strong></h2>
+<p>DoorDash is building the world's most reliable on-demand, logistics engine for delivery. We are continuing to grow rapidly and expanding our Engineering offices globally! We are looking for Android Engineers to build and maintain a large scale 24x7 global infrastructure system that powers DoorDash's 3-sided marketplace of Consumers, Merchants and Dashers.</p>
+<p>Android Engineers at DoorDash work on building an app that's used by millions of people and critical to local entrepreneurs building their online presence. We've seen significant growth in our codebase and number of developers and we'd love for you to bring a piece of your culture and experiences into ours so that we can continue to improve our processes and architecture. Whether you're an engineer interested in scaling our mobile infrastructure or building awesome product features, we'd love to talk to you!&nbsp;</p>
+<p>This role is hybrid with some in-office time expected and will report to an Engineering Manager.</p>
+<h2><strong>You're excited about this opportunity because you will...</strong></h2>
+<ul>
+<li>Work within our engineering teams to build exciting features</li>
+<li>Improve our code base through continuous refactoring</li>
+<li>Solve challenging real-time data transfer and synchronization problems</li>
+<li>Extend and implement our APIs</li>
+<li>Implement unit tests</li>
+<li>Keep up-to-date with the industry standards of Android development</li>
+</ul>
+<h2><strong>We're excited about you because you have...</strong></h2>
+<ul>
+<li>B.S., M.S., or PhD. in Computer Science or equivalent</li>
+<li>2+ years of industry experience</li>
+<li>Expert at developing within Android SDK in a product environment</li>
+<li>Systems and OOP knowledge</li>
+<li>Expertise with Android testing best practices and frameworks.&nbsp;</li>
+<li>Experience building, launching, and iterating on mobile apps</li>
+<li>Must be comfortable regularly exercising discretion and independent judgment in performing job duties, including evaluating options, making informed decisions, and determining appropriate courses of action within the scope of assigned responsibilities.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation</strong></span></p>
+<p>The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul></div><div class=""title"">The national base pay range for this position within the United States, including Illinois and Colorado.</div><div class=""pay-range""><span>$130,600</span><span class=""divider"">&mdash;</span><span>$192,000 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br><br></strong></p>
+<p>Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only</p>
+<p>We used Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provided Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023.&nbsp; We resumed using Covey Scout for Inbound again on June 29, 2024, and ceased using Covey Scout for Inbound on April 30, 2026.</p>
+<p>The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here:<strong>&nbsp;<a href=""https://getcovey.com/nyc-local-law-144"">https://getcovey.com/nyc-local-law-144</a>.<br></strong><em>Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at <span class=""_80om1qgj _1e0c1nu9"" data-testid=""smart-link-draggable-inline""><span class=""loader-wrapper""><span class=""hover-card-trigger-wrapper"" data-testid=""hover-card-trigger-wrapper""><a class=""_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1 _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw _1di615s3"" href=""https://careersatdoordash.com/recruitment-scam-awareness"" data-testid=""inline-card-resolved-view""><span class=""_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66"" data-testid=""inline-card-icon-and-title""><span class=""_19itglyw _vchhusvi _r06hglyw"">Recruitment Scam Awareness - DoorDash</span></span></a></span></span></span> .</em></p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/8161616,,130600,192000,USD,yearly,false,false,30,published,2026-10-13,
+Senior Product Manager - Okta Identity Governance,fulltime,Okta,,,onsite,"Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>Okta is the industry leader in Identity and Access Management, and Okta Identity Governance (OIG) is one of our fastest-growing products, helping thousands of customers maintain zero-standing privileges, automate access certifications, streamline lifecycle management, and meet their compliance obligations. We are seeking a Senior Product Manager who will be part of an exciting opportunity to take our identity governance product to the next level. Our vision is to enable everyone to safely use any technology using the Okta Identity Cloud. The ideal candidate will be someone with a strong technical background, and a willingness to learn and partner closely with engineers, architects, design, and other cross-functional product teams across Okta. Your primary responsibilities in these areas will include:</p>
+<ul>
+<li>Engage with customers to understand pain points with governance, compliance, and access management, and identify opportunities where Okta can help</li>
+<li>Define and execute the roadmap for the Okta Identity Governance platform</li>
+<li>Set product strategy and vision for your product area and evangelize the strategy to internal and external stakeholders</li>
+<li>Define the product roadmap with the right prioritization trade-offs needed to ensure you are able to execute the product vision</li>
+<li>Lead a scrum team of stellar engineers and deliver key features with high quality in the communicated timelines</li>
+<li>Be a thought leader for your product area, and stay on top of the latest innovations and competitive landscape</li>
+<li>Work with Product Marketing to clearly articulate Okta's differentiation versus market alternatives, and be a thought leader for the product area</li>
+</ul>
+<p><strong>Minimum Knowledge, Skills, and Abilities:</strong></p>
+<ul>
+<li>5+ years of product management experience, preferably in Enterprise SaaS or IaaS</li>
+<li>Developed a phased roadmap for complex or abstract projects, and executed the roadmap to deliver a product that customers loved</li>
+<li>Customer obsessed, have an owner mindset, and drive towards outcomes with curiosity and team spirit.</li>
+<li>Bachelor's degree or an MBA</li>
+</ul>
+<p><strong>Preferred Skills:</strong></p>
+<ul>
+<li>Familiar with Okta and how the Okta technology works for Identity Governance and Access Management</li>
+<li>Direct experience or practical knowledge of identity governance concepts such as access certifications, entitlement management, role-based access control (RBAC), and separation of duties, and familiarity with standards like SCIM and SAML is a plus</li>
+<li>Familiar with the competitive landscape in the identity governance space; especially around offerings such as SailPoint, Saviynt, Microsoft Entra ID Governance, and other IGA and PAM providers in the market</li>
+</ul>
+<p>#LI-MM</p>
+<p>#LI-Hybrid<br>P25929_3554727</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The annual base salary range for this position for candidates located in the San Francisco Bay area is between:  </div><div class=""pay-range""><span>$189,000</span><span class=""divider"">&mdash;</span><span>$260,000 USD</span></div></div><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: </span><a href=""https://rewards.okta.com/us""><span style=""font-weight: 400;"">https://rewards.okta.com/us</span></a><span style=""font-weight: 400;"">.&nbsp;&nbsp;&nbsp;<br></span></p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$169,000</span><span class=""divider"">&mdash;</span><span>$232,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8213755?gh_jid=8213755,,189000,260000,USD,yearly,false,false,30,published,2026-10-01,

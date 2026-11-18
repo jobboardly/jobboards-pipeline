@@ -1,0 +1,729 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Software Engineer II, Backend (Online Storage)",fulltime,Affirm,,,remote,Remote Canada,Canada,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p data-pm-slice=""1 3 []"">The Data and Storage Services team is responsible for Affirm's data infrastructure across OLTP and OLAP systems, spanning critical online checkout databases, batch orchestration, streaming infrastructure, event-driven frameworks, BI, analytics tooling, large-scale data platforms, and agentic data tools such as semantic layers and internal platform data applications. Our mission is to provide trustworthy, intuitive, and cost-efficient solutions for Affirmers to secure, store, analyze, and transform data at exceptional scale.</p>
+<p>The Online Storage team provides a set of managed databases as a platform, used to persist data for all Affirm services. Our platform enables self-service access to OLTP storage systems, including Relational DB(MySQL), KV(DynamoDB), Distributed SQL(TiDB) and Cache(Redis). As a team, we are responsible for various data and access patterns, including but not limited to mission-critical financial transactional data, data science models, and any new persistence use case. These responsibilities require us to learn and gain deep expertise in various database systems.&nbsp;</p>
+<p>We are looking for a talented Software Engineer who can build and scale Cache Services (Redis and Valkey) identifying opportunities to improve how we migrate, productionize, operate, self-service and improve this mission-critical infrastructure to unlock substantial value within our business. You’ll have the opportunity to directly influence your team’s roadmap in close collaboration with your peers, share your knowledge and expertise with others and learn from some of the best on our shared mission to deliver honest financial products that improve lives.</p>
+<p><strong>What you’ll do</strong></p>
+<ul>
+<li>Build and scale Affirm's Cache Services on Redis and Valkey, owning cluster migrations end to end and delivering them in phases against agreed outcomes.</li>
+<li>Productionize cache clusters: capacity and shard planning, failover and replication setup, upgrades, and staged rollouts with rollback paths.</li>
+<li>Replace manual cache requests (provisioning, config changes, access) with automated, audited self-service workflows.</li>
+<li>Operate the fleet in production: define SLOs, build alerting for hot keys, memory pressure and replication lag, and use on-call findings to reduce KTLO.</li>
+<li>Partner with client teams on caching strategy (key design, TTLs, consistency, client timeouts) and feed fleet data into the team's roadmap.</li>
+<li>With the support of your team’s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.</li>
+<li>Support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li>
+<li>Support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” &amp; on-call efforts.</li>
+<li>Contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.</li>
+</ul>
+<p><strong>What we look for</strong></p>
+<ul>
+<li>2+ years of experience as a software engineer.</li>
+<li>Experience designing, developing and launching backend systems and are proficient in one of Python or Kotlin.</li>
+<li>Familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL, Redis/Valkey, Terraform and Kubernetes.</li>
+<li>Have worked on Redis, Valkey or a comparable in-memory store in production and understand replication, persistence, cluster mode, eviction, and their failure modes.</li>
+<li>Can reason about a caching workload end to end: hit rates, tail latency, hot keys, stampedes, and consistency with the source of truth.</li>
+<li>Experience automating infrastructure operations with Terraform, Kubernetes and Python, and prefer tested playbooks over manual runbooks.</li>
+<li>Experience carrying on-call for a stateful service and can take an incident from metrics to root cause to a durable fix.</li>
+<li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li>
+<li>Comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li>
+<li>Demonstrated experience that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li>
+<li>Strong verbal and written communication skills that support effective collaboration with our global engineering team.</li>
+</ul>
+<p data-pm-slice=""1 1 []"">Base Pay Grade - L<br>Equity Grade - Canada 5</p>
+<p data-pm-slice=""1 1 []"">Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</p>
+<p data-pm-slice=""1 1 []"">Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company).</p>
+<p data-pm-slice=""1 1 []"">CAN base pay range per year: $133,000 - $183,000 $CAD.</p>
+<p data-pm-slice=""1 1 []"">This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.</p>
+<div>
+<div><strong><span style=""font-weight: 400;"">#LI-Remote</span></strong></div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8012043003,,,,,,false,false,30,published,2026-10-08,
+"Software Engineer II, Frontend (Marketing and Privacy)",fulltime,Affirm,,,remote,Remote Canada,Canada,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Marketing &amp; Privacy Engineering (MPE) builds trusted, privacy-aware consumer web experiences and measurement systems that enable sustainable growth. Within MPE, the MarTech pillar owns Affirm’s Logged-Out Web experiences, web experimentation, client-side tagging, marketing technology integrations, attribution, and measurement. As a Software Engineer II on MPE, you will build and improve high-traffic consumer web experiences while contributing to the experimentation, instrumentation, and marketing integrations that help Affirm understand and grow consumer acquisition. You will work in a modern web stack across React, TypeScript, shared component systems, testing, performance, and observability, with opportunities to develop deeper expertise in technologies such as Google Tag Manager, analytics and experimentation platforms, conversion tracking, and marketing APIs. You will partner with senior engineers as well as Product, Design, Marketing, Analytics, and Data Engineering to ship reliable experiences and ensure measurement and privacy requirements are considered during development. This role is a strong fit for an engineer who enjoys building polished web products, learning new technical domains, and taking increasing ownership of systems that operate at scale.<br><br><strong>What You'll Do</strong></p>
+<ul>
+<li>With the support of your team’s tech lead and manager, you will break down larger projects into individual tasks, deliver them in multiple phases, and collaborate with others to ensure timely delivery of your work.</li>
+<li>You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li>
+<li>You will support the operations and availability of your team’s artifacts by creating and monitoring metrics, escalating when needed, and supporting “keep the lights on” &amp; on-call efforts.</li>
+<li>You will contribute to a sense of community on your team by engaging in growth and development activities such as participation in the interview process.</li>
+</ul>
+<p><br><strong>What We Look For</strong></p>
+<ul>
+<li>You have a total of 1.5+ years of experience as a software engineer.</li>
+<li>You have experience shipping web apps using declarative UI frameworks like React or Vue.</li>
+<li>You have experience working with Javascript/Typescript.</li>
+<li>You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.</li>
+<li>You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.</li>
+<li>Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.</li>
+<li>You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</li>
+<li>This position requires either equivalent practical experience or a Bachelor’s degree in a related field</li>
+</ul>
+<div>
+<p data-pm-slice=""1 1 []""><strong>Base Pay Grade</strong> - L</p>
+<div>
+<p><strong>Equity Grade</strong> - 5</p>
+<p>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</p>
+<p>Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company).<br><br><strong>CAN base pay range per year: </strong>CAD $133,000 - $183,000.<br><br>This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.</p>
+</div>
+<div>
+<div><strong><span style=""font-weight: 400;"">#LI-Remote</span></strong></div>
+</div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8010610003,,,,,,false,false,30,published,2026-10-08,
+"Senior Staff / Staff Software Engineer, Trust & Safety",fulltime,"Chime Financial, Inc",,,onsite,"Chicago, IL, USA; San Francisco, CA, USA",,"<h2><span style=""font-family: helvetica, arial, sans-serif;"">About the Role</span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Chime is looking for Senior Staff and Staff Engineers to lead our high impact member Trust and Safety group. This is an exciting opportunity to lead the vision for one of Chime’s foundational pillars. </span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">The Trust and Safety organization is tasked with fueling sustainable growth, protecting our members, and reducing fraud losses and operational costs. You will provide technical and architectural guidance to multiple teams crafting industry defining solutions. These teams are responsible for providing scalable, extensible frameworks to create smooth and streamlined risk experiences across every checkpoint of a member’s experience at Chime. You will work function-wide across Chime’s engineering and cross-functional teams to deliver Trust and Safety’s vision.</span></p>
+<h2><span style=""font-family: helvetica, arial, sans-serif;"">In this role, you can expect to</span></h2>
+<ul>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Work with engineering and product leadership to build cross-functional vision</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Design and evolve new and existing capabilities</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Deliver secure, reliable, and high-performance infrastructure and APIs&nbsp;</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Identify and help resolve bottlenecks in our software development process and infrastructure</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Write and guide engineers to produce elegant, scalable code, with an owner's mindset</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Serve as a mentor, leading others in designing elegant code and architecture that scales to meet Chime's growing needs</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">As needed, play the role of Team Lead during the course of a project</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Ensure that technical decisions support our quality, performance, scalability, reliability, availability, and security goals</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Contribute to the organization-level discovery, vetting and decision-making on critical architecture and technology, bringing your domain expertise into larger conversations</span></li>
+</ul>
+<h2><span style=""font-family: helvetica, arial, sans-serif;"">To thrive in this role, you have&nbsp;</span></h2>
+<ul>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">12+ years of experience in software engineering</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Previously built and evolved high-scale back-end solutions</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Passion and previous experience in building end to end member facing features and systems</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Strong competency in distributed systems, scalable and extensible platforms high availability design</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Experience with leading and empowering multiple teams</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Language and technology stack-agnostic mindset</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Ability to work in agile setting</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">#LI-MB1 #LI-Hybrid</span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=""title"">Wage Notice</div><div class=""pay-range""><span>$223,000</span><span class=""divider"">&mdash;</span><span>$373,000 USD</span></div></div></div><div class=""content-conclusion""><h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>A little about us</strong></span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Because if we don't—who will?</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p>
+<h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>What we offer for our full-time, regular employees</strong></span></h2>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location. Whether you’re coming in regularly or are part of our fully remote program, you’ll stay engaged with your work and teammates.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏝 Generous vacation policy and company-wide paid days off</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🫂 1% of your time off to support local community organizations of your choice</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👪 Access to family planning reimbursement</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact: <span style=""text-decoration: underline; color: rgb(35, 111, 161);""><a style=""color: rgb(35, 111, 161); text-decoration: underline;"" href=""mailto:accommodations@chime.com"">accommodations@chime.com</a></span>.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">To learn more about how Chime collects and uses your personal information during the application process, please see the&nbsp;<a href=""https://www.chime.com/careers/chime-applicant-privacy-notice/""><span style=""text-decoration: underline; color: rgb(35, 111, 161);"">Chime Applicant Privacy Notice</span>. </a></span></p></div>",https://boards.greenhouse.io/chime/jobs/8875914002?gh_jid=8875914002,,223000,373000,USD,yearly,false,false,30,published,2026-10-07,
+"Senior Software Engineer, Trust & Safety",fulltime,"Chime Financial, Inc",,,onsite,"Chicago, IL, USA; San Francisco, CA, USA",,"<h2><span style=""font-family: helvetica, arial, sans-serif;"">About the role</span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Chime Engineering is growing rapidly as we scale to meet the financial needs of our members. We're looking for driven engineers with strong leadership skills to help evolve our risk architecture, enabling deeper insights and stronger protections for our members.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">As a Senior Engineer, you'll provide technical leadership to the team, helping drive the modernization of one of our Chime Platforms within Trust &amp; Safety. Your work will ensure a secure, seamless, and frictionless experience for our members. You’ll lead key projects end-to-end by setting technical direction, shaping system architecture, mentoring engineers, implementing APIs, collaborating with data engineers and analysts, and ensuring the reliability and performance of the platform—while also contributing to other team initiatives as needed.</span></p>
+<h2><span style=""font-family: helvetica, arial, sans-serif;"">In this role, you can expect to</span></h2>
+<ul>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Drive technical design and architectural decisions, while mentoring engineers and fostering cross-functional collaboration</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Lead and contribute to multiple projects simultaneously, balancing ownership of key initiatives with support across broader team efforts</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Build and maintain robust, low-latency APIs and backend services that power our Trust and Safety platforms</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Become the domain expert in our platform architecture, providing technical decisions and solutions to refine our maturing platforms</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Partner with data engineers, analysts, and product managers to ship impactful features that enhance member protection and experience</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Improve platform reliability and performance through thoughtful system architecture, observability practices, and automation</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Evolve our experimentation, policy lifecycle, and ML integration capabilities to support smarter and faster decision-making at scale</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Engineers are required to participate in on-call rotation. Being on call may include responding to incidents outside of regular working hours when necessary.</span></li>
+</ul>
+<h2><span style=""font-family: helvetica, arial, sans-serif;"">To thrive in this role, you have</span></h2>
+<ul>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">5+ years of experience developing software in a production environment at scale</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Prior experience serving as a technical lead for a team and on complex projects—driving architectural decisions, coordinating execution, and aligning cross-functional teams</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Proven experience with Ruby on Rails or comparable frameworks</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Experience with transactional databases and caching systems</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Deep understanding of architectural patterns for large-scale web applications</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Commitment to mentoring engineers and fostering team development</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">An appreciation of maintainable and well-tested code</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Curiosity and passion for diving deeply into system architectures and technical challenges</span></li>
+<li><span style=""font-family: helvetica, arial, sans-serif;"">Experience in fast-paced or early-stage environments is a strong plus</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">#LI-Hybrid #LI-MB1</span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=""title"">Wage Notice</div><div class=""pay-range""><span>$164,000</span><span class=""divider"">&mdash;</span><span>$259,000 USD</span></div></div></div><div class=""content-conclusion""><h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>A little about us</strong></span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Because if we don't—who will?</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p>
+<h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>What we offer for our full-time, regular employees</strong></span></h2>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location. Whether you’re coming in regularly or are part of our fully remote program, you’ll stay engaged with your work and teammates.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏝 Generous vacation policy and company-wide paid days off</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🫂 1% of your time off to support local community organizations of your choice</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👪 Access to family planning reimbursement</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact: <span style=""text-decoration: underline; color: rgb(35, 111, 161);""><a style=""color: rgb(35, 111, 161); text-decoration: underline;"" href=""mailto:accommodations@chime.com"">accommodations@chime.com</a></span>.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">To learn more about how Chime collects and uses your personal information during the application process, please see the&nbsp;<a href=""https://www.chime.com/careers/chime-applicant-privacy-notice/""><span style=""text-decoration: underline; color: rgb(35, 111, 161);"">Chime Applicant Privacy Notice</span>. </a></span></p></div>",https://boards.greenhouse.io/chime/jobs/8875820002?gh_jid=8875820002,,164000,259000,USD,yearly,false,false,30,published,2026-10-07,
+"Backend Engineer, Payments & Risk",fulltime,Stripe,,,onsite,"Toronto, Canada",,"<h2><strong>Who we are</strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>
+<h3><strong>About the Organization&nbsp;</strong></h3>
+<p><strong>Payments and Risk </strong><em>Sub-orgs within Payments and Risk: Link and OCS, Payments Acceptance, Risk</em></p>
+<p>The Payments organization focuses on developing products and platforms that enable users to accept payments from customers efficiently. This includes building APIs for processing payments, enabling regional, non-card payment options, and extending Stripe's capabilities to make it easy for businesses to accept in-person payments. Optimized Checkout and Link teams work to create best-in-class checkout experiences that enhance customer satisfaction and drive merchant conversion rates. The Risk Engineering team develops products that minimize financial and regulatory risks while ensuring a seamless user experience, thereby safeguarding Stripe’s brand and financial stability.&nbsp;</p>
+<p><strong>Team Matching:</strong> exact team matching for one of the subteams will begin during final stages.<em> Please note we may also consider you for different orgs based on your experience, location, etc. </em>More information on our team matching process can be found <a href=""https://docs.google.com/document/d/1zvJkO2c7GzukHG-_oqc5wbOLajpuh5FjbmZPcZPU1o0/edit?tab=t.0#heading=h.ahb3b6nrktv1"">here</a>.&nbsp;</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>We’re looking for Backend engineers who want to make an impact on managing money at a global scale with a passion for building ergonomic APIs. You’ll play a key role in extending our balance management platform and in building out a new funds accessibility platform leveraged by enterprises and SMBs alike. Our team collaborates with many cross-functional teams – from Infrastructure to Product –&nbsp; at Stripe to deliver innovative solutions that address evolving user needs.</p>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Scope, design, build, and maintain APIs, services, and large-scale systems that reliably and efficiently handle billions of money movement requests</li>
+<li>Debug and solve critical production issues across services and multiple levels of the stack</li>
+<li>Mentor engineers to help them grow</li>
+<li>Collaborate with stakeholders across the company to build new features at large-scale, while improving internal engineering standards, tooling, and processes</li>
+<li>Collaborate effectively in a distributed and hybrid team, maintaining open communication and strong connections with colleagues</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>2-12+ years of industry software engineering experience (does not include internships nor includes co-ops)</li>
+<li>Strong coding skills in any programming language <em>(we understand new languages can be learned on the job so our interview process is language agnostic)</em></li>
+<li>Strong collaboration skills, can work across workstreams within your team and contribute to your peers’ success</li>
+<li>Have the ability to thrive on a high level of autonomy, responsibility, and think of yourself as entrepreneurial</li>
+<li>Interest in working as a generalist across varying technologies and stacks to solve problems and delight both internal and external users</li>
+</ul>
+<h3><strong>Preferred Qualifications</strong></h3>
+<ul>
+<li>
+<ul>
+<li>
+<ul>
+<li>Experience with large-scale financial tracking systems</li>
+<li>Good understanding and practical knowledge in cloud based services (e.g. gRPC, GraphQL, Docker/Kubernetes, cloud services such as AWS, etc.)&nbsp;</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8260985,,,,,,false,false,30,published,2026-10-07,
+"Software Engineer, Web3 Backend",fulltime,Robinhood,,,onsite,"Toronto, Canada",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h3><strong>About the team + role</strong></h3>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>As a <strong>Software Engineer</strong>, you’ll build and own backend services, infrastructure, and data systems that support Robinhood’s next-generation crypto, web3, and wallet offerings. You’ll develop innovative solutions to deliver a best-in-class trading experience for cryptocurrencies and tokenized assets—including perpetual futures—to customers worldwide, while solving complex scalability and correctness challenges in an environment where the systems you build move real customer assets continuously around the clock.</p>
+<p>The <strong>Robinhood Wallet</strong> team’s mission is to democratize access to financial services worldwide by leveraging DeFi protocols and Robinhood Chain. The team builds non-custodial consumer products, self-custody experiences, and seamless cross-chain trading capabilities.</p>
+<p>The <strong>Tokenization</strong> team’s mission is to bring both public and private equity to be tradable 24/7 on decentralized exchanges (DEXs) across the Robinhood Chain. Equity markets have been closed nights and weekends for a century; the team builds the connective tissue between traditional market infrastructure and on-chain systems—issuance, custody, and settlement—to change that.</p>
+<p>The <strong>Robinhood Chain </strong>team designs and scales the underlying decentralized infrastructure across Robinhood. The team continuously improves Robinhood Chain to provide a best-in-class decentralized platform for trading real-world assets, builds specialized smart contracts, and provides infrastructure services for other Robinhood teams that rely on DeFi.</p>
+<p>These roles are based in either our <strong>Toronto, Canada</strong> office, with in-person attendance expected at least 3 days per week.</p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h3><strong>What you’ll do</strong></h3>
+<ul>
+<li>Design, build, test, and deploy scalable backend services and infrastructure across Robinhood Wallet, Tokenization, and Web3 platform systems, with correctness and auditability as hard requirements.</li>
+<li>Build the connective tissue between traditional market infrastructure (brokerage, ledgers, corporate actions) and on-chain systems, including smart contract integrations, chain indexers, and DEX trade flows.</li>
+<li>Develop product-facing features and platform enhancements that meet strict correctness and scalability standards.</li>
+<li>Identify and implement improvements to system performance, engineering productivity, and risk reduction.</li>
+<li>Collaborate closely with product, compliance, client, platform teams, and external partners to deliver impactful technical solutions.</li>
+</ul>
+<h3><strong>What you bring</strong></h3>
+<ul>
+<li>2+ years of experience in software development.</li>
+<li>Expertise in backend development using languages such as Go, Python, or Java, with a solid grasp of cloud-native architectures.</li>
+<li>Strong grasp of system design, data modeling, and software engineering fundamentals.</li>
+<li>Care for correctness-critical systems—idempotency, reconciliation, and reasoning carefully about failure modes when money is at stake.</li>
+<li>Strong ownership mindset, with a track record of delivering high-quality projects end to end in cross-functional environments and raising team-wide technical standards.</li>
+<li>Proven ability to simplify complex problems, make sound tradeoffs, and drive alignment across diverse stakeholders.</li>
+<li>Interest in blockchain fundamentals—EVM, smart contracts, wallets, on-chain settlement—or a strong appetite to go deep quickly.<br><br></li>
+</ul>
+<h3><strong>What we offer<br></strong></h3>
+<ul>
+<li>
+<p><span data-markdown-start-index=""8850"">Challenging, high-impact work to grow your career</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""8901"">Performance driven compensation with multipliers for outsized impact, bonus programs, and equity ownership</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9009"">Top tier benefits to fuel your work, including supplemental health insurance, ancillary insurance, and mental health support programs</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9144"">Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9258"">Lifestyle wallet - a highly flexible employer-paid benefits spending account expenses beyond traditional benefits such as wellness, childcare, learning, and more.</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9422"">Time off to recharge including company holidays, paid time off, sick time, paid volunteer time off, parental leave, and more!</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9549"">Exceptional office experience with catered meals, events, and comfortable workspaces.</span></p>
+</li>
+<li>
+<p><span data-markdown-start-index=""9637"">Monthly commuter stipend to help offset in-office commuting costs</span></p>
+</li>
+</ul>
+<p>Our team is committed to providing an inclusive and welcoming interview experience for all candidates. If you require a specific accommodation during the application or interview process due to a physical or mental condition, please complete this <a href=""https://robinhood.hracuity.net/webform/index/752875e4-42ba-4dff-9951-fd51e315997e"">Applicant Accommodation Form</a> to notify our team. The form should only be completed if you need a specific accommodation.<br>Applicant Accommodation Form</p>
+<p>Vacancy Notice: This job posting represents an existing vacancy that we are actively seeking to fill.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Toronto, ON</div><div class=""pay-range""><span>$136,000</span><span class=""divider"">&mdash;</span><span>$160,000 CAD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307,,136000,160000,CAD,yearly,false,false,30,published,2026-10-07,
+"Software Engineer, Web3 Backend",fulltime,Robinhood,,,onsite,"Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h3><strong>About the team + role</strong></h3>
+<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>As a <strong>Software Engineer</strong>, you’ll build and own backend services, infrastructure, and data systems that support Robinhood’s next-generation crypto, web3, and wallet offerings. You’ll develop innovative solutions to deliver a best-in-class trading experience for cryptocurrencies and tokenized assets—including perpetual futures—to customers worldwide, while solving complex scalability and correctness challenges in an environment where the systems you build move real customer assets continuously around the clock.</p>
+<p>The <strong>Robinhood Wallet</strong> team’s mission is to democratize access to financial services worldwide by leveraging DeFi protocols and Robinhood Chain. The team builds non-custodial consumer products, self-custody experiences, and seamless cross-chain trading capabilities.</p>
+<p>The <strong>Tokenization</strong> team’s mission is to bring both public and private equity to be tradable 24/7 on decentralized exchanges (DEXs) across the Robinhood Chain. Equity markets have been closed nights and weekends for a century; the team builds the connective tissue between traditional market infrastructure and on-chain systems—issuance, custody, and settlement—to change that.</p>
+<p>The <strong>Robinhood Chain </strong>team designs and scales the underlying decentralized infrastructure across Robinhood. The team continuously improves Robinhood Chain to provide a best-in-class decentralized platform for trading real-world assets, builds specialized smart contracts, and provides infrastructure services for other Robinhood teams that rely on DeFi.</p>
+<p>These roles are based in either our <strong>Menlo Park, or New York City</strong> offices, with in-person attendance expected at least 3 days per week.</p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h3><strong>What you’ll do</strong></h3>
+<ul>
+<li>Design, build, test, and deploy scalable backend services and infrastructure across Robinhood Wallet, Tokenization, and Web3 platform systems, with correctness and auditability as hard requirements.</li>
+<li>Build the connective tissue between traditional market infrastructure (brokerage, ledgers, corporate actions) and on-chain systems, including smart contract integrations, chain indexers, and DEX trade flows.</li>
+<li>Develop product-facing features and platform enhancements that meet strict correctness and scalability standards.</li>
+<li>Identify and implement improvements to system performance, engineering productivity, and risk reduction.</li>
+<li>Collaborate closely with product, compliance, client, platform teams, and external partners to deliver impactful technical solutions.</li>
+</ul>
+<h3><strong>What you bring</strong></h3>
+<ul>
+<li>2+ years of experience in software development.</li>
+<li>Expertise in backend development using languages such as Go, Python, or Java, with a solid grasp of cloud-native architectures.</li>
+<li>Strong grasp of system design, data modeling, and software engineering fundamentals.</li>
+<li>Care for correctness-critical systems—idempotency, reconciliation, and reasoning carefully about failure modes when money is at stake.</li>
+<li>Strong ownership mindset, with a track record of delivering high-quality projects end to end in cross-functional environments and raising team-wide technical standards.</li>
+<li>Proven ability to simplify complex problems, make sound tradeoffs, and drive alignment across diverse stakeholders.</li>
+<li>Interest in blockchain fundamentals—EVM, smart contracts, wallets, on-chain settlement—or a strong appetite to go deep quickly.</li>
+</ul>
+<h3><strong>What we offer</strong></h3>
+<ul>
+<li>Challenging, high-impact work to grow your career</li>
+<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>
+<li>Best in class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>
+<li>Lifestyle wallet — a highly flexible benefits spending account for wellness, learning, and more</li>
+<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>
+<li>Exceptional office experience with catered meals, events, and comfortable workspaces</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$166,000</span><span class=""divider"">&mdash;</span><span>$195,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$147,000</span><span class=""divider"">&mdash;</span><span>$172,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$130,000</span><span class=""divider"">&mdash;</span><span>$152,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305,,166000,195000,USD,yearly,false,false,30,published,2026-10-07,
+"Application Software Engineer, Employee Experience",fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>APPLICATION SOFTWARE ENGINEER, EMPLOYEE EXPERIENCE&nbsp;</strong></p>
+<p>The application software team is the central nervous system of SpaceX – we create mission critical applications that are used throughout SpaceX to accelerate launch vehicle production and flight as well as systems that allow Starlink to grow into a worldwide fast, reliable Internet service. We are looking for engineers who treat fellow teammates with fairness, respect, and support.</p>
+<p>Our team is currently creating and evolving systems to enable rapid build and reuse of Starship as well as designing the next generation manufacturing software that will be used in high throughput factories for Starlink. Other applications range from platforms that support concurrent streams of data from many always-on assets to manage the world’s largest satellite constellation to public facing systems where customers can join our Starlink network globally. We work closely with engineers throughout the company to create and update our systems with respect to crewed launches, Starship flights, changes to the Starlink network and much more.</p>
+<p>Aerospace experience is not required to be successful here - rather we look for smart, motivated, respectful, collaborative engineers who love solving problems and want to make an impact on a super inspiring mission. You will have full ownership of challenging problems, working with a team of enthusiastic engineers with diverse perspectives to design and produce solutions that enable SpaceX to move towards our goals at a rapid pace. The success of the missions at SpaceX depends on the software that you and your team produce.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Develop highly reliable software solutions that are used across SpaceX</li>
+<li>Create new applications that improve how SpaceX operates</li>
+<li>Build prototypes to prove out key design concepts and quantify technical constraints</li>
+<li>Own all aspects of software engineering and product development</li>
+<li>Deep dive into your users’ problems to find and create efficient solutions</li>
+<li>Bring your voice to the table in team collaborations on architecture, design, and code reviews</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree</li>
+<li>1+ years of experience in full stack development</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Programming experience in Python, C#.NET, Go, Scala, Java, or similar object-oriented language</li>
+<li>1+ years of rigorous experience building single page web applications</li>
+<li>Experience with version control, continuous integration, and continuous delivery concepts</li>
+<li>Expertise in designing software systems</li>
+<li>Deep understanding of testing, continuous integration, build, deployment &amp; monitoring</li>
+<li>Expertise in profiling and improving application performance</li>
+<li>Experience with build systems (Make, Bazel/Pants/Buck, Gradle) and package management tools (pip, npm)</li>
+<li>Experience with UNIX-like operating systems and tools like Terraform, Ansible, Puppet for managing them</li>
+<li>Experience working with in-stream data processing&nbsp;using Apache Kafka, RabbitMQ, ActiveMQ, or similar technologies</li>
+<li>Production experience with Docker and Kubernetes</li>
+<li>Front-end experience in Angular, React, or similar JavaScript framework</li>
+<li>Database experience with PostgreSQL, SQL Server, or similar database technologies</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>You may be asked to work extended hours/weekends dependent on launch cadence</li>
+<li>This role requires you to be onsite. Remote and/or hybrid work will not be considered</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 1: $125,000.00 - $160,000.00<br>Level 2: $145,000.00 - $195,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8873383002?gh_jid=8873383002,,,,,,false,false,30,published,2026-10-06,
+Principal Software Engineer - Service Networking,fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>Roblox’s Service Networking team connects and secures the services behind our platform across our data centers and cloud infrastructure.</p>
+<p>As a Principal Software Engineer on Service Networking, you will set technical direction and lead hands-on development of the systems that make service-to-service communication reliable, secure, and efficient. You will guide the evolution of our Envoy- and Istio-based platform as services move across Kubernetes, Nomad, and cloud environments. You will partner with Compute, Security, and application teams, and help senior engineers lead complex technical work.</p>
+<p>You will:</p>
+<ul>
+<li>Set the technical strategy and roadmap for service mesh, balancing reliability, security, performance, and operating cost.</li>
+<li>Design and build control-plane and data-plane capabilities for service discovery, routing, load balancing, and traffic policy using Envoy, Istio, and related technologies.</li>
+<li>Lead integration and migration across Kubernetes, Nomad, and cloud environments, with clear compatibility requirements and safe rollout plans.</li>
+<li>Partner with Security and application teams to deliver workload identity, mutual TLS, and traffic policy enforcement in production.</li>
+<li>Improve resource efficiency and operational reliability through performance analysis, testing, observability, incident response, and deployment automation.</li>
+<li>Lead technical decisions across teams, write and review production code, and mentor senior engineers to expand their judgment and ownership.</li>
+</ul>
+<p>You have:</p>
+<ul>
+<li>8+ years of software engineering experience building and operating large-scale distributed systems, including leading substantial initiatives across teams.</li>
+<li>Expertise in service mesh, proxies, application gateways, or a closely related infrastructure domain, demonstrated through systems you have designed, shipped, and operated.</li>
+<li>A strong understanding of networking fundamentals, service discovery, traffic management, failure isolation, and secure service communication.</li>
+<li>Strong programming skills in Go, C++, Rust, or another systems language, with experience debugging across application, proxy, control-plane, and operating-system boundaries.</li>
+<li>Experience operating Kubernetes or comparable orchestration platforms in production and leading infrastructure migrations or performance improvements. Envoy/Istio internals, xDS, workload identity, and substantive open-source contributions are especially relevant.</li>
+<li>A record of turning ambiguous problems into technical direction and coordinated execution, communicating tradeoffs clearly, and helping other engineers lead independently.</li>
+</ul>
+<p><strong>You’ll Love:&nbsp;</strong></p>
+<ul>
+<li>Industry-leading compensation package</li>
+<li>Excellent medical, dental, and vision coverage</li>
+<li>A rewarding 401k program</li>
+<li>Flexible vacation policy</li>
+<li>Roflex - Flexible and supportive work policy&nbsp;</li>
+<li>Roblox Admin badge for your avatar</li>
+<li>At Roblox HQ:&nbsp;</li>
+<ul>
+<li>Free catered lunches five times a week and several fully stocked kitchens with unlimited snacks</li>
+<li>Onsite fitness center and fitness program credit</li>
+<li>Annual CalTrain Go Pass</li>
+</ul>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$295,250</span><span class=""divider"">&mdash;</span><span>$345,040 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8248311?gh_jid=8248311,,295250,345040,USD,yearly,false,false,30,published,2026-10-06,
+"Software Engineer, Software Updates",fulltime,Nuro,,,onsite,"Mountain View, California (HQ)",,"<p><strong>Who We Are&nbsp;</strong></p>
+<p>Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform: self-driving for all roads and all rides.<br><br>Founded in 2016, Nuro is a physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles, use cases, and markets. Powered by the Nuro Driver™, our universal autonomy platform enables the global mobility ecosystem to deploy autonomy at scale, from robotaxis and logistics fleets to personal vehicles.<br><br>With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions of autonomous vehicles powered by our technology help make everyday life safer, easier, and more connected.<br><br>Nuro has raised over $2B in capital from Uber, NVIDIA, Google, Softbank, Fidelity, T. Rowe Price, and other leading investors.</p>
+<p><strong>About the Role<br></strong></p>
+<p>We are looking for a skilled engineer to help build and maintain release and OTA update infrastructure. Our team, Fleet Connectivity, builds the infrastructure to connect and update Nuro’s fleets. Our engineers work on the tech stack across the cloud and robots to build reliable, efficient systems for network connectivity, telemetry, and software updates, which is critical to the advancement and scale up of our AV vision.&nbsp;</p>
+<p><strong>About the Work</strong></p>
+<ul>
+<li>Design, develop, test, deploy, maintain, and improve software for our mission-critical systems like release infrastructure, vehicle connectivity, and OTA updates.</li>
+<li>Manage individual project priorities, deadlines, and deliverables, internally and cross-team.</li>
+<li>Write well-designed, testable code that aligns with our code quality standards.</li>
+<li>Track and improve performance of our release system, defining and tracking KPIs, and proposing and implementing optimizations to improve the cost, time, and space of builds.</li>
+<li>Develop test and validation programs to ensure the robustness of system architecture and data flows.</li>
+<li>Improve documentation and participate in on-call rotation during business hours</li>
+</ul>
+<p><strong>About You</strong></p>
+<ul>
+<li>Bachelor’s degree in Computer Science, Computer Engineering, or a closely related field.</li>
+<li>2+ years of industry experience with large-scale distributed systems.</li>
+<li>Strong proficiency in Go or C++.</li>
+<li>Knowledge of Unix/Linux environments and Bash scripting.</li>
+<li>Ability to turn high-level requirements into a detailed, cohesive system design.</li>
+<li>Experience with data structures, algorithms, and software design optimized for large-scale distributed systems.</li>
+</ul>
+<p><strong>Bonus Points</strong></p>
+<ul>
+<li>Experience with networking, cellular connectivity, data transfer, or related topics.</li>
+<li>Prior experience with OTA updates and execution frameworks like Temporal.</li>
+<li>Python programming experience.</li>
+</ul>
+<p>At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected pay range is between $145,830 and $219,000 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.</p>
+<p><em><span style=""font-weight: 400;"">At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.</span></em></p>",https://nuro.ai/careersitem?gh_jid=8230855,,,,,,false,false,30,published,2026-10-06,
+"Sr. Staff Software Engineer, AI Platform",fulltime,Pinterest,,,remote,"Palo Alto, CA, US; Remote, US",United States,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p>The AI Platform team delivers essential tools and infrastructure utilized by hundreds of AI and ML engineers across Pinterest, powering crucial functions such as recommendations, ads, visual search, growth/notifications, and trust and safety. Our primary objectives are to ensure AI and ML systems maintain production-grade quality and enable rapid iteration for our customers.</p>
+<p>As a Senior Staff Software Engineer on the AI Platform team, you will shape and scale Pinterest’s AI/ML evaluation platform into a unified, reliable system adopted company-wide. You will identify modernization opportunities, elevate the roadmap, and execute technical strategy of a durable evaluation system for GenAI and ML workloads at Pinterest, partnering across engineering, research, product, and safety to improve quality, launch decisions, and trust in AI-powered experiences.</p>
+<p><strong>What you’ll do:&nbsp;</strong></p>
+<ul>
+<li>Identify modernization opportunities and scale the roadmap for a company-wide evaluation system in partnership with technical leadership</li>
+<li>Define cross-team technical strategy, align partner teams, and drive broad adoption of shared evaluation capabilities</li>
+<li>Make durable architectural decisions that improve the user experience and reliability of Pinterest’s AI/ML evaluation platform</li>
+<li>Establish evaluation methodologies and standards that balance automated metrics, expert judgment, human feedback, safety, and business outcomes</li>
+<li>Lead complex cross-team workstreams, resolve technical tradeoffs and risks, and deliver impact</li>
+</ul>
+<p><strong>What we’re looking for:</strong></p>
+<ul>
+<li>3+ years of deep, hands-on experience designing and operating evaluation systems for GenAI and complex ML systems, including benchmark design, golden datasets, automated metrics, human evaluation, model-based grading, and failure analysis</li>
+<li>Strong programming skills in Python coupled with a solid grasp of distributed systems principles, and comfortable iterating with AI tools on coding and design</li>
+<li>Deep familiarity with GenAI and RecSys evaluation libraries and frameworks, AutoEvals, OpenEvals, Ragas, etc</li>
+<li>5+ years of experience building scalable platforms for distributed experimentation, data and model versioning, orchestration, observability, release management, and production monitoring</li>
+<li>Strong judgment around GenAI risks, including robustness, bias, privacy, security, and the limitations of automated evaluation signals</li>
+<li>Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience</li>
+</ul>
+<p><strong>In-Office Requirement Statement:&nbsp;</strong></p>
+<ul>
+<li>We let the type of work you do guide the collaboration style. That means we're not always working in an office, but we continue to gather for key moments of collaboration and connection.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.&nbsp;</li>
+</ul>
+<p><strong>Relocation Statement:</strong></p>
+<ul>
+<li>This position is not eligible for relocation assistance. Visit our<a href=""https://www.pinterestcareers.com/pinflex/""> PinFlex</a> page to learn more about our working model.</li>
+</ul>
+<p><br>#LI-REMOTE</p>
+<p>#LI-AH2</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$208,592</span><span class=""divider"">&mdash;</span><span>$429,454 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=7577227,,208592,429454,USD,yearly,false,false,30,published,2026-10-06,
+"Staff Software Engineer, Compute Platform",fulltime,Fastly,,,onsite,"Denver, CO; San Francisco, CA",,"<div class=""content-intro""><p>Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue.</p>
+<p>We're building a more trustworthy Internet. Come join us.</p></div><p><strong>Posting Open Date: </strong>10/01/2026</p>
+<p><strong>Anticipated Posting Close Date*: </strong>12/31/2026</p>
+<p><em>*Job posting may close early due to the volume of applicants.</em><em><br><br></em></p>
+<p><strong>Staff Software Engineer, Compute Platform</strong></p>
+<p>This team builds the platform for Fastly’s Compute – an advanced serverless platform built on open standards which runs on our global edge network. It’s designed to address the requirements of modern application development by empowering customers to run code in a highly secure execution environment with microsecond cold start times, at scale, on the edge.</p>
+<p>We are looking for a Staff Software Engineer to join this multifaceted team and help scale our hosting infrastructure. In addition to nuts-and-bolts networking and systems-level work, this role will involve cross-team collaboration, and designing high quality APIs for our customers to use services developed by other teams. There is also opportunity to contribute to open source projects (like <a href=""https://github.com/bytecodealliance/wasmtime"">Wasmtime</a>) that are key parts of the Compute story.<strong>&nbsp;</strong></p>
+<p><strong>What You'll Do:</strong></p>
+<ul>
+<li>Coordinate and communicate seamlessly with the team members and across other technical and product teams</li>
+<li>Contribute to code reviews, improving the codebase and other team processes</li>
+<li>Manage projects from a technical lead role driving project progress and communicating project status to stakeholders</li>
+<li>Write platform-level code in Rust that handles host concerns like back pressure, resource limits, and interactions with other services</li>
+<li>Analyze and address performance and stability issues to meet high scale requirements</li>
+<li>Be responsible for a large scale production system with extremely high performance and availability requirements</li>
+</ul>
+<p><strong>What We're Looking For:&nbsp;</strong></p>
+<ul>
+<li>You have at least 7 years of software development experience, with at least 3 of those in high-reliability systems programming, ideally in Rust.</li>
+<li>Comfortable writing asynchronous, concurrent code</li>
+<li>A willingness to dive into and learn bleeding-edge and developing technologies</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>We’ll be super impressed if you have experience in any of these:</strong></p>
+<ul>
+<li>Understanding of security concerns in multi-tenant systems</li>
+<li>Experience with multiprocess scheduling and memory management</li>
+<li>Experience with systems-level optimization</li>
+<li>Experience with and interest in technical writing</li>
+<li>History of open source contribution</li>
+</ul>
+<p><strong>Work Hours</strong></p>
+<ul>
+<li>This position will require you to be available during core business hours, with a strong preference for Western and Mountain time zones. You will be required to be part of the on call rotation for the team.</li>
+</ul>
+<p><strong>Work Location(s) &amp; Travel Requirements:</strong>&nbsp;</p>
+<p>This position is open to Hybrid and Remote Work Locations.</p>
+<p>The preferred locations for this position are:</p>
+<ul>
+<li>San Francisco, United States</li>
+<li>Denver, United States</li>
+<li>Remote, United States</li>
+</ul>
+<p>Fastly currently embraces a largely hybrid model for most roles which allows employees flexibility to split their time between the office and home.&nbsp;&nbsp;</p>
+<p>We are also willing to consider remote candidates in the United States.</p>
+<p>This position may require travel as required by your role or requested by your manager.</p>
+<p><strong>SF / LA Fair Chance Ordinance Statement</strong></p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p>
+<p><strong>Salary:</strong></p>
+<p>The estimated salary range for this position is $211,370- $253,644.</p>
+<p>Starting salary may vary based on permissible, non-discriminatory factors such as experience, skills, qualifications, and location.</p>
+<p>This role may be eligible to participate in Fastly’s equity and discretionary bonus programs.</p>
+<p><strong>Benefits:&nbsp;</strong></p>
+<p>We care about you. Fastly works hard to create a positive environment for our employees, and we think your life outside of work is important too. We support our teams with great benefits that start on the first day of your employment with Fastly. Curious about our offerings?&nbsp;</p>
+<p>We offer a comprehensive benefits package designed to meet your needs. Our offerings may vary depending on the country where you work and are subject to change.</p><div class=""content-conclusion""><p><strong>Why Fastly?</strong></p>
+<ul>
+<li>
+<p><strong>We have a huge impact.</strong>&nbsp;Fastly is a small company with a big reach. Not only do<a class=""external-link"" href=""https://www.fastly.com/customers"" target=""_blank"">&nbsp;our customers</a>&nbsp;have a tremendous user base, but we also support a growing number of<a class=""external-link"" href=""https://www.fastly.com/open-source/"" target=""_blank"">&nbsp;open source projects and initiatives</a>.&nbsp;Outside of code, employees are encouraged to share causes close to their heart with others so we can help lend a supportive hand.</p>
+</li>
+<li>
+<p><strong>We value diversity.</strong>&nbsp;Growing and maintaining our inclusive and diverse team matters to us. We are committed to being a company where our employees feel comfortable bringing their authentic selves to work and have the ability to be successful -- every day.</p>
+</li>
+<li>
+<p><strong>We are passionate.</strong>&nbsp;Fastly is chock full of passionate people and we’re not ‘one size fits all’. Fastly employs authors, pilots, skiers, parents (of humans and animals), makeup geeks, coffee connoisseurs, and more. We love employees for who they are and what they are passionate about.</p>
+</li>
+</ul>
+<p><strong>We’re always looking for humble, sharp, and creative folks to join the Fastly team. If you think you might be a fit please apply!</strong><strong> A fully completed application and resume or CV are required when applying.</strong></p>
+<p><em>All job applications must be submitted through our official careers site at </em><a href=""http://www.fastly.com/careers""><em>www.fastly.com/about/careers</em></a><em>. We will never request sensitive information, such as your Social Security number, bank account or credit card information during the application process. All official communication will come from an @</em><a href=""http://fastly.com""><em>fastly.com</em></a><em> or @</em><a href=""http://recruiting.fastly.com""><em>recruiting.fastly.com</em></a><em> email address. </em></p>
+<p><em><span style=""font-weight: 400;"">Fastly is committed to ensuring equal employment opportunity and to providing employees with a safe and welcoming work environment free of discrimination and harassment. Our employment decisions are based on business needs, job requirements and individual qualifications.</span></em><em><span style=""font-weight: 400;""> All qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, family or parental status, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances.</span></em></p>
+<p><em><span style=""font-weight: 400;"">Consistent with the Americans with Disabilities Act (ADA) and federal or state disability laws, Fastly will provide reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact your Recruiter, or the Fastly Employee Relations team at </span></em><a href=""mailto:candidateaccommodations@fastly.com""><em><span style=""font-weight: 400;"">candidateaccommodations@fastly.com</span></em></a><em><span style=""font-weight: 400;""> or 501-287-4901.&nbsp; </span></em></p>
+<p><em>Fastly collects and processes personal data submitted by job applicants in accordance with our<a class=""external-link"" href=""https://www.fastly.com/privacy"" target=""_blank"">&nbsp;Privacy Policy</a>. Please see our<a class=""external-link"" href=""https://www.fastly.com/privacy-job-applicants"" target=""_blank"">&nbsp;privacy notice for job applicants</a>.</em></p></div>",https://www.fastly.com/about/jobs/apply?gh_jid=8249951,,,,,,false,false,30,published,2026-10-06,
+Software Engineer - Platform Observability and Intelligence,fulltime,Fastly,,,onsite,"New York City, NY; San Francisco, CA",,"<div class=""content-intro""><p>Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue.</p>
+<p>We're building a more trustworthy Internet. Come join us.</p></div><p><strong>Posting Open Date: 10/05/2026</strong></p>
+<p><strong>Anticipated Posting Close Date*: 12/05/2026</strong></p>
+<p><em>*Job posting may close early due to the volume of applicants.</em></p>
+<p><strong>Software Engineer</strong><strong>&nbsp;</strong></p>
+<p>We are looking for a full-stack software engineer to join Fastly’s Platform Observability and Intelligence (POI) team.</p>
+<p>The POI team is responsible for:</p>
+<ul>
+<li>Fastly's internal observability stack (Prometheus, Grafana, Splunk, OpenTelemetry, and more), spanning cloud infrastructure and physical hardware.</li>
+<li>Fastly's internal developer portal, built on Backstage.</li>
+<li>An internal set of tools and data pipelines that synthesize network and financial data to provide insights into network costs, capacity planning, and related business concerns.</li>
+</ul>
+<p>We are specifically looking for someone to contribute to the first two items on this list, though you will work across all of our software.</p>
+<p>This is a generalist, mid-level position, ideal for someone with a few years of experience who is seeking to grow their career. We are looking for an engineer who is curious, proactive, and eager to grow into an impactful role. You will work broadly and deeply, contribute meaningfully to projects that affect how Fastly engineers understand and operate their services, and build toward owning larger pieces of work over time.</p>
+<p><strong>What You'll Do:</strong></p>
+<ul>
+<li>Design, build and maintain software and platform capabilities that power Fastly’s internal observability function and developer experience</li>
+<li>Contribute to the development of our internal developer portal, helping engineering teams discover services, documentation, and operational tooling all in one place</li>
+<li>Work with your team to break down project requirements into concrete tasks, and take ownership of your assigned work through to completion</li>
+<li>Debug and resolve issues across the software stack, from datacenter hardware to the browser, often spanning multiple services and data sources</li>
+<li>Communicate clearly about the status of your work and any problems you encounter. Write useful updates, ask good questions, and raise issues early rather than at the deadline</li>
+<li>Collaborate with other engineers on the team. Provide thoughtful code review and share context and knowledge.</li>
+<li>Participate constructively in team planning and retrospectives</li>
+<li>Participate in on-call rotation as required, and respond to incidents within the team's SLA while on-call.</li>
+</ul>
+<p><strong>What We're Looking For:&nbsp;</strong></p>
+<p>Technical skills:</p>
+<ul>
+<li>2+ years of professional software engineering experience, with demonstrated ability to deliver quality work on reasonably well-defined projects with limited oversight</li>
+<li>Experience in a statically typed, modern back-end language (Go, Java, Rust, etc.)</li>
+<li>Experience in modern front-end frameworks (React, etc.), or a willingness to dive in and become proficient</li>
+<li>Experience with SQL and database-driven applications</li>
+<li>Experience working with Linux systems and the shell</li>
+<li>Experience working with distributed systems or cloud-based services, and an interest in developing deeper expertise in operating and debugging them</li>
+<li>Comfort with large and unfamiliar codebases: jumping into a system you didn't build, figuring out the context, and contributing with confidence. Our stack is broad, and you will regularly work in code you haven't seen before, including code written at Fastly and open-source codebases.</li>
+<li>Strong debugging skills: forming hypotheses and narrowing down causes methodically. You’re willing to step outside your primary area of expertise to get to the bottom of something.</li>
+</ul>
+<p>Ways of working:</p>
+<ul>
+<li>Clear, thoughtful writing and communication. You understand that a precise Slack message, a well-written pull request description, or a clear explanation to a teammate is just as important as the code itself.</li>
+<li>A service mindset. The people who use our tools depend on them to do their jobs. You care about their experience, you're approachable when they have questions, and you follow through and close the communication loop</li>
+<li>A proactive disposition. You take ownership of your responsibilities. When you finish a task, you look for the next useful thing. When you see something that could be better, you say so.</li>
+<li>Comfort working within lightweight agile processes. You participate constructively in planning and retrospectives, and you see team rituals as tools for coordination, productivity, and collaboration.</li>
+<li>A desire to grow in your skills, knowledge, and scope. Enthusiasm for learning new technologies.</li>
+</ul>
+<p><strong>We’ll be super impressed if you have experience in any of these:</strong></p>
+<ul>
+<li>Backstage or other internal developer portal frameworks, open-source software in general</li>
+<li>Enterprise-scale observability systems (e.g., Prometheus, Grafana, Splunk, Datadog, ELK, or similar</li>
+<li>Cloud platforms (AWS/GCP), orchestration (Kubernetes), infrastructure-as-code tools (Terraform, Ansible, Chef)</li>
+<li>Data science and data engineering, capacity planning, cost modeling, or FinOps practices</li>
+<li>Network protocols and infrastructure, datacenter infrastructure, physical server administration</li>
+<li>Training, teaching, or developing documentation and educational materials for internal tools</li>
+</ul>
+<p><strong>Work Hours:</strong></p>
+<p>This position will require you to be available during core business hours. It may also require occasional nights and weekends as necessary to support any on-call coverage.</p>
+<p><strong>Work Location(s) &amp; Travel Requirements:</strong></p>
+<p>This position is open to Hybrid And Remote Work Locations.</p>
+<p>The preferred locations for this position are:</p>
+<ul>
+<li>San Francisco, CA</li>
+<li>New York, NY</li>
+</ul>
+<p>Fastly currently embraces a largely hybrid model for most roles which allows employees flexibility to split their time between the office and home.&nbsp;&nbsp;</p>
+<p>There is a strong preference for Hybrid near a local office.&nbsp; However, we may be willing to consider remote candidates within the US.</p>
+<p>This position may require travel as required by your role or requested by your manager.</p>
+<p><strong>SF / LA Fair Chance Ordinance Statement</strong></p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p>
+<p><strong>Salary:</strong></p>
+<p>The estimated salary range for this position is $155,370 to $186,444.&nbsp;</p>
+<p>Starting salary may vary based on permissible, non-discriminatory factors such as experience, skills, qualifications, and location.</p>
+<p>This role may be eligible to participate in Fastly’s equity and discretionary bonus programs.</p>
+<p><strong>Benefits:</strong></p>
+<p>We care about you. Fastly works hard to create a positive environment for our employees, and we think your life outside of work is important too. We support our teams with great benefits that start on the first day of your employment with Fastly. Curious about our offerings?&nbsp;</p>
+<p>We offer a comprehensive benefits package including medical, dental, and vision insurance. Family planning, mental health support along with Employee Assistance Program, Insurance (Life, Disability, and Accident), a Flexible Vacation policy and up to 18 days of accrued paid sick leave are there to help support our employees. We also offer 401(k) (including company match) and an Employee Stock Purchase Program. For 2026, we offer 12 paid local holidays, 12 paid company wellness days.</p><div class=""content-conclusion""><p><strong>Why Fastly?</strong></p>
+<ul>
+<li>
+<p><strong>We have a huge impact.</strong>&nbsp;Fastly is a small company with a big reach. Not only do<a class=""external-link"" href=""https://www.fastly.com/customers"" target=""_blank"">&nbsp;our customers</a>&nbsp;have a tremendous user base, but we also support a growing number of<a class=""external-link"" href=""https://www.fastly.com/open-source/"" target=""_blank"">&nbsp;open source projects and initiatives</a>.&nbsp;Outside of code, employees are encouraged to share causes close to their heart with others so we can help lend a supportive hand.</p>
+</li>
+<li>
+<p><strong>We value diversity.</strong>&nbsp;Growing and maintaining our inclusive and diverse team matters to us. We are committed to being a company where our employees feel comfortable bringing their authentic selves to work and have the ability to be successful -- every day.</p>
+</li>
+<li>
+<p><strong>We are passionate.</strong>&nbsp;Fastly is chock full of passionate people and we’re not ‘one size fits all’. Fastly employs authors, pilots, skiers, parents (of humans and animals), makeup geeks, coffee connoisseurs, and more. We love employees for who they are and what they are passionate about.</p>
+</li>
+</ul>
+<p><strong>We’re always looking for humble, sharp, and creative folks to join the Fastly team. If you think you might be a fit please apply!</strong><strong> A fully completed application and resume or CV are required when applying.</strong></p>
+<p><em>All job applications must be submitted through our official careers site at </em><a href=""http://www.fastly.com/careers""><em>www.fastly.com/about/careers</em></a><em>. We will never request sensitive information, such as your Social Security number, bank account or credit card information during the application process. All official communication will come from an @</em><a href=""http://fastly.com""><em>fastly.com</em></a><em> or @</em><a href=""http://recruiting.fastly.com""><em>recruiting.fastly.com</em></a><em> email address. </em></p>
+<p><em><span style=""font-weight: 400;"">Fastly is committed to ensuring equal employment opportunity and to providing employees with a safe and welcoming work environment free of discrimination and harassment. Our employment decisions are based on business needs, job requirements and individual qualifications.</span></em><em><span style=""font-weight: 400;""> All qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, family or parental status, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances.</span></em></p>
+<p><em><span style=""font-weight: 400;"">Consistent with the Americans with Disabilities Act (ADA) and federal or state disability laws, Fastly will provide reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact your Recruiter, or the Fastly Employee Relations team at </span></em><a href=""mailto:candidateaccommodations@fastly.com""><em><span style=""font-weight: 400;"">candidateaccommodations@fastly.com</span></em></a><em><span style=""font-weight: 400;""> or 501-287-4901.&nbsp; </span></em></p>
+<p><em>Fastly collects and processes personal data submitted by job applicants in accordance with our<a class=""external-link"" href=""https://www.fastly.com/privacy"" target=""_blank"">&nbsp;Privacy Policy</a>. Please see our<a class=""external-link"" href=""https://www.fastly.com/privacy-job-applicants"" target=""_blank"">&nbsp;privacy notice for job applicants</a>.</em></p></div>",https://www.fastly.com/about/jobs/apply?gh_jid=8256238,,,,,,false,false,30,published,2026-10-06,
+"Staff Software Engineer, Payments (AirCover Insurance Platform)",fulltime,Airbnb,,,remote,Remote - USA,United States,"<div class=""content-intro""><p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;"">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p>The Community You Will Join</p>
+<p>The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We make it possible to launch and operate insurance products across global markets, and to learn quickly what increases the number of Hosts and guests who are protected. The team works with engineering, product, data science and legal partners across Airbnb's hubs.</p>
+<p>What kind of Software Engineer are we looking for?</p>
+<p>As a Staff Engineer on the AirCover Insurance Platform, you will lead the design and evolution of the core subsystems that manage policies, coverage, enrollment and regional rules, and the experimentation capabilities that drive attach rate. At the staff level, you establish the technical vision, then deliver a solution that is flexible, always available, auditable and able to scale with the needs of the business.</p>
+<p>The Difference You Will Make</p>
+<ul>
+<li>Design the future-state architecture that lets us expand AirCover to new regions and products without rebuilding for each market, balancing short-term launch needs against long-term technical quality.</li>
+<li>Lead the design of an experimentation framework for insurance offers, pricing and placement, with trustworthy measurement of attach rate and downstream outcomes.</li>
+<li>Lead engineers inside and outside your team in building these solutions, and be the technical lead and owner of significant scope through ambiguity.</li>
+<li>Engage early with product managers, designers, data scientists and legal partners to shape requirements and steer teams toward the most efficient path to our goals.</li>
+<li>Raise the bar for technical quality from design, through code review, to production operations.</li>
+<li>Mentor engineers, and be a player/coach who helps build the team and drives collaboration across multiple teams.</li>
+<li>Apply emerging technology, including LLMs, where it improves automation and the experience for Hosts and guests.</li>
+</ul>
+<p>A Typical Day</p>
+<ul>
+<li>Write and review designs and code for high-availability, distributed backend services.</li>
+<li>Make architectural trade-offs and scale services in a regulated, multi-region environment with strong audit, privacy and data-integrity needs.</li>
+<li>Analyze data to find gaps in conversion and coverage, and turn insights into product and platform changes.</li>
+<li>Partner with Product, Data Science, Data Engineering, Legal and platform teams to drive engineering decisions and influence outcomes.</li>
+<li>Present technical and product deep dives to stakeholders and leadership.</li>
+</ul>
+<p>Your Expertise</p>
+<ul>
+<li>9+ years of relevant software development experience in a fast-paced tech environment (or 7+ with an advanced degree).</li>
+<li>Expertise in backend systems in large-scale, service-oriented architectures, with real-world experience in at least one of Java, Kotlin, Python, Go or similar.</li>
+<li>Experience designing multi-region or multi-tenant platforms with configurable, rules-driven behavior.</li>
+<li>Experience with A/B testing and experimentation systems, and with using data to improve conversion or attach rates.</li>
+<li>Proficiency designing and operating high-performance systems with reliable monitoring and logging, and working knowledge of relational databases and SQL.</li>
+<li>Good judgment in balancing short-term business needs with long-term technical quality.</li>
+<li>Experience in insurance, payments, fintech or other regulated domains is a plus.</li>
+<li>Hands-on technical leadership across multiple teams, with excellent communication skills for technical and non-technical audiences.</li>
+<li>Bachelor's degree or equivalent practical experience.</li>
+</ul>
+<p>Our Commitment To Inclusion &amp; Belonging</p>
+<p>Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;""><strong><span style=""font-family: arial, helvetica, sans-serif; color: rgb(0, 0, 0);"">How We'll Take Care of You:</span></strong></span></p>
+<p class=""p1""><span style=""font-size: 16px;"">Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=""title"">Pay Range</div><div class=""pay-range""><span>$212,000</span><span class=""divider"">&mdash;</span><span>$265,000 USD</span></div></div></div><div class=""content-conclusion""><p>&nbsp;</p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @<a href=""http://airbnb.com"">airbnb.com</a> or @<a href=""http://ext.airbnb.com"">ext.airbnb.com</a> email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.</span></p>
+<p>&nbsp;</p></div>",https://careers.airbnb.com/positions/8259526?gh_jid=8259526,,212000,265000,USD,yearly,false,false,30,published,2026-10-06,
+"Staff Software Engineer, PEO",fulltime,"Gusto, Inc.",,,hybrid,"San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><h2><strong>About the Role</strong></h2>
+<p>Gusto is building a PEO (Professional Employer Organization): a product where Gusto becomes a co-employer for small businesses, taking on payroll, benefits, workers' compensation, and HR compliance so owners don't have to assemble it themselves. It's one of the biggest strategic bets in the company.&nbsp; As a Staff Engineer on PEO Growth, you'll own the path from how a business discovers PEO all the way to getting the business fully set up.&nbsp; The decisions you make here shape whether a small business can adopt one of the most consequential products we've ever shipped, or give up halfway through.</p>
+<h2><strong>About the Team</strong></h2>
+<p>PEO Growth owns the customer experience of adopting the PEO — the end-to-end journey that takes a business from interested to fully up and running. Much of what that journey depends on is built by other teams across Gusto, so our job is to make it feel like one coherent product rather than a series of handoffs.&nbsp; That makes the work as much cross-team design and negotiation as it is code, and it means you'll have real influence over how the experience gets shaped, not just how it's implemented.&nbsp; The team is a pod of engineers, product manager, and designer with a bias towards building and shipping.</p>
+<h2><strong>Here's what you'll do day-to-day</strong></h2>
+<ul>
+<li>Own the PEO Onboarding experience end to end — how a business learns about the PEO, commits to it, and gets set up on it — and be accountable for whether customers make it all the way through.</li>
+<li>Set technical direction: turn ambiguous product bets into designs, sequencing, and durable abstractions that hold up as the product and its audience grow.</li>
+<li>Build in a regulated domain where quality and accuracy is critical.</li>
+<li>Partner across other app teams to integrate their domains into one coherent journey, and negotiate the seams when ownership is unclear.</li>
+<li>Use AI as a normal part of how you work — coding agents, review, debugging, and codebase exploration — and help build AI-assisted guidance into the onboarding experience itself so customers get unstuck without waiting on a human.</li>
+<li>Instrument the funnel and make decisions from it: define what ""onboarding is working"" means, measure it, and use experiments rather than intuition to decide what to change.</li>
+<li>Raise the engineering bar in a fast-moving area — reviews, testing strategy, observability, and the judgment calls about where to build carefully and where to move fast.</li>
+</ul>
+<h2><strong>Here's what we're looking for</strong></h2>
+<ul>
+<li><strong>8+ years</strong> of professional software engineering experience, including meaningful time owning customer-facing product surfaces in a large production codebase.</li>
+<li>Strong <strong>full-stack</strong> range: comfortable in a mature server-side codebase and in a modern component-based frontend. <strong>Ruby on Rails</strong> and <strong>React/TypeScript</strong> are what we use and are desirable, but we care more about depth than the specific stack.</li>
+<li>Demonstrated <strong>AI fluency</strong>: you already use AI tooling in your day-to-day engineering work, can speak concretely about where it helps and where it doesn't, and you keep up as the tooling changes.</li>
+<li><strong>High ownership in ambiguity.</strong> You can take a fuzzy business need, shape it into something buildable, and ship it without waiting for a perfect spec — and you anticipate what the team will need next instead of reacting to it.</li>
+<li>A <strong>strong collaborator and influencer</strong> across team boundaries, with a track record of leveling up the engineers around you.</li>
+<li>[Bonus] Experience in <strong>growth&nbsp; </strong>— funnels, conversion, plan and product configuration, or the systems that turn a purchase decision into a provisioned customer.</li>
+<li>Bachelor's degree in Computer Science or a related field, or equivalent practical experience.</li>
+</ul>
+<p>Our cash compensation amount for this role is targeted at $163,000–$204,000 in Denver &amp; most remote locations, and $197,000–$247,000 for San Francisco &amp; New York. Stock equity is additional. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8244969,,,,,,false,false,30,published,2026-10-06,

@@ -1,0 +1,834 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"IT Systems Engineer, M&A",fulltime,Anthropic,,,remote,"Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",United States,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>Anthropic's Corporate Systems team runs the core collaboration platforms everyone here works in and builds the tooling and automation behind IT. That responsibility extends to the companies we acquire. Their people, devices, and systems have to come into Anthropic securely.</p>
+<p>You'll own the IT side of Anthropic's acquisitions: due diligence, integration planning, and integration. Before close, you'll assess a company's IT environment and give the deal team a clear read on risk and effort. You'll define the technical integration plan and its requirements: what moves, where it lands, in what order, what has to be ready on day one, and how each security gap gets closed. After close, you'll carry out that plan and bring the company's people, devices, and systems onto our stack. This is a hands-on engineering role. You'll hold admin, write code, build automation, run the cutovers yourself and bring in other teams when the work calls for their expertise or support. You'll lead this work for IT Engineering and partner with Security, Corporate Development, Legal, People, and Finance at every stage.</p>
+<p>M&amp;A will be your primary focus and responsibility, but you'll be a full member of the Corporate Systems team;&nbsp; taking part in planning and reviews, using and contributing to the team’s tooling, and contributing to the roadmap. Early on, M&amp;A will be most of your work, including using Claude to automate the repeatable parts of diligence and integration. As that automation matures, and when M&amp;A load is light, you'll contribute to other parts of the team’s roadmap.</p>
+<h2>Responsibilities</h2>
+<ul>
+<li>Lead technical IT due diligence: assess a company's identity, applications, endpoints, and infrastructure, and brief the deal team on risk and effort before close</li>
+<li>Find the gaps between an acquired environment and Anthropic's security model, rate them, and build the mitigations into the integration plan</li>
+<li>Define the technical integration plan and its requirements: what moves, where it lands, in what order, and what has to be ready on day one</li>
+<li>Run the integration: take over administration, migrate people, devices, and data, and retire what's no longer needed, with support from other IT Engineering teams as required.</li>
+<li>Work with Business Technology, Client Platform, Corporate Network, IT Operations, and Security on their parts of each integration</li>
+<li>Keep Corporate Development, Legal, People, Finance, and the acquired company's team clear on where IT stands</li>
+<li>Build a repeatable IT M&amp;A playbook and automate as much of it as possible with Claude</li>
+<li>When M&amp;A work is light, contribute to core Corporate Systems projects</li>
+</ul>
+<h2>You may be a good fit if you have</h2>
+<ul>
+<li>8+ years as a hands-on engineer in corporate IT. You have designed and shipped systems, carried out migrations or integrations yourself, and owned at least one area end-to-end, with experience supporting other areas: identity, applications, endpoints, or corporate infrastructure</li>
+<li>Experience administering enterprise identity and collaboration platforms such as Google Workspace, Slack, and an SSO provider, and working code in Python or similar against their SaaS APIs</li>
+<li>Working knowledge of endpoint management and security concepts, enough to lead diligence on an unfamiliar fleet</li>
+<li>A proven ability to understand an unfamiliar IT environment quickly and deliver a prioritized view of risk to non-specialists</li>
+<li>A record of leading technical projects that span several teams and run to a fixed date, while doing much of the engineering yourself</li>
+<li>Comfort working autonomously, with ambiguity and confidential information</li>
+<li>Clear communication with executives, legal and corporate development teams, and engineers at acquired companies</li>
+</ul>
+<h2>Strong candidates may also have</h2>
+<ul>
+<li>Prior M&amp;A, carve-out, or company-to-company migration experience</li>
+<li>Experience across the full stack: endpoints, systems, applications, and infrastructure</li>
+<li>Hands-on experience managing a device fleet or running an MDM</li>
+<li>Experience working in or alongside a security team</li>
+<li>A record of building tooling that replaces manual IT work</li>
+<li>Using Claude or similar tools as a core part of how you work</li>
+</ul>
+<h2>Representative projects</h2>
+<ul>
+<li>Assess an acquired company's IT environment that nobody here has seen and produce a prioritized integration plan within days</li>
+<li>Design a way to size integration effort and risk for a company of any shape or size</li>
+<li>Automate bringing acquired people and devices onto Anthropic's identity and device management</li>
+<li>Write the IT risk memo for a live deal and present it to Corporate Development and Security leadership</li>
+</ul>
+<p>Deadline to apply: None. Applications will be received on a rolling basis.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$325,000</span><span class=""divider"">&mdash;</span><span>$360,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5450479008,,325000,360000,USD,yearly,false,false,30,published,2026-10-13,
+"Enterprise Account Executive, Auth0",fulltime,Okta,,,onsite,"San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>The Auth0 Sales Team</p>
+<p>Auth0 supports Okta’s vision of freeing anyone to safely use any technology by providing a secure, highly available, enterprise-grade platform that secures billions of log-ins every year for Consumer and SaaS applications. As an Enterprise Account Executive, Auth0, you will drive territory growth through both net new logos and cultivating relationships to develop and grow existing Auth0 customers. With the support of your Okta ecosystem, your focus will be on consistent results and an unwavering commitment to our customers.</p>
+<p>The successful candidate is a highly motivated, self-driven, and senior sales executive who is passionate about winning key new logos, about engineering and product technology and about driving protection against the biggest identity threats.&nbsp;</p>
+<p>As an Auth0 Account Executive, you will be working with Japan Auth0 resellers and distributors, focused on providing value to Japan's most mature Product Development teams (Engineering, Product, Security and Architecture). You will continually drive territory growth primarily through net new logos acquisition as well as through cultivating relationships to develop and grow existing Auth0 customers.</p>
+<p>What you’ll be doing:&nbsp;</p>
+<ul>
+<li>Build a plan to guide your long-term approach to net new logo pipeline generation&nbsp;</li>
+<li>Consistently deliver revenue targets to support YoY territory growth&nbsp;</li>
+<li>Identify, develop and execute account strategies to generate pipeline, drive sales opportunities and deliver repeatable and predictable bookings</li>
+<li>Identify, target and gain access to appropriate leaders in prospect accounts, building and cultivating your network of decision makers&nbsp;</li>
+<li>Demonstrable skills in creating compelling artifacts, documents and presentations to convey ideas</li>
+<li>Highly experienced in Executive Stakeholder alignment and running Quarterly Business Reviews&nbsp;&nbsp;</li>
+<li>Scope, negotiate and close agreements to meet and exceed revenue quota targets&nbsp;</li>
+<li>Holistically embrace, access, and utilize partners to identify and open opportunities&nbsp;</li>
+<li>Build and nurture effective working partnerships within your Okta ecosystem (xDRs, Partners, Presales, Customer First, etc) - Proven track record of partnering with key SIs and AWS.</li>
+<li>Travel as necessary to build and cultivate customer and prospect relationships</li>
+</ul>
+<p>What you’ll bring to the role:</p>
+<ul>
+<li>8+ years success in growing revenue for sophisticated, complex enterprise SaaS products</li>
+<li>Ability to evangelize, educate and create demand within the Product, Digital and Engineering organizations, with a strong track record of pitching and closing to Product, Engineering, and Architecture decision makers.</li>
+<li>Deep technical discovery skills that resonate with the developer community (you must have a strong grasp of product development lifecycle, devops, engineering terminology, product management)</li>
+<li>Strong technical acumen with proven ability to connect a technical sale to a companies’ business and transformation outcomes</li>
+<li>Outstanding communication and presentation skills with audiences of all levels (both Practitioners and Executives) and all technical aptitudes, with attention to detail.</li>
+<li>Prior experience working with Engineering, Product and Digital Transformation Initiatives</li>
+<li>Fluent Japanese&nbsp;</li>
+<li>Confident and self driven with the humility required to successfully work in teams</li>
+<li>Proven record of out of the box thinking to open up new logos and win transformative opportunities.</li>
+<li>Expertise using a Sales Framework such as MEDDPICC, Challenger or Sandler (we use MEDDPICC)</li>
+<li>Consistently high-level energy, rigor and accuracy with forecasting and opportunity hygiene management</li>
+</ul>
+<p>Okta is an Equal Opportunity Employer.</p>
+<p>P24243_3577860</p><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8269057?gh_jid=8269057,,,,,,false,false,30,published,2026-10-13,
+Per Diem Primary Care Nurse Practitioner or Physician Assistant (Casual Employee),fulltime,One Medical,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><div>
+<p><strong>About Us</strong></p>
+</div>
+<div>
+<p>One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office. We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to employers and health networks. Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common illnesses and mental health concerns have been delighting people for the past fifteen years.</p>
+<p>In February 2023 we marked a milestone when One Medical joined Amazon. Together, we look to deliver exceptional health care to more consumers, employers, care team members, and health networks to achieve better health outcomes. As we continue to grow and seek to impact more lives, we’re building a diverse, driven and empathetic team, while working hard to cultivate an environment where everyone can thrive.</p>
+</div></div><p><strong>Employment type:</strong></p>
+<ul>
+<li>Per diem, hourly clinician role</li>
+<li>Considered Casual employment</li>
+<li>8-23 patient care hours per week</li>
+</ul>
+<p><strong>What you'll be working on:</strong></p>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Seeing patients with a broad array of patient needs; conducting a mix of acute, chronic, and well visits (not a panel-building role)</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Treating patients in-office as well as conducting occasional tele-health visits</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Ongoing collaboration with in-office teammates via daily huddles, as well as with virtual clinical teams&nbsp;</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Utilization of your specific clinical training and opportunities to perform in-office procedures&nbsp;</span></li>
+<li style=""font-weight: 400;"">Willing to obtain additional state licensure and credentialing for One Medical virtual primary care in additional states</li>
+</ul>
+<p><span style=""font-weight: 400;"">&nbsp;</span><strong>One Medical clinicians also demonstrate:</strong></p>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">A passion for human-centered primary care&nbsp;</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">The ability to successfully communicate with and provide care to individuals of all backgrounds&nbsp;&nbsp;&nbsp;</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">The ability to effectively use technology to deliver high quality care</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Clinical proficiency in evidence-based primary care</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">The desire to be an integral part of a team dedicated to changing healthcare delivery</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">An openness to feedback and reflection to gain productive insight into strengths and weaknesses</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">The ability to confidently navigate uncertain situations with both patients and colleagues</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Readiness to adapt personal and interpersonal behavior to meet the needs of our patients</span></li>
+</ul>
+<p><strong>Education, licenses, and experiences required for this role:</strong></p>
+<ul>
+<li><span style=""font-weight: 400;"">Completed an accredited NP or PA program with a national certification&nbsp;</span></li>
+<li><span style=""font-weight: 400;"">In the past 5 years, practiced as an Advanced Practitioner for at least:&nbsp;</span>
+<ul>
+<li><span style=""font-weight: 400;"">2 years in an outpatient primary care setting, OR </span></li>
+<li><span style=""font-weight: 400;"">1 year in an outpatient primary care setting, coupled with either a 1 year primary care fellowship or 1+ year in an urgent care setting</span></li>
+</ul>
+</li>
+<li><span style=""font-weight: 400;"">State licensed in CA, obtained by your One Medical start date</span></li>
+</ul>
+<p><strong>Benefits&nbsp;</strong></p>
+<ul>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Malpractice Insurance - Malpractice fees to insure your practice at One Medical is covered 100%</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">UpToDate Subscription - An evidence-based clinical research tool</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">One Medical Issued laptop (to allow for secure access to our EHR)</span></li>
+<li style=""font-weight: 400;""><span style=""font-weight: 400;"">Sick Time PTO eligible in accordance with CA and local requirements</span></li>
+</ul>
+<p><span style=""font-weight: 400;"">This is an hourly role based in San Francisco, CA area offices.</span></p>
+<p><span style=""font-weight: 400;"">One Medical is committed to fair and equitable compensation practices.</span></p>
+<p><span style=""font-weight: 400;"">The hourly rate for this role is $96.00. Final determination of starting pay may vary based on factors such as practice experience and patient care schedule. Additional pay may be determined for those candidates that exceed these specified qualifications and requirements. The total compensation package for this position may also include benefits. For more information, visit</span><a href=""https://www.onemedical.com/careers/""><span style=""font-weight: 400;""> </span><span style=""font-weight: 400;"">https://www.onemedical.com/careers/</span></a></p><div class=""content-conclusion""><p><strong>One Medical offers a robust benefits package designed to aid your health and wellness.&nbsp; All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of hire:</strong></p>
+<p>Taking care of you today</p>
+<ul>
+<li>Paid sabbatical for every five years of service</li>
+<li>Free One Medical memberships for yourself, your friends and family</li>
+<li>Employee Assistance Program - Free confidential services for team members who need help with stress, anxiety, financial planning, and legal issues</li>
+<li>Competitive Medical, Dental and Vision plans</li>
+<li>Pre-Tax commuter benefits</li>
+<li>PTO cash outs - Option to cash out up to 40 accrued hours per year</li>
+</ul>
+<p>Protecting your future for you and your family</p>
+<ul>
+<li>401K match</li>
+<li>Credit towards emergency childcare</li>
+<li>Company paid maternity and paternity leave</li>
+<li>Paid Life Insurance - One Medical pays 100% of the cost of Basic Life Insurance</li>
+<li>Disability insurance - One Medical pays 100% of the cost of Short Term and Long Term Disability Insurance</li>
+</ul>
+<p><strong>In addition to the comprehensive benefits package outlined above, practicing clinicians also receive</strong></p>
+<ul>
+<li>Malpractice Insurance - Malpractice fees to insure your practice at One Medical is covered 100%.</li>
+<li>UpToDate Subscription - An evidence-based clinical research tool</li>
+<li>Continuing Medical Education (CME) - Receive an annual stipend for continuing medical education</li>
+<li>Rounds - Providers end patient care one hour early each week to participate in this shared learning experience</li>
+<li>Discounted rate to attend One Medical’s Annual REAL primary care conference</li>
+</ul>
+<hr>
+<p>One Medical is an equal opportunity employer, and we encourage qualified applicants of every background, ability, and life experience to contact us about appropriate employment opportunities.</p>
+<p>One Medical participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.&nbsp; Please refer to the <a href=""https://www.e-verify.gov/sites/default/files/everify/posters/EVerifyParticipationPoster.pdf"" target=""_blank"">E-Verification Poster</a> and <a href=""https://www.e-verify.gov/sites/default/files/everify/posters/IER_RightToWorkPoster%20Eng_Es.pdf"" target=""_blank"">Right to Work Poster</a> for additional information.</p>
+<p>Your work schedule could be subject to change based on business direction at any time.</p></div>",http://www.onemedical.com/careers/all-departments/8275849?gh_jid=8275849,,,,,,false,false,30,published,2026-10-13,
+"Staff Recruiter, Design & Specialized Tech",fulltime,"Gusto, Inc.",,,hybrid,"San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><p><strong>About the Role:</strong></p>
+<p>Our designers are builders, and the direction the business is heading has elevated the bar for who we are and who we hire. This role brings in that builder-minded design talent across Product Design, Design Systems, Content Design, UX Research, Service Design, Brand Studio and Creative, and Design Operations. We're looking for a Staff Design Recruiter who brings the versatility and eagerness to flex into Product Management, Data, or other technical hiring areas.</p>
+<p>What will make you successful in this role:&nbsp;</p>
+<p><strong>You’ve recruited designers as your specialty. </strong>You are comfortable talking craft with senior design leaders, and you already have a network and presence in the design community.</p>
+<p><strong>You’re an AI-fluent talent advisor.</strong> You leverage AI to shape search strategy, surface the market truth, and push back with evidence while balancing the true needs of the business. You don't just use AI, you build the agents and skills that carry that advisory judgment to the whole team, so everyone moves further together.</p>
+<p><strong>You’re always on.</strong> To you, talent acquisition and relationship management are one and the same. You consistently find bar raisers and nurture relationships long before there's an open requisition.</p>
+<p>&nbsp;</p>
+<p><strong>About the Team:</strong></p>
+<p>SpecTech is the ""specialized tech"" recruiting team inside Gusto's Invite (talent acquisition) org. We hire builders who are responsible for Gusto's product, particularly Designers, Product Managers and Data professionals.</p>
+<p>We don't just fill requisitions. We're talent advisors who partner closely with hiring leaders on requisition-based searches, work sourcing-first, and are data driven. We move fast, default to warmth, and hold ourselves to a high bar on candidate experience because we believe that how someone is treated in our process is part of the Gusto product experience.&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>Here’s what you’ll do day-to-day:</strong></p>
+<ul>
+<li><strong>Recruiting end to end.</strong> You run specialized, req-based searches from pre-search strategy through offer acceptance, across levels and craft areas. You uphold a high bar for recruiting craft.&nbsp;</li>
+<li><strong>Talent advisory.</strong> You run tailored outbound and build bar-raiser pipelines from the start, mapping the market as you go. You turn what you learn into calibration sessions, data-backed recommendations, and clear trade-offs on factors like level, location, and comp, so hiring leaders can make informed decisions.</li>
+<li><strong>Work cross-functionally to achieve the goal.</strong> You build working relationships across Compensation, People Partners, Executive Operations and Candidate Experience and you know who to pull in and when, so work doesn't sit waiting.</li>
+<li><strong>Guide candidates through an experience that resonates.</strong> High touch, honest, and caring, held to real SLAs, so people leave feeling seen, heard, and cared for, whether or not they get an offer.</li>
+<li><strong>Build with AI, not just use it.</strong> You leverage AI to give yourself superpowers across top-of-funnel sourcing, market analysis, and the entire interview process, so your human touch lands where it matters most. You build new AI-enabled approaches, test new tools, and share what works to amplify the whole team’s impact.&nbsp;</li>
+<li><strong>Flex into other technical searches when priorities shift. </strong>Hiring for design is home base, but you pick up specialized Product Management, Data, or other technical searches when the business needs the coverage.</li>
+<li><strong>Build an in-market design community in San Francisco.</strong> You bring designers together in person, showing up at and hosting local events, so Gusto is a name the SF design scene knows and your pipeline grows from real relationships, not cold lists.</li>
+</ul>
+<p><em>What might make this challenging, </em><strong><em>and worth it?&nbsp;</em></strong></p>
+<p>Design and specialized tech hiring at this level is competitive, with a high hiring bar, and we’re a lean team covering a wide surface area. The real challenge is the balance we aim to maintain: hiring for today’s needs, nurturing relationships for the future, and pairing operational rigor with the human judgment that keeps quality high even as you lean on AI.</p>
+<p>What makes it worth it is you get to own the craft and partner with some of the best leaders around, working on the most critical roles that directly impact Gusto’s growth. You do it alongside a team that genuinely cares about each other, great people who love the work and have fun doing it. If owning the end-to-end search, strategy and execution is the part that energizes you, this is exactly where you want to be.</p>
+<p>&nbsp;</p>
+<p><strong>Here’s what we're looking for:</strong></p>
+<ul>
+<li><strong>Full-cycle recruiting depth.</strong> Typically 8+ years across specialized tech, including meaningful time specializing in design recruiting.</li>
+<li><strong>Data fluency.</strong> You read, research, and interpret data across multiple tools, turning it into a clear next move in a search and a compelling narrative for hiring partners. It's also how you prioritize a full requisition load and catch bottlenecks before they become problems.</li>
+<li><strong>Sourcing as a craft.</strong> You know what great talent looks like, across all backgrounds and walks of life, where to find it, and how to assess it, with a knack for spotting bar raisers and building always-on pipelines.</li>
+<li><strong>Cross-functional partnership.</strong> A proven ability to work across Compensation, People Partners, Executive Ops, and Finance to keep hires moving.&nbsp;</li>
+<li><strong>Executive presence.</strong> A history of partnering with senior leaders, and the ability to walk into a room, read the audience, and speak with credibility.</li>
+<li><strong>Bias for action and resilience.</strong> You move things forward and stay steady when a search gets hard.</li>
+</ul>
+<p><strong>Compensation:</strong> Our cash compensation range for this role is $168,000 to $190,000 for the San Francisco Bay Area. Final offers are determined by candidate location, experience, and expertise, and may vary from the range above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8275441,,,,,,false,false,30,published,2026-10-12,
+"Technical Solutions Consultant, Crypto",fulltime,Stripe,,,onsite,"New York, San Francisco",,"<h2>Who we are</h2>
+<h3>About Stripe</h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>
+<h3>About the team</h3>
+<p>Technical Solutions Consultants are responsible for the technical relationship of Stripe Crypto's largest and most complex users. We lead cross-functional efforts across Engineering, Product, and go-to-market teams—balancing our users' business needs with technical constraints—and act as trusted partners and consultants who help businesses deliver more value to their customers, optimize their technical operations, and accelerate their global growth with Stripe.</p>
+<h2>What you'll do</h2>
+<p>As a Technical Solutions Consultant for Crypto, you will own the technical relationship for Stripe's most strategic crypto-native users: high-growth companies building on Stripe's crypto and stablecoin products, including Bridge and Privy. You will be the technical expert your accounts trust and rely on—developing deep relationships with their key stakeholders, mobilizing cross-functional teams across Stripe to resolve their most complex technical challenges, and proactively identifying opportunities that help them succeed and scale.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Serve as the primary technical point of contact and trusted advisor for a set of strategic crypto accounts; build durable relationships with their Engineering, Payments Operations, and Product stakeholders.</li>
+<li>Lead complex technical troubleshooting and incident response for assigned accounts; own communications and remediation until resolution, collaborating with Product, Support, and Engineering when needed.</li>
+<li>Partner closely with GTM and other user-facing teams to deliver a coordinated experience across your accounts, pairing technical ownership with commercial strategy.</li>
+<li>Translate customer and developer needs into actionable product feedback: aggregate patterns across accounts, size the business impact, surface it to Product and Engineering, and follow through to completion.</li>
+<li>Develop and maintain account-specific operational runbooks, escalation paths, and success metrics (uptime, latency, transaction throughput, settlement timelines).</li>
+<li>Proactively review your accounts' implementations to identify improvements and surface potential issues—across areas like performance, reliability, and compliance workflows—before they impact the user's experience, and flag growth opportunities to partner teams.</li>
+<li>Deliver regular business and technical reviews with customers (quarterly reviews, post-mortems, roadmap previews) and drive action items to closure.</li>
+<li>Create and maintain user-facing technical documentation, sample code, and troubleshooting guides that reduce friction and enable self-service.</li>
+<li>Lead cross-functional projects and process improvements that reduce operational friction, improve SLAs, and scale TSC coverage and effectiveness.</li>
+</ul>
+<h2>Who you are</h2>
+<p>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3>Minimum requirements</h3>
+<ul>
+<li>5+ years in enterprise-level, client-facing technical roles such as Technical Account Management, Technical Solutions Consulting, or Solutions Engineering.</li>
+<li>Strong experience with RESTful APIs and webhooks, and the ability to explain API concepts, integration patterns, and troubleshooting steps to both technical and non-technical stakeholders.</li>
+<li>Working familiarity with stablecoins and blockchain fundamentals, including chains, wallets, on-chain transaction lifecycle, and on/off-ramps, with genuine enthusiasm for going deeper.</li>
+<li>Strong technical troubleshooting skills and demonstrated experience partnering with engineering teams to resolve production incidents.</li>
+<li>Excellent written and verbal communication and stakeholder management. You can hold both business-level and deeply technical conversations, and influence cross-functional teams.</li>
+<li>Experience owning complex projects across multiple teams, including timelines, dependencies, and deliverables.</li>
+<li>Comfort operating in a fast-moving, ambiguous environment and prioritizing between reactive and proactive account work.<br><br></li>
+</ul>
+<h3>Preferred qualifications</h3>
+<ul>
+<li>Hands-on experience implementing crypto, stablecoin, or blockchain systems, including blockchain APIs and integrating digital assets with traditional financial systems.</li>
+<li>Background in payments, fintech, or cross-border money movement, including how traditional rails and stablecoin rails interoperate.</li>
+<li>Comfort with observability tooling for diagnosing production issues, such as Datadog or a comparable platform for log search, dashboards, monitors, and distributed traces.</li>
+<li>Experience with tools like Postman and cURL, light scripting in Python or Node.js, basic SQL, and AI coding agents for debugging and root-cause investigation.</li>
+<li>An operations-savvy mindset, with a track record of removing process friction and replacing one-off workarounds with scalable processes.</li>
+<li>Strong product sense and comfort translating customer business objectives into technical implementations and product feedback.</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8275366,,,,,,false,false,30,published,2026-10-12,
+"Director, M&A People Strategy & Integration",fulltime,Okta,,,onsite,"San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>We are looking for a strategic, hands-on <strong>Director, M&amp;A People Strategy &amp; Integration</strong> to lead the human capital lifecycle for our deal pipeline. In this high-impact individual contributor role, you will design and execute due diligence and post-merger integration strategies centered on talent, organizational design, compensation, and cultural alignment.</p>
+<p>You will serve as the primary human resources quarterback during transactions, partnering closely with internal People team functional leads (Talent Acquisition, Total Rewards, People Operations) and collaborating with Corporate Development, Legal, Finance, and IT to ensure seamless operational continuity, compliance, and employee experience from announcement through post-close integration.</p>
+<p><strong>Key Responsibilities</strong></p>
+<p>People Due Diligence &amp; Risk Assessment</p>
+<ul>
+<li><strong>Diligence Execution:</strong> Lead HR and talent due diligence across target organizations, analyzing organizational structures, total rewards programs, workforce demographics, employment contracts, and labor compliance risks.</li>
+<li><strong>Talent &amp; Cultural Assessment:</strong> Evaluate key talent retention risks, leadership team capabilities, organizational design, critical skills gaps, and cultural alignment to inform valuation, deal terms, and integration strategies.</li>
+<li><strong>Cost &amp; Synergy Modeling:</strong> Partner with Finance to analyze workforce cost structures, including compensation, benefits, harmonization costs, retention packages, severance exposure, and synergy targets.</li>
+</ul>
+<p><strong>Cross-Functional Integration Planning &amp; Execution</strong></p>
+<ul>
+<li><strong>Integration Playbook &amp; Strategy:</strong> Build and maintain scalable People M&amp;A playbooks, defining key deliverables across HR, Legal, Finance, and IT for Day 1 readiness and First 100 Days goals.</li>
+<li><strong>Legal &amp; Compliance Alignment:</strong> Partner with Legal to manage employment contract transfers, equity roll-overs, restrictive covenants, immigration/visa transfers, works council/labor relations requirements, and employment law compliance.</li>
+<li><strong>People Ops &amp; Systems Transition (with TD&amp;I &amp; Finance):</strong> Collaborate with TD&amp;I and People Ops to manage HR Information System (HRIS) migrations, identity/access management transitions, payroll cutovers, and benefit vendor consolidations.</li>
+<li><strong>Total Rewards Harmonization:</strong> Partner with Total Rewards to design side-by-side benefit maps, compensation alignment structures, equity conversions, and stay/retention bonus programs for acquired employees.</li>
+</ul>
+<p><strong>Employee Experience &amp; Change Management</strong></p>
+<ul>
+<li><strong>Change &amp; Communications:</strong> Partner with Internal Comms and Legal to design Day 1 announcement communications, offer letter rollouts, onboarding experiences, and executive town halls.</li>
+<li><strong>Retention Strategy:</strong> Track, monitor, and support key talent post-close, driving initiatives that preserve company culture and minimize unwanted attrition.</li>
+</ul>
+<p><strong>Stretch Opportunities &amp; Total Rewards Impact: M&amp;A activity naturally ebbs and flows. During lower deal volume periods, you will drive and project-manage strategic, high-visibility initiatives across the broader Total Rewards organization.&nbsp;</strong></p>
+<p><strong>Qualifications &amp; Requirements</strong></p>
+<ul>
+<li><strong>Experience:</strong> 7–10+ years in M&amp;A HR and Talent strategy, People Integration, or M&amp;A Human Capital consulting (Big 4 / strategic advisory), with end-to-end deal lifecycle management.</li>
+<li><strong>Cross-Functional Expertise:</strong> Proven ability to drive joint workstreams with Legal, Finance/Payroll, IT, and HR functional leads without direct line management authority.</li>
+<li><strong>Technical HR Acumen:</strong> Strong fluency in global/domestic employment law fundamentals, compensation/benefits harmonization, equity compensation, and HRIS systems migrations.</li>
+<li><strong>Data-Driven Analysis:</strong> Solid skills in workforce data modeling, salary/benefit side-by-side mapping, and workforce financial synthesis.</li>
+<li><strong>Education:</strong> Bachelor’s degree in Human Resources, Business Administration, Organizational Development, or related field; Master's or SPHR/SHRM-SCP certification preferred.</li>
+</ul>
+<p><strong>Key Competencies</strong></p>
+<ul>
+<li><strong>Cross-Functional Leadership:</strong> Adept at aligning disparate stakeholder priorities across Legal, Finance, IT, and HR teams toward tight deal deadlines.</li>
+<li><strong>Proactive ""Driver"" Skillset:</strong> High-agency operator with a strong bias for action; proven ability to take full ownership of deal outcomes, push cross-functional workstreams forward, hold partners accountable to tight deal timelines, and solve complex roadblocks with urgency.&nbsp;</li>
+<li><strong>Structured Problem-Solving:</strong> Ability to bring structure, playbooks, and clarity to ambiguous, rapidly moving transaction environments.</li>
+<li><strong>Empathy &amp; Discretion:</strong> High emotional intelligence, discretion, and tact when handling sensitive employee information and high-stress organizational changes.</li>
+</ul>
+<p>P22161_3580310</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The annual base salary range for this position for candidates located in the San Francisco Bay area is between:  </div><div class=""pay-range""><span>$219,000</span><span class=""divider"">&mdash;</span><span>$301,000 USD</span></div></div><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: </span><a href=""https://rewards.okta.com/us""><span style=""font-weight: 400;"">https://rewards.okta.com/us</span></a><span style=""font-weight: 400;"">.&nbsp;&nbsp;&nbsp;<br></span></p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$270,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8275271?gh_jid=8275271,,219000,301000,USD,yearly,false,false,30,published,2026-10-12,
+"Account Executive, Platforms (Grower)",fulltime,Stripe,,,remote,"US-SF, US-NY, US-Remote, Chicago",United States,"<div><strong>About Stripe</strong><br>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</div>
+<div><br><strong>About the team</strong><br>The Platform Velocity Sales team works with B2B Software Platforms to help them facilitate payments for their customers using our Stripe Connect product. Software Platforms, also known as B2B Indirect, are software platform businesses who serve other businesses. You will work with the next wave of startup platforms already using Stripe.<br>As a key member of the Stripe Platforms team, you will manage and elevate relationships with a named account list while identifying new growth opportunities and ways Stripe can exceed expectations.<br>If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!</div>
+<div><br><strong>What you’ll do</strong><br>As an Account Executive (Existing Business), you will create partnerships between Stripe and the most innovative and fastest-growing software platforms in the world by helping them to understand how Stripe’s online commerce infrastructure can make payments a competitive advantage for their businesses.</div>
+<div>&nbsp;</div>
+<div><strong>Responsibilities</strong></div>
+<ul>
+<li>Directly manage and cultivate a named account list while crafting comprehensive account plans aimed at winning and expanding business with upper middle market and enterprise companies.</li>
+<li>Build and sustain key relationships with C-level executives, ensuring the orchestration of appropriate executive touchpoints.</li>
+<li>Contribute to the development of our platform partnership strategy by establishing repeatable processes and scalable engagement models.</li>
+<li>Develop outbound strategies to create and nurture new business opportunities.</li>
+<li>Own the complete sales cycle, from lead generation to closing sales with upper middle market and enterprise clients.</li>
+<li>Coordinate and support the implementation of sold platforms and facilitate their effective utilization of Stripe products.</li>
+<li>Foster relationships with executive stakeholders at both new and existing clients.</li>
+<li>Collaborate with leaders across various functions (such as Engineering, Product, and Finance) to conduct complex product workshops and financial analyses.</li>
+<li>Lead and contribute to team initiatives aimed at developing and refining our sales process.</li>
+<li>Engage with Product and Engineering teams to shape and drive product strategy.</li>
+</ul>
+<div><strong>Who you are</strong><br>You are an adept salesperson and relationship manager capable of engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with Startup, SMB, and Mid-Market companies. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You are used to building value in competitive situations and enjoy working on products that require deep product understanding combined with technical knowledge. You are naturally analytical and enjoy digging into business models and helping customers quantify their investment decisions. You get excited about prospecting and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building – you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets.<br>If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!</div>
+<div><br><strong>Minimum Requirements</strong></div>
+<ul>
+<li>A minimum of 3-6 years of sales or prospecting experience, ideally within a technology company, showcasing a consistent record of top performance.</li>
+<li>Directly manage and nurture a named account list and develop account plans for winning and expanding business with upper middle market and enterprise companies.</li>
+<li>Build and maintain key relationships with C-level executives while orchestrating the right executive touch points as well.</li>
+<li>Contribute to shaping our platform partnership strategy and building repeatable processes and scaled engagement models.</li>
+<li>Develop outbound strategies to create and nurture opportunities.</li>
+<li>Own the full sales cycle from lead to close for upper middle market and enterprise companies.</li>
+<li>Develop relationships with executive stakeholders at new and existing clients.</li>
+<li>Work with company leaders from multiple functions (e.g., Engineering, Product, and Finance) to lead complex product workshops and financial analyses.</li>
+<li>Lead and contribute to team projects to develop and refine our sales process.</li>
+<li>Engage with Product and Engineering teams to help drive product strategy.</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8274920,,,,,,false,false,30,published,2026-10-12,
+Accounting Data & Technology Manager,fulltime,Databricks,,,onsite,"Mountain View, California; San Francisco, California",,"<p data-pm-slice=""1 1 []"">GAQ327R291</p>
+<p data-renderer-start-pos=""2729""><span style=""font-size: 14pt;""><strong>Accounting Data &amp; Technology Manager</strong></span></p>
+<h2><span style=""font-size: 12pt;""><strong>About the Role</strong></span></h2>
+<p>We are building a finance function that stays ahead of the curve — leveraging AI, automation, and modern tooling to operate at the pace Databricks demands. We are seeking an Accounting Data &amp; Technology Manager to join our Global Accounting team and serve as the architect of the redesign of our accounting processes by building automation solutions and managing data pipelines that power our global accounting organization. You will serve as the accounting team's S/4HANA expert — the person who ensures our in-flight SAP implementation reflects best practice rather than a lift-and-shift of how we operate in NetSuite today.</p>
+<p>You will be responsible for bridging the gap between our team's subject matter experts, our technology solutions, and the business data needed to support accounting operations. In addition to SAP ownership, this role will build purposeful, reliable solutions on top of the Databricks platform and Finance Datalake to accelerate global accounting operations.</p>
+<p>During the SAP implementation, you will work alongside our system integrator to challenge design decisions, identify where SAP's native capabilities can replace manual workarounds, and ensure the accounting team is building on the right foundation from day one.&nbsp;</p>
+<p>Post go-live, the role transitions to continuous improvement — owning automation opportunities, streamlining close processes as SAP capabilities evolve, and ensuring Databricks is getting progressively more value out of the platform over time rather than running it as a static system.&nbsp;</p>
+<p>This is a rare opportunity to shape a major ERP platform from day one at one of the world's fastest-growing technology companies, with the autonomy to define how SAP works for accounting at Databricks — and how it connects to the most advanced data and AI platform in the market.</p>
+<h2><span style=""font-size: 12pt;""><strong>What You'll Do</strong></span></h2>
+<h3><strong>SAP Implementation Governance (Near-Term)</strong></h3>
+<ul>
+<li>Work alongside our system integrator as the accounting team's internal SAP S/4HANA subject matter expert throughout the implementation program.</li>
+<li>Challenge design decisions and configuration choices — ensuring they reflect SAP best practice rather than replicating current-state NetSuite processes.</li>
+<li>Identify where SAP's native capabilities (standard workflows, automated postings, embedded analytics, Fiori apps) can replace manual workarounds and custom development.</li>
+<li>Own the accounting team's requirements, testing, and sign-off for SAP configuration across core FICO areas — general ledger, accounts payable, accounts receivable, fixed assets, and close management.</li>
+<li>Partner with our system integrator, IT and Finance Transformation to ensure data migration, chart of accounts design, and master data governance meet accounting's needs.</li>
+</ul>
+<h3><strong>Continuous Improvement &amp; Optimization (Post Go-Live)</strong></h3>
+<ul>
+<li>Own the SAP continuous improvement roadmap for accounting — identifying automation opportunities, process simplifications, and new SAP capabilities as they are released.</li>
+<li>Streamline close processes within SAP — driving adoption of native automation, reducing cycle time, eliminating manual steps, and improving data quality with each close cycle.</li>
+<li>Monitor system performance and proactively address configuration issues, data quality gaps, and process bottlenecks.</li>
+</ul>
+<ul>
+<li>Collaborate with Tax, Treasury, FP&amp;A, Accounts Payable, Revenue, and Procurement to ensure SAP configuration supports end-to-end finance processes — not just accounting in isolation.</li>
+<li>Ensure SOX-relevant system controls (automated, access and change management controls) within SAP are properly configured, documented, and operating effectively.</li>
+</ul>
+<h3><strong>SAP × Databricks Platform Integration</strong></h3>
+<ul>
+<li>Own the design and governance of how SAP accounting data flows into the Databricks Data Intelligence Platform — ensuring clean, timely, and well-structured data for financial reporting, analytics, and AI use cases.</li>
+<li>Partner with Data Engineering and Finance Systems to define the SAP-to-Databricks integration architecture — including extraction patterns, data models, and refresh cadences that support close timelines and ad-hoc analysis.</li>
+<li>Identify opportunities to leverage Databricks' AI and automation capabilities on top of SAP data — such as anomaly detection on journal entries, predictive accruals, automated reconciliation matching, and natural-language reporting via Genie.</li>
+<li>Serve as the accounting team's voice in shaping how Databricks' own platform is used for internal finance operations — ensuring the company is a best-practice reference customer for its own technology.</li>
+</ul>
+<h2><span style=""font-size: 12pt;""><strong>What We're Looking For</strong></span></h2>
+<h3><strong>Required Qualifications</strong></h3>
+<ul>
+<li>8+ years of progressive experience in accounting systems, ERP administration, or finance technology — with deep, hands-on SAP S/4HANA FICO experience.</li>
+<li>Demonstrated expertise in SAP S/4HANA configuration across core accounting areas: general ledger, accounts payable, accounts receivable, fixed assets, and financial close and consolidation.</li>
+<li>Experience participating in or leading at least one full-cycle SAP S/4HANA implementation — ideally on the business/functional side rather than purely technical.</li>
+<li>Strong understanding of accounting close processes, U.S. GAAP, and how ERP configuration decisions impact financial reporting.</li>
+<li>Experience with SAP master data governance, chart of accounts design, and configuration documentation.</li>
+<li>SOX experience — understanding how system controls, access management, and segregation of duties operate within SAP.</li>
+<li>Ability to translate between accounting business requirements and SAP technical configuration — comfortable working with both accountants and technical consultants.</li>
+<li>Strong communication skills — able to articulate system design trade-offs to senior finance leadership clearly and concisely.</li>
+<li>High ownership, attention to detail, and the ability to work independently without constant direction.</li>
+</ul>
+<h3><strong>Preferred Qualifications</strong></h3>
+<ul>
+<li>SAP S/4HANA certification (e.g., SAP Certified Application Associate — Financial Accounting).</li>
+<li>Experience with SAP Central Finance, SAP Analytics Cloud, or SAP BTP.</li>
+<li>CPA, CA, or equivalent professional accounting certification.</li>
+<li>Experience working at a high-growth technology or SaaS company.</li>
+<li>Prior experience working on SAP implementations.</li>
+<li>Familiarity with NetSuite (helpful for understanding the current-state processes being migrated).</li>
+<li>Experience with Databricks or other data platforms.</li>
+<li>Public accounting experience (Big 4 or equivalent).</li>
+</ul>
+<h2><span style=""font-size: 12pt;""><strong>Why This Role</strong></span></h2>
+<ul>
+<li><strong>Shape SAP from day one</strong> — you are not inheriting a legacy system. You will define how SAP works for accounting at Databricks, with the authority to ensure it is built right the first time.</li>
+<li><strong>Challenge, don't just configure</strong> — this role exists specifically to push back on ""that's how we've always done it"" and ensure the implementation reflects what SAP can do, not what NetSuite did.</li>
+<li><strong>Own the platform long-term</strong> — this is not a project role. Post go-live, you will own continuous improvement, automation, and system operations — ensuring Databricks gets progressively more value from SAP over time.</li>
+<li><strong>Build on the Databricks platform </strong>— this is not a typical ERP role. You will define how SAP connects to the most advanced data and AI platform in the market, shaping how accounting data is used for reporting, analytics, and AI-driven automation. Few finance roles anywhere offer this combination.</li>
+<li><strong>Work at the intersection of accounting and technology</strong> — partner with a world-class finance team, a leading SI, and Databricks' own engineering organization to build something exceptional.</li>
+<li><strong>Grow your career</strong> — gain deep exposure to global accounting operations, finance transformation, and enterprise technology at one of the world's fastest-growing companies.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Zone 1 Pay Range</div><div class=""pay-range""><span>$145,700</span><span class=""divider"">&mdash;</span><span>$200,300 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002,,145700,200300,USD,yearly,false,false,30,published,2026-10-12,
+"Field Marketing & Events Manager, Frontier Data",fulltime,Scale AI,,,onsite,"San Francisco, CA",,"<p>As Scale continues to build and develop its field marketing and events program, we are looking for a Field Marketing &amp; Events Manager to support our Frontier Data team in their event and field marketing initiatives. You’ll plan and run a wide range of events, from research conferences to Scale-hosted executive dinners and practitioner meetups, and support our annual flagship conference, the AI Leadership Summit.</p>
+<p>You will join a rapidly growing team with the opportunity to manage and execute events from start to finish, drive lead generation, pipeline growth, and brand awareness, and plan event programming with the largest names in AI.</p>
+<p><strong>What you’ll do</strong></p>
+<ul>
+<li>Execute end-to-end planning and logistics for executive dinners, meetups, happy hours, sponsored research conferences and trade shows, and virtual events.</li>
+<li>Design event programs that support sales goals, pipeline growth, and deal acceleration.</li>
+<li>Support event logistics for our annual flagship conference, the AI Leadership Summit.</li>
+<li>Manage event budgets and relationships with event production firms, contractors, and outside vendors.</li>
+<li>Partner with growth marketing on campaigns and MQL reporting.</li>
+<li>Work cross-functionally with sales and engineering to define event goals, shape content, and deliver against shared KPIs.</li>
+<li>Track event performance, measuring ROI and key metrics in Salesforce.</li>
+<li>Work with external executives and their teams to secure speakers and support their presentation planning.</li>
+</ul>
+<p><strong>What you’ll bring</strong></p>
+<ul>
+<li>5+ years of hands-on experience in event marketing, including vendor management, booth logistics, staffing, and executive participation.</li>
+<li>Experience fully managing and executing events ranging from small, intimate executive-level gatherings to large conferences with 1,000+ attendees.</li>
+<li>Exceptional program management and multitasking skills, with the ability to influence and drive alignment across diverse internal teams and stakeholders.</li>
+<li>Impeccable attention to detail and a proactive approach to troubleshooting.</li>
+<li>Excellent written and verbal communication skills; you’ll be working with senior executives and their teams.</li>
+<li>A strong sense of what white-glove service looks like and the attention to detail to deliver it.</li>
+<li>A collaborative, roll-up-your-sleeves attitude, comfortable working independently and across teams and time zones.</li>
+<li>Ability to travel up to 50%.</li>
+</ul>
+<p><strong>Nice to have</strong></p>
+<ul>
+<li>Experience with HubSpot and Salesforce.</li>
+<li>Experience planning and running&nbsp; executive dinners, VIP experiences, or similar high-touch events.</li>
+<li>Experience in AI, tech, or B2B events.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><em>Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You'll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend.</em></p></div><div class=""title"">Please reference the job posting's subtitle for where this position will be located. For pay transparency purposes, the base salary range for this full-time position in the locations of San Francisco, New York, Seattle is:</div><div class=""pay-range""><span>$128,000</span><span class=""divider"">&mdash;</span><span>$160,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong><em>PLEASE NOTE:&nbsp;</em></strong><em>Our policy requires a 90-day waiting period before reconsidering candidates for the same role. This allows us to ensure a fair and thorough evaluation of all applicants.</em></p>
+<p><strong>About Us:</strong></p>
+<p><em>At Scale, our mission is to develop reliable AI systems for the world's most important decisions. Our products provide the high-quality data and full-stack technologies that power the world's leading models, and help enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, </em><em>Ernst</em><em> </em><em>&amp;</em><em> Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. We are expanding our team to accelerate the development of AI applications.</em></p>
+<p><em>We believe that everyone should be able to bring their whole selves to work, which is why we are proud to be an inclusive and equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability status, gender identity or Veteran status.&nbsp;</em></p>
+<p><em>We are committed to working with and providing reasonable accommodations to applicants with physical and mental disabilities. If you need assistance and/or a reasonable accommodation in the application or recruiting process due to a disability, please contact us at accommodations@scale.com. Please see the United States Department of Labor's </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights poster</em></a><em> for additional information.</em></p>
+<p><em>We comply with the United States Department of Labor's </em><em>Pay Transparency provision</em><em>.&nbsp;</em></p>
+<p><em><strong>PLEASE NOTE: </strong>We collect, retain and use personal data for our professional business purposes, including notifying you of job opportunities that may be of interest and sharing with our affiliates. We limit the personal data we collect to that which we believe is appropriate and necessary to manage applicants’ needs, provide our services, and comply with applicable laws. Any information we collect in connection with your application will be treated in accordance with our internal policies and programs designed to protect personal data. Please see our <a href=""https://scale.com/legal/privacy"" target=""_blank"">privacy policy</a> for additional information.</em></p></div>",https://job-boards.greenhouse.io/scaleai/jobs/4741462005,,128000,160000,USD,yearly,false,false,30,published,2026-10-12,
+"Associate, Finance & Strategy - Marketplace",fulltime,DoorDash USA,,,onsite,"Austin, TX; Chicago, IL; Denver, CO; Los Angeles, LA; New York, NY; San Francisco, CA; Seattle, WA",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h2><strong>About the Team</strong></h2>
+<p>The Finance &amp; Strategy team accelerates the growth of our business by implementing new opportunities and solutions. We partner with teams across the company to improve the profitability, scalability, and defensibility of our business model. We're looking for people who can model the future, and collaborate to help carry projects from conception through execution.</p>
+<h2><strong>About the</strong> Role&nbsp;</h2>
+<p>We are looking for an Associate to join our US Marketplace Finance &amp; Strategy team and help manage the financial performance of our business. You will own the rhythm of P&amp;L reporting, planning, and investment management. You’ll translate performance and strategic decisions into clear, leadership-ready narratives that help us make efficient, data-driven decisions. The role requires judgment, adaptability, and strong partnership with cross-functional teams in a fast-paced, constantly changing environment.</p>
+<h2>You're excited about this opportunity because you will…</h2>
+<ul>
+<li>Track and analyze key financial performance drivers, uncover trends, and be a trusted source of truth for reporting, forecasting, and planning</li>
+<li>Turn complex financial and operational inputs into clear, leadership-ready narratives with actionable recommendations</li>
+<li>Partner with teams across the company to identify gaps to our goals and propose solutions to close them</li>
+<li>Help leadership decide where to invest by evaluating requests and making sure approved investments are reflected accurately in our plans</li>
+<li>Support long-range planning and company forecasting, including analytical approaches to balance growth and profitability over time</li>
+<li>Improve, automate, and scale our reporting and planning processes in a fast-paced, constantly changing environment</li>
+</ul>
+<p>As a Finance &amp; Strategy Associate, you will collaborate day to day with partners in strategy &amp; operations, product, analytics, and finance, and drive financial insights that inform our operational decisions and strategies. This role reports to a Director in our Finance &amp; Strategy organization.</p>
+<h2><strong>We're excited about you because…</strong></h2>
+<ul>
+<li>2-3 years of strategic finance, corporate finance, or investment banking experience in a high-growth technology sector</li>
+<li>Experience working on projects that require cross-functional collaboration and ability to influence partners at all levels within an organization</li>
+<li>Advanced Excel &amp; financial modeling skills.&nbsp; Able to build robust financial models used by teams throughout the company, and to size opportunities and build business cases for pursuing new initiatives</li>
+<li>Strong communication skills, both written and verbal</li>
+<li>Basic SQL proficiency (or willingness to learn).&nbsp; Able to manipulate large data sets, uncover hidden insights in our data, and meaningfully improve our understanding of our business through this process&nbsp;</li>
+</ul>
+<p class=""p1""><strong><br></strong>Applications for this position are accepted on an ongoing basis.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation</strong></span></p>
+<p>The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul></div><div class=""title"">The national base pay range for this position within the United States, including Illinois and Colorado.</div><div class=""pay-range""><span>$87,000</span><span class=""divider"">&mdash;</span><span>$128,000 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br><br></strong></p>
+<p>Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only</p>
+<p>We used Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provided Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023.&nbsp; We resumed using Covey Scout for Inbound again on June 29, 2024, and ceased using Covey Scout for Inbound on April 30, 2026.</p>
+<p>The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here:<strong>&nbsp;<a href=""https://getcovey.com/nyc-local-law-144"">https://getcovey.com/nyc-local-law-144</a>.<br></strong><em>Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at <span class=""_80om1qgj _1e0c1nu9"" data-testid=""smart-link-draggable-inline""><span class=""loader-wrapper""><span class=""hover-card-trigger-wrapper"" data-testid=""hover-card-trigger-wrapper""><a class=""_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1 _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw _1di615s3"" href=""https://careersatdoordash.com/recruitment-scam-awareness"" data-testid=""inline-card-resolved-view""><span class=""_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66"" data-testid=""inline-card-icon-and-title""><span class=""_19itglyw _vchhusvi _r06hglyw"">Recruitment Scam Awareness - DoorDash</span></span></a></span></span></span> .</em></p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/8273992,,87000,128000,USD,yearly,false,false,30,published,2026-10-12,
+"Associate,  DashMart - Supply Chain Profitability Strategy & Operations",fulltime,DoorDash USA,,,onsite,"New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Washington DC; Chicago, IL; Tempe, AZ",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h2><strong>About the Team</strong></h2>
+<p>Our New Verticals Strategy &amp; Operations team is re-inventing the way consumers think about grocery, convenience, alcohol and retail delivery through both our first-party and third-party operations businesses. DashMarts are our first-party offering designed to provide on-demand deliveries by selling household essentials, groceries, brand-name favorites, local favorites and so much more. The end to end DashMart experience is powered through DoorDash. Third-party partnerships enable us to offer on-demand deliveries from both SMB and enterprise merchants across grocery, convenience alcohol and retail storefronts. The merchants own the inventory, we fulfill and deliver them!</p>
+<h2><strong>About the Role</strong></h2>
+<p>We are hiring an Associate to join the DashMart Strategy &amp; Operations organization, focused on reducing supply chain costs to drive profitability. In this role, you will use SQL and AI to analyze data, identify cost benefit opportunities, and design solutions from the ground up. Projects may include cost optimization across inventory and freight. Solutions may be process-driven, working closely with Ops, Supply Chain, Vendor Management, and Category, or product-driven, partnering with Product and Engineering teams to build scalable fixes. You will be goaled directly against a key profitability metric, making this a highly visible role with outsized impact on the bottom line.</p>
+<p>We're looking for someone with strong analytical and problem-solving skills who can think outside the box to uncover non-obvious opportunities and creative solutions. You should bring a high degree of ownership and be comfortable independently driving a project from data analysis through cross-functional execution. This role sits at the intersection of operations, product, and finance, and is critical to DashMart's profitability goals.</p>
+<p>You will report into a Manager within the DashMart team. We operate in a hybrid work model with opportunities for in-person collaboration a few times a year, and all our offices are open should you choose to go in on a more regular basis! All employees that work on DashMart are also expected to spend time understanding the operation on site.&nbsp;</p>
+<h2><strong>You’re excited about this opportunity because you will…</strong></h2>
+<ul>
+<li><strong>Strategize</strong>. You’ll set financial goals for profitability metrics in both the short and long term, and create the playbook to achieve those goals.</li>
+<li><strong>Analyze</strong>. You'll assess financial opportunity and operational impacts of your decisions across the entire business, and iterate based on data.</li>
+<li><strong>Build</strong>. You’ll own the implementation of your strategies end to end, from documenting processes and requirements to measuring the success of the results.</li>
+<li><strong>Scale</strong>. You’ll transform analytical insights into operational experiments that create measurable and scalable improvements to profitability.</li>
+<li><strong>Lead and collaborate</strong>. You’ll influence a cross-functional team including vendor management, supply chain, category management, product, engineering, and finance to solve problems and scale solutions.</li>
+</ul>
+<h2><strong>We’re excited about you because…</strong></h2>
+<ul>
+<li><strong>You have subject matter expertise in </strong>process improvement, data modeling, supply chain, and strong financial and business acumen.</li>
+<li><strong>You’re equally comfortable operating at 10,000 feet and 1 foot. </strong>You don’t hesitate to get in the weeds with SQL and data analysis, but you’re just as comfortable influencing roadmap discussions and strategic priorities.</li>
+<li><strong>You're unafraid of undefined processes.</strong> You are a creative problem solver who’s proficient at defining net new processes. You excel at working with a diverse group of people.</li>
+<li><strong>You’re analytical. </strong>You have a strong analytical background, advanced SQL proficiency, and experience with analytical visualization tooling (Sigma, Mode, Tableau, etc.). You have past experience building SQL queries from scratch and leveraging insights to drive business decisions.</li>
+<li><strong>You are AI native. </strong>You think systematically about where AI can make your work better and have used AI tools like Claude, Cursor, Gemini, etc. to enhance, refine and deepen your workflows.&nbsp;</li>
+<li><strong>You have 1-3+ years of experience.</strong> You've succeeded at expanding businesses (whether in tech, retail, operations, strategy, consulting, banking, or a related experience).</li>
+</ul>
+<p><strong>You have completed your BS/BA Degree ideally in supply chain, business, economics, engineering or a related field.</strong></p>
+<p>We expect this position to be filled by 10-12-2026</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation</strong></span></p>
+<p>The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul></div><div class=""title"">The national base pay range for this position within the United States, including Illinois and Colorado.</div><div class=""pay-range""><span>$74,800</span><span class=""divider"">&mdash;</span><span>$110,000 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br><br></strong></p>
+<p>Notice to Applicants for Jobs Located in NYC or Remote Jobs Associated With Office in NYC Only</p>
+<p>We used Covey as part of our hiring and/or promotional process for jobs in NYC and certain features may qualify it as an AEDT in NYC. As part of the hiring and/or promotion process, we provided Covey with job requirements and candidate submitted applications. We began using Covey Scout for Inbound from August 21, 2023, through December 21, 2023.&nbsp; We resumed using Covey Scout for Inbound again on June 29, 2024, and ceased using Covey Scout for Inbound on April 30, 2026.</p>
+<p>The Covey tool has been reviewed by an independent auditor. Results of the audit may be viewed here:<strong>&nbsp;<a href=""https://getcovey.com/nyc-local-law-144"">https://getcovey.com/nyc-local-law-144</a>.<br></strong><em>Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at <span class=""_80om1qgj _1e0c1nu9"" data-testid=""smart-link-draggable-inline""><span class=""loader-wrapper""><span class=""hover-card-trigger-wrapper"" data-testid=""hover-card-trigger-wrapper""><a class=""_1yt4x7n9 _2rko1ssi _v56415x0 _1e0c1nu9 _16d9qvcn _syaz13af _1rkwglyw _4cvx1w55 _19itia51 _bfhkhp5a _1a3b18uv _4fprglyw _5goinqa1 _9oik18uv _1bnxglyw _jf4cnqa1 _1nrm18uv _c2waglyw _1iohnqa1 _uizt1kdv _nt751r31 _49pcglyw _1hvw1o36 _1372tlke _7ehiw5lj _1j5pglyw _1di615s3"" href=""https://careersatdoordash.com/recruitment-scam-awareness"" data-testid=""inline-card-resolved-view""><span class=""_19itglyw _vchhusvi _r06hglyw _o5721jtm _1nmz9jpi _16d9qvcn _ca0qv77o _u5f31b66 _n3tdv77o _19bv1b66"" data-testid=""inline-card-icon-and-title""><span class=""_19itglyw _vchhusvi _r06hglyw"">Recruitment Scam Awareness - DoorDash</span></span></a></span></span></span> .</em></p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/8273901,,74800,110000,USD,yearly,false,false,30,published,2026-10-12,
+Vendor Admin Lead,fulltime,Anthropic,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
+<p>We are looking for a Vendor Admin Lead to own vendor master data for our global Finance Operations team. Reporting to the Director of Global Accounts Payable, you will be the single point of accountability for who our vendors are and get paid: onboarding, bank-detail verification, supporting documentation vetting, data quality and the controls around all of it. Anthropic's vendor base is growing quickly across the US, Europe and Asia-Pacific, and a clean, verified vendor data is what keeps a fast-growing company scale with the necessary controls.&nbsp;</p>
+<p>This role is deliberately separate from invoice processing and payments. You will control vendor records and bank details; you will not book invoices or move money. That separation is the point of the role, and you will own the SOX controls that enforce it and help design the access model that keeps it that way.</p>
+<p>This is an opportunity to build a vendor-master function from the ground up and leverage process automation with Claude while supporting the team making AI safe.</p>
+<h2><strong>Responsibilities</strong></h2>
+<h3><strong>Supplier onboarding</strong></h3>
+<ul>
+<li>
+<p>Run intake for every new vendor and payee: validate completeness, collect and verify supporting documentation, and enable records in the ERP backbone system against agreed service levels</p>
+</li>
+<li>
+<p>Validate supporting documents; set 1099-reportable and tax flags correctly</p>
+</li>
+<li>
+<p>Confirm third-party risk and restricted-party screening before activation</p>
+</li>
+<li>
+<p>Set up one-time and non-vendor payees with the right record type rather than forcing them through full onboarding</p>
+</li>
+<li>
+<p>Partner with TPRM and IA teams on control requirements and continuous process improvement&nbsp;&nbsp;</p>
+</li>
+<li>
+<p>1099 annual reporting&nbsp;</p>
+</li>
+</ul>
+<h3><strong>Bank details and fraud prevention</strong></h3>
+<ul>
+<li>
+<p>Own every bank-detail setup and change; validate against a bank letter on letterhead or an approved equivalent (void checks,&nbsp; etc.)</p>
+</li>
+<li>
+<p>Run independent callbacks per policy using contact details sourced independently of the request, and record the evidence</p>
+</li>
+<li>
+<p>Validate international bank formats and addresses (IBAN, SWIFT/BIC, ABA, SEPA, BSB, IFSC, Japanese bank/branch codes)</p>
+</li>
+<li>
+<p>Identify and escalate business-email-compromise attempts and other payment-fraud red flags</p>
+</li>
+</ul>
+<h3><strong>Data quality and maintenance</strong></h3>
+<ul>
+<li>
+<p>Maintain vendor structure: parent/child and remit-to relationships, entity and country records, contacts and payment terms</p>
+</li>
+<li>
+<p>Lead vendor consolidation: eliminate duplicate vendors and bank accounts, execute merges and inactivations in batched, logged, reviewed changes</p>
+</li>
+<li>
+<p>Run periodic health reviews for dormant vendors, stale bank letters, missing tax forms and incomplete records; drive 1099 and TIN readiness for year-end</p>
+</li>
+<li>
+<p>Own periodic vendor deactivation campaigns</p>
+</li>
+</ul>
+<h3><strong>Controls and audit</strong></h3>
+<ul>
+<li>
+<p>Own the vendor-master SOX controls as the named control owner: maker-checker on every create and change, change-log review, evidence retained on every record</p>
+</li>
+<li>
+<p>Prepare the periodic review of bank-detail changes paid, and address Internal Audit and external auditor requests</p>
+</li>
+<li>
+<p>Partner with Finance Systems to design and maintain ERP security roles so vendor master, invoicing and payments stay separated</p>
+</li>
+<li>
+<p>Flag any suspicious vendor set-up activity through the appropriate channels</p>
+</li>
+</ul>
+<h3><strong>Process, systems and improvement</strong></h3>
+<ul>
+<li>
+<p>Own vendor-master documentation, intake checklists, requester guidance and service levels</p>
+</li>
+<li>
+<p>Serve as the vendor-data expert through process migrations, including data conversion and post-migration fixes</p>
+</li>
+<li>
+<p>Partner on automation: AI-assisted intake validation, document extraction, bank-format checks and a vendor self-service portal</p>
+</li>
+<li>
+<p>Report monthly on onboarding volume, cycle time, bank changes, exceptions and data quality, and use the data to improve the process</p>
+</li>
+</ul>
+<h2><strong>Minimum qualifications</strong></h2>
+<ul>
+<li>7+ years in vendor master or AP operations with 3+ years of ownership</li>
+<li>
+<p>Owned a vendor master in an ERP end to end — process, controls and data — across multiple entities and countries</p>
+</li>
+<li>
+<p>Hands-on experience verifying bank details and preventing payment fraud: bank letters, independent callbacks, BEC red flags, international bank formats</p>
+</li>
+<li>
+<p>Experience with vendor tax documentation: W-9/W-8 validation, TIN matching, VAT/GST IDs, 1099 flagging</p>
+</li>
+<li>
+<p>Working knowledge of procure-to-pay controls — segregation of duties, maker-checker, change logs, audit evidence — and have performed or owned a SOX control</p>
+</li>
+<li>
+<p>Led a vendor data cleanup, consolidation or ERP migration and can show the outcome</p>
+</li>
+<li>
+<p>The confidence to hold the line with requesters, vendors and senior stakeholders under time pressure while staying clear and helpful</p>
+</li>
+<li>
+<p>Strong Excel or Google Sheets skills with large datasets (dedupe, lookups, reconciliations) and exceptional attention to detail</p>
+</li>
+</ul>
+<h2><strong>Preferred qualifications</strong></h2>
+<ul>
+<li>
+<p>Workday Financials vendor management, and experience with Zip, Coupa or a similar procure-to-pay platform</p>
+</li>
+<li>
+<p>SOX experience at a public company or one preparing to go public</p>
+</li>
+<li>
+<p>Experience supporting APAC and EMEA vendors in a high-growth, multi-entity company</p>
+</li>
+<li>
+<p>Experience designing or reviewing ERP security roles with a systems team</p>
+</li>
+<li>
+<p>Comfort using AI tools to automate validation, follow-ups and reporting</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$190,000</span><span class=""divider"">&mdash;</span><span>$230,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5446069008,,190000,230000,USD,yearly,false,false,30,published,2026-10-08,
+Senior Operational Risk Manager,fulltime,Mercury,,,remote,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States","United States, Canada","<p>Mercury is revolutionizing finance for startups by building a complete, user-friendly banking* stack. We prioritize creating a secure and seamless experience for entrepreneurs while upholding the highest standards of compliance and safety.</p>
+<p>In this role, you will own the day-to-day operation of Mercury's Operational Risk program. You will report to the Head of Operational Risk, within the Risk organization under the Chief Risk Officer, and partner closely with first-line risk teams, Compliance, Third-Party Risk, Information Security, and Internal Audit.</p>
+<p>You will run the centralized issues and events program, coordinate risk and control assessments with first line teams, and drive reporting that give leadership and the Board a clear view of operational risk. This is a builder role. Much of the program is being stood up now, and you will have the autonomy to shape how it operates as Mercury prepares to operate as a bank.</p>
+<p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p>
+<h3><strong>As part of the journey, we would expect you to:</strong></h3>
+<ul>
+<li>Set the risk and control assessment standard. Review and challenge first-line RCMs; independently test design and operating effectiveness on critical processes and issue findings.</li>
+<li>Oversee the operational event program: challenge first-line root cause, ratings and fixes; trend events across the enterprise.</li>
+<li>Own the centralized issues management program across operational events, incidents, testing and regulatory findings, from intake and triage through remediation tracking, validation, and closure</li>
+<li>Define enterprise KRIs and thresholds for each L2, tied to risk appetite, and aggregate first-line metrics into Board reporting.</li>
+<li>Partner with 1LOD teams, InfoSec, Compliance and model risk owners to collect inputs, challenge assessments and make sure risks are raised early.</li>
+<li>Provide second-line review and concurrence on high-risk new activities.</li>
+<li>Write and maintain the ORM standards, procedures and templates that first-line teams execute against.</li>
+<li>Support regulatory examinations, audits, and charter readiness reviews</li>
+</ul>
+<h3><strong>There are lots of paths that could lead you to be successful in a role like this; we think the strongest candidates will have some of this experience:</strong></h3>
+<ul>
+<li>8+ years in operational risk, compliance, or internal audit at a bank or a fintech partnered with a bank</li>
+<li>Hands-on ownership of an issues management or operational event program, including severity rating, escalation, and validation of remediation</li>
+<li>Experience administering a GRC platform (LogicGate, Archer, or similar), including workflow configuration and reporting</li>
+<li>Strong data skills: you turn raw issue and event data into trends leadership can act on</li>
+<li>Familiarity with interagency and OCC expectations for operational risk management</li>
+<li>You challenge constructively, with evidence, and keep strong relationships with the teams you oversee</li>
+<li>You find, prioritize, and execute key projects independently, balancing program build with daily operations</li>
+</ul>
+<p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p>
+<p>#LI-AR1</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p>
+<p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p>
+<p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=""title"">US employees in New York City, Los Angeles, Seattle, or the San Francisco Bay Area:</div><div class=""pay-range""><span>$199,900</span><span class=""divider"">&mdash;</span><span>$249,900 USD</span></div></div><div class=""pay-input""><div class=""title"">US employees outside of New York City, Los Angeles, Seattle, or the San Francisco Bay Area: </div><div class=""pay-range""><span>$179,900</span><span class=""divider"">&mdash;</span><span>$224,900 USD</span></div></div><div class=""pay-input""><div class=""title"">Canadian employees (any location):</div><div class=""pay-range""><span>$189,000</span><span class=""divider"">&mdash;</span><span>$236,200 CAD</span></div></div></div>",https://job-boards.greenhouse.io/mercury/jobs/6220965004,,199900,249900,USD,yearly,false,false,30,published,2026-10-08,
+People Systems Architect,fulltime,Fastly,,,onsite,"Denver, CO; New York City, NY; San Francisco, CA",,"<div class=""content-intro""><p>Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue.</p>
+<p>We're building a more trustworthy Internet. Come join us.</p></div><p><strong>Posting Open Date: </strong>October 8, 2026</p>
+<p><strong>Anticipated Posting Close Date*: </strong>November 8, 2026</p>
+<p><em>*Job posting may close early due to the volume of applicants.</em></p>
+<p><strong>People Systems Architect</strong></p>
+<p>As Fastly’s <strong>People Systems Architect</strong>, you will serve as the internal Workday functional SME, partnering with the People team to strategize and execute plans for configuring and extending Workday functionality to support digital transformation and drive new capabilities and data insights. You will be responsible for the successful implementation of new functionality and/or processes within project timelines, as well as the optimization and fine-tuning of existing functionality and processes. You will be relied upon for your deep Workday knowledge to help gather and translate</p>
+<p>requirements and to design, configure, test and deploy new modules, or improve existing functionality and modules, to support efficiency at scale. This role demands deep knowledge of Workday, functional HR and business process knowledge, experience with enterprise-wide technology implementations, and an ability to drive successful cross-functional collaboration and communication. This is an ideal role for someone who gets inspired by translating requirements into tactical execution, is passionate about thoughtful design and process optimization, and enjoys collaborating with and teaching others.</p>
+<p><strong>What You'll Do</strong></p>
+<ul>
+<li>Lead HR technology projects of varying complexity, including the annual compensation cycle, semi-annual performance reviews, and learning initiatives.</li>
+<li>Partner with People COEs and business stakeholders to identify process improvements, apply Workday best practices, and recommend solutions that address business needs.</li>
+<li>Gather, clarify, and document business requirements; translate them into process designs, configuration plans, and actionable delivery plans.</li>
+<li>Configure and optimize Workday business processes, calculated fields, condition rules, security, and related functionality across assigned areas.</li>
+<li>Manage testing by defining scenarios and use cases, developing test scripts, coordinating cross-functional testing, and leading or supporting UAT.</li>
+<li>Create, maintain and support Workday reports.&nbsp; Ability to create dashboards utilizing Workday reporting tools such Prism Analytics and Discovery Board a plus.</li>
+<li>Manage EIBs and support recurring and ad hoc data loads, imports, exports, validation, and reconciliation activities.</li>
+<li>Provide Tier 2 and Tier 3 Workday support, troubleshoot complex issues, identify root causes, coordinate escalations, and drive issues through resolution.</li>
+<li>Lead or support Workday release readiness, including impact assessments, regression testing, stakeholder communication, and adoption of relevant new functionality.</li>
+<li>Own the ongoing administration, optimization, and operational health of Workday across assigned functional areas, including data quality, reporting, integrations, and tenant-related activities.</li>
+<li>Partner with People leadership and COEs to evaluate enhancement requests, prioritize work, assess risks and dependencies, and contribute to the People Systems roadmap.</li>
+<li>Maintain clear configuration documentation, process documentation, training materials, and knowledge resources to support operational continuity and effective user adoption.</li>
+<li>Support SOX and other compliance activities by maintaining appropriate controls, documentation, testing evidence, and audit readiness.</li>
+</ul>
+<p><strong>What We're Looking For</strong></p>
+<ul>
+<li>Bachelor's degree in Human Resources, Information Systems, Business, or a related field, or equivalent practical experience.</li>
+<li>5-8 years of progressive Workday or HR technology experience, including significant hands-on Workday configuration experience.</li>
+<li>Deep Workday configuration experience in at least three of the following areas: Absence, Benefits, Compensation, Performance, Talent, Time Off, Time Tracking, Payroll, or Core HCM. <strong>Compensation is a must.</strong>&nbsp;</li>
+<li>Hands-on experience with Workday business processes, calculated fields, condition rules, reporting, EIBs, data validation, and basic Workday security concepts.</li>
+<li>Experience supporting Workday releases, production issues, UAT, enhancement delivery, and cross-functional technology projects.</li>
+<li>Ability to understand how changes in one functional area affect connected processes, downstream systems, reporting, and the broader employee experience.</li>
+<li>Self-starter who is highly motivated, adaptable, and able to shift priorities quickly while maintaining quality and attention to detail.</li>
+<li>Strong analytical and problem-solving skills, sound judgment, and the ability to make thoughtful decisions independently in an evolving environment.</li>
+<li>Exceptional written and verbal communication skills, including the ability to explain Workday functionality and technical concepts clearly to non-technical audiences.</li>
+<li>Successful track record of building trusted relationships with People leadership, COEs, IT, vendors, and other key stakeholders while managing multiple priorities and deadlines.</li>
+</ul>
+<p><strong>Work Hours:</strong>&nbsp;</p>
+<ul>
+<li>This position will require you to be available during core business hours.&nbsp;</li>
+</ul>
+<p><strong>Work Location(s) &amp; Travel Requirements:</strong>&nbsp;</p>
+<p>This position is open to Hybrid And Remote Work Locations.</p>
+<p>The preferred locations for this position are:</p>
+<ul>
+<li>San Francisco, CA</li>
+<li>Denver, CO</li>
+<li>New York, NY</li>
+<li>Remote within the US</li>
+</ul>
+<p>Fastly currently embraces a largely hybrid model for most roles which allows employees flexibility to split their time between the office and home.&nbsp;&nbsp;</p>
+<p>There is a strong preference for Hybrid near a local office.&nbsp; However, we may be willing to consider remote candidates within the US.</p>
+<p>This position may require travel as required by your role or requested by your manager.</p>
+<p><strong>SF / LA Fair Chance Ordinance Statement</strong></p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p>
+<p><strong>Salary:</strong></p>
+<p>The estimated salary range for this position is $154,040 to $217,464.&nbsp;</p>
+<p>Starting salary may vary based on permissible, non-discriminatory factors such as experience, skills, qualifications, and location.</p>
+<p>This role may be eligible to participate in Fastly’s equity and discretionary bonus programs.</p>
+<p><strong>Benefits:</strong></p>
+<p>We care about you. Fastly works hard to create a positive environment for our employees, and we think your life outside of work is important too. We support our teams with great benefits that start on the first day of your employment with Fastly. Curious about our offerings?&nbsp;</p>
+<p>We offer a comprehensive benefits package including medical, dental, and vision insurance. Family planning, mental health support along with Employee Assistance Program, Insurance (Life, Disability, and Accident), a Flexible Vacation policy and up to 18 days of accrued paid sick leave are there to help support our employees. We also offer 401(k) (including company match) and an Employee Stock Purchase Program. For 2026, we offer 12 paid local holidays, 12 paid company wellness days.</p><div class=""content-conclusion""><p><strong>Why Fastly?</strong></p>
+<ul>
+<li>
+<p><strong>We have a huge impact.</strong>&nbsp;Fastly is a small company with a big reach. Not only do<a class=""external-link"" href=""https://www.fastly.com/customers"" target=""_blank"">&nbsp;our customers</a>&nbsp;have a tremendous user base, but we also support a growing number of<a class=""external-link"" href=""https://www.fastly.com/open-source/"" target=""_blank"">&nbsp;open source projects and initiatives</a>.&nbsp;Outside of code, employees are encouraged to share causes close to their heart with others so we can help lend a supportive hand.</p>
+</li>
+<li>
+<p><strong>We value diversity.</strong>&nbsp;Growing and maintaining our inclusive and diverse team matters to us. We are committed to being a company where our employees feel comfortable bringing their authentic selves to work and have the ability to be successful -- every day.</p>
+</li>
+<li>
+<p><strong>We are passionate.</strong>&nbsp;Fastly is chock full of passionate people and we’re not ‘one size fits all’. Fastly employs authors, pilots, skiers, parents (of humans and animals), makeup geeks, coffee connoisseurs, and more. We love employees for who they are and what they are passionate about.</p>
+</li>
+</ul>
+<p><strong>We’re always looking for humble, sharp, and creative folks to join the Fastly team. If you think you might be a fit please apply!</strong><strong> A fully completed application and resume or CV are required when applying.</strong></p>
+<p><em>All job applications must be submitted through our official careers site at </em><a href=""http://www.fastly.com/careers""><em>www.fastly.com/about/careers</em></a><em>. We will never request sensitive information, such as your Social Security number, bank account or credit card information during the application process. All official communication will come from an @</em><a href=""http://fastly.com""><em>fastly.com</em></a><em> or @</em><a href=""http://recruiting.fastly.com""><em>recruiting.fastly.com</em></a><em> email address. </em></p>
+<p><em><span style=""font-weight: 400;"">Fastly is committed to ensuring equal employment opportunity and to providing employees with a safe and welcoming work environment free of discrimination and harassment. Our employment decisions are based on business needs, job requirements and individual qualifications.</span></em><em><span style=""font-weight: 400;""> All qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, family or parental status, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances.</span></em></p>
+<p><em><span style=""font-weight: 400;"">Consistent with the Americans with Disabilities Act (ADA) and federal or state disability laws, Fastly will provide reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact your Recruiter, or the Fastly Employee Relations team at </span></em><a href=""mailto:candidateaccommodations@fastly.com""><em><span style=""font-weight: 400;"">candidateaccommodations@fastly.com</span></em></a><em><span style=""font-weight: 400;""> or 501-287-4901.&nbsp; </span></em></p>
+<p><em>Fastly collects and processes personal data submitted by job applicants in accordance with our<a class=""external-link"" href=""https://www.fastly.com/privacy"" target=""_blank"">&nbsp;Privacy Policy</a>. Please see our<a class=""external-link"" href=""https://www.fastly.com/privacy-job-applicants"" target=""_blank"">&nbsp;privacy notice for job applicants</a>.</em></p></div>",https://www.fastly.com/about/jobs/apply?gh_jid=8263424,,,,,,false,false,30,published,2026-10-08,
+"Manager, R&D Finance",fulltime,Figma,,,onsite,"San Francisco, CA • New York, NY • United States",,"<div class=""content-intro""><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us!</p></div><div class=""section page-centered"">
+<p>The Strategic Finance team is focused on solving some of Figma's most pressing business issues. The team is responsible for owning the company's budget, driving annual and quarterly planning processes, allocating and deploying the company's resources efficiently, performing financial analyses, and partnering with teams across the company. The role requires someone who is highly analytical and strategic, a great communicator, approaches problems in a structured manner, and is comfortable with ambiguity. You'll get substantial visibility, focus on the highest-priority business issues, and be plugged into every facet of the business.</p>
+<p>This is a full time role that can be held from one of our US hubs (SF / NY) or remotely in the United States.</p>
+<p><strong>What you'll do at Figma:</strong></p>
+<ul>
+<li>Lead all ARR (Annual Recurring Revenue) planning and forecasting for Figma's Self-Serve business, including annual plans, quarterly forecasts, monthly reporting, and weekly performance reviews</li>
+<li>Partner cross-functionally with Product and Data Science to identify key growth drivers, surface insights, and influence strategic decisions across the self-serve funnel</li>
+<li>Design and implement process improvements that enhance forecast accuracy and improve visibility into customer behavior, monetization, and conversion trends</li>
+<li>Manage and mentor a high-performing team—providing strategic direction, career development support, and hands-on collaboration to drive team impact</li>
+<li>Develop and present actionable insights and recommendations to senior leadership, including the CFO, CEO, and CMO</li>
+<li>Own and evolve the financial narrative for Figma's self-serve motion in executive and board-level materials</li>
+<li>Bring a builder's mindset to scaling the Self-Serve Finance function—identifying tools, metrics, and systems that enable better decision-making at scale</li>
+</ul>
+<p><strong>We'd love to hear from you if you have:</strong></p>
+<ul>
+<li>8+ years of experience in investment banking, private equity, strategic finance, business operations, or a related analytical field, including 2+ years leading and developing high-performing teams</li>
+<li>Proficiency in SQL and a history of partnering with Data Science teams to solve complex analytical problems</li>
+<li>Deep experience in financial planning, forecasting, and driving insights through data-driven analysis</li>
+<li>A structured, strategic thinker who can break down ambiguous problems and develop clear, actionable solutions</li>
+<li>A track record of building new processes or scaling existing ones to improve efficiency and decision-making</li>
+</ul>
+<p><strong>While it's not required, it's an added plus if you also have:</strong></p>
+<ul>
+<li>Experience at a high growth B2B SaaS company, with bonus points for self-serve models</li>
+</ul>
+<div class=""section page-centered"">
+<div>
+<div>At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.</div>
+</div>
+</div>
+</div><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong><span style=""font-size: 16px;"">Pay Transparency Disclosure</span></strong></p>
+<p>Job level and actual compensation will be decided based on factors including, but not limited to, individual qualifications objectively assessed during the interview process (including skills and prior relevant experience, potential impact, and scope of role), market demands, and specific work location.&nbsp;</p>
+<p>Figma offers equity to employees, as well as a competitive package of additional benefits, including health, dental, and vision coverage; retirement benefits with company contributions; parental leave and reproductive or family planning support; mental health and wellness benefits; and paid time off. Figma provides paid sick leave, holidays, and other leave benefits in compliance with applicable federal, state, and local laws, including the requirements of the Washington Minimum Wage Act and related regulations. Exempt employees are eligible for employer‑provided paid flexible PTO in addition to flexible paid sick leave. PTO is subject to manager approval. Additional benefits may include company recharge days, cell phone and home internet reimbursements, and a number of lifestyle spending accounts. Figma also offers sales incentive compensation for most sales roles and an annual bonus plan for eligible non-sales roles. All compensation and benefits are subject to applicable plan terms and may be modified by Figma at any time, consistent with applicable law.</p></div><div class=""title"">Annual Base Salary Range:</div><div class=""pay-range""><span>$185,000</span><span class=""divider"">&mdash;</span><span>$317,000 USD</span></div></div></div><div class=""content-conclusion""><p>At Figma we celebrate and support our differences. We know employing a team rich in diverse thoughts, experiences, and opinions allows our employees, our product and our community to flourish. Figma is an <a href=""https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf"">equal opportunity workplace</a> - we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity/expression, veteran status<strong>, </strong>or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.</p>
+<p>We will work to ensure individuals with disabilities are provided reasonable accommodation to apply for a role, participate in the interview process, perform essential job functions, and receive other benefits and privileges of employment. If you require accommodation, please reach out to <a href=""mailto:accommodations-ext@figma.com"">accommodations-ext@figma.com</a>. These modifications enable an individual with a disability to have an equal opportunity not only to get a job, but successfully perform their job tasks to the same extent as people without disabilities.&nbsp;</p>
+<p>Examples of accommodations include but are not limited to:&nbsp;</p>
+<ul>
+<li>Holding interviews in an accessible location</li>
+<li>Enabling closed captioning on video conferencing</li>
+<li>Ensuring all written communication be compatible with screen readers</li>
+<li>Changing the mode or format of interviews&nbsp;</li>
+</ul>
+<p>To ensure the integrity of our hiring process and facilitate a more personal connection, we require all candidates keep their cameras on during video interviews. Additionally, if hired you will be required to attend in person onboarding.</p>
+<p>By applying for this job, the candidate acknowledges and agrees that any personal data contained in their application or supporting materials will be processed in accordance with <a class=""c-link c-link--underline"" href=""https://www.figma.com/legal/candidate-privacy-notice/"" target=""_blank"" data-stringify-link=""https://www.figma.com/legal/candidate-privacy-notice/"" data-sk=""tooltip_parent"">Figma's Candidate Privacy Notice</a>.</p>
+<p><strong>Application limits:</strong> To help candidates focus on the opportunities most relevant to their skills and experience, Figma limits the number and frequency of applications. These limits apply to all roles:</p>
+<ul>
+<li>Candidates may submit up to 5 applications during any rolling 30-day period.</li>
+<li>Candidates may not reapply to the same role while an application is active or within 90 days of receiving a rejection.</li>
+</ul>
+<p>Once the applicable days has passed, candidates are welcome to apply again.</p></div>",https://boards.greenhouse.io/figma/jobs/6218349004?gh_jid=6218349004,,185000,317000,USD,yearly,false,false,30,published,2026-10-08,

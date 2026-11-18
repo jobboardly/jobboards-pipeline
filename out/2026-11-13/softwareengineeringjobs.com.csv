@@ -1,0 +1,625 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Software Engineer I, Backend (Continuous Delivery)",fulltime,Affirm,,,remote,Remote US,United States,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Our team sits within Developer Productivity, whose mission is to make software development at Affirm simpler and faster across the company. The broader org owns much of the path between a developer’s laptop and production, including developer environments, CI/CD pipelines, test automation, dependency management, and release engineering, all in service of helping engineers ship code quickly, safely, and with confidence.</p>
+<p>&nbsp;</p>
+<p>The Continuous Delivery team’s charter is centered on enabling engineering teams to release independently through strong automation, standard patterns, predictable rollouts, resilient recovery mechanisms, and less manual toil. This role is uniquely positioned to help solve one of Affirm’s most important engineering challenges: scaling developer productivity in an era where the software development lifecycle is increasingly AI-enhanced. The team builds and improves the platforms, workflows, and guardrails that help engineers move from idea to production faster, with better safety, consistency, and developer experience.</p>
+<p>&nbsp;</p>
+<p>We value engineers who listen closely, invite feedback, and work well across organizational boundaries, while also holding a high bar for ownership, technical judgment, and follow-through. Strong candidates will care about building reliable shared systems, reducing friction for other engineers, and making durable improvements that raise the quality and speed of software delivery across Affirm.<br><br><br><strong>What You'll Do</strong><br><br><br>· With the support of your team, you will work on tasks that contribute to the team's projects and goals.<br>· You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.<br>· You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.<br>· You will contribute to a sense of community on your team by engaging in growth and development activities.<br><br><br><strong>What We Look For</strong><br><br>· You have previous work or internship experience designing, developing and launching backend systems at scale and are experienced using one of Python or Kotlin.<br>· You are familiar with the building blocks of distributed systems, and the technologies like AWS, MySQL and Kubernetes.<br>· You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.<br>· You are comfortable navigating a large code base, debugging others' code, and providing feedback to other engineers through code reviews.<br>· Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.<br>· You have strong verbal and written communication skills that support effective collaboration with our global engineering team.<br>· This position requires either equivalent practical experience or a Bachelor’s degree in a related field.</p>
+<p><br><br><strong>Base Pay Grade</strong> - J<br><strong>Equity Grade</strong> - 5<br><br>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.<br>Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)<br><br><strong>USA base pay range (CA, WA, NY, NJ, CT) per year:</strong> $130,000 - $180,000<br><strong>USA base pay range (all other U.S. states) per year:</strong> $115,000 - $165,000<br><br>#LI-Remote</p><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8181183003,,115000,180000,USD,yearly,false,false,30,published,2026-11-12,
+"Staff Software Engineer, Fullstack (Auth Experiences)",fulltime,Affirm,,,remote,Remote Canada,Canada,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><span style=""color: #262626;"">The Auth Experiences team is looking for a passionate Staff Software Engineer to help set technical direction and build the next generation of web and mobile experiences for Affirm customers.</span></p>
+<p>&nbsp;</p>
+<p style=""color: !important;""><span style=""color: #262626;"">Auth Experiences owns key moments in Affirm’s checkout flow, allowing customers to access Affirm's services, while ensuring that fraud is kept to a minimum. Our systems power critical consumer journeys across thousands of merchants and multiple countries. We manage web and mobile experiences, building User Interfaces, as well as backend orchestration layers. We focus heavily on ensuring a great customer experience with high conversion and security. As a staff engineer, you will lead significant technical initiatives, drive the architecture and evolution of the product, and mentor the team to build highly reliable software.</span></p>
+<p><br><br><strong>What You'll Do</strong><br><br><br>· You will be responsible for setting technical strategy for your team on a year-long time scale, and help your team tie it together with critical, business-impacting projects.<br>· You will collaborate across teams in the product development lifecycle by collaborating with product management, design &amp; analytics to ensure technical sustainability, risks and trade-offs are well understood and managed.<br>· You will act as a force-multiplier for your team through your definition and advocacy of technical solutions and operational processes.<br>· You take ownership of your team’s operations and availability by ensuring you have the right monitoring, triage rotations, playbooks, polcities, testing and alerting in place to support “keep the lights on” &amp; on-call efforts.<br>· You will foster a culture of quality and ownership on your team by setting code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.<br>· You will help develop talent on your team by providing feedback and guidance, and leading by example.<br><br><br><strong>What We Look For</strong><br><br>· You have 8+ years of experience of developing and architecting web applications using declarative UI frameworks like React or Vue.<br>· You are proficient in working with Javascript/Typescript.<br>· You have experience delivering major features, system components or deprecating existing functionality in a system through the definition of a technical and execution plan. You write high quality code that is easily understood and used by others.<br>· You thrive in ambiguity, and are comfortable moving from low level language idioms all the way to the architecture of large systems to understand how they work.<br>· Your growth and impact trajectory demonstrates that you have mastered gathering and iterating on feedback from your engineering and cross-functional peers.<br>· You have strong verbal and written communication skills that support effective collaboration with our global engineering team.</p>
+<p>&nbsp;</p>
+<div>
+<p><strong>Base Pay Grade</strong> - P</p>
+<p><strong>Equity Grade</strong> - 7</p>
+<p>Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.</p>
+<p>Base pay is part of a total compensation package that may include monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents). In addition, the employees may be eligible for equity rewards offered by Affirm Holdings, Inc. (parent company).<br><br><strong>CAN base pay range per year: </strong>CAD $181,000 - $241,000</p>
+</div>
+<div>
+<div>
+<p><strong>Location - Remote Canada<br></strong>This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island, or Saskatchewan.</p>
+</div>
+<div><strong>#LI-Remote</strong></div>
+</div><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8196749003,,181000,241000,CAD,yearly,false,false,30,published,2026-11-12,
+Engineering Manager - Notebook Dataplane,fulltime,Databricks,,,onsite,"Mountain View, California",,"<p><span style=""font-size: 12pt;"">P-931</span></p>
+<p><span style=""font-size: 12pt;"">At Databricks, we are passionate about enabling data teams to solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers — and customer obsessed — we leap at every opportunity to tackle technical challenges, from designing next-gen UI/UX for interfacing with data to scaling our services and infrastructure across millions of virtual machines. And we're only getting started.</span></p>
+<p><span style=""font-size: 12pt;"">The Notebook Dataplane team runs user code in Databricks Notebooks, providing a reliable, low-latency service that executes stateful user code for Serverless products and agentic workloads. This is a strategic investment area for Databricks, requiring close collaboration with Serverless platform and product teams across the stack to deliver a high-quality service at scale.</span></p>
+<p><span style=""font-size: 12pt;""><strong>The Impact You Will Have</strong></span></p>
+<ul>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Lead and grow a world-class engineering team focused on executing user code reliably and efficiently at scale.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Drive the technical vision and long-term roadmap for the Notebook Dataplane service, balancing product requirements with technical excellence and infrastructure investments.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Ensure high service quality and reliability, maintaining strong SLAs and minimizing regressions through rigorous testing, monitoring, and operational practices.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Partner closely with Serverless platform and product teams to align on priorities, remove blockers, and deliver integrated solutions.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Establish and uphold engineering standards for design reviews, code quality, testing, and performance.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Attract, hire, and develop top engineering talent to scale the team in alignment with product objectives.</span></li>
+</ul>
+<p><span style=""font-size: 12pt;""><strong>What We Look For</strong></span></p>
+<ul>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">8+ years of software engineering experience.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">2+ years of engineering management experience.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Experience building and leading teams responsible for high-quality, reliable infrastructure services in complex technical domains.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Ability to attract, hire, and coach engineers who meet high standards, upleveling the team through hiring senior talent and developing leaders.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Experience building and running cloud platforms or demonstrated ability to quickly learn new concepts in the SaaS space.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Comfort working cross-functionally with product management and directly with customers to deeply understand product requirements.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">Strong technical judgment to guide architectural decisions, manage technical debt, and balance product roadmap priorities.</span></li>
+<li style=""font-size: 12pt;""><span style=""font-size: 12pt;"">B.S. in Computer Science, Engineering, or a related field, or equivalent practical experience.</span></li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Local Pay Range</div><div class=""pay-range""><span>$190,000</span><span class=""divider"">&mdash;</span><span>$261,250 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002,,190000,261250,USD,yearly,false,false,30,published,2026-11-12,
+"Principal Software Engineer, Performance",fulltime,Nuro,,,onsite,"Mountain View, California (HQ)",,"<p><strong>Who We Are&nbsp;</strong></p>
+<p>Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform: self-driving for all roads and all rides.<br><br>Founded in 2016, Nuro is a physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles, use cases, and markets. Powered by the Nuro Driver™, our universal autonomy platform enables the global mobility ecosystem to deploy autonomy at scale, from robotaxis and logistics fleets to personal vehicles.<br><br>With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions of autonomous vehicles powered by our technology help make everyday life safer, easier, and more connected.<br><br>Nuro has raised over $2B in capital from Uber, NVIDIA, Google, Softbank, Fidelity, T. Rowe Price, and other leading investors.</p>
+<p><strong>About the Role</strong></p>
+<p>As a Principal Technical Lead on Onboard Performance, you will help define and build the high-performance, highly reliable foundation of the Nuro Driver. This role requires deep technical leadership across sensor and compute integration, onboard runtime systems, distributed execution, and autonomy software performance.</p>
+<p>You will architect hardware-agnostic device interfaces, inter-device communication pipelines, runtime APIs, and onboard software platforms that enable Nuro’s autonomy stack to run safely and efficiently across current and future vehicle platforms. You will also lead system-wide performance and reliability efforts, including latency reduction, resource efficiency, observability, automated validation, and tooling for debugging complex onboard systems.</p>
+<p>This is a highly cross-functional and high-impact role. You will partner with autonomy, hardware, safety, validation, operations, and supplier-facing teams to integrate next-generation sensors and compute platforms, resolve reliability and performance issues, and shape the long-term technical direction of Nuro’s onboard infrastructure. We are looking for a technical leader who can operate across team boundaries, align multiple stakeholders, mentor engineers, and deliver robust systems for safety-critical autonomous vehicles.</p>
+<p><strong>About the Work</strong></p>
+<ul>
+<li>Define and drive technical direction for Nuro’s onboard infrastructure across Device Platform, Performance, and Onboard Systems.</li>
+<li>Architect core onboard systems for embedded compute, sensor integration, runtime frameworks, inter-device communication, and distributed execution across current and future vehicle platforms.</li>
+<li>Lead system-level performance and reliability efforts, including latency reduction, resource efficiency, memory management, thread/process lifecycle management, observability, automated testing, and continuous validation.</li>
+<li>Build foundational libraries, APIs, tools, and frameworks that enable autonomy and infrastructure teams to develop reliable, low-latency, high-performance software.</li>
+<li>Develop onboard distributed systems, including high-performance communication between compute nodes, module orchestration, monitoring, logging, diagnostics, and large-scale autonomy/sensor data pipelines.</li>
+<li>Diagnose complex, hard-to-reproduce failures across software, hardware, sensors, compute, networking, and autonomy workloads; drive root cause, mitigation, and long-term prevention.</li>
+<li>Partner with autonomy, hardware, safety, validation, operations, and suppliers to define requirements, evaluate and integrate next-generation platforms, and ensure safe, reliable deployment.</li>
+<li>Translate ambiguous product, safety, and autonomy needs into scalable technical architecture; align teams on design direction, execution plans, interfaces, and long-term platform strategy.</li>
+<li>Mentor engineers, establish engineering best practices, and raise the technical bar across Onboard Infrastructure and partner teams.</li>
+</ul>
+<p><strong>About You</strong></p>
+<ul>
+<li>Master’s degree or PhD in Computer Science, Electrical Engineering, Computer Engineering, Robotics, or related field.</li>
+<li>9+ years of software engineering experience building production-quality systems software.</li>
+<li>5+ years of technical leadership experience, including leading complex projects, setting technical direction, and driving cross-team alignment.</li>
+<li>Strong proficiency in modern C++, with deep experience in concurrency, multi-threading, debugging, memory management, and performance optimization.</li>
+<li>Experience building reliable, high-performance software for robotics, embedded systems, autonomous systems, distributed systems, or other performance-critical platforms.</li>
+<li>Strong systems-level expertise, with the ability to reason across operating systems, device interfaces, runtime frameworks, and application-level workloads.</li>
+<li>Proven ability to diagnose complex performance, reliability, concurrency, and hardware/software integration issues.</li>
+<li>Ability to translate ambiguous requirements into scalable architecture and mentor engineers through design and execution.</li>
+<li>Exceptional technical communication and stakeholder management skills, with the verified ability to influence senior technical leadership, cross-functional partners, and external vendors on high-impact architectural decisions.</li>
+</ul>
+<p><strong>Bonus Points</strong></p>
+<ul>
+<li>Experience with robotics hardware, sensors, embedded compute platforms, or autonomous vehicle systems.</li>
+<li>Deep knowledge of Linux, device drivers, computer architecture, kernel behavior, and communication protocols such as Ethernet, PCIe, USB, SPI, I2C, or UART.</li>
+<li>Experience with high-performance communication, IPC, networking stacks, logging, monitoring, diagnostics, or data collection systems.</li>
+<li>Experience with GPU programming, NVIDIA platforms, CUDA, image processing, machine learning infrastructure, or accelerated compute.</li>
+<li>Experience working with hardware suppliers or integrating next-generation sensor and compute platforms.</li>
+</ul>
+<p><em>At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $258,080 and $387,370 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.</em></p>
+<p><em><span style=""font-weight: 400;"">At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.</span></em></p>",https://nuro.ai/careersitem?gh_jid=8384407,,258080,387370,USD,yearly,false,false,30,published,2026-11-12,
+"Senior Software Engineer, Reliability",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>Are you a seasoned engineer with a passion for reliability and scalability? We’re looking for exceptional Software Engineers to join the Reliability team at Roblox. In this pivotal role, you will drive the evolution of our systems, ensuring they meet the highest standards of performance, reliability, and efficiency. You’ll collaborate with cross-functional teams to build robust infrastructure that supports our growth. If you have a track record of solving complex technical challenges, we want to hear from you. Join us in shaping the future of our platform and delivering unparalleled value to our users.</p>
+<p>At Roblox, our vision is to achieve 1 billion daily active users. We believe this engineer will be instrumental in driving us towards that ambitious goal.</p>
+<p><strong>You Will:</strong></p>
+<ul>
+<li>Create libraries that promote fault-tolerance and resilience– like retries, circuit breakers, and adaptive concurrency limits.</li>
+<li>Build, automate and standardize process automation to create a ""golden path"" of tooling and platform support that powers the fundamental Roblox ecosystem.</li>
+<li>Create tooling that provides production guardrails, for example evaluating release candidate capacity with load testing tooling before deploying to production.</li>
+<li>Create performance monitoring services and observability towards understanding capacity issues and platform degradations.</li>
+<li>Create tooling that monitors production services and their changes, like generalized canarying services with alerting.</li>
+</ul>
+<p><strong>You Have:</strong></p>
+<ul>
+<li>Experience: you have a BS degree (or equivalent professional experience) in Computer Science or related engineering field with at least 4+ years of experience with added advantage working in the Site Reliability space in SRE or Software Engineering</li>
+<li>Passion for systems: You have experience and good habits around building software and tools and getting them adopted. Your system's focus informs a view of code needing to be deeply reliable.</li>
+</ul>
+<p><strong>You Are:</strong></p>
+<ul>
+<li>A Partner: You know that the best tools integrate broadly with the tooling ecosystem. You approach partners and processes with curiosity and seek to understand a problem deeply before you start coding.</li>
+<li>A Coder: you have experience writing common programming languages ( Go, C#, Java…).</li>
+<li>Self-organized: you're excited about getting in front of complex problems, organizing your work by any means possible; overcome emergent issues and contributing to long-running projects as a part of the team.</li>
+<li>Problem Solver: you ask the right questions to solve issues within your expertise and you use data to test your theories.</li>
+<li>Planner - You have experience in large project lifecycles. You have experienced working in sprints, breaking down complex tasks into milestones, and reporting status to keep project scheduling accurate.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$243,290</span><span class=""divider"">&mdash;</span><span>$295,250 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8283709?gh_jid=8283709,,243290,295250,USD,yearly,false,false,30,published,2026-11-12,
+"Principal Software Engineer, CDN (Starlink)",fulltime,SpaceX,,,onsite,"Palo Alto, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>PRINCIPAL SOFTWARE ENGINEER, CDN (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to 10M+ users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for the world’s best engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+<p>As Starlink grows to serve billions of users around the world, we’re continuously assessing ways to maximize the use of our technology for people around the world. Our CDN team will be pivotal in this effort, building scalable distributed systems that underly the future offerings Starlink is able to provide to users and customers around the world.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Design, build, and scale a new Content Delivery Network (CDN) for Starlink.</li>
+<li>Build robust, responsive, and scalable distributed systems.</li>
+<li>
+<div>Build the necessary tools, visibility, and alerting mechanisms to effectively diagnose, operate, and maintain complex, business-critical systems in real-time.</div>
+</li>
+<li>
+<div>Design algorithms to understand and optimize hardware utilization and cost efficiency, evaluated against intuitive and business-critical performance metrics.</div>
+</li>
+<li>
+<div>Implement the systems which shape traffic across multiple CDNs.</div>
+</li>
+<li>
+<div>Participate in and lead architecture, design, and code reviews.</div>
+</li>
+<li>
+<div>Develop prototypes and manage experiments to prove out future design concepts and future use cases for Starlink.</div>
+</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in computer science, engineering or other STEM discipline AND 10+ years of professional experience in software development; Or 12+ years of software development experience in lieu of a degree.</li>
+<li>Software development experience in C, C++, or Rust.</li>
+<li>5+ years of professional distributed systems experience or experience designing, building, and/ scaling a CDN system.</li>
+<li>7+ years of professional networking experience.</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Advanced degree in computer science or engineering.</li>
+<li>Professional experience working on complex networking systems (layers 0-7).</li>
+<li>Experience with Edge Networking, DNS, Traffic Management, Caching, Load Balancing, SSL/TLS, DDoS protection, and/or monitoring.</li>
+<li>Knowledgeable in network topology, numerical optimization techniques, graph theory approaches, or convex optimization.</li>
+<li>Developed, debugged, and deployed scalable software that has been used in real world applications/projects.</li>
+<li>Creative approach to problem solving, exceptional analytical skills, and engineering fundamentals.</li>
+<li>Excellent communication skills both written and verbal.</li>
+<li>Ability to work effectively in a dynamic environment with changing needs and requirements.</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS: &nbsp; </strong>&nbsp;<br>&nbsp; &nbsp;&nbsp;<br>Pay range: &nbsp; &nbsp;<br>Level 5: $270,000.00 - $355,000.00/per year<br>&nbsp; &nbsp;&nbsp;<br>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock, stock options, or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k)-retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Exempt employees are eligible for 5 days of sick leave per year.&nbsp;</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8940266002?gh_jid=8940266002,,270000,355000,USD,yearly,false,false,30,published,2026-11-12,
+"Sr. Software Engineer, CDN (Starlink)",fulltime,SpaceX,,,onsite,"Palo Alto, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SOFTWARE ENGINEER, CDN (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to 10M+ users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for the world’s best engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+<p>As Starlink grows to serve billions of users around the world, we’re continuously assessing ways to maximize the use of our technology for people around the world. Our CDN team will be pivotal in this effort, building scalable distributed systems that underly the future offerings Starlink is able to provide to users and customers around the world.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Design, build, and scale a new Content Delivery Network (CDN) for Starlink.</li>
+<li>Build robust, responsive, and scalable distributed systems.</li>
+<li>
+<div>Build the necessary tools, visibility, and alerting mechanisms to effectively diagnose, operate, and maintain complex, business-critical systems in real-time.</div>
+</li>
+<li>
+<div>Design algorithms to understand and optimize hardware utilization and cost efficiency, evaluated against intuitive and business-critical performance metrics.</div>
+</li>
+<li>
+<div>Implement the systems which shape traffic across multiple CDNs.</div>
+</li>
+<li>
+<div>Participate in and lead architecture, design, and code reviews.</div>
+</li>
+<li>
+<div>Develop prototypes and manage experiments to prove out future design concepts and future use cases for Starlink.</div>
+</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in computer science, engineering or other STEM discipline AND 5+ years of professional experience in software development; Or 7+ years of software development experience in lieu of a degree.</li>
+<li>Software development experience in C, C++, or Rust.</li>
+<li>3+ years of professional distributed systems experience or experience designing, building, and/ scaling a CDN system.</li>
+<li>3+ years of professional networking experience.</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Advanced degree in computer science or engineering.</li>
+<li>Professional experience working on complex networking systems (layers 0-7).</li>
+<li>Experience with Edge Networking, DNS, Traffic Management, Caching, Load Balancing, SSL/TLS, DDoS protection, and/or monitoring.</li>
+<li>Knowledgeable in network topology, numerical optimization techniques, graph theory approaches, or convex optimization.</li>
+<li>Developed, debugged, and deployed scalable software that has been used in real world applications/projects.</li>
+<li>Creative approach to problem solving, exceptional analytical skills, and engineering fundamentals.</li>
+<li>Excellent communication skills both written and verbal.</li>
+<li>Ability to work effectively in a dynamic environment with changing needs and requirements.</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS: &nbsp; </strong>&nbsp;<br>&nbsp; &nbsp;&nbsp;<br>Pay range: &nbsp; &nbsp;<br>Level 3: $200,000.00 - $280,000.00/per year<br>&nbsp; &nbsp;&nbsp;<br>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock, stock options, or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k)-retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Exempt employees are eligible for 5 days of sick leave per year. Company shuttles are offered to employees for round trip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.&nbsp;</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8940244002?gh_jid=8940244002,,200000,280000,USD,yearly,false,false,30,published,2026-11-12,
+"Director, Data Engineering",fulltime,"Chime Financial, Inc",,,onsite,"San Francisco, CA, USA",,"<h2><span style=""font-family: helvetica, arial, sans-serif;"">About the role</span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Data Engineering sits at the heart of Chime: nearly every product, analytics and AI initiative runs through the data our teams build. As a Director of Engineering, you'll lead Data Foundations and Insights, managing engineering managers and staff engineers who build the foundations the rest of Chime depends on. You'll partner closely with product, analytics, ML and business leaders to make sure our data reflects the true end state of the business for analysts and AI tools alike. And you'll play a core role in Chime's AI transformation, making sure the foundations are built right from day one.</span></p>
+<h2><span style=""font-family: helvetica, arial, sans-serif;"">In this role, you can expect to</span></h2>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Lead and grow an organization of engineering managers and staff engineers, setting a high bar for quality, reliability and ownership.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Build strong partnerships with product, analytics, ML, risk and business leaders, and keep them confident in what your org delivers.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Set the multi-year technical vision and roadmap for Chime's data foundations, and tie each investment to business and member outcomes.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Make sure our data reflects the true end state of the business, so analysts and AI tools can trust it and act on it.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Shape the data architecture that underpins Chime's AI transformation, making the right foundational calls early.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Balance competing priorities across many partner teams, making clear trade-offs and explaining them well.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Hire, coach and develop leaders, and build a team culture of trust, candor and inclusion.</span></li>
+</ul>
+<h2><span style=""font-family: helvetica, arial, sans-serif;"">To thrive in this role, you have</span></h2>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Experience leading engineering organizations through managers, including managing managers and staff-level engineers.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">A track record of building trusted partnerships with cross-functional partners and senior stakeholders, and keeping them aligned through competing priorities.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Deep understanding of modern data architecture: ingestion, transformation, storage, governance, and serving data for analytics and ML/AI use cases.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Experience setting technical strategy and a multi-year roadmap, and making the case for investment to executives.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Sound judgment on architecture trade-offs at scale (batch vs. real-time, build vs. buy, cost vs. reliability), with the technical depth to earn credibility with staff engineers.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Clear, concise written and verbal communication with both technical and non-technical audiences.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">Bonus: experience building data foundations for AI and LLM-powered tools, or working in fintech or another regulated industry.</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">#LI-Onsite <span data-sheets-root=""1"">#LI-DA1</span></span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=""title"">Wage Notice</div><div class=""pay-range""><span>$269,000</span><span class=""divider"">&mdash;</span><span>$373,000 USD</span></div></div></div><div class=""content-conclusion""><h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>A little about us</strong></span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Because if we don't—who will?</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p>
+<h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>What we offer for our full-time, regular employees</strong></span></h2>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location. Whether you’re coming in regularly or are part of our fully remote program, you’ll stay engaged with your work and teammates.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏝 Generous vacation policy and company-wide paid days off</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🫂 1% of your time off to support local community organizations of your choice</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👪 Access to family planning reimbursement</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact: <span style=""text-decoration: underline; color: rgb(35, 111, 161);""><a style=""color: rgb(35, 111, 161); text-decoration: underline;"" href=""mailto:accommodations@chime.com"">accommodations@chime.com</a></span>.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">To learn more about how Chime collects and uses your personal information during the application process, please see the&nbsp;<a href=""https://www.chime.com/careers/chime-applicant-privacy-notice/""><span style=""text-decoration: underline; color: rgb(35, 111, 161);"">Chime Applicant Privacy Notice</span>. </a></span></p></div>",https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002,,269000,373000,USD,yearly,false,false,30,published,2026-11-12,
+"Software Engineer II, Frontend (Banking)",fulltime,Brex,,,onsite,"San Francisco, California, United States",,"<div class=""content-intro""><p><strong>Why join us</strong></p>
+<p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p>
+<p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><p><strong>Engineering at Brex</strong></p>
+<p>Engineering at Brex is about building systems that scale with speed and intention. Our teams span Software, Data, Security, and IT, and operate with high autonomy and deep collaboration. We tackle hard technical problems, own our outcomes, and push for excellence at every level - from architecture to deployment. It’s an environment where engineering is a craft, and builders become leaders.</p>
+<p><strong>What you’ll do</strong></p>
+<p>As a Frontend Engineer on the Banking Experience team, you’ll build and scale the web and mobile features our banking customers rely on every day. We’re a customer-obsessed, full-stack team: you’ll own features from user experience through data models and metrics, working closely with Product, Design and various platform teams. You’ll use data to decide what to build, advocate for customers, and help us launch into new markets. We’re looking for engineers who care as much about the product as the code, and who want to drive direct business impact with a high quality bar.</p>
+<p><strong>Where you’ll work</strong></p>
+<p>This role will be based in our San Francisco office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We currently require a minimum of three coordinated days in the office per week, Mondays, Wednesdays, and Thursdays. As a perk, we also have up to four weeks per year of fully remote work!</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Work with engineers across the company to build new features and products.</li>
+<li>Work side-by-side with user facing teams (Sales, Support) to best understand the needs of our customers.&nbsp;</li>
+<li>Design and implement experiments to improve our customer’s experiences.</li>
+<li>Own problems end-to-end, thinking through everything from user experience, data models, scalability, operability and ongoing metrics.</li>
+<li>Tune and polish features to a high-degree of excellence</li>
+<li>Data driven outcomes</li>
+</ul>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>4+ years of professional experience architecting, developing, and testing client-side code end to end</li>
+<li>Experience developing software for the Web platform, including cross-browser compatibility</li>
+<li>Experience with modern tools like ES6+, React, GraphQL, &amp; Webpack, Vite, React Native (not a hard requirement)</li>
+<li>Uphold our high engineering standards</li>
+<li>Strong communication and interpersonal skills.</li>
+</ul>
+<p><strong>Compensation:</strong></p>
+<p>The expected salary range for this role is $152,000 - $190,000. However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package.</p><div class=""content-conclusion""><p><em>Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a&nbsp;<a class=""c-link"" href=""http://brex.com/"" target=""_blank"" data-stringify-link=""http://brex.com"" data-sk=""tooltip_parent"">brex.com</a>&nbsp;domain. Any outreach claiming to be from Brex via other sources should be ignored.</em></p></div>",https://www.brex.com/careers/8939938002?gh_jid=8939938002,,152000,190000,USD,yearly,false,false,30,published,2026-11-12,
+"Senior Software Engineer, Vision AI",fulltime,Toast,,,remote,"Remote, US ",United States,"<h2>Are you bready* for a change?</h2>
+<p>Toast powers restaurants of every size, from neighborhood favorites to the largest multi-unit brands in the industry. We're investing in Vision AI to help operators see more of what's happening in their restaurants and act on it, so they can run more efficiently, provide better service, and become even more profitable.</p>
+<p>We're looking for a Senior Software Engineer, Vision A<strong>I</strong> to build the platform and the products that bring it to restaurant operators. You'll own major parts of the system end to end, from the services that process video to the customer-facing features operators use every day, and you'll have real influence on how Vision AI is built.</p>
+<h2>About this roll* (Responsibilities)</h2>
+<ul>
+<li><strong>Build full-stack, customer-facing features.</strong> Design and build the experiences that bring vision-powered insights to restaurant operators across Toast's products and surfaces, from backend APIs to the user interface.</li>
+<li><strong>Own major platform components.</strong> Build and own key parts of the platform, such as the video pipeline and the services that process and analyze footage, so they're secure, reliable, and easy to build on.</li>
+<li><strong>Integrate vision models into products.</strong> Work with our ML engineers to bring vision and AI models into production features, and help build the supporting pieces, such as evaluation and monitoring.</li>
+<li><strong>Contribute to architecture and design.</strong> Help shape technical decisions with the team, building what's right for today while keeping a clear path to where we're headed.</li>
+<li><strong>Collaborate across teams.</strong> Partner with product, design, and teams across Toast on integrations and dependencies when the work calls for it.</li>
+<li><strong>Work AI-forward.</strong> Use AI coding tools and agent harnesses as a core part of how you design, build, test, and ship, and share workflows that make the team faster.</li>
+<li><strong>Raise the bar.</strong> Set a high standard for quality, testing, reliability, security, and privacy in the areas you own, and help other engineers grow through code reviews and collaboration.</li>
+</ul>
+<h2>What you'll need to thrive (Requirements)</h2>
+<ul>
+<li><strong>Solid engineering experience.</strong> 5+ years building and shipping software in production, including customer-facing products.</li>
+<li><strong>Full-stack skills.</strong> Strong backend experience with cloud infrastructure (AWS preferred), event-driven systems (e.g. Pulsar or Kafka), storage, and APIs, in Kotlin, Java, or similar languages, plus experience building web front ends.</li>
+<li><strong>Comfort with AI and models.</strong> Experience integrating AI or ML models, or LLM and vision-language model APIs, into production features, and curiosity to go deeper alongside ML engineers.</li>
+<li><strong>Pragmatic engineering.</strong> You build the simplest solution that solves the problem well, without over-engineering, and know when to invest in more.</li>
+<li><strong>Zero-to-one experience.</strong> Experience taking ambiguous ideas from prototype to production with real customers.</li>
+<li><strong>AI-forward ways of working.</strong> Daily use of AI coding assistants and agent harnesses (e.g. Claude Code, Cursor).</li>
+<li><strong>Collaboration and communication.</strong> Ability to work closely with product, design, and engineering partners and explain tradeoffs clearly.</li>
+</ul>
+<h2>This role may not be a fit for you if…</h2>
+<ul>
+<li><strong>You only want to work on one layer of the stack.</strong> This role spans backend services, data pipelines, and user-facing features, and you'll move between them as the work requires.</li>
+<li><strong>You're more attached to the solution than the problem.</strong> We want someone obsessed with solving real problems for restaurant operators, who picks the simplest approach that solves them.</li>
+<li><strong>You tend to build for scale before it's needed.</strong> We need someone who builds the right solution for where we are today and what customers are telling us, while keeping long-term direction in mind.</li>
+<li><strong>You prefer established processes and tooling.</strong> This team moves fast and shapes its own ways of working. You'll help create the workflows, tools, and standards rather than inherit them.</li>
+<li><strong>You're uncomfortable with ambiguity.</strong> The problems we take on and the best ways to solve them will keep evolving, and priorities will shift as we learn from customers.</li>
+<li><strong>You'd rather be perfect than experiment.</strong> We move fast, test ideas with real restaurants, and accept that some of what we build will be thrown away once we learn what works.</li>
+<li><strong>AI-assisted development isn't part of how you work.</strong> We expect AI tools to be central to how we design, build, and ship.</li>
+</ul>
+<h2>Special Sauce* (Nice to Haves)</h2>
+<ul>
+<li>Experience building web front ends with React and TypeScript.</li>
+<li>Experience building computer vision, video analytics, or camera-based products.</li>
+<li>Experience working with video (streams, codecs, tools like ffmpeg) or real-time video pipelines.</li>
+<li>Experience with ML systems, such as inference pipelines, evaluation, or model monitoring.</li>
+<li>Experience with connected device fleets: device provisioning and authentication, remote updates, and constrained networks.</li>
+<li>Experience building data-rich product experiences, such as dashboards, analytics, or alerts.</li>
+<li>Experience building privacy-sensitive systems that handle video or personal data.</li>
+<li>Background in restaurant, retail, hospitality, drive-thru, or other operationally complex environments.</li>
+</ul>
+<p data-pm-slice=""1 1 []""><strong>AI at Toast</strong></p>
+<p>At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture.</p>
+<p data-pm-slice=""1 1 []""><strong>Our Total Rewards Philosophy&nbsp;<br></strong>We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rewards package goes beyond great earnings potential and provides the means to a healthy lifestyle with the flexibility to meet Toasters’ changing needs. Learn more about our benefits at&nbsp;<a class=""c-link"" href=""https://careers.toasttab.com/toast-benefits"" target=""_blank"" data-stringify-link=""https://careers.toasttab.com/toast-benefits"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">https://careers.toasttab.com/toast-benefits</a>.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span data-sheets-root=""1"">The base salary range for this role is listed below. The starting salary will be determined based on skills, experience, and geographic location. In addition to base salary, our total rewards components include cash compensation (overtime, bonus/commissions if eligible), equity, and benefits. You can learn more about how we align pay with local labor markets in our <a class=""in-cell-link"" href=""https://careers.toasttab.com/us-pay-zones"" target=""_blank"">Geographic Pay Zone Philosophy</a>.</span></p></div><div class=""title"">Zone A</div><div class=""pay-range""><span>$159,000</span><span class=""divider"">&mdash;</span><span>$254,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone B</div><div class=""pay-range""><span>$138,000</span><span class=""divider"">&mdash;</span><span>$221,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone C</div><div class=""pay-range""><span>$125,000</span><span class=""divider"">&mdash;</span><span>$200,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>How Toast Uses AI in its Hiring Process</strong></p>
+<p data-pm-slice=""1 1 []"">Throughout the hiring process, our goal is to get to know you. We use AI tools to support our recruiters and interviewers with tasks like note-taking, summarization, and documentation of interviews to ensure they can be fully focused on your conversation. All hiring decisions are made by people. We ask that you complete interviews and assessments on your own, without real-time AI tools, recording, or transcription bots, unless we tell you otherwise in advance. To learn more: <a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/ai-in-hiring"">https://careers.toasttab.com/ai-in-hiring</a></p>
+<p><strong>Our Approach to Hybrid Working</strong><br><br>We embrace a hybrid work model that fosters in-person collaboration while valuing individual needs. Our goal is to build a strong culture of connection as we work together to empower the hospitality community, regardless of location. Please visit the Locations page on our career site to learn more about our in-office expectations by region:&nbsp;<a class=""ProsemirrorEditor-link"" href=""https://careers.toasttab.com/locations-toast"">https://careers.toasttab.com/locations-toast</a></p>
+<p><strong>People Are the Secret Ingredient in Our Recipe for Success</strong></p>
+<p>At Toast, our employees are our secret ingredient—when they thrive, we thrive. The restaurant industry brings together people with a wide range of backgrounds, experiences, and perspectives, and we value that same breadth at Toast. We strive to build a culture grounded in authenticity, respect, and humility, where every Toaster has a real opportunity to grow, contribute, and do their best work—raising the bar in delivering exceptional experiences for our customers and each other.</p>
+<p><strong>Apply today!</strong></p>
+<p>Toast is committed to creating an accessible and inclusive hiring process. As part of this commitment, we strive to provide reasonable accommodations for persons with disabilities to enable them to access the hiring process. If you need an accommodation to access the job application or interview process, please contact <a href=""mailto:candidateaccommodations@toasttab.com"">candidateaccommodations@toasttab.com</a>.</p>
+<p><em>------</em></p>
+<p><em>For roles in the United States, it is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.</em></p></div>",https://careers.toasttab.com/jobs?gh_jid=8368751,,125000,254000,USD,yearly,false,false,30,published,2026-11-12,
+"Engineering Manager, Collaboration Engineering",fulltime,Stripe,,,onsite,"NYC, San Francisco, Seattle",,"<h2 id=""who-we-are"">Who we are</h2>
+<h3 id=""about-stripe"">About Stripe</h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p>
+<h3 id=""about-the-team"">About the team</h3>
+<p>The StripeOS engineering team builds the tools Stripe uses to plan and run its work: setting goals, making and recording decisions, and tracking projects from kickoff to launch.</p>
+<p>These tools sit at the center of how Stripe operates. Every team relies on them to stay aligned, make sound decisions, and move quickly, so every improvement we make compounds across the company. Recent advances in AI give us an opportunity to rethink what these tools can do.</p>
+<p>We’re an AI-native team reimagining how Stripe plans, decides, and executes. We build polished web and mobile experiences alongside AI agents and assistants that do real work on behalf of Stripe employees. We experiment quickly, put ideas in front of real users, and scale the ones that work. As we do, our scope keeps growing.</p>
+<p>Our users are Stripe employees in every function and at every level, from engineers and product managers to company leadership. We partner closely with the teams that build Stripe’s internal AI platform and developer tooling, and with groups across the company, from engineering to marketing to senior leadership.</p>
+<h2 id=""what-youll-do"">What you’ll do</h2>
+<p>We’re looking for a product-minded engineering leader who’s excited to transform how a company plans and executes its work. You’ll lead the StripeOS engineering team as it builds the next generation of Stripe’s planning and execution tools. You’ll set the team’s direction, grow and support its engineers, and stay close to the technical work: shaping architecture, prototyping new ideas alongside your team, putting them in the hands of real users, and turning the strongest experiments into products used across Stripe.</p>
+<p>This leadership role combines technical depth with broad product scope. You’ll work hand in hand with product managers and designers to define what we build, turning ambitious ideas into the right technical solutions. You’ll combine full-stack engineering with emerging AI capabilities and guide your team through open-ended problems where the right product, interface, and architecture emerge together. The potential impact of this role is enormous, and it will keep growing across the entire company.</p>
+<h3 id=""responsibilities"">Responsibilities</h3>
+<ul>
+<li>Drive the team’s vision for AI-native workflows: rethink how Stripe employees plan, decide, and execute with AI at the core, and build agents and assistants that synthesize context, automate repetitive work, and help people make better decisions</li>
+<li>Partner with product managers and designers to set the team’s direction and roadmap, turn ambitious ideas into well-scoped technical plans, and guide the delivery of full-stack products, including web and mobile experiences, AI-powered features, and integrations with internal tools and platforms</li>
+<li>Stay deeply engaged in the technical work: review designs, weigh in on architecture, and prototype new approaches with your team</li>
+<li>Lead, grow, and support your engineers through coaching, mentoring, and clear feedback, and partner with Stripe’s recruiting team to recruit top engineering talent and build a diverse, high-performing team</li>
+<li>Shape how the team operates, from engineering practices and standards for experimentation to AI-native development that helps the team prototype faster and ship with confidence</li>
+<li>Engage directly with users across Stripe to understand how they work, turn what you learn into products they love, and measure the impact of what the team ships to double down on what makes Stripe employees more productive</li>
+<li>Set a high bar for quality, reliability, security, and privacy, especially when building on sensitive internal context</li>
+</ul>
+<h2 id=""who-you-are"">Who you are</h2>
+<p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p>
+<h3 id=""minimum-requirements"">Minimum requirements</h3>
+<ul>
+<li>5+ years of engineering management experience, leading and growing teams that build and ship products at scale, with a track record of taking critical user-facing products from prototype to production and keeping them reliable as they scale</li>
+<li>10+ years of software development experience, with a strong background in full-stack development, technical depth in modern web technologies, performance, and user experience, and the ability to guide engineers on architecture and the design of extensible systems that serve many kinds of users</li>
+<li>Hands-on experience with modern AI tools and a clear point of view on how AI agents and AI-native workflows can transform the way people work</li>
+<li>Comfort leading through ambiguity: framing the right problems, experimenting and iterating, making pragmatic technical decisions, and charting a clear path forward</li>
+<li>Excellent cross-functional collaboration skills, with experience partnering closely with product managers and designers to define and build products, and a product-minded approach to building delightful experiences that solve real problems and deliver meaningful outcomes for users and the business</li>
+</ul>
+<h3 id=""preferred-qualifications"">Preferred qualifications</h3>
+<ul>
+<li>A passion for enabling people to do their best work</li>
+<li>Experience shipping AI agents or products powered by large language models to production</li>
+<li>Experience building productivity, collaboration, or internal tools used across a large organization</li>
+<li>Experience taking new products from initial concept through launch and iteration</li>
+<li>Experience working in and with geographically distributed teams</li>
+<li>Experience with modern web and backend technologies, such as Go, Ruby, TypeScript, and React</li>
+<li>Ability to drive work forward autonomously while bringing your team and partners along toward shared goals</li>
+<li>Rigorous thinking and comfort making hard decisions and tradeoffs</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8383655,,,,,,false,false,30,published,2026-11-12,
+Application Security Engineer,fulltime,Dropbox,,,remote,Remote - US: Select locations,United States,"<h2>Role Description</h2>
+<p>As part of the Product Security Engineering team, you’ll focus on reducing risk at scale by building the security infrastructure, automation, and tooling that empowers engineers to ship secure products with confidence. We work closely with engineering and product teams throughout the software development lifecycle (SDLC), embedding secure-by-default practices and delivering scalable solutions.</p>
+<p>Product Security Engineers create impact by implementing security tooling, writing custom security rules, and building frameworks that address broad classes of vulnerabilities. In addition to proactive development, we support teams through threat modeling, documentation, and education to uplift security culture across Dropbox.</p>
+<div>
+<p><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95lz89zy6z71zz79zz84zz68zyz69zupz72zz79zcz69zz76zkz79zp1z66ztz67zxz71zz89zz86zz71z"">Our Engineering Career Framework is </span><span class=""attrlink url author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95lz89zy6z71zz79zz84zz68zyz69zupz72zz79zcz69zz76zkz79zp1z66ztz67zxz71zz89zz86zz71z""><a class=""attrlink"" href=""https://dropbox.github.io/dbx-career-framework/"" target=""_blank"" data-target-href=""https://dropbox.github.io/dbx-career-framework/""><u>viewable by anyone outside the company</u></a></span><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95lz89zy6z71zz79zz84zz68zyz69zupz72zz79zcz69zz76zkz79zp1z66ztz67zxz71zz89zz86zz71z""> and describes what’s expected for our engineers at each of our career levels. Check out our blog post on this topic and more </span><span class=""attrlink url author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95lz89zy6z71zz79zz84zz68zyz69zupz72zz79zcz69zz76zkz79zp1z66ztz67zxz71zz89zz86zz71z""><a class=""attrlink"" href=""https://dropbox.tech/culture/sharing-our-engineering-career-framework-with-the-world"" target=""_blank"" data-target-href=""https://dropbox.tech/culture/sharing-our-engineering-career-framework-with-the-world"">here</a></span><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95lz89zy6z71zz79zz84zz68zyz69zupz72zz79zcz69zz76zkz79zp1z66ztz67zxz71zz89zz86zz71z"">.</span></p>
+</div>
+<h2>Responsibilities</h2>
+<ul>
+<li>Build and maintain security tools, automation, and libraries to enable secure-by-default development across engineering teams.</li>
+<li>Design and implement custom security rules <span class="" h-lparen"">(e.g.,</span> Semgrep, CodeQL) to detect and prevent common and emerging vulnerability patterns.</li>
+<li>Act as a subject matter expert on application security across web, mobile, and desktop environments.</li>
+<li>Improve and scale the Secure Development Lifecycle <span class="" h-lparen"">(SDLC)</span> by integrating tools, checks, and processes into engineering workflows.</li>
+<li>Perform targeted code reviews, and develop follow-up tooling or controls to prevent regressions.</li>
+<li>Collaborate cross-functionally with engineering, product, GRC, and AI/ML teams to proactively address security risks, especially in fast-moving and emerging tech areas.</li>
+</ul>
+<p><span class=""thread-348589118974529206372994 attrcomment attrcommentfirst thread-348589118974529206372994-first author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z95lz89zy6z71zz79zz84zz68zyz69zupz72zz79zcz69zz76zkz79zp1z66ztz67zxz71zz89zz86zz71z""><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84zyz72zz70zz71zz72zhwl8r6xz85zr3z69z6z86zz78zz76zcfvdsgm4t"">Many teams at Dropbox run Services with on-call rotations, which entails being available for calls during both core and non-core business hours. If a team has an on-call rotation, all engineers on the team are expected to participate in the rotation as part of their employment. Applicants are encouraged to ask for more details of the rotations to which the applicant is applying.</span></span></p>
+<h2>Requirements</h2>
+<ul>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zz86z9z90zz78z7z86zz74zz80zibfz65ztz83zcafqcoqz122zz83zaz88z51bbz72z"">4</span>+ years of experience in application security or security engineering roles.</li>
+<li>Hands-on experience building or using security automation tools to improve developer workflows and product security.</li>
+<li>Demonstrated ability to work across the SDLC, including supporting and interpreting findings from penetration tests and bug bounty reports.</li>
+<li>Familiarity with modern tech stacks, including microservices, CI/CD pipelines, and cloud-native environments.</li>
+<li>Solid understanding of common vulnerability classes <span class="" h-lparen"">(e.g.,</span> injection, XSS, authN/authZ issues) and practical mitigation strategies.</li>
+<li>Comfortable working in cross-functional environments and supporting multiple product and engineering teams simultaneously.</li>
+<li>Experience participating in or supporting incident response or security on-call rotations is a plus</li>
+</ul>
+<h2>Preferred Qualifications</h2>
+<ul>
+<li>Experience in application security engineering, with a strong focus on security tooling and automation.</li>
+<li>Demonstrated ability to write and maintain custom security rules and integrate them into developer workflows.</li>
+<li>Experience with machine learning systems, particularly generative AI, and the ability to support secure development in AI-driven products.</li>
+<li>Experience developing internal libraries or frameworks that reduce or eliminate entire classes of vulnerabilities.</li>
+<li>Proficient in software development, with experience contributing production-level code in one or more modern languages.</li>
+<li>Familiarity with securing diverse application types, including web, mobile, and native platforms.</li>
+<li>Experience with data security, including tooling for data protection, access control, and encryption.</li>
+<li>Strong communication skills and ability to build trusted partnerships with cross-functional teams.</li>
+</ul>
+<div>
+<h2><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zz86z7z65z9wz73z7z75z6emz81zz70z4oz65zrz86z4dnz72ztz67zvoz67zl91"">Durable Skills</span></h2>
+</div>
+<p><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">AI fluency means using these tools to </span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><em>amplify</em></span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""> human judgment, not replace it. We believe people with these skills will thrive as work and technology</span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">continue to evolve:</span></p>
+<ul class=""listtype-bullet listindent1 list-bullet1"" data-testid=""bullet-list"" data-test-indentation=""1"">
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Awareness:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">U</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">nderstand </span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">yourself</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""> and others</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Judgment:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">E</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">valuat</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""> information and mak</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e </span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">decisions in complex situations</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Adaptability:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">L</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">earn, adjust, and stay effective through change</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Connection:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">C</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">ommunicat</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">, collaborat</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">, and build trust</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+</ul>
+<p><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84z5u1z69zz90zlz73z3ly1nz76zw1r5kz89zz66z4z65zz65zjz122zf092"">To learn more about why these skills matter and what the data shows about thriving through change, read this </span><span class=""attrlink url author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84z5u1z69zz90zlz73z3ly1nz76zw1r5kz89zz66z4z65zz65zjz122zf092""><a class=""attrlink"" href=""https://www.dropbox.jobs/en/our-blog/employee-stories/the-era-of-durable-skills-what-the-data-tells-us-about-thriving-in-change/"" target=""_blank"" data-target-href=""https://www.dropbox.jobs/en/our-blog/employee-stories/the-era-of-durable-skills-what-the-data-tells-us-about-thriving-in-change/"">blog post</a></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">from</span><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84z5u1z69zz90zlz73z3ly1nz76zw1r5kz89zz66z4z65zz65zjz122zf092""> our Chief People Officer, Melanie Rosenwasser.</span></p>
+<h2 data-usually-unique-id=""044234883370604133046166""><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zkz74zz76zeez80zz68zz89zz88zvqz86zuxlz73zexxz80zz73z6d6z72zz79zsz77z"">Compensation</span></h2><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;"">US Zone 1</span></p>
+<p><span style=""font-size: 16px;"">This role is not available in Zone 1</span></p></div><div class=""title"">US Zone 2</div><div class=""pay-range""><span>$193,500</span><span class=""divider"">&mdash;</span><span>$261,900 USD</span></div></div><div class=""pay-input""><div class=""title"">US Zone 3</div><div class=""pay-range""><span>$172,000</span><span class=""divider"">&mdash;</span><span>$232,800 USD</span></div></div></div>",https://jobs.dropbox.com/listing/8328511?gh_jid=8328511,,172000,261900,USD,yearly,false,false,30,published,2026-11-12,
+"Senior Client Platform Engineer, Endpoint Platform & Automation",fulltime,Dropbox,,,remote,Remote - Canada: Select locations,Canada,"<h2 class=""p1""><span class=""s1"">Role Description</span></h2>
+<p>As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with technical planning, partnering with Windows, macOS, and Linux engineers to introduce changes safely across a distributed environment.<br>You will develop automation, integrations, and configuration-as-code workflows, validate platform capabilities, and guide phased adoption. Beyond migration, you will improve platform reliability, visibility, and maintainability, helping the team reduce manual work and operate the service with shared ownership.<br>You will partner with Security, IAM, CorpInfra, and support teams to resolve dependencies and make practical trade-offs. This is an individual-contributor position with technical leadership and mentoring responsibilities.</p>
+<h2 class=""p1""><span class=""s1"">Responsibilities</span></h2>
+<ul>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Lead the FleetDM migration.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Define scope, requirements, architecture, dependencies, and a phased delivery plan with OS specialists and partner teams.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Engineer and operate the shared platform.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Maintain configuration, agent workflows, policies, queries, integrations, and operational automation.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Make deployment safe and repeatable.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Build version-controlled configuration with automated checks, peer review, controlled rollout, drift detection, and recovery.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Validate capabilities and coexistence.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Identify gaps, clarify management authority, and establish which responsibilities should migrate or remain with existing tools.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Make platform health actionable.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Establish trustworthy device populations, data freshness, enrollment and agent health, and owned remediation workflows.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Protect service continuity.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Use representative pilots, acceptance gates, employee-impact checks, and clear pause and recovery decisions.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Strengthen team capability.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Create reusable patterns, documentation, and shared support coverage through pairing, mentoring, and operational handoffs.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""><strong>Improve efficiency and cost.</strong></span><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn""> Reduce recurring manual work and recommend tooling consolidation where evidence supports it.</span></li>
+</ul>
+<h2 class=""p1""><span class=""s1"">Requirements</span></h2>
+<ul>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Significant hands-on experience engineering enterprise endpoint platforms, including deep expertise in at least one of Windows, macOS, or Linux and experience working across OS boundaries.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Personal ownership of a multi-phase platform migration or comparable change, including discovery, pilots, rollout, recovery, and operational handover.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Strong practical programming or scripting skills, such as Python, Go, PowerShell, or shell, with production automation and API integration experience.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Demonstrated use of Git, code review, automated checks, and controlled deployment for configuration or infrastructure changes.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Ability to diagnose enrollment, agent, policy, identity, networking, and integration failures and distinguish missing data from healthy devices.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Experience establishing monitoring, failure handling, least-privilege access, secrets management, and maintainable operational workflows.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Ability to independently define priorities, align cross-functional stakeholders, communicate trade-offs, and mentor engineers.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Clear written and verbal communication and effective asynchronous collaboration across regions.</span></li>
+</ul>
+<h2>Preferred Qualifications</h2>
+<ul>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Production experience with FleetDM configuration, policies, queries, APIs, agent operations, or deployment automation.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Practical osquery and SQL experience, including query validation, performance considerations, targeting, and stale or missing results.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Migration or coexistence experience involving Intune, Jamf, or comparable endpoint-management platforms.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Experience integrating endpoint platforms with identity, security, inventory, or ITSM services.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Experience supporting developer-heavy, distributed environments.</span></li>
+<li><span class="" author-d-42z69zz85zx9z84zz79zvz66zz71z4yz65zz67znhz79zc70z90zz79z8cz81zjibz77z9gebz89zz75zz71zz73zpg7v7dn"">Demonstrated improvements in platform operating effort, tool consolidation, or lifecycle cost.</span></li>
+</ul>
+<h2><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zz86z7z65z9wz73z7z75z6emz81zz70z4oz65zrz86z4dnz72ztz67zvoz67zl91"">Durable Skills</span></h2>
+<p><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">AI fluency means using these tools to </span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><em>amplify</em></span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""> human judgment, not replace it. We believe people with these skills will thrive as work and technology</span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">continue to evolve:</span></p>
+<ul class=""listtype-bullet listindent1 list-bullet1"" data-testid=""bullet-list"" data-test-indentation=""1"">
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Awareness:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">U</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">nderstand </span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">yourself</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""> and others</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Judgment:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">E</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">valuat</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""> information and mak</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e </span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">decisions in complex situations</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Adaptability:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">L</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">earn, adjust, and stay effective through change</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+<li><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu""><strong>Connection:</strong></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">C</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">ommunicat</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">, collaborat</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">e</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">, and build trust</span><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotv4sz81zsz68zwz85z3z78zbz88z2z76zpz74z2v1z75zz67zz85zjlvz122zz122z6oaz84z"">.</span></li>
+</ul>
+<p><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84z5u1z69zz90zlz73z3ly1nz76zw1r5kz89zz66z4z65zz65zjz122zf092"">To learn more about why these skills matter and what the data shows about thriving through change, read this&nbsp;</span><span class=""attrlink url author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84z5u1z69zz90zlz73z3ly1nz76zw1r5kz89zz66z4z65zz65zjz122zf092""><a class=""attrlink"" href=""https://www.dropbox.jobs/en/our-blog/employee-stories/the-era-of-durable-skills-what-the-data-tells-us-about-thriving-in-change/"" target=""_blank"" data-target-href=""https://www.dropbox.jobs/en/our-blog/employee-stories/the-era-of-durable-skills-what-the-data-tells-us-about-thriving-in-change/"">blog post</a></span> <span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zdz87z113tz83zz67z5n8qpz80zpz89zoz69zcz76zz87zz88zz88z5gsnz85zu"">from</span><span class="" author-d-iz88z86z86za0dz67zz78zz78zz74zz68zjz80zz71z9iz90z9z84z5u1z69zz90zlz73z3ly1nz76zw1r5kz89zz66z4z65zz65zjz122zf092""> our Chief People Officer, Melanie Rosenwasser.</span></p>
+<h2 data-usually-unique-id=""044234883370604133046166""><span class="" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qowz81zqz90zkz74zz76zeez80zz68zz89zz88zvqz86zuxlz73zexxz80zz73z6d6z72zz79zsz77z"">Compensation</span></h2><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">Canada Pay Range</div><div class=""pay-range""><span>$125,000</span><span class=""divider"">&mdash;</span><span>$170,000 CAD</span></div></div></div>",https://jobs.dropbox.com/listing/8356942?gh_jid=8356942,,125000,170000,CAD,yearly,false,false,30,published,2026-11-12,
+Sr Software Engineer II - Ads Manager (Front End),fulltime,Instacart,,,remote,United States - Remote,United States,"<div class=""content-intro""><p><strong>We're transforming the grocery industry</strong></p>
+<p><span class=""im"">At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</span></p>
+<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>
+<p><strong>Instacart is a Flex First team </strong></p>
+<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=""https://www.instacart.careers/flex-first"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://instacart.careers/remote/&amp;source=gmail&amp;ust=1651869232122000&amp;usg=AOvVaw37OlxP8hAKN7nq4YwHQH7e"">Learn more about our flexible approach to where we work.</a></p></div><p><strong>Overview</strong></p>
+<p>The Ads Manager team builds the core self-serve platform that brands, agencies, and retailers use to create, manage, and optimize their advertising campaigns on Instacart. We own the campaign creation flows, creative management, reporting dashboards, and design system foundations that power it.</p>
+<p>We are hiring a Senior Frontend Engineer II (L6) to co-own the technical roadmap for our advertiser-facing experience, modernize our frontend architecture, and scale complex campaign management and reporting interfaces while elevating our component library, design system, performance, and accessibility across the platform.</p>
+<p>You’ll partner closely with Product, Design, Backend, and Data Science teams to build reusable UI abstractions and deliver high-impact features across pillars such as Campaign Activation, Creative &amp; Reporting, Design System &amp; Platform, Performance &amp; Accessibility, and novel AI initiatives.</p>
+<h3><strong>About the Job</strong></h3>
+<p>As a Senior II Frontend Engineer (L6) on the Ads Manager team, you will own the team’s frontend technical direction and lead large, multi-quarter initiatives that shape how advertisers plan, launch, and optimize campaigns on Instacart. You’ll define key architectural patterns, improve developer productivity and observability, and act as a primary technical partner to product, design, data science, and backend teams.</p>
+<ul>
+<li>Lead the technical roadmap and architecture for Ads Manager’s web applications, balancing near-term delivery with long-term scalability and extensibility.</li>
+<li>Design, build, and maintain high-quality React UIs for campaign creation, management, reporting, and optimization.</li>
+<li>Define and evolve shared components, state management, and abstractions that make the surface easier to extend and maintain.</li>
+<li>Partner with backend teams on API and data contracts that enable robust, observable, and cost-efficient systems.</li>
+<li>Collaborate with other frontend leads and peers across the company to build alignment on frontend standards and best practices.</li>
+<li>Champion observability, performance, and reliability for Ads Manager, including metrics, logging, tracing, and on-call readiness for critical flows.</li>
+<li>Proactively drive modernization and technical debt paydown, including migrations and refactors of legacy frontend code.</li>
+<li>Embed security-by-design into frontend architecture and lead response for significant security or reliability issues touching Ads Manager UI.</li>
+<li>Propose and lead team-wide and cross-team initiatives on behalf of the EM, aligning stakeholders and driving execution across Ads and partner teams.</li>
+<li>Actively work with designers to build a best-in-class experience for users.</li>
+<li>Mentor and sponsor engineers up to L5, improve onboarding and team practices, and help resolve cross-team execution issues.</li>
+<li>Help define how the team uses AI-assisted development tools (for code, tests, and refactors), including patterns and best practices.</li>
+</ul>
+<h3><strong>About You</strong></h3>
+<h4><strong>Minimum Qualifications</strong></h4>
+<ul>
+<li>8+ years of experience building modern web applications, with substantial ownership of complex, user-facing products.</li>
+<li>Deep expertise in <a href=""http://node.js"">Node.js</a> and React (hooks, state management, performance tuning) in large codebases.</li>
+<li>Strong skills in frontend architecture: modularization, shared components, routing, data fetching, and error handling.</li>
+<li>Experience designing and integrating with REST and/or GraphQL APIs, working closely with backend teams.</li>
+<li>Proven track record leading large, ambiguous, multi-stakeholder projects from design through rollout and operations.</li>
+<li>Demonstrated impact on team productivity and code health through abstractions, tooling, testing, and CI improvements.</li>
+<li>Experience with monitoring and observability for web apps (e.g., Datadog or similar).</li>
+<li>Comfortable using AI-assisted developer tools in day-to-day work and interested in scaling their use across the team.</li>
+<li>Excellent communication and collaboration skills with engineers, PMs, designers, and other partners.</li>
+</ul>
+<h4><strong>Preferred Qualifications</strong></h4>
+<ul>
+<li>Experience leading large-scale, data-heavy UIs such as analytics dashboards, editors, or complex workflows.</li>
+<li>Hands-on experience with GraphQL at scale (schemas, client patterns, performance).</li>
+<li>Experience with automation testing frameworks such as Selenium, Cypress, or Playwright.</li>
+<li>Deep experience with frontend performance and reliability (bundle optimization, code-splitting, resiliency patterns).</li>
+<li>Led modernization efforts or major migrations (framework upgrades, design system adoption, legacy deprecation).</li>
+<li>Experience with common design tools such as Figma.</li>
+<li>Track record mentoring L3–L5 engineers and acting as a go-to expert for a domain or surface area.</li>
+</ul>
+<p class=""p1"">#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy </span><a href=""https://instacart.careers/flex-first/"" target=""_blank"">here</a>.</p>
+<p><span style=""font-weight: 400;"">Offers may vary based on many factors, such as candidate experience and skills required for the role. </span><span style=""font-weight: 400;"">Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please rea</span><span style=""font-weight: 400;"">d more about our benefits offerings </span><a href=""https://instacart.careers/taste-of-instacart/"" target=""_blank""><span style=""font-weight: 400;"">here</span></a><span style=""font-weight: 400;"">. <br><br></span><span style=""font-weight: 400;"">For US based candidates, the base pay ranges for a successful candidate are listed below.</span></p></div><div class=""title"">CA, NY, CT, NJ</div><div class=""pay-range""><span>$230,000</span><span class=""divider"">&mdash;</span><span>$242,500 USD</span></div></div><div class=""pay-input""><div class=""title"">WA</div><div class=""pay-range""><span>$220,000</span><span class=""divider"">&mdash;</span><span>$232,000 USD</span></div></div><div class=""pay-input""><div class=""title"">OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI</div><div class=""pay-range""><span>$211,000</span><span class=""divider"">&mdash;</span><span>$222,500 USD</span></div></div><div class=""pay-input""><div class=""title"">All other states</div><div class=""pay-range""><span>$192,000</span><span class=""divider"">&mdash;</span><span>$202,500 USD</span></div></div></div>",https://instacart.careers/job/?gh_jid=8383513,,192000,242500,USD,yearly,false,false,30,published,2026-11-12,
+Senior Software Engineer - Autonomy Safety Metric,fulltime,Zoox,,,hybrid,"Foster City, CA",,"<div>We are seeking a highly skilled and experienced engineer to join the Behavior Evaluation team and play a pivotal role in measuring the safety of Zoox’s autonomous driving technology. The Behavior Evaluation is the team behind the behavioral part of Zoox’s estimate, quantifying how often the autonomy stack causes the vehicle to stop unexpectedly and how that maps to collision risk. As a member of this team, you will own and scale the pipeline behind these numbers, driving innovation in ML model scoring, sampling, and projections while making the system faster, more reliable, and easier to audit. You will work closely with a team of talented engineers and researchers in a fast paced, collaborative environment as Zoox expands to more cities and software releases.</div><h3>In this role, you will: </h3><ul><div>
+
+<li>
+<p>Build and maintain the Behavior Evaluation data pipelines (PySpark/zspark medallion architecture on Databricks, EMR Serverless and Airflow) that produce weekly per-geofence estimates.</p>
+</li>
+<li>
+<p>Turn the statistical method (sampling, triage weights, mileage sharing, projections) into tested, reproducible code with checks that fail loudly when the data is bad.</p>
+</li>
+<li>
+<p>Build tools that cut the manual work in each weekly run.</p>
+</li>
+<li>
+<p>Work with cross functional stakeholders so the methodology is applied consistently in code and in clearance reports.</p>
+</li>
+<li>
+<p>Help adapt to new release methodologies and new geofences.</p>
+</li>
+
+</div></ul><h3>Qualifications: </h3><ul><div>
+
+<li>
+<p>7 - 9 Years of experience or 5+ years with a strong data-platform track record&nbsp;</p>
+</li>
+<li>
+<p>Expert Python, with production experience in PySpark/Spark and Pandas</p>
+</li>
+<li>
+<p>Experience designing scalable batch data pipelines: orchestration, Delta/lakehouse tables, idempotent backfills</p>
+</li>
+<li>
+<p>Solid grounding in applied statistics: sampling, weighting, estimators, confidence intervals</p>
+</li>
+<li>
+<p>Strong testing and CI habits for data code</p>
+</li>
+
+</div></ul><h3>Bonus Qualifications: </h3><ul><div>
+
+<li>
+<p>Experience with autonomous-vehicle simulation, safety metrics or triage workflows</p>
+</li>
+<li>
+<p>Experience putting ML models into production in a data pipeline&nbsp;</p>
+</li>
+<li>
+<p>Experience with Databricks and AWS (EMR Serverless, S3)</p>
+</li>
+
+</div></ul><div>
+<div data-qa=""closing-description"">
+<div>Accommodations</div>
+<div>If you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.</div>
+<div>&nbsp;</div>
+<div>A Final Note:</div>
+<div>You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.</div>
+<div>&nbsp;</div>
+</div>
+<div data-qa=""ai-disclaimer"">
+<div>We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.</div>
+</div>
+</div>",https://jobs.lever.co/zoox/536c5019-daa9-45c2-985e-32ba0ef32289,,239000,280000,USD,yearly,false,false,30,published,2026-11-12,

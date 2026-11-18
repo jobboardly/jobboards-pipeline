@@ -1,0 +1,13 @@
+gha_shots/
+gha_errors.txt
+health_issue.md
+sweep_issue.md
+__pycache__/
+*.bak*
+# business notes / mail logs not needed by the scripts (keep out of the repo)
+provider_mail_log.json*
+paid_feeds.json*
+careerjet_findings.md
+jobg8.md
+feed_stats_weekly.csv
+home_*.html

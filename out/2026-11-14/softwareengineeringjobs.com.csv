@@ -1,0 +1,637 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Senior Software Engineer, Roblox OS",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><p>Roblox Operating System (ROS) unifies People and Work data primitives into a central platform that powers how employees collaborate and operate across Roblox. On the Talent Acquisition and Compensation (TACo) team, we build the products and systems that help Roblox attract, hire, and reward world-class talent. We create the tools behind recruiting and hiring, compensation planning, and the data workflows that support these processes.</p>
+<p>As a Senior Software Engineer on TACo, you’ll build and scale internal products used by recruiting partners, compensation stakeholders, and employees across Roblox. The role is full-stack, with opportunities to contribute across responsive user interfaces, robust backend services, integrations, and CLI/MCP surfaces. With AI transforming the way we work, you’ll have the autonomy to explore and integrate cutting-edge solutions that help Roblox operate at <strong>10x efficiency</strong>.</p>
+<p>We need someone who thrives with <strong>autonomy and ownership</strong>—a builder who can advocate for best development practices, seamlessly collaborate with external vendors, and work directly with <strong>Roblox Executives</strong> to drive meaningful impact.</p>
+<h2><strong>You will</strong></h2>
+<ul>
+<li>Work across engineering, product, finance, people, and talent teams to innovate how we run the company, defining and refining requirements for high-impact internal products.</li>
+<li>Drive alignment across teams, communicate technical decisions and tradeoffs, and ensure everyone is working toward the same vision.</li>
+<li>Lead projects end to end, from problem definition and design through implementation, launch, adoption, measurement, and continuous improvement.</li>
+<li>Work across a wide range of technologies, from frontend and backend to infrastructure, learning quickly to solve complex challenges.</li>
+<li>Integrate with internal systems and external vendors, building reliable and maintainable solutions that work across a broader enterprise ecosystem.</li>
+<li>Uphold high engineering standards, building scalable, performant, and future-proof systems.</li>
+<li>Explore and apply AI to improve efficiency, embracing new tools and approaches, with attention to evaluation, privacy, and security.</li>
+</ul>
+<h2><strong>You have</strong></h2>
+<ul>
+<li><strong>4+ years</strong> of experience designing, building, testing, and operating <strong>full-stack</strong> software, including frontend applications, APIs, and backend services.</li>
+<li><strong>2+ years</strong> of experience leading <strong>large technical projects</strong> involving multiple teams or disciplines.</li>
+<li>A <strong>Bachelor’s degree</strong> in Computer Science, Computer Engineering, or a related technical field.</li>
+</ul>
+<h2><strong>You are:</strong></h2>
+<ul>
+<li>Experienced in building and deploying high-quality, user-focused products.</li>
+<li>Focused on writing clear, readable, testable, modular, and well-monitored code.</li>
+<li>Proficient in software development and architecture, with a strong background in both backend and frontend technologies.</li>
+<li>An expert in modern backend and frontend development frameworks and languages, with a focus on scalability and maintainability.</li>
+<li>A strong collaborator with great communication skills and the ability to build alignment with technical and nontechnical partners, senior leaders, and external vendors.</li>
+<li>Passionate to leverage technology to create intuitive tools that enhance user workflows and drive business insights.</li>
+<li>Already using AI to improve your productivity and excited about exploring and building AI-powered products, though specific AI expertise is not required.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$196,750</span><span class=""divider"">&mdash;</span><span>$243,290 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8350723?gh_jid=8350723,,196750,243290,USD,yearly,false,false,30,published,2026-11-13,
+"Senior Software Engineer, Data Engineering",fulltime,Roblox,,,onsite,"San Mateo, CA, United States",,"<div class=""content-intro""><p><span style=""font-weight: 400;"">Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device.</span><strong> </strong><span style=""font-weight: 400;"">We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.</span></p></div><h2><strong>The team</strong></h2>
+<p>The Tooling team builds shared systems that make data reliable, discoverable, governable, efficient, and easy to use. Our work spans data quality, lineage, metadata, ownership, observability, lifecycle management, optimization, and self-service workflows for Data Engineering, Data Science, Experimentation, Machine Learning, and product teams.</p>
+<h2><strong>The role</strong></h2>
+<p>We are looking for a Senior Software Engineer to design, build, and operate high-leverage data tooling used across Roblox. You will own substantial technical work from problem discovery through production rollout, turning complex operational signals into clear, dependable workflows.</p>
+<p>A key focus for this role is intelligent automation for data operations: helping people and systems discover relevant data, diagnose quality or pipeline issues, understand cost and lifecycle signals, and take safe next steps. You will build these capabilities with strong evaluation, observability, and human oversight.&nbsp;</p>
+<h2><strong>You will</strong></h2>
+<ul>
+<li>Design, implement, and operate shared services, frameworks, and developer experiences for data quality, lineage, metadata, ownership, observability, lifecycle management, and optimization.</li>
+<li>Turn signals such as freshness, quality failures, lineage, usage, and compute or storage cost into actionable alerts, recommendations, dashboards, and workflows.</li>
+<li>Build AI-assisted or agentic experiences that help users investigate data questions and operational issues, with appropriate permissions, traceability, safety checks, and human approval for consequential actions.</li>
+<li>Develop evaluation infrastructure for automated recommendations and actions, including reproducible tests, measurable quality criteria, regression checks, and monitoring for failures or unintended behavior.</li>
+<li>Improve how teams discover, validate, govern, and operate data products, reducing toil while preserving clear ownership and reliable controls.</li>
+<li>Partner with Data Engineering, Data Science, Experimentation, ML, product, and infrastructure teams to understand needs and deliver reusable solutions rather than one-off fixes.</li>
+<li>Own production readiness for your work: instrumentation, service health, rollout plans, incident response, and follow-through on reliability and usability improvements.</li>
+<li>Lead technical design for projects or workstreams, communicate tradeoffs and risks clearly, and mentor engineers through reviews and collaborative problem-solving.</li>
+</ul>
+<h2><strong>You have</strong></h2>
+<ul>
+<li>Strong software engineering experience building and operating production systems, platforms, or developer tools.</li>
+<li>Experience designing services or frameworks that are reused by multiple teams, with attention to reliability, maintainability, observability, and user experience.</li>
+<li>Experience with data systems or operational workflows, for example, metadata, data quality, lineage, orchestration, monitoring, or large-scale pipeline operations.</li>
+<li>Sound judgment for turning ambiguous problems into incremental, measurable solutions, and for balancing automation with appropriate safeguards.</li>
+<li>Experience evaluating automated or AI-assisted systems using representative tests, measurable outcomes, and ongoing production feedback; familiarity with agentic workflows is especially relevant.</li>
+<li>The ability to collaborate across engineering and data disciplines, influence technical decisions, and explain complex tradeoffs to varied audiences.</li>
+<li>A track record of mentoring peers and raising engineering quality without relying on formal authority.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on <strong><a href=""https://careers.roblox.com/total-rewards"">this page</a></strong>.</p></div><div class=""title"">Annual Salary Range</div><div class=""pay-range""><span>$243,290</span><span class=""divider"">&mdash;</span><span>$295,250 USD</span></div></div></div><div class=""content-conclusion""><p>Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).</p>
+<p>Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.</p>
+<p>For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</p></div>",https://careers.roblox.com/jobs/8366921?gh_jid=8366921,,243290,295250,USD,yearly,false,false,30,published,2026-11-13,
+"Senior Software Engineer, Performance",fulltime,Nuro,,,onsite,"Mountain View, California (HQ)",,"<p><strong>Who We Are&nbsp;</strong></p>
+<p>Nuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform: self-driving for all roads and all rides.<br><br>Founded in 2016, Nuro is a physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles, use cases, and markets. Powered by the Nuro Driver™, our universal autonomy platform enables the global mobility ecosystem to deploy autonomy at scale, from robotaxis and logistics fleets to personal vehicles.<br><br>With years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions of autonomous vehicles powered by our technology help make everyday life safer, easier, and more connected.<br><br>Nuro has raised over $2B in capital from Uber, NVIDIA, Google, Softbank, Fidelity, T. Rowe Price, and other leading investors.</p>
+<p><strong>About the Role</strong></p>
+<p>We are looking for talented engineers to join our Performance team to optimize the performance of Nuro’s AV software, ensuring our vehicles can react quickly and safely to the world around them. The team builds systems and tools for continuous performance analysis, and drives latency reduction and resource efficiency efforts, to ensure the autonomy teams can implement an autonomy stack that is efficient and performant for current and future generation of the Nuro Driver.</p>
+<p><strong>About the Work</strong></p>
+<ul>
+<li>Analyze, profile, debug, monitor, and optimize the performance of AV software, across the entirety of Nuro Driver software stack.</li>
+<li>Design and develop systems and tools for memory management, thread prioritization and scheduling, GPU execution, process/thread lifetime management.</li>
+<li>Work with engineers from different teams to define performance-first system level architecture and building blocks.</li>
+<li>Build core libraries and APIs to enable autonomy engineers to write high-performance code.</li>
+<li>Drive and encourage best practices within the team and the rest of the organization.</li>
+</ul>
+<p><strong>About You&nbsp;</strong></p>
+<ul>
+<li>Strong system fundamentals and proficiency in C++</li>
+<li>Expertise in computer architecture and operating systems</li>
+<li>Experience developing in a highly-concurrent, multi-processor, and multi-threaded environment</li>
+<li>Experience with performance optimizations and software porting across a variety of compute architectures, e.g. x86, ARM, GPUs, SoCs</li>
+<li>Experience with performance profiling tools such as perf, VTune, BPF, Nvidia Nsight Systems</li>
+<li>5+ years of relevant industry experience</li>
+<li>BS, MS or PhD in CS, or related technical field</li>
+</ul>
+<p><strong>Bonus Points</strong><em><br></em></p>
+<ul>
+<li>Experience with GPU programming (e.g. CUDA, OpenCL) and low level driver optimization for Nvidia GPUs.</li>
+<li>Experience with Nvidia DriveOS or ROS.</li>
+</ul>
+<p>At Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $193,930 and $291,150 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.</p>
+<p><em><span style=""font-weight: 400;"">At Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics. #LI-DNP</span></em></p>",https://nuro.ai/careersitem?gh_jid=8386877,,193930,291150,USD,yearly,false,false,30,published,2026-11-13,
+Staff Software Engineer - Okta Identity Governance,fulltime,Okta,,,onsite,"San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p>
+<p><strong>Opportunity</strong></p>
+<p>As a Staff Engineer on the OIG team, you will be involved into development, design, and maintenance of our product to serve enterprise customers at scale. You will involve the architecture and evolution of our product features — spanning the across different access governance personas — and work collaboratively across engineering, product, and design to deliver features that are secure, scalable, and delightful to use.</p>
+<p>This is a role for someone who thinks in systems, leads with craft, and is energized by the challenge of building enterprise-grade software that millions of users depend on.</p>
+<p>This is a rare opportunity to join a team where your technical decisions will directly shape how thousands of enterprises manage access governance at scale, where the technical challenges are genuinely hard, and where the work you ship will be seen and felt by real users every day.</p>
+<p><strong>Job Duties And Responsibilities</strong></p>
+<ul>
+<li>Take end-to-end ownership of feature areas — from technical design through implementation, testing, deployment, and post-launch monitoring</li>
+<li>Design, build, and ship high-quality, production-ready features across the OIG system, with a focus on correctness, reliability, and performance</li>
+<li>Quickly deliver high-quality bug fixes and handle customer-reported issues</li>
+<li>Write clean, well-tested, maintainable code and hold yourself and teammates to a high bar for engineering quality</li>
+<li>Partner with our Product Development, QA, and Site Reliability Engineering teams for scoping the development and deployment work</li>
+</ul>
+<p><strong>Required Knowledge, Skills, And Abilities</strong></p>
+<ul>
+<li><strong>8+ years</strong> of software engineering experience, with a demonstrated ability to independently own and deliver complex features in a production environment&nbsp;</li>
+<li>Proven track record of <strong>architecting and delivering large-scale, distributed systems</strong> in production environments serving enterprise customers</li>
+<li>Deep expertise in microservices, event-driven architectures, APIs, and data modeling at scale</li>
+<li>Strong proficiency in one or more of: <strong>Java, Kotlin, Go</strong>, or equivalent JVM/cloud-native languages used in Okta's backend stack</li>
+<li>Demonstrated ability to <strong>influence without authority</strong> — driving technical alignment across multiple teams and stakeholders</li>
+<li>Experience designing systems that meet <strong>enterprise reliability, scalability, and security requirements</strong> (think: multi-tenancy, high availability, audit logging, RBAC/ABAC)</li>
+<li>Excellent written and verbal communication skills, with the ability to make complex technical topics accessible to both engineers and non-engineers</li>
+</ul>
+<h3><strong>Preferred if you have experience in any of the following!</strong></h3>
+<ul>
+<li>Experience building <strong>identity, access management, or governance (IAM/IGA)</strong> products or platforms</li>
+<li>Familiarity with workflow engines or approval/routing systems (e.g., finite state machines, BPM-style systems)</li>
+<li>Experience with <strong>enterprise SaaS platforms</strong> serving large, complex customer organizations</li>
+<li>Hands-on experience with <strong>cloud infrastructure</strong> (AWS, GCP, or Azure) and modern observability tooling</li>
+</ul>
+<p><strong>Education</strong>&nbsp;</p>
+<ul>
+<li>B.S. Computer Science or equivalent</li>
+</ul>
+<p>*Must attend in-person onboarding the first week of employment in San Francisco, CA</p>
+<p>* Must go to office 2 days a week</p>
+<p>#LI-MM</p>
+<p>#LI-Hybrid</p>
+<p>P25915_3616329</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in San Francisco Bay Area. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title""> The annual base salary range for this position for candidates located in the San Francisco Bay area is between: </div><div class=""pay-range""><span>$194,000</span><span class=""divider"">&mdash;</span><span>$267,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8373834?gh_jid=8373834,,194000,267000,USD,yearly,false,false,30,published,2026-11-13,
+Senior Software Engineer,fulltime,Netlify,,,remote,Remote,United States,"<p><strong>About the Team</strong></p>
+<p>Netlify's engineering teams build the products, platforms, and infrastructure that empower millions of developers and builders to create, deploy, and scale modern web applications. From AI-powered workflows to edge infrastructure and developer experience, our engineering teams tackle challenges that directly shape how modern web applications are built and deployed. We’re hiring engineers at the senior and staff levels across multiple teams, spanning AI runners and workflow orchestration, accounts and billing, growth, developer experience, and platform engineering across compute, edge infrastructure, build systems, and observability. On our Experience team, we’re rethinking how people and agents interact with Netlify through our CLI, SDK, and APIs as more of our users arrive through agents.</p>
+<p>We're looking for thoughtful, full-stack engineers who enjoy owning problems end to end, collaborating across disciplines, and solving complex technical challenges for products that millions of developers rely on every day. AI is a foundational part of how we build, so we value engineers who are excited to thoughtfully incorporate AI-assisted workflows while continuing to apply strong engineering fundamentals. As an engineer at Netlify, you’ll work alongside experienced engineers who care about building great software, sharing knowledge, and helping one another grow. We believe the best engineering happens when talented people are trusted to solve difficult problems together, share what they're learning, and create space for different perspectives to shape better solutions.&nbsp;</p>
+<p>With our team, you'll have real ownership from day one - not a tiny slice of a massive codebase. Engineers here are trusted to make decisions, shape technical direction, and move quickly while collaborating closely with Product and Design.</p>
+<p><strong>What You'll Do</strong></p>
+<ul>
+<li>Use your expertise in full-stack development (Our stack is TypeScript/JavaScript, React, Ruby, and Go) to ship reliable, scalable, performant code across our product suite.</li>
+<li>Build and maintain user-facing features, product APIs, and platform capabilities that scale to support millions of developers worldwide and lead projects from conception to delivery</li>
+<li>Apply strong engineering fundamentals, including testing, documentation, observability, and performance optimization, while thoughtfully incorporating AI-assisted development tools to accelerate prototyping, experimentation, and delivery.</li>
+<li>Navigate ambiguity with curiosity, contributing to both early-stage prototypes and production-ready applications that directly improve the developer experience and business outcomes.</li>
+<li>Practice proactive async communication and create visibility across projects by documenting your workflows and decision-making clearly.</li>
+<li>Participate in code reviews, on-call rotations, and continuous improvement efforts to reduce technical debt and maintain high engineering standards.</li>
+<li>Collaborate regularly with Engineering, Product, Design, and cross-functional teammates to design and implement experiences that help developers build faster and more effectively.</li>
+<li>Partner with teammates to share knowledge, mentor others through collaboration, and contribute to a thoughtful, inclusive engineering culture where continuous learning is encouraged.</li>
+</ul>
+<p><strong>What You'll Bring</strong></p>
+<ul>
+<li>Demonstrated engineering proficiency with a curiosity for building with new technologies</li>
+<li>Strong full-stack expertise, with experience developing and maintaining production-quality software in modern full-stack environments. Required familiarity with one of the following: TypeScript and JavaScript, Go or Ruby for backend services and API development. Broader familiarity preferred.</li>
+<li>Extensive production experience delivering features and services that serve large user bases.</li>
+<li>Experience writing high-quality, testable code that's reliable and maintainable over time.</li>
+<li>Hands-on experience using AI-assisted development tools (such as GitHub Copilot, Claude, Cursor, GPT-based agents, or similar technologies) to build applications, improve engineering workflows, or accelerate software development, along with good judgment about when and how to apply them effectively.</li>
+<li>Critical thinking abilities and a solution-oriented approach to complex technical challenges.</li>
+<li>Ability to participate in an on-call rotation after onboarding, responding primarily to scaling and reliability incidents using established runbooks.</li>
+<li>A collaborative approach to problem-solving with curiosity about how your work supports teammates, users, and broader company goals.</li>
+<li>Growth mindset and openness to learning new tools, technologies, and best practices.</li>
+<li>Passion for working in a collaborative environment with teammates across distributed locations, and strong written and verbal communication skills, especially in asynchronous, remote-first environments.</li>
+</ul>
+<p><strong>This Role is a Great Fit If</strong></p>
+<ul>
+<li>You're energized by building products and platform capabilities that help millions of developers create, deploy, and scale applications.</li>
+<li>You see ambiguity as a creative opportunity and enjoy solving problems where there isn't always a predefined path forward.</li>
+<li>You see AI as a multiplier for your engineering skills - not a shortcut - and can thoughtfully articulate where it adds value, where it doesn't, and how you use it responsibly.</li>
+<li>You enjoy owning problems from end to end and are motivated by opportunities to make meaningful technical and product decisions.</li>
+<li>Comfort working autonomously and making decisions within a distributed, async, remote-first team.</li>
+<li>You're excited by new tools, challenges, and opportunities to grow, even when they feel a little uncomfortable at first.</li>
+<li>You value curiosity, continuous learning, and creating an environment where teammates can learn from one another and do their best work.</li>
+<li>You want to work on a fully remote team that believes in autonomy, transparency, inclusion, and building a better web, together.</li>
+</ul>
+<p><strong>Applying</strong></p>
+<p>Not sure you meet 100% of our qualifications? <strong>Please apply anyway!</strong></p>
+<p>When applying please include:&nbsp;</p>
+<p>A resume or short listing of your job history &amp; skills (link to a LinkedIn profile would be fine). We appreciate a cover letter explaining why you would enjoy working in this role at Netlify to get to know you a bit better, though this is not required and will not impact your application. Our mission is to “build a better web” and that cannot be done without a diversity of skill sets, backgrounds and thoughts.&nbsp;</p>
+<p>Of everything we've ever built at Netlify, we are most proud of our team. Netlify is an Equal Opportunity Employer. We are devoted to building a team of people with diverse backgrounds and lifestyles. Driving equality empowers our team, enables us to innovate, and helps us maintain a more inclusive environment. We don’t discriminate against employees or applicants based on gender identity or expression, sexual orientation, religion, age, race, military/veteran status, citizenship, pregnancy status, or any other differences. If we can do anything to provide a better interview, i.e. accommodate a disability, then please let us know by emailing accommodations@netlify.com.&nbsp;</p>
+<p><strong>About Netlify</strong></p>
+<p>Netlify is the most popular way to build, deploy and scale modern web applications. Home to millions of developers and thousands of enterprises, Netlify is the platform of choice for running modern composable web applications in production, from global corporate sites to complex e-commerce and SaaS applications.</p>
+<p>We are a Series D company that has raised over $200M from investors such as Andreessen Horowitz, Kleiner Perkins, EQT, Bessemer, BOND, and Menlo Ventures. As a fully distributed company, we aim to create a company culture where the best idea can come from anywhere and strive to be thoughtful, compassionate, and collaborative in our work. If this sounds like something you’d like to be part of, we’re excited to connect with you!</p>
+<p>At Netlify, we are committed to a compensation philosophy that prioritizes fairness and equity, positions our employee compensation competitively in the market, recognizes and rewards performance, and takes a comprehensive approach to our rewards package. We anchor our compensation philosophy on a market-based approach, therefore salary ranges may differ depending on the labor cost in a particular location. The salary provided is in addition to robust benefits and participation in Netlify’s equity plan. Our hiring range for this role is targeted at $148,000 - $180,000 for most US-based locations, $131,000 - $192,000 CAD in most Canada-based locations, £84,000 – £114,000 GBP for most UK-based locations, and €63,000 - €86,000 EUR in most Spain-based locations. &nbsp;Candidates outside the US, Canada, Spain, or in premium markets should consult with their Talent Acquisition partner regarding location-based ranges, as they may be higher or lower than the average US range listed. The starting pay will be determined based on multiple factors, including expertise and skills, market demands, experience, internal equity, and applicable geographic location. These compensation packages and ranges are subject to change and may be modified in the future.&nbsp;</p>",https://job-boards.greenhouse.io/netlify/jobs/8519325002,,148000,180000,USD,yearly,false,false,30,published,2026-11-13,
+Lead Platform Engineer,fulltime,Stitch Fix,,,remote,"Remote, USA",United States,"<div class=""content-intro""><h3><strong>About Stitch Fix, Inc. </strong></h3>
+<p>Stitch Fix (NASDAQ: SFIX) Stitch Fix is redefining retail by combining human creativity with advanced data science and Generative AI. As we build the future of personalized shopping, we’re equally committed to building yours.&nbsp; We believe in investing in our team as much as our technology. Join us to be a trendsetter in the industry and help us redefine what’s possible for our clients, while we help you reach your full potential.</p></div><div id=""message-list_1794593608.802349"">
+<div>
+<div>
+<div>
+<div>&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+<div id=""message-list_1794598730.218659"">
+<div>
+<div>
+<div><strong>About the Role</strong><br>Platform Engineering is a family of teams focused on creating and supporting the tools used by all Application and Service Developers at Stitch Fix. We focus on creating low-friction tools and practices to maximize developer happiness—because we believe happy developers write better code. We rely on modern platform practices like Infrastructure-as-Code, Immutable Infrastructure, and Containers, leveraging AWS alongside various Cloud SaaS offerings.<br>As a Platform Engineer, you will own and operate Stitch Fix’s cloud-native infrastructure and internal developer tooling. You’ll partner with platform and application engineers to reduce friction, harden reliability, and raise the bar on how the organization builds and ships. This role is well-suited for engineers who can take ambiguous, high-stakes infrastructure problems and drive them to completion with minimal oversight.</div>
+<div>&nbsp;</div>
+<div>What you’ll do:</div>
+<ul>
+<li>Own and evolve significant components of our internal platform-as-a-service, from design through production operation.</li>
+<li>Lead execution on complex, ambiguous infrastructure initiatives with minimal oversight, partnering with platform and application engineers along the way.</li>
+<li>Build and maintain tooling that improves developer workflows, deployment reliability, and day-to-day productivity.</li>
+<li>Apply and advance best practices around Infrastructure-as-Code, containerized workloads, and CI/CD pipelines.</li>
+<li>Adopt and leverage AI-assisted development tools to improve productivity, while exploring and integrating LLM-powered solutions that automate internal support and operational workflows.</li>
+<li>Drive operational improvements and mentor junior engineers, contributing to both technical execution and team growth.</li>
+</ul>
+<div><strong>About You</strong><br>We’re looking for a self-directed engineer who thrives on owning complex infrastructure problems and elevating the developer experience.</div>
+<div>&nbsp;</div>
+<div>What you bring:</div>
+<ul>
+<li>5+ years of software development and infrastructure experience with a track record of significant contributions.</li>
+<li>You have a bachelor's degree in an engineering or computer science field</li>
+<li>Hands-on, production-level experience with Kubernetes orchestration and AWS.</li>
+<li>The ability to independently scope, break down, and execute complex technical problems with minimal direction.</li>
+<li>Experience operating systems at scale with a deep understanding of failure modes, not just happy-path design.</li>
+<li>Strong developer empathy and a genuine passion for improving the developer experience.</li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>You’ll love working at Stitch Fix&nbsp; because you will…</strong></p>
+<ul>
+<li>Fuse human creativity and styling expertise to redefine personalized retail.</li>
+<li>Set a high bar for our craft and drive measurable impact across fashion, tech, and data science.</li>
+<li>Actively leverage AI and modern tech to evolve how work gets done.</li>
+<li>Lead with innovation, think boldly, and aren't afraid to challenge conventional retail norms.</li>
+<li>Win together in a collaborative, low-ego environment where diverse perspectives are celebrated.</li>
+<li>Be client obsessed by putting our customers at the heart of every decision to deliver unmatched personalization and trust.</li>
+<li>Support our team with competitive compensation packages, comprehensive benefits, and meaningful career growth.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span data-sheets-root=""1""><span style=""font-size: 22px;""><strong>Compensation and Benefits</strong></span><br><br>This role will receive a competitive salary, benefits, and equity. The salary for US-based employees hired into this role will be aligned with the range below, which includes our three geographic areas. A variety of factors are considered when determining someone’s compensation–including a candidate’s professional background, experience, location, and performance.This position is eligible for new hire and ongoing grants of restricted stock units depending on employee and company performance. In addition, the position is eligible for medical, dental, vision, and other benefits. Applicants should apply via our internal or external careers site.</span></p></div><div class=""title"">Salary Range</div><div class=""pay-range""><span>$113,300</span><span class=""divider"">&mdash;</span><span>$189,000 USD</span></div></div></div><div class=""content-conclusion""><p><span style=""font-family: helvetica, arial, sans-serif;""><em><a href=""https://www.anthem.com/ca/machine-readable-file/search/"" target=""_blank"">This link</a> leads to the machine readable files that are made available in response to the federal Transparency in Coverage Rule and includes negotiated service rates and out-of-network allowed amounts between health plans and healthcare providers. The machine-readable files are formatted to allow researchers, regulators, and application developers to more easily access and analyze data.</em></span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Please review Stitch Fix's US Applicant Privacy Policy and Notice at Collection here: <a class=""in-cell-link"" href=""https://www.stitchfix.com/careers/workforce-applicant-privacy-policy"" target=""_blank"">https://stitchfix.com/careers/workforce-applicant-privacy-policy</a></span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;""><strong>Recruiting Fraud Alert:</strong>&nbsp;</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">To all candidates: your personal information and online safety are top of mind for us.&nbsp; At Stitch Fix, recruiters only direct candidates to apply through our official career pages at <a href=""https://www.stitchfix.com/careers/jobs"">https://www.stitchfix.com/careers/jobs</a> or <a href=""https://web.fountain.com/c/stitch-fix"">https://web.fountain.com/c/stitch-fix</a>.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Recruiters will never request payments, ask for financial account information or sensitive information like social security numbers. If you are unsure if a message is from Stitch Fix, please email <a href=""mailto:careers@stitchfix"">careers@stitchfix.com</a>.&nbsp;</span></p>
+<p>&nbsp;</p></div>",https://www.stitchfix.com/careers/jobs?gh_jid=8375461&gh_jid=8375461,,113300,189000,USD,yearly,false,false,30,published,2026-11-13,
+"Senior Full-Stack Engineer, Builder Platform",fulltime,Okta,,,onsite,"Toronto, Ontario, Canada",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Senior Software Engineer - (Full Stack)</strong></p>
+<p>Okta Workflows is the secure, no-code automation platform that empowers organizations to build identity-centric workflows across cloud applications — all without writing code. Our intuitive drag-and-drop interface allows enterprises to automate complex business processes at scale, enhancing productivity, enforcing security, and simplifying IT operations.<br>Customers like Netflix, MGM, and NTT rely on Workflows to automate high-impact identity scenarios with speed and confidence.</p>
+<p>As we continue to scale, we’re investing in extensibility, developer experience, and performance. Join us to help shape the future of cloud automation and low-code development.</p>
+<p><strong>Position Description</strong></p>
+<p>We’re hiring a <strong>Senior Full-Stack Engineer</strong> to join the <strong>Builder Platform</strong> team within Okta Workflows. This team is responsible for delivering the design-time Integrated Development Environment (IDE) which allows customers to create and manage Workflows, as well as design-time Flow management features and RBAC.</p>
+<p>As a Senior Engineer, you’ll deliver initiatives that span front-end and back-end services — delivering performant, secure, and scalable features. You’ll help drive technical design, lead implementation, and collaborate closely with Design, PM, and Platform teams. You’ll also work directly with our technical architects to help shape what we build — and how we build it. This is a high-impact role in a growing, strategic product area with strong executive visibility.</p>
+<p><strong>Role Details:</strong></p>
+<ul>
+<li>Design, build, and maintain end-to-end features using modern JavaScript and cloud-native technologies (React, Node.js, TypeScript, PostgreSQL).</li>
+<li>Drive technical design for key initiatives, driving quality, scalability, and maintainability.</li>
+<li>Build reusable and performant UI components and services for our design-time IDE experience, flow management, and RBAC.</li>
+<li>Own services throughout their lifecycle — including implementation, testing, deployment, observability, and incident response.</li>
+<li>Work closely with Product, Design, and Architecture to define the “what” and “how” of features, ensuring solutions are both user-friendly and technically sound.</li>
+<li>Partner with infrastructure and platform teams to optimize system performance and reliability.</li>
+<li>Mentor and support engineers across the team, fostering a culture of quality, ownership, and continuous improvement.</li>
+<li>Contribute to cross-functional planning, architectural reviews, and team-wide engineering practices.</li>
+</ul>
+<p><strong>Experience:</strong></p>
+<ul>
+<li>4+ years of experience building modern web applications in a full-stack environment.</li>
+<li>Deep expertise in TypeScript, ReactJS, and Node.js (Express or similar frameworks).</li>
+<li>Experience designing APIs, working with relational databases (PostgreSQL or similar), and building services in a distributed, cloud-based architecture.</li>
+<li>Experience with PostgreSQL, Docker, and Kubernetes.</li>
+<li>Familiarity or experience with access control models (RBAC) or complex application state/flow management.</li>
+<li>A strong product mindset — you work well with Product and Design and care about delivering intuitive and elegant user experiences.</li>
+<li>Ability to collaborate closely with Architects to make smart technical tradeoffs, and drive alignment across teams.</li>
+<li>Passion for craftsmanship and high engineering standards (testing, monitoring, documentation, scalability).</li>
+<li>Excellent communication skills, with the ability to lead technical discussions and build consensus across functions.</li>
+<li>A growth mindset and interest in mentoring others and upleveling the team.</li>
+</ul>
+<p><strong>Nice to Haves:</strong></p>
+<ul>
+<li>Exposure to low-code/no-code tools, workflow engines, visual development platforms, or web-based IDEs.</li>
+<li>Interest in AI-assisted developer tooling or automation.</li>
+</ul>
+<p><strong>Education and Training:</strong></p>
+<ul>
+<li>Bachelor's in Computer Science, or relevant industry experience</li>
+</ul>
+<p>P25804</p>
+<p>#LI-Hybrid&nbsp;</p>
+<p>#BB-1</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual salary range for candidates located in Canada. Your actual salary will depend on factors such as your skills, qualifications, and experience. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental, and vision insurance, RRSP with a match, healthcare spending, telemedicine, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program, please visit:&nbsp;<a href=""https://rewards.okta.com/can"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://rewards.okta.com/can&amp;source=gmail&amp;ust=1705181614985000&amp;usg=AOvVaw29oi6BOXve4rhySFpzzvao"">https://rewards.okta.com/can</a>.</p></div><div class=""title"">The annual base salary range for this position for candidates located in Canada is between:</div><div class=""pay-range""><span>$165,000</span><span class=""divider"">&mdash;</span><span>$225,000 CAD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8359853?gh_jid=8359853,,165000,225000,CAD,yearly,false,false,30,published,2026-11-13,
+Senior iOS Engineer,fulltime,Instacart,,,remote,"Canada - Remote (ON, AB, BC, or NS Only)",Canada,"<div class=""content-intro""><p><strong>We're transforming the grocery industry</strong></p>
+<p><span class=""im"">At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.</span></p>
+<p>Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.</p>
+<p><strong>Instacart is a Flex First team </strong></p>
+<p>There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. <a href=""https://www.instacart.careers/flex-first"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://instacart.careers/remote/&amp;source=gmail&amp;ust=1651869232122000&amp;usg=AOvVaw37OlxP8hAKN7nq4YwHQH7e"">Learn more about our flexible approach to where we work.</a></p></div><h2>Overview</h2>
+<p>Instacart’s Stores Intelligence organization is building the operating system for brick-and-mortar grocery. As a Senior iOS Engineer on the In-Store Mode team, you will build the mobile experience that helps people shop in physical grocery stores. Customers plan the trip at home, then use the same app in the aisle to find items, discover deals, and use their loyalty rewards.</p>
+<p>What makes the engineering interesting:</p>
+<ul>
+<li>One experience, many apps: In-Store Mode runs inside many grocers' branded apps and blends native iOS with web, so you'll design for flexibility, consistency, and a clear boundary between the two.</li>
+<li>The physical world is challenging: The same feature has to work in a small neighborhood market and a large wholesale store, with very different layouts, assortments, and shopping habits, while powering in-store navigation and discovery.</li>
+</ul>
+<h2>About the Job</h2>
+<ul>
+<li>Lead iOS projects end to end, from technical design and rollout strategy through production operations and debugging.</li>
+<li>Shape product requirements by bringing a technical perspective and making trade-offs between scope, quality, and timeline.</li>
+<li>Build and maintain integrations between native iOS code and web content.</li>
+<li>Use AI-assisted and agentic development tools to boost your own and the team's productivity, and suggest improvements to how the team builds.</li>
+<li>Collaborate with engineers, designers, data scientists, and PMs across teams to align goals and deliver cross-functional outcomes.</li>
+</ul>
+<h2>About You</h2>
+<h3>Minimum Qualifications</h3>
+<ul>
+<li>5+ years of experience in mobile development, software engineering, or related experience</li>
+<li>Strong experience with iOS fundamentals, including Swift, SwiftUI, UIKit, Swift Concurrency or Combine</li>
+<li>Experience with networking protocols (RPC, REST API, WebSockets)</li>
+<li>Experience designing for performance, observability, and reliability in production mobile apps, including profiling and monitoring</li>
+<li>Strong testing discipline, including unit tests for the code you write</li>
+</ul>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>Experience building consumer apps in retail, e-commerce, or marketplace settings</li>
+<li>Experience building configurable or white-label apps, or shared components used across multiple apps</li>
+<li>Experience building mobile apps that stay resilient with limited or unreliable connectivity</li>
+<li>Experience running experiments and A/B tests, and using the results to guide product decisions</li>
+<li>Experience with Apple frameworks such as Core Location and push notifications</li>
+<li>Hands-on experience with AI-assisted and agentic coding workflows</li>
+<li>Experience with WKWebView and native-to-web communication</li>
+</ul>
+<p>#LI-Remote</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy <a href=""https://instacart.careers/flex-first/"">here</a>. Currently, we are only hiring in the following provinces: Ontario, Alberta, British Columbia, and Nova Scotia.</p>
+<p>Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings <a href=""https://instacart.careers/taste-of-instacart/"">here</a>.</p>
+<p>For Canadian based candidates, the base pay ranges for a successful candidate are listed below.</p></div><div class=""title"">CAN</div><div class=""pay-range""><span>$168,000</span><span class=""divider"">&mdash;</span><span>$177,500 CAD</span></div></div></div>",https://instacart.careers/job/?gh_jid=8386574,,168000,177500,CAD,yearly,false,false,30,published,2026-11-13,
+"Director, Machine Learning Engineering",fulltime,"Chime Financial, Inc",,,onsite,"San Francisco, CA, USA",,"<h2>About the role</h2>
+<p>Chime's Data Science &amp; Machine Learning team powers decisions across the company, from how we protect members to how we build products for them. We're looking for a Director to lead that team through its biggest shift yet: moving from traditional models to a modern, AI-driven approach built on transformers and foundation models. You'll lead managers and staff-level engineers, define what great ML looks like at Chime's scale, and rebuild the practice around it. If you want to shape the future of ML at a company where it directly affects members' financial lives, this is the role.</p>
+<h2>In this role, you can expect to</h2>
+<ul>
+<li>Lead and grow Chime's ML organization, managing managers and staff-level engineers across all of Chime's ML work.</li>
+<li>Set the vision and roadmap for moving Chime's models from traditional approaches to transformer- and foundation-model-based systems.</li>
+<li>Coach your managers to build strong, high-performing teams, and raise the technical bar across the practice.</li>
+<li>Shape the architecture of Chime's ML platform, including how we train, fine-tune, serve and scale models on a modern GPU-based stack.</li>
+<li>Define what good ML looks like at Chime: standards for model development, evaluation, deployment and monitoring.</li>
+<li>Partner with product, engineering, risk and business leaders to turn ML into measurable impact for members.</li>
+<li>Make the call on when to build, buy or fine-tune, and explain the trade-offs clearly to executives.</li>
+</ul>
+<h2>To thrive in this role, you have</h2>
+<ul>
+<li>Deep machine learning expertise, with a well-formed point of view on transformer and foundation models and where they do (and don't) beat traditional approaches.</li>
+<li>Familiarity with GPUs and the modern ML stack, from training and fine-tuning to serving models in production at scale.</li>
+<li>Experience managing managers and staff-level ICs, with the technical credibility to earn their trust.</li>
+<li>A track record of building or transforming an ML practice: hiring, setting standards and growing leaders.</li>
+<li>Experience setting a multi-year ML strategy and turning it into shipped results.</li>
+<li>Clear communication with executives and cross-functional partners; you can make complex ML trade-offs easy to follow.</li>
+<li>Bonus: experience applying ML in fintech or another regulated industry.</li>
+</ul>
+<p>#LI-Onsite #LI-DA1</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the base salary offered for this role and level of experience. Full-time employees may also be eligible for bonus(es), competitive equity, and benefits. For commissioned roles, the base salary listed in this job description does not include incentive/variable pay. The actual base salary offered may be higher, depending on your location, skills, qualifications, and experience.</p></div><div class=""title"">Wage Notice</div><div class=""pay-range""><span>$269,000</span><span class=""divider"">&mdash;</span><span>$373,000 USD</span></div></div></div><div class=""content-conclusion""><h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>A little about us</strong></span></h2>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">At Chime, we believe that everyone can achieve financial progress. We created Chime—a financial technology company, not a bank*—on the premise that core banking services should be helpful, easy, and free. Through our user-friendly tools and intuitive platforms, we empower our members to take control of their finances and work towards their goals. Whether it's starting a savings account, purchasing a first car or home, launching a business, or pursuing higher education, we're proud to have helped millions unlock their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We're a team of problem solvers, dreamers, and builders with one shared obsession: our members. From day one, Chimers have worked tirelessly to out-hustle and out-execute competitors to bring our mission to life. Their grit and determination inspire us to work harder every day to deliver the very best experience possible. We each bring an owner's mindset to our work, refusing to be outdone and holding ourselves accountable to meet and exceed the highest bars for our teams, our company, and our members.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We believe in being bold, dreaming big, and taking risks, while also working together, embracing our diverse perspectives, and giving each other honest feedback. Our culture remains deeply entrepreneurial, encouraging every Chimer to see themselves as stewards of our mission to help everyday Americans unlock their financial progress.&nbsp;</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that to achieve our mission, we must earn and keep people's trust—so we hold ourselves to the highest standards of integrity in everything we do. These aren't just words on a wall—our values are embedded in every aspect of our business, serving as a north star that guides us as we work to help millions achieve their financial potential.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Because if we don't—who will?</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">*Chime is a financial technology company, not a bank. Banking services provided by The Bancorp Bank, N.A. or Stride Bank, N.A., Members FDIC.</span></p>
+<h2>&nbsp;</h2>
+<h2><span style=""font-family: helvetica, arial, sans-serif;""><strong>What we offer for our full-time, regular employees</strong></span></h2>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏢 Our in-office work policy is designed to keep you connected - with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💻 Benefits that support your work and life, including backup child, elder, and pet care and subsidized commuter benefits for eligible employees.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">✨ Comprehensive health, financial, and wellbeing benefits designed to support you at every stage of life.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🏝 Generous vacation policy and company-wide paid days off</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">🫂 1% of your time off to support local community organizations of your choice</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👟 Annual wellness stipend to use towards eligible wellness related expenses</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👶 Up to 22 weeks of paid parental leave for birthing parents and 12 weeks of paid parental leave for non-birthing parents</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">👪 Access to family planning reimbursement</span></li>
+<li style=""font-family: helvetica, arial, sans-serif;""><span style=""font-family: helvetica, arial, sans-serif;"">💚 A challenging and fulfilling opportunity to join one of the most experienced teams in FinTech and help millions unlock financial progress</span></li>
+</ul>
+<p>&nbsp;</p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">We know that great work can’t be done without a diverse team and inclusive environment. That’s why we specifically look for individuals of varying strengths, skills, backgrounds, and ideas to join our team. We believe this gives us a competitive advantage to better serve our members and helps us all grow as Chimers and individuals.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact:&nbsp;<span style=""text-decoration: underline; color: rgb(35, 111, 161);""><a style=""color: rgb(35, 111, 161); text-decoration: underline;"" href=""mailto:accommodations@chime.com"">accommodations@chime.com</a></span>.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif;"">To learn more about how Chime collects and uses your personal information during the application process, please see the <a href=""https://www.chime.com/careers/chime-applicant-privacy-notice/""><span style=""text-decoration: underline; color: rgb(35, 111, 161);"">Chime Applicant Privacy Notice</span>. </a></span></p></div>",https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002,,269000,373000,USD,yearly,false,false,30,published,2026-11-13,
+"Staff+ Software Engineer, Consumer",fulltime,Anthropic,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
+<p>We're a small zero-to-one team at Anthropic building brand new consumer AI products. Our mandate: put the full power of frontier Claude models in people's hands, in products that don't exist yet.</p>
+<p>You'd be a founding engineer, and engineers here own products end to end. You won't be handed a spec. You'll come up with the bet, shape a vague idea into the leanest real version one, and ship it. Most zero-to-one bets don't work the first time, so you'll keep pushing new products over the line. If you'd rather have a clear spec and a stable surface, that's a valid preference. It's just not this team.</p>
+<p>Claude is already one of the most-used AI products in the world. What we build shapes how millions of people use AI every day. The pace is fast and the products are new. If you love building consumer products from scratch and care about getting the details right, we'd like to hear from you.</p>
+<h2><strong>Key responsibilities</strong></h2>
+<ul>
+<li>Originate new consumer AI product bets and own them from first idea to launch</li>
+<li>Spot the gap between what Claude can do and what people actually experience, and bring the bet: what to build, why now, and the cheapest way to test it</li>
+<li>Take a vague direction and cut it down to the leanest real version one</li>
+<li>Set technical direction for the products you build</li>
+<li>Own the quality bar for how the product looks and feels, treating latency, responsiveness, and reliability as first-class concerns</li>
+<li>Partner with privacy, security, legal, design, platform teams and external partners to find a path to launch</li>
+<li>Iterate quickly based on user feedback and internal testing</li>
+<li>Keep pushing new products over the line, since most zero-to-one bets don't work the first time</li>
+</ul>
+<h2><strong>Minimum qualifications</strong></h2>
+<ul>
+<li>Experience building consumer-facing products, with a strong emphasis on product quality and user experience</li>
+<li>Experience taking a consumer product from nothing to real users</li>
+<li>Proficiency in React, Next.js, and TypeScript</li>
+<li>Backend experience with Node.js</li>
+</ul>
+<h2><strong>Preferred qualifications</strong></h2>
+<ul>
+<li>5+ years of experience building consumer-facing products, with a strong emphasis on product quality and user experience</li>
+<li>Experience founding a company, being on a founding team, or being an early engineer on a new consumer product</li>
+<li>Experience with products that have real-time or streaming interactions (chat interfaces, live updates)</li>
+<li>Experience optimizing performance for consumer web apps, from bundle size and rendering to end-to-end latency</li>
+<li>High agency: you pick a bet and own it without a roadmap</li>
+<li>Relentlessness: you keep going when a bet fails, verify instead of assume, and stay curious rather than frustrated</li>
+<li>Product taste: you care a lot about product craft, and you know what you'd refuse to ship</li>
+<li>Unusually high EQ: you understand other teams' constraints, seek out collaborations that create value for both sides, and can work with any team at Anthropic</li>
+<li>Willingness to pick up slack, even if it goes outside your job description</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$320,000</span><span class=""divider"">&mdash;</span><span>$405,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5477652008,,320000,405000,USD,yearly,false,false,30,published,2026-11-13,
+"Staff Software Engineer, Internal Products",fulltime,Anthropic,,,remote,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",United States,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2>
+<p>As Anthropic grows, more of the work our own teams do every day runs through internal software, and that software has to keep up. We are building that software, and we are building it Claude-first: Claude should take on as much of the repetitive, multi-step work as it safely can, and people decide what needs a human.</p>
+<p>We’re looking for Staff+ full-stack engineers to drive this work. You’ll build across the stack: the products people use and the agents that work alongside them. You’ll work directly with the teams who rely on what you build. Many of these workflows write to business-critical data, so correctness matters as much as speed.</p>
+<p>This is a greenfield opportunity: you’ll shape the underlying systems, ship agents that take real work off people’s plates, and design how people and agents get the right context to make good decisions.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>
+<p>Design and ship internal products end to end, from the data model to the UI, for workflows that teams across Anthropic depend on.</p>
+</li>
+<li>
+<p>Put Claude to work on real tasks, such as gathering the context a decision needs, drafting the next step of a multi-step process or keeping records consistent across the systems teams already use, and decide where an agent should act and where a well-designed UI is the better answer.</p>
+</li>
+<li>
+<p>Make agents safe to trust with real work: scoped access to data, guardrails, evals, audit trails, and clear points where a person confirms before anything happens.</p>
+</li>
+<li>
+<p>Build one set of shared capabilities that people and agents both use, exposed as APIs and MCP tools, so the same rules and approvals apply to whoever makes the call.</p>
+</li>
+<li>
+<p>Treat speed and polish as product requirements. Spend time with the people who use what you build, find where their work slows down, and remove those steps.</p>
+</li>
+<li>
+<p>Build for correctness. When a workflow writes to business-critical data, a mistake travels into other systems, so you’ll know where idempotency, reconciliation and audit trails matter and where they don’t.</p>
+</li>
+<li>
+<p>Integrate with the third-party systems teams already rely on, and build the layer on top of them where people and agents get their work done.</p>
+</li>
+<li>
+<p>Set technical direction for a product area over multiple quarters, lead engineers across teams through large, ambiguous projects, and make the engineers around you better through design reviews, code review and mentorship.</p>
+</li>
+<li>
+<p>Operate what you ship: own the reliability of the workflows people depend on and be on call for them.</p>
+</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>
+<p>Experience shipping production software as a backend-leaning full-stack engineer, comfortable designing a data model, an API and the UI on top of them.</p>
+</li>
+<li>
+<p>Experience building software on LLMs or agents, and a point of view on when an agent should act on its own and when it should ask first.</p>
+</li>
+<li>
+<p>Experience leading the design and delivery of complex, user-facing products across the full stack, through requirements that shifted while you built.</p>
+</li>
+<li>
+<p>Experience designing for correctness and data integrity from the start, in systems where errors are costly and hard to undo.</p>
+</li>
+<li>
+<p>Experience working closely with non-engineering partners, turning ambiguous needs into clear requirements and reaching decisions together.</p>
+</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>
+<p>Experience building internal tools or platforms that other teams rely on. A plus, not a requirement; strong product generalists are just as welcome.</p>
+</li>
+<li>
+<p>Experience taking an agent into production for a high-stakes workflow, including the evals and guardrails that made it safe to ship.</p>
+</li>
+<li>
+<p>Experience building a zero-to-one product, or rebuilding one that people already depended on every day.</p>
+</li>
+<li>
+<p>Experience building on top of third-party platforms through their APIs, and knowing when to extend a system and when to build your own.</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$405,000</span><span class=""divider"">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5481096008,,405000,485000,USD,yearly,false,false,30,published,2026-11-13,
+"Software Engineer, Profile & Community, Android",fulltime,Airbnb,,,remote,"Remote, USA",United States,"<div class=""content-intro""><p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;"">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><h4><strong>The Community You Will Join&nbsp;</strong></h4>
+<p>As an Android Engineer on the Profile &amp; Community team within Airbnb’s Passport &amp; Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust.</p>
+<p>&nbsp;</p>
+<p><strong>A typical day</strong></p>
+<ul>
+<li>Collaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on Android</li>
+<li>Deliver high-impact social initiatives end to end.</li>
+<li>Build efficient and reusable mobile components and architect reliable, performant, and scalable solutions</li>
+<li>Identify areas of improvement and drive mobile best practices</li>
+<li>Working closely with iOS and Web engineers on the team to develop foundational, cross platform solutions</li>
+</ul>
+<h3>&nbsp;</h3>
+<h3><strong>Your Expertise</strong></h3>
+<ul>
+<li>3+ years’ experience developing Android applications at scale with a high volume of users</li>
+<li>Strong expertise building and maintaining high-performance and scalable consumer Android applications, preferably using Kotlin and Jetpack Compose. Experience with Motion and/or prototyping is a big plus.</li>
+<li>Extensive experience working with GraphQL and REST APIs</li>
+<li>You possess strong product sense and a passion for Android UI and UX product development</li>
+<li>Demonstrated ability to collaborate with Product Management, Design, and other iOS, Android, and Web Engineers</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;""><strong><span style=""font-family: arial, helvetica, sans-serif; color: rgb(0, 0, 0);"">How We'll Take Care of You:</span></strong></span></p>
+<p class=""p1""><span style=""font-size: 16px;"">Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=""title"">Pay Range</div><div class=""pay-range""><span>$162,000</span><span class=""divider"">&mdash;</span><span>$186,000 USD</span></div></div></div><div class=""content-conclusion""><p>&nbsp;</p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @<a href=""http://airbnb.com"">airbnb.com</a> or @<a href=""http://ext.airbnb.com"">ext.airbnb.com</a> email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.</span></p>
+<p>&nbsp;</p></div>",https://careers.airbnb.com/positions/8386083?gh_jid=8386083,,162000,186000,USD,yearly,false,false,30,published,2026-11-13,
+"Software Engineer, Profile & Community, Web",fulltime,Airbnb,,,remote,"Remote, USA",United States,"<div class=""content-intro""><p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;"">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><h4><strong>The Community You Will Join&nbsp;</strong></h4>
+<p>As a Web Engineer on the Profile &amp; Community team within Airbnb’s Passport &amp; Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust.</p>
+<p>&nbsp;</p>
+<p><strong>A typical day</strong></p>
+<ul>
+<li>Collaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on web</li>
+<li>Deliver high-impact social initiatives end to end.</li>
+<li>Build efficient and reusable web components and architect reliable, performant, and scalable solutions</li>
+<li>Identify areas of improvement and drive web best practices</li>
+<li>Working closely with Android and iOS engineers on the team to develop foundational, cross platform solutions</li>
+</ul>
+<h3>&nbsp;</h3>
+<h3><strong>Your Expertise</strong></h3>
+<ul>
+<li>3+ years’ experience developing Web applications at scale with a high volume of users</li>
+<li>Strong expertise building and maintaining high-performance and scalable Web frontend experiences using Javascript/Typescript</li>
+<li>Experience with modern JavaScript/Typescript libraries and tooling (e.g. React, graphql)</li>
+<li>Fluency in HTML, CSS, and related web technologies</li>
+<li>Love collaborating via code reviews and architecture discussions, and are motivated to improve their teammates’ productivity</li>
+<li>You possess strong product sense and a passion for UX product development</li>
+<li>Demonstrated ability to collaborate with Product Management, Design, and other iOS, Android, and Web Engineers</li>
+<li>[Bonus] Experience with animation libraries.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 16px;""><strong><span style=""font-family: arial, helvetica, sans-serif; color: rgb(0, 0, 0);"">How We'll Take Care of You:</span></strong></span></p>
+<p class=""p1""><span style=""font-size: 16px;"">Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=""title"">Pay Range</div><div class=""pay-range""><span>$162,000</span><span class=""divider"">&mdash;</span><span>$186,000 USD</span></div></div></div><div class=""content-conclusion""><p>&nbsp;</p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 12pt;""><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @<a href=""http://airbnb.com"">airbnb.com</a> or @<a href=""http://ext.airbnb.com"">ext.airbnb.com</a> email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.</span></p>
+<p>&nbsp;</p></div>",https://careers.airbnb.com/positions/8386065?gh_jid=8386065,,162000,186000,USD,yearly,false,false,30,published,2026-11-13,
+"Staff Software Engineer, TRUST Network",fulltime,Coinbase,,,remote,Remote - USA,United States,"<div class=""content-intro""><p>Ready to do the most impactful work of your career? At&nbsp;<a href=""https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase"">Coinbase</a>, we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for ""good enough,"" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.”&nbsp;<a href=""https://www.coinbase.com/careers"">Learn more about working at Coinbase</a>.</p>
+<div id=""fortidlp-input-element-parent""></div></div><div class=""md-block"">
+<p>Travel Rule engineering operates the TRUST network, a critical piece of Travel Rule compliance across the industry. TRUST defines the protocols members use to securely exchange Travel Rule data with one another, and the team builds innovative solutions with impact well beyond Coinbase. We are hiring a Staff Software Engineer to set technical direction as TRUST grows from a small, bespoke network into the operating layer for Travel Rule compliance. You will make architectural decisions that hold across independently operated institutions while staying hands-on in design, code, and production operations.</p>
+</div>
+<div class=""md-block"">
+<p><strong>What you'll do:</strong></p>
+</div>
+<div class=""md-block"">
+<ul>
+<li>Define the short-term and long-term strategic vision for the TRUST network and sequence it into an engineering roadmap with Product.</li>
+<li>Lead architecture across the network: services, protocols, and integration patterns for member discovery, address registration, counterparty identification, and secure data exchange.</li>
+<li>Partner with product, legal, and compliance to translate a rapidly changing regulatory landscape into designs that hold up to scrutiny.</li>
+<li>Lead SDKs, APIs, and infrastructure-as-code templates with engineers across the industry to cut member onboarding from weeks to days.</li>
+<li>Establish network reliability practices and member-facing monitoring without exposing sensitive customer data.</li>
+<li>Raise the engineering bar by writing critical code, leading design reviews and incident retrospectives, and mentoring engineers.</li>
+</ul>
+</div>
+<div class=""md-block"">
+<p><strong>Required Skills and Experience:</strong></p>
+</div>
+<div class=""md-block"">
+<ul>
+<li>Deep understanding of distributed systems, including idempotency, retries, ordering, and partial failure across independently operated services.</li>
+<li>Proven track record of leading cross-functional teams on multi-quarter projects with measurable outcomes.</li>
+<li>Experience owning production architecture for backend services: API design, asynchronous processing, data modeling, security, and observability.</li>
+<li>Ability to turn ambiguous, multi-stakeholder problems into a technical strategy and explain trade-offs to technical and nontechnical partners.</li>
+<li>Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.</li>
+</ul>
+<p><br>Job ID: P78680<br>#LI-Remote&nbsp;</p>
+</div><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Pay Transparency Notice:</strong><strong><em> </em></strong>Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).&nbsp;</p>
+<p>&nbsp;</p></div><div class=""title"">Annual base salary range (excluding equity and bonus):</div><div class=""pay-range""><span>$218,025</span><span class=""divider"">&mdash;</span><span>$256,000 USD</span></div></div></div><div class=""content-conclusion""><ul>
+<li style=""font-style: italic; font-size: 8pt;""><strong><em>Application Limit: </em></strong>Candidates may submit a maximum of 3 applications within a 6-month period.</li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Equal Opportunity Employer: </strong>Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>US Applicants: </strong>View<a href=""https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf""> Employee Rights</a>,<a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf""> Know Your Rights</a>, and<a href=""https://static-assets.coinbase.com/e-verify.pdf""> E-Verify</a> Notice of Participation.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Accommodations: </strong>If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&nbsp;Need screen reading technology?<a href=""https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn""> Click here</a> to download a free compatible screen reader and view the<a href=""http://www.chromevox.com/tutorial/""><strong> </strong>tutorial</a>.</em></span></li>
+<li style=""font-style: italic; font-size: 8pt;""><span style=""font-size: 8pt;""><em><strong>Data Privacy &amp; Arbitration: </strong>By submitting your application, you agree to our<a href=""https://www.coinbase.com/legal/applicant_privacy_notice""> Candidate Privacy Notice</a>. US applicants: By submitting your application, you agree to<a href=""https://www.coinbase.com/legal/application-arbitration-agreement""> Arbitration of Disputes</a>.<br></em></span></li>
+</ul>
+<div id=""fortidlp-input-element-parent""></div></div>",https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472,,,,,,false,false,30,published,2026-11-13,
+"Senior Backend Engineer (Go), Tenant Scales: Gitaly",fulltime,GitLab,,,remote,"Remote, Canada",Canada,"<div class=""content-intro""><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>
+<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=""https://www.youtube.com/watch?v=OuZIb5zszQI"">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>
+<p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><p><strong>An overview of this role</strong></p>
+<p>As a Backend Engineer on the Gitaly team, you’ll help build GitLab’s Git data storage tier, a standalone product that provides reliable, secure, and fast access to Git repositories through application programming interfaces (APIs) and storage operations. You’ll work at the boundary between GitLab and Git to make repository access performant and dependable for <a href=""http://gitlab.com"">GitLab.com</a>, self-managed customers, and GitLab Dedicated. Our work spans distributed storage, repository management, high availability, performance, observability, and operational excellence. We’re currently building the next generation of source code management (SCM), including new approaches to scaling Git storage and improving how repository data is managed and served.</p>
+<p>You’ll balance roadmap delivery, technical improvements, customer and reliability work, and operational support. We value pragmatic engineering, thoughtful trade-offs, continuous improvement, and sustainable ways of working while operating a service that’s critical to GitLab. Learn more on the <a href=""https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/"">Gitaly Team Page</a>.</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Own moderately sized to complex technical initiatives from problem definition and proposal through implementation, rollout, monitoring, and operational follow-through.</li>
+<li>Act as the directly responsible individual for projects by aligning stakeholders, communicating progress and trade-offs, identifying risks, and keeping execution moving with minimal guidance.</li>
+<li>Lead technical design for distributed storage, Git repository management, performance, reliability, and scalability problems, using data and benchmarking to guide decisions.</li>
+<li>Partner with engineers and teams across GitLab, including Git, Infrastructure, Site Reliability Engineering, Dedicated, and customer-facing teams, to deliver cross-functional outcomes.</li>
+<li>Improve engineering practices through mentoring, documentation, knowledge sharing, design reviews, and constructive code reviews.</li>
+<li>Take operational ownership of the systems you work on, including incident response, post-incident improvements, capacity and performance analysis, and customer escalations.</li>
+<li>Identify opportunities to improve work beyond an individual change through automation, reusable designs, better dashboards, upstream contributions, and improvements to development and testing workflows.</li>
+<li>Respond to user emergencies, platform alerts, and support requests, including regular on-call duties.</li>
+<li>Take part in on-call or operational support where your team’s ownership model requires it.</li>
+</ul>
+<h2><strong>What you’ll bring</strong></h2>
+<ul>
+<li>Significant professional experience building, debugging, and optimizing distributed or highly available software systems in large-scale production environments.</li>
+<li>Experience owning complex projects end to end, including technical design, execution, rollout, and operational support.</li>
+<li>Strong systems design skills and the ability to reason about performance, failure modes, consistency, concurrency, capacity, and observability.</li>
+<li>A track record of influencing technical decisions and working effectively with stakeholders across teams and disciplines.</li>
+<li>Experience mentoring engineers, improving team practices, and raising the quality of designs, code, testing, and documentation.</li>
+<li>Strong written and verbal communication skills, including the ability to explain complex technical concepts and make trade-offs clear.</li>
+<li>Professional experience with Go or another backend or systems language.</li>
+<li>Experience operating production systems, participating in incident response, and turning operational learnings into durable improvements.</li>
+<li>Experience with Ruby, Git internals, gRPC, or Git server infrastructure is highly desirable.</li>
+</ul>
+<h2><strong>About the team</strong></h2>
+<p>The Gitaly team includes Backend Engineers who share ownership of the product’s design, implementation, reliability, and customer outcomes. We work autonomously while collaborating closely through design discussions, code reviews, incident response, documentation, and asynchronous communication. Engineers are encouraged to take ownership as directly responsible individuals, seek input early, make decisions transparently, and share knowledge across the team. Learn more on the <a href=""https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/"">Gitaly Team Page</a>.</p>
+<p><br><br></p><div class=""content-conclusion""><h4><strong>How GitLab Supports Full-Time Employees</strong></h4>
+<ul>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/"">Benefits to support your health, finances, and well-being</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto"">Flexible Paid Time Off&nbsp;</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/"">Team Member Resource Groups</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/total-rewards/stock-options/"">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>
+<li><a href=""https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/"">Growth and Development Fund</a></li>
+<li><a href=""https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave"">Parental Leave</a>&nbsp;</li>
+</ul>
+<p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=""https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups"">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p>
+<hr>
+<p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p>
+<p><strong>Privacy Policy: </strong>Please review our <a href=""https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/"" target=""_blank"">Recruitment Privacy Policy.</a> Your privacy is important to us.</p>
+<p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy"" target=""_blank"">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=""https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices"" target=""_blank"">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=""https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation"" target=""_blank"">accommodation</a>, please let us know during the&nbsp;<a href=""https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process"" target=""_blank"">recruiting process</a>.</p></div>",https://job-boards.greenhouse.io/gitlab/jobs/8937425002,,,,,,false,false,30,published,2026-11-13,

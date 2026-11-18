@@ -1,0 +1,839 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Technical Program Manager, Inference",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY | Seattle, WA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
+<p>Anthropic’s Inference organization serves Claude to millions of users and enterprise customers, across our own products and the world’s largest cloud platforms, with the speed, reliability, and efficiency that frontier AI demands. The stack that makes this possible is deep and tightly coupled: accelerator kernels, an in-house inference engine that manages the entire token path for both production and research workloads, distributed routing, autoscaling, and capacity management. Every layer affects the others, often in ways that are hard to see in isolation. We build across GPUs, TPUs, and Trainium, and the complexity of building, testing, and shipping inference software grows with every platform we add.</p>
+<p>We're looking for a Technical Program Manager to drive the programs that scale it. The work spans four closely coupled areas:</p>
+<ul>
+<li>
+<p><strong>Scaling and infrastructure.</strong> Routing, autoscaling, and capacity management for the serving fleet, and bringing new capacity online.</p>
+</li>
+<li>
+<p><strong>Velocity.</strong> The toolchains, development environments, and CI/CD that let inference engineers build, test, and ship across every accelerator platform.</p>
+</li>
+<li>
+<p><strong>Inference engine.</strong> The software between the accelerator kernels and the routing layer that serves every request.</p>
+</li>
+<li>
+<p><strong>Performance.</strong> Improving throughput, latency, cost, and reliability across the stack, with correctness treated as part of performance.</p>
+</li>
+</ul>
+<p>This is not a status-tracking role. You'll own outcomes end to end, often where no single team is accountable for the whole picture. Much of your value comes from crossing boundaries into Research, Safeguards, Security, Compute, Infrastructure, API, and our cloud and silicon partners, and bringing back the requirements and dependencies that no team sees from inside its own space. There is little process to inherit, and we want to keep it that way: you'll build the minimum machinery the work needs and remove it when it stops helping. And because this is Anthropic, you'll have Claude as a collaborator. We expect TPMs on this team to push hard on what AI-assisted program management and fleet operations can look like.</p>
+<h2><strong>Key responsibilities</strong></h2>
+<ul>
+<li>
+<p>Own the programs that scale Claude’s serving fleet across accelerator and cloud platforms, from early direction through delivery.</p>
+</li>
+<li>
+<p>Drive new capacity online end to end, working across compute, infrastructure, security, networking, and inference teams so one person is accountable for the whole path.</p>
+</li>
+<li>
+<p>Build visibility into supply, demand, and utilization with capacity and finance partners, and drive trade-offs among utilization, cost, latency, and reliability to a clear decision.</p>
+</li>
+<li>
+<p>Lead reliability programs and large migrations without disrupting production traffic or research, and make sure incident follow-ups land in team roadmaps.</p>
+</li>
+<li>
+<p>Drive the programs that make inference engineers faster: define the productivity metrics that matter, find the bottlenecks, and improve how software is built, tested, and released across platforms, in step with Anthropic’s central Infrastructure org.</p>
+</li>
+<li>
+<p>Coordinate roadmaps and priorities across the production, research, and safeguards needs that depend on the same teams.</p>
+</li>
+<li>
+<p>Track performance and efficiency work from opportunity to measured impact in production, with correctness held as a release criterion.</p>
+</li>
+<li>
+<p>Own inference readiness for model launches alongside our launch TPMs.</p>
+</li>
+</ul>
+<h2><strong>Minimum qualifications</strong></h2>
+<ul>
+<li>
+<p>7+ years of experience as a TPM, or in an equivalent engineering or SRE lead role, owning large multi-team infrastructure programs end to end in production distributed systems, ML infrastructure, or cloud platforms. You can speak to the outcomes in detail, including where a program slipped and what you did about it.</p>
+</li>
+<li>
+<p>Technical fluency in large-scale serving infrastructure, including request routing and load balancing, autoscaling, capacity planning, cluster orchestration, deployment and rollout, and observability. You know enough to challenge a design, find the real risk, and add value beyond tracking.</p>
+</li>
+<li>
+<p>A working understanding of how LLM inference uses hardware (prefill and decode, batching, caching, compute versus memory bandwidth versus interconnect), or a track record of getting deep in an unfamiliar technical domain quickly.</p>
+</li>
+<li>
+<p>A track record of building program mechanisms from scratch on ambiguous, fast-moving efforts, and of retiring process that has stopped earning its keep.</p>
+</li>
+<li>
+<p>The ability to drive outcomes across organizations you don't manage, with competing priorities and unclear decision ownership. You read people and rooms well, know when to push and when to listen, and earn the trust of senior engineers and researchers.</p>
+</li>
+<li>
+<p>Strong written communication, including plans, reviews, and executive updates that many teams depend on.</p>
+</li>
+<li>
+<p>Low ego and high ownership. You do whatever the program needs, whether that is writing a script, running an incident bridge, or chasing a quota, and you care more about the outcome than about scope or credit.</p>
+</li>
+<li>
+<p>Care about Anthropic's mission and about serving frontier AI safely and reliably.</p>
+</li>
+</ul>
+<h2><strong>Preferred qualifications</strong></h2>
+<ul>
+<li>
+<p>Direct experience with LLM or ML inference serving at scale, such as model servers, batching and scheduling, KV caching, quantization, speculative decoding, or multi-model routing.</p>
+</li>
+<li>
+<p>Experience with accelerator infrastructure (GPU, TPU, or Trainium), including cluster bring-up, hardware qualification, or running one workload across more than one accelerator platform.</p>
+</li>
+<li>
+<p>Experience managing capacity across multiple clouds or regions, including demand forecasting, headroom policy, cost modeling, or unit economics for compute-heavy services.</p>
+</li>
+<li>
+<p>Experience with developer productivity, release engineering, or CI/CD at scale, especially for hardware-dependent workloads, and with using engineering metrics to measurably raise velocity.</p>
+</li>
+<li>
+<p>Experience running performance or efficiency programs, with enough grounding in rooflines, kernels, ML compilers (XLA, Triton, Neuron), numerics, or collective communication to reason about trade-offs with the engineers doing the work.</p>
+</li>
+<li>
+<p>Familiarity with Kubernetes-based orchestration and job scheduling.</p>
+</li>
+<li>
+<p>Experience working with research teams and turning their needs into infrastructure requirements.</p>
+</li>
+<li>
+<p>Practical experience using AI tools in your own workflow, including building automations or agents, and clear ideas about where they help and where they don't.</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$290,000</span><span class=""divider"">&mdash;</span><span>$435,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5453262008,,290000,435000,USD,yearly,false,false,30,published,2026-10-14,
+Deal Desk Analyst,fulltime,New Relic,,,onsite,"San Francisco, California, USA",,"<div class=""content-intro""><p>We are a global team of innovators and pioneers dedicated to shaping the future of observability. At New Relic, we build an intelligent platform that empowers companies to thrive in an AI-first world by giving them unparalleled insight into their complex systems. As we continue to expand our global footprint, we're looking for passionate people to join our mission. If you're ready to help the world's best companies optimize their digital applications, we invite you to explore a career with us!</p></div><p style=""line-height: 1.2;""><strong>Your opportunity<br></strong></p>
+<p>We are looking for a highly motivated, results-oriented Deal Desk Analyst! Join our Finance organization as a phenomenal teammate who thrives working collaboratively with multiple departments in a growth positive environment. This role will be key in maximizing the value of New Relic products sold along with the related revenue associated to those sales.</p>
+<p>The primary focus of this position will be to help structure profitable and compliant transactions that address the needs of a diverse set of internal corporate customers, safeguard New Relic revenue, and increase the effectiveness and productivity of our sales teams.&nbsp;</p>
+<p>The right person for this job will have the ability to work across departments with disparate needs and excel at problem solving through critical analysis and is challenged by process review and continuous improvement.</p>
+<p style=""line-height: 1.2;""><strong>&nbsp;</strong></p>
+<p style=""line-height: 1.2;""><strong><br>What you'll do<br></strong></p>
+<ul>
+<li>Cultivate and sustain strong working relationships with pivotal business partners (e/g Finance, Legal, Support, etc.) to help facilitate the review and approval process.</li>
+<li>Work with cross functional teams ( e.g., Legal, Finance, Product, etc.) focusing on complex pricing/commercial terms and provide options to provide the means to Sales to address and surmount customer objections while maximising revenue/bookings.</li>
+<li>Build and review a variety of order forms with differing levels of complexity for accuracy, while ensuring all required approvals, such as discounts and contractual terms, are obtained and clearly documented (both within our CPQ tool and outside as needed), as well as being fully compliant with New Relic’s internal policies.</li>
+<li>Deliver ongoing education and training to ensure Sales’ understanding of and compliance with non-standard deal processes.</li>
+<li>Prepare and review contracts (order forms, legal agreements, customer purchase orders, quotes, etc.) for compliance with revenue recognition and Deal Desk policies.</li>
+<li>Safeguard and manage data quality in SFDC for all proposed and closed quotes/deals. This includes but is not limited to customer entitlements, new deal logos, commission levels and deal amounts, ensuring that all transactions adhere to internal revenue recognition policies and operational guidelines.</li>
+</ul>
+<p style=""line-height: 1.2;"">&nbsp;</p>
+<p style=""line-height: 1.2;""><strong>This role requires</strong></p>
+<ul>
+<li>2+ years of Finance/Operations experience in a high-tech environment, preferably with order entry experience.</li>
+<li>Proficiency with SalesForce and MS Excel / Google Sheets is preferred.</li>
+<li>Demonstrated capability to build strong working relationships with internal business units and across regions.</li>
+<li>Strong communication, organizational and problem-solving skills.</li>
+<li>Possesses a quality of high attention to detail.</li>
+<li>Willingness to cover various time zones and work extra hours as needed.</li>
+<li>Bachelor's Degree in Business or a similar field required.</li>
+</ul>
+<p style=""line-height: 1.2;""><strong>&nbsp;</strong></p>
+<p style=""line-height: 1.2;""><strong>Bonus points if you have<br></strong></p>
+<ul>
+<li>Bachelor’s degree in Business or similar.</li>
+<li>Experience with Salesforce CPQ.</li>
+<li>Ability to work without supervision in a fast-paced high-tech environment.</li>
+<li>Experience with utilizing Gemini AI.</li>
+</ul>
+<p style=""line-height: 1.2;"">&nbsp;</p>
+<p><em><br><br></em>Please note that visa sponsorship is not available for this position.<br><br><br><br><br><br>#LI-JH1<br><br></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The pay range below represents a reasonable estimate of salary for the listed position. This role may be eligible for the corporate bonus plan. Pay within this range varies by work location and may also depend on job-related factors such as an applicant’s skills, qualifications, and experience.</p>
+<p>New Relic provides a variety of benefits for this role, including healthcare, dental, vision, parental leave and planning, and mental health benefits, a 401(k) plan and match, 11 paid holidays, volunteer time off, paid time-off, and other competitive benefits designed to improve the lives of our employees.</p></div><div class=""title"">Estimated Base Pay Range</div><div class=""pay-range""><span>$80,000</span><span class=""divider"">&mdash;</span><span>$108,000 USD</span></div></div></div><div class=""content-conclusion""><p>Fostering a diverse, welcoming and inclusive environment is important to us. We work hard to make everyone feel comfortable bringing their best, most authentic selves to work every day. We celebrate our talented Relics’ different backgrounds and abilities, and recognize the different paths they took to reach us – including nontraditional ones. Their experiences and perspectives inspire us to make our products and company the best they can be. We’re looking for people who feel connected to our mission and values, not just candidates who check off all the boxes.&nbsp;</p>
+<p>If you require a reasonable accommodation to complete any part of the application or recruiting process, please reach out to <a href=""mailto:resume@newrelic.com"" target=""_blank"">resume@newrelic.com</a>.</p>
+<p>We believe in empowering all Relics to achieve professional and business success through a flexible workforce model. This model allows us to work in a variety of workplaces that best support our success, including fully office-based, fully remote, or hybrid.</p>
+<p><strong>Our hiring process</strong><br><br>In compliance with applicable law, all persons hired will be required to verify identity and eligibility to work and to complete employment eligibility verification. Note: Our stewardship of the data of thousands of customers means that a criminal background check is required to join New Relic.<br><br>We will consider qualified applicants with arrest and conviction records based on individual circumstances and in accordance with applicable law including, but not limited to, the&nbsp;<a href=""https://sfgov.org/olse/sites/default/files/FCO%20poster2020.pdf"" target=""_blank"">San Francisco Fair Chance Ordinance</a>.<br><br>Headhunters and recruitment agencies may not submit resumes/CVs through this website or directly to managers. New Relic does not accept unsolicited headhunter and agency resumes, and will not pay fees to any third-party agency or company that does not have a signed agreement with New Relic.</p>
+<p>New Relic develops and distributes encryption software and technology that complies with U.S. export controls and licensing requirements. Certain New Relic roles require candidates to pass an export compliance assessment as a condition of employment in any global location. If relevant, we will provide more information later in the application process.</p>
+<p>Candidates are evaluated based on qualifications, regardless of race, religion, ethnicity, national origin, sex, sexual orientation, gender expression or identity, age, disability, neurodiversity, veteran or marital status, political viewpoint, or other legally protected characteristics.&nbsp;</p>
+<p>Review our Applicant Privacy Notice at&nbsp;<a href=""https://newrelic.com/termsandconditions/applicant-privacy-policy"" target=""_blank"">https://newrelic.com/termsandconditions/applicant-privacy-policy</a></p></div>",https://job-boards.greenhouse.io/newrelic/jobs/5453387008,,80000,108000,USD,yearly,false,false,30,published,2026-10-14,
+"Director, Infrastructure Lease Accounting",fulltime,Anthropic,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2>
+<p>Anthropic is seeking a Director, Infrastructure Lease Accounting to lead technical accounting for our most complex infrastructure and energy arrangements — the data center leases and related structures underpinning our recently significant investment in American computing infrastructure. As we continue our rapid growth, you will ensure the financial statement accuracy of the most technically complex contracts we enter into.</p>
+<p>This is an opportunity to be at the heart of one of the fastest-scaling companies in the industry, and to shape how Anthropic accounts for the highest-stakes arrangements underpinning our compute and energy portfolio.</p>
+<p>You will serve as the technical accounting subject matter expert for arrangements spanning data center leases (ASC 842), and counterparty or joint-venture structures (ASC 810 VIE analysis). You'll work closely with Real Estate, Legal, Finance, and external auditors to ensure accounting implications are understood before commitments are made.</p>
+<h2><strong>Responsibilities</strong></h2>
+<ul>
+<li>
+<p>Serve as the technical accounting subject matter expert for Anthropic's most complex infrastructure arrangements, leading classification, measurement, and subsequent accounting judgments</p>
+</li>
+<li>
+<p>Apply ASC 842 to complex lease arrangements, including lease identification, modifications, reassessments, and embedded leases within compute, colocation, and data center contracts</p>
+</li>
+<li>
+<p>Apply ASC 810 to counterparty and joint-venture structures, including variable interest entity (VIE) analysis for special purpose entities</p>
+</li>
+<li>
+<p>Apply ASC 815 to energy and infrastructure arrangements, including consideration of embedded derivatives</p>
+</li>
+<li>
+<p>Lead technical accounting analysis and memo preparation for new arrangements, ensuring positions are well-reasoned, supported, and auditor-ready</p>
+</li>
+<li>
+<p>Partner with Real Estate, Legal, and Finance teams during contract negotiation and execution to ensure accounting implications are understood before commitments are made</p>
+</li>
+<li>
+<p>Serve as a trusted finance partner to non-finance stakeholders — explaining the financial statement impact of their decisions in clear, simple terms they can act on</p>
+</li>
+<li>
+<p>Serve as a key point of contact with external auditors on technical accounting matters within your portfolio</p>
+</li>
+<li>
+<p>Mentor accounting professionals across the Infrastructure Accounting team on technical accounting matters</p>
+</li>
+<li>
+<p>Drive process improvements and automation, including leveraging AI tooling, to enhance the efficiency and accuracy of technical accounting work</p>
+</li>
+</ul>
+<h2><strong>Minimum qualifications</strong></h2>
+<ul>
+<li>Have 12+ years of progressive experience in accounting, with meaningful time in a technical accounting role</li>
+<li>
+<p>Hold a Bachelor's degree in Accounting or Finance; CPA required</p>
+</li>
+<li>
+<p>Possess strong technical accounting knowledge of ASC 842 (leases), ASC 810 (consolidation, including VIE analysis), and ASC 815 (derivatives and hedging), applied to real arrangements</p>
+</li>
+<li>
+<p>Have a track record of authoring and defending technical accounting memos on complex, judgment-intensive arrangements</p>
+</li>
+<li>
+<p>Demonstrate strong analytical abilities and comfort working with large, complex contracts and datasets</p>
+</li>
+<li>
+<p>Have a track record of improving scalable technical accounting processes in fast-moving environments</p>
+</li>
+<li>
+<p>Are adept at translating technical accounting concepts into financial implications for non-finance stakeholders</p>
+</li>
+<li>
+<p>Communicate clearly and influence effectively across cross-functional partners — Real Estate, Legal, Finance, and Procurement</p>
+</li>
+<li>
+<p>Have experience partnering with engineering, infrastructure, or operations teams to improve financial reporting and cost transparency</p>
+</li>
+</ul>
+<h2><strong>Preferred qualifications</strong></h2>
+<ul>
+<li>
+<p>Background in a Big 4 technical accounting practice (SEC reporting / technical consultation) combined with industry experience</p>
+</li>
+<li>
+<p>Experience at hyperscalers, utilities, or energy companies with meaningful PPA, REC, or commodity-arrangement exposure</p>
+</li>
+<li>
+<p>Experience with renewable energy contracts, carbon markets, or related clean-energy accounting frameworks</p>
+</li>
+<li>
+<p>Exposure to data center and compute-related infrastructure arrangements (including colocation, dark fiber IRUs, and equipment leases)</p>
+</li>
+<li>
+<p>Experience with lease accounting software and derivative / hedge accounting systems at scale</p>
+</li>
+<li>
+<p>SQL proficiency for querying and analyzing large contract and accounting datasets</p>
+</li>
+<li>
+<p>Knowledge of AI/ML infrastructure and associated cost structures</p>
+</li>
+<li>
+<p>Experience applying AI tooling (including Claude) to technical accounting research, memo drafting, or close automation</p>
+</li>
+<li>
+<p>Proven ability to navigate ambiguity and drive results in rapidly changing environments</p>
+</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$230,000</span><span class=""divider"">&mdash;</span><span>$300,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5441867008,,230000,300000,USD,yearly,false,false,30,published,2026-10-14,
+"Director, People Business Partner – AMER Field Sales",fulltime,Okta,,,onsite,"San Francisco, California",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>We are seeking a <strong>Director, People Business Partner</strong> to serve as the core strategic People partner and <strong>Workforce Architect</strong> for the Senior Vice President &amp; General Manager of AMER Sales and their executive leadership team.</p>
+<p>This role moves beyond traditional HR delivery to focus on high-impact executive consulting, organizational design, and strategic human capital planning for our primary revenue-generating engine in the Americas. Operating within our <strong>Pod Model </strong>where we partner closely with Center of Excellences (COEs) and People Operations partners who support front line managers—you will act as a trusted advisor, executive coach, and transformation catalyst to senior sales leadership.</p>
+<h3><strong>Key Responsibilities</strong></h3>
+<h4><strong>Workforce Architecture &amp; Organizational Design</strong></h4>
+<ul>
+<li><strong>Strategic Workforce Planning:</strong> Act as the primary workforce architect for AMER Sales. Partner closely with senior sales stakeholders, Revenue Strategy &amp; Operations, and Finance to build, model, and execute a dynamic, multi-quarter workforce plan aligned with regional ARR targets, quota coverage, and product roadmaps.</li>
+<li><strong>Organizational Design &amp; Scale:</strong> Orchestrate structural evolution across sales pods, territory models, and go-to-market teams. Optimize spans of control, layers, and role definitions to maximize sales velocity and operational efficiency.</li>
+<li><strong>Future-Proofing &amp; AI Integration:</strong> Lead GTM workforce transformation initiatives by consulting on role evolution, skill density, and integrating AI enablement into traditional sales workflows to drive rep productivity.</li>
+</ul>
+<h4><strong>Executive Consulting &amp; Change Leadership</strong></h4>
+<ul>
+<li><strong>Trusted Strategic Advisor:</strong> Provide direct consultative advice and coaching to the SVP of AMER Sales and VP-level sales leaders on executive leadership, team dynamics, talent density, and organizational health.</li>
+<li><strong>Change Management:</strong> Design and execute holistic change management strategies for GTM pivots, compensation/commission model shifts, territory realignments, and rapid scale.</li>
+<li><strong>Data-Driven Talent Insights:</strong> Build and deliver executive-level Quarterly Business Reviews (QBRs). Synthesize talent data, attrition risk, rep ramp-to-productivity metrics, and engagement trends into actionable strategic recommendations for the revenue leadership team.</li>
+</ul>
+<h4><strong>Talent Strategy &amp; High-Performance Culture</strong></h4>
+<ul>
+<li><strong>Talent Density &amp; Succession:</strong> Lead executive talent reviews, calibration sessions, and succession planning. Ensure robust bench strength for critical sales leadership and high-impact revenue roles.</li>
+<li><strong>Performance &amp; Compensation Strategy:</strong> Partner with COEs to execute annual reward cycles, sales incentives alignment, and performance management strategies that cultivate a relentless, high-performance sales culture.</li>
+<li><strong>COE Collaboration:</strong> Orchestrate seamless execution of global People programs by leveraging COEs (Talent Acquisition, Total Rewards, People Experience) as execution partners, ensuring sales-specific needs are reflected in global strategies.</li>
+</ul>
+<h3><strong>Qualifications &amp; Requirements</strong></h3>
+<ul>
+<li><strong>Proven Executive Partnership:</strong> 10+ years of HRBP experience in a high-speed, global technology company. 5+ years of HRBP experience supporting a growing, global tech sales team including alignment with SVP+ level direct sales leaders in an international environment is preferred.</li>
+<li><strong>Architect Mindset:</strong> Deep expertise in organizational design, headcount modeling, sales go-to-market structures, and strategic workforce planning.</li>
+<li><strong>Business &amp; Financial Acumen:</strong> Strong fluency in SaaS/tech business models, sales mechanics (territories, quotas, rep productivity cycles), and financial levers.</li>
+<li><strong>Operating Model Fluency:</strong> Comfortable operating in a matrixed or ""Pod"" HR delivery model, with a focus on delegating operational/tactical tasks to maximize time spent on strategic consulting.</li>
+<li><strong>Data &amp; Analytics Expertise:</strong> Ability to translate complex workforce metrics into compelling narratives and executive-level strategic decisions.</li>
+<li><strong>Agility &amp; Executive Presence:</strong> Exceptional communication, influencing, and political acumen, with the resilience to navigate high-stakes, fast-paced sales environments.</li>
+</ul>
+<p>P-1661_3582575</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The annual base salary range for this position for candidates located in the San Francisco Bay area is between:  </div><div class=""pay-range""><span>$219,000</span><span class=""divider"">&mdash;</span><span>$301,000 USD</span></div></div><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: </span><a href=""https://rewards.okta.com/us""><span style=""font-weight: 400;"">https://rewards.okta.com/us</span></a><span style=""font-weight: 400;"">.&nbsp;&nbsp;&nbsp;<br></span></p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$270,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8282692?gh_jid=8282692,,219000,301000,USD,yearly,false,false,30,published,2026-10-14,
+Head of Product - Interfaces,fulltime,Mercury,,,remote,"San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States","United States, Canada","<p>In the early 1980s at Bell Labs, Gerald Ash and his colleagues questioned a rule that AT&amp;T's long-distance network had followed for decades; a call climbed a fixed hierarchy of switches until it found an open path. They modeled the idea, simulated it, and tested it until it held. In 1984, AT&amp;T put Dynamic Nonhierarchical Routing (DNHR)&nbsp; into the national network, which became the basis of global real-time telephony routing that came after it.</p>
+<p>At Mercury, customers reach us through Dashboard, Mobile, Command, our API, and Model Context Protocol (MCP). Each request should take the best path to the work, whatever surface it starts on. We're looking for a Head of Product, Interfaces to design that network. You'll set one direction across these surfaces and lead the PMs who build them. You'll also build the shared capabilities that let every Mercury team reach customers well: navigation, tasks, notifications, and agent interactions. AI is central to the role. The job is to find where AI removes real work, and to make it dependable enough to trust with money.</p>
+<p>This is a hands-on leadership role reporting to the VP of Product. You’ll develop people while staying close to customers, prototypes, product decisions, and shipped quality.</p>
+<p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p>
+<h3><strong>As part of this job, you will:</strong></h3>
+<ul>
+<li>Set the product direction for Interfaces. Connect Dashboard, Mobile, Command, and API/MCP through a clear view of customer needs and the role of each surface</li>
+<li>Lead and develop the PM team. Build clear ownership, coach product judgment, hire strong people, and help the team deliver excellent work</li>
+<li>Shape Mercury’s AI experience. Partner with the Command team to turn new AI capabilities into useful products that help customers complete financial work</li>
+<li>Improve the core product experience. Make it easier for customers to understand their finances, find the right action, and move between devices and workflows</li>
+<li>Build shared capabilities. Help Mercury teams deliver through common foundations such as navigation, tasks, notifications, and agent interactions</li>
+<li>Make quality part of product development. Work with engineering, design, data, and research partners to evaluate behavior, understand failures, and improve through evidence</li>
+<li>Design for customer control. Make consequential actions understandable, permissions clear, and progress and results easy to inspect</li>
+<li>Connect the portfolio across Mercury. Partner with teams building banking*, Spend, Books, Payroll, and other products to bring their capabilities into shared experiences</li>
+<li>Own the tradeoffs. Balance immediate customer needs, new opportunities, and the platform investments that make future work faster and better</li>
+</ul>
+<h3><strong>What we’re looking for:</strong></h3>
+<ul>
+<li>10+ years of direct product management experience, with 5+ years leading product managers: hiring, coaching, org design, and performance management</li>
+<li>A track record of shipping products that customers value, with a clear account of your own decisions and contribution</li>
+<li>Experience leading PMs and working across multiple teams or a broad product area; enthusiasm for developing people while staying close to the work</li>
+<li>Excellent product judgment and a strong sense of design quality, simplicity, and customer experience</li>
+<li>Substantial practical experience with AI products. You can discuss what you built, how you evaluated it, where it failed, and what changed as a result</li>
+<li>The ability to turn ambiguity into a clear direction and a sequence of useful releases</li>
+<li>Strong technical judgment and the ability to work with engineers on complex product and platform decisions</li>
+<li>Experience aligning teams around shared capabilities while staying responsive to their different needs</li>
+<li>Clear communication and the confidence to make recommendations, explain tradeoffs, and challenge assumptions</li>
+<li>A habit of using customer conversations and product evidence to improve decisions</li>
+<li>The willingness to own the full outcome, including work outside a narrow product remit</li>
+<li>A high bar for your own work and a thoughtful, direct approach to helping others improve</li>
+</ul>
+<p>We care about depth and judgment. Be ready to explain what you built, why you made the decisions you did, and how you helped your team get better.</p>
+<h3><strong>Why this role:</strong></h3>
+<ul>
+<li>You’ll shape the experiences that connect Mercury’s products to customers. The opportunity spans making financial software clear and useful and creating new possibilities with AI</li>
+<li>You’ll help people do familiar things with less effort and discover better ways to manage financial work</li>
+<li>You’ll have a broad portfolio, close partnership with company leaders, and the chance to build a team that combines strong product craft with ambitious, practical use of AI</li>
+</ul>
+<p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p>
+<p>#LI-AT3</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p>
+<p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p>
+<p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=""title"">US employees (any location):</div><div class=""pay-range""><span>$289,700</span><span class=""divider"">&mdash;</span><span>$362,100 USD</span></div></div><div class=""pay-input""><div class=""title"">Canadian employees (any location):</div><div class=""pay-range""><span>$273,800</span><span class=""divider"">&mdash;</span><span>$342,200 CAD</span></div></div></div>",https://job-boards.greenhouse.io/mercury/jobs/6213000004,,289700,362100,USD,yearly,false,false,30,published,2026-10-14,
+Workplace Manager,fulltime,Affirm,,,onsite,"San Francisco, California, United States",,"<div class=""content-intro""><p>At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p><strong>About the People team&nbsp;</strong></p>
+<p>The People team helps Affirmers cultivate a high-performing, inclusive organization. We focus on three core areas: attracting talent aligned to our mission, enabling growth through people and team development, and retaining employees through thoughtful experiences and rewards. We develop Affirm’s people programs and systems to create a workplace where all employees can thrive and contribute meaningfully. By investing in our people, we create a long-term advantage for the business.</p>
+<p><strong>About the Role</strong><br><br>Affirm is seeking an experienced, people-focused, and hands-on Manager to lead a distributed Workplace team and the day-to-day operations and evolution of our Workplace function within the broader Places &amp; Experiences team. Based out of our San Francisco HQ office and reporting to the Senior Manager of Real Estate &amp; Workplace, this role will focus on delivering exceptional workplace experiences that support connection, productivity, and flexibility in a remote-first environment. This leader will play a critical role in ensuring our spaces are thoughtfully operated, consistently engaging, and aligned with Affirm’s culture and ways of working.</p>
+<p><strong>What You'll Do</strong></p>
+<ul>
+<li>Own the North America workplace strategy and operating model, aligning office experience with business priorities, headcount planning, and ways of working.</li>
+<li>Translate company and team needs into workplace plans, including capacity, service levels, and programming across all locations.</li>
+<li>Make and drive decisions on workplace standards, policies, and investments, balancing employee experience, cost, and scalability.</li>
+<li>Establish and track key performance metrics (e.g., employee experience, utilization, vendor performance, budget adherence) and drive continuous improvement.</li>
+<li>Provide functional leadership across locations, ensuring consistency while adapting to local needs.</li>
+<li>Develop and implement workplace programs, standards, and initiatives that bring consistency, functionality, and delight to our spaces.</li>
+<li>Ensure offices are operated to foster collaboration, connection, and productivity for a primarily remote workforce.</li>
+<li>Oversee workplace policies, procedures, and service delivery to ensure operational excellence and scalability.</li>
+<li>Manage vendor relationships across workplace services (e.g., facilities, hospitality, office services), ensuring strong performance and cost efficiency.</li>
+<li>Partner cross-functionally with teams such as People, IT, and Finance to deliver holistic workplace solutions.</li>
+<li>Support office activations, events, and programming that strengthen culture and employee engagement.</li>
+<li>Partner with the Senior Manager of Real Estate &amp; Workplace and broader team on workplace and real estate projects, taking hands-on ownership of operational workstreams such as coordinating vendors and installations, scheduling construction activity, and supporting office refreshes and improvements.&nbsp;</li>
+<li>Lead, coach, and empower a distributed Workplace team across North America by providing strong in-person and remote leadership, setting clear priorities and expectations, developing team members, and creating meaningful ownership and accountability across the team.</li>
+</ul>
+<p><strong>What We Look For</strong></p>
+<ul>
+<li>6–10 years of experience in workplace, facilities, hospitality, or office operations roles, ideally in a dynamic and hybrid/remote-first environment.</li>
+<li>Demonstrated success managing and developing distributed teams, with strong remote and in-person leadership skills.</li>
+<li>A proven track record of empowering team members through clear expectations, coaching, feedback, and delegated ownership.</li>
+<li>Experience owning multi-site or regional operations.</li>
+<li>A hands-on, team-first approach and willingness to step into adjacent operational needs when necessary, particularly where Workplace and Real Estate intersect.&nbsp;</li>
+<li>Strong expertise in workplace operations, employee experience, and service delivery.</li>
+<li>Exposure to scaling operations or building programs from scratch.</li>
+<li>Excellent operational and organizational skills, with the ability to manage multiple priorities and stakeholders.</li>
+<li>Experience managing vendors and workplace budgets, with a focus on quality and efficiency.</li>
+<li>Strong collaboration and communication skills, with the ability to influence across functions and levels.</li>
+<li>Comfort navigating ambiguity and evolving workplace strategies in a hybrid environment.</li>
+</ul>
+<p>While Affirm operates as a remote-first company, this role is expected to work regularly in person from our San Francisco office. Candidates must therefore be based in the Bay Area, willing to commute or willing to relocate prior to their start date.</p>
+<p>Pay Grade -<strong> K</strong><br>Equity Grade - <strong>6</strong><br><br><strong>Employees new to Affirm typically come in at the start of the pay range</strong>. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills.&nbsp;Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)<br><br>USA California base pay range per year: <strong>$145,000 - $205,000</strong></p>
+<p>Please note that visa sponsorship is not available for this position.</p><div class=""content-conclusion""><div>
+<p><strong>Remote-first with flexibility built in</strong><strong><br></strong>Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.</p>
+<p><strong>Benefits designed for you</strong><strong><br></strong>Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:</p>
+<ul>
+<li>Health coverage at no cost: We cover 100% of premiums for employees and their dependents.</li>
+<li>Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.</li>
+<li>Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.</li>
+<li>Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.</li>
+</ul>
+<p>We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.</p>
+<p>For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.</p>
+</div>
+<div>
+<p>By clicking ""Submit Application,"" you acknowledge that you have read Affirm's&nbsp;<a href=""https://www.affirm.com/global-candidate-privacy-notice"" target=""_blank"">Global Candidate Privacy Notice</a> and consent to the use of your personal information as described.</p>
+</div></div>",https://job-boards.greenhouse.io/affirm/jobs/8012129003,,,,,,false,false,30,published,2026-10-14,
+"Chief of Staff to GM, Ads",fulltime,Pinterest,,,remote,"San Francisco, CA, US; Remote, US",United States,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p>Pinterest is where hundreds of millions of people around the world discover ideas and turn inspiration into action. Our mission is to bring everyone the inspiration to create a life they love, and our values guide how we build, operate, and lead: Put Pinners First, Aim for Extraordinary, Create Belonging, Act as One, and Win or Learn.</p>
+<p>&nbsp;</p>
+<p>Ads brings together Product and Engineering to build the products and systems that power Pinterest’s advertising platform across advertiser and Pinner experiences, enabling sustainable growth while protecting the quality and integrity of the product experience. This organization sits at the intersection of business strategy, scaled engineering systems, and product innovation, making it one of Pinterest’s most business-critical teams.</p>
+<h2>About the Role</h2>
+<p>We are hiring a Chief of Staff to the GM, Ads (Product, Engineering, Data Science) to help scale the organization, sharpen executive decision-making, and drive the operating agenda for this high-impact team. This Chief of Staff (CoS) will act as a senior strategic operator and trusted advisor who connects big-picture priorities with day-to-day execution, serving as a force multiplier for the GM and the broader leadership team.</p>
+<p>&nbsp;</p>
+<p>The role is designed for a leader who can:</p>
+<ul>
+<li>Operate as a thought partner to senior executives, with strong business and technical intuition</li>
+<li>Build and run scalable operating mechanisms that drive clarity, accountability, and outcomes</li>
+<li>Translate complex, ambiguous challenges into structured decisions, owners, and execution plans</li>
+<li>Represent the organization in critical cross-functional forums with confidence and credibility across senior technical and business leaders</li>
+</ul>
+<h2>What You’ll Do</h2>
+<ul>
+<li>Serve as a strategic partner and force multiplier to the GM, Ads and the broader Ads leadership team, helping them stay focused on the most important company and organizational priorities.</li>
+<li>Own and continuously refine the executive operating agenda in partnership with leaders and TPMs, including strategic planning, goal setting, quarterly and annual business reviews, leadership offsites, and decision forums.</li>
+<li>Lead high-priority, cross-functional initiatives that improve Ad’s execution across Product and Engineering, operating effectiveness, and business impact, stepping in to drive structure, alignment, and momentum where ambiguity is highest.</li>
+<li>Translate ambiguous business, technical, and organizational problems into clear frameworks, options, recommendations, and decisions for the VP and leadership team.</li>
+<li>Use data, qualitative insight, and organizational “listening” to identify risks, diagnose operating gaps, and proactively surface tradeoffs and implications to leadership.</li>
+<li>Build alignment across Engineering, Product, Design, Data Science, Finance, Recruiting, People, and GTM partners, ensuring the Ads organization’s priorities, risks, and resource needs are well understood and integrated into company planning.</li>
+<li>Design, implement, and evolve operating mechanisms that improve prioritization, decision quality, communication, and follow-through (for example, leadership cadences, decision logs, roadmap and investment reviews, and accountability trackers).</li>
+<li>Support organizational planning and growth, including team structure, headcount and investment tradeoffs, leadership effectiveness, and operating-model evolution as the business and technology landscape changes.</li>
+<li>Develop executive-level communications and narratives (for example, decision memos, business reviews, strategy updates, board and ET prep) that clarify strategy, progress, tradeoffs, and decisions for varied audiences.</li>
+<li>Represent the Ads organization in critical forums with the Office of the CEO, other functional Chiefs of Staff, and cross-functional leadership groups, modeling the high standards of quality, efficiency, and operational rigor expected of the Office of the CEO and broader executive community.</li>
+<li>Act as a culture carrier for Pinterest’s values, helping the organization Put Pinners First, Aim for Extraordinary, Create Belonging, Act as One, and Win or Learn in how it plans, executes, and communicates.</li>
+<li>Collaborate with finance teams to manage budgets, optimize spending, and identify opportunities for efficiency and/or investment.</li>
+<li>Understand, interface and work closely with recruiting and people orgs to evaluate and nurture healthy, cooperative engineering teams.</li>
+</ul>
+<h2>What We’re Looking For</h2>
+<ul>
+<li>Minimum 8 years of experience in strategic operations, business operations, program leadership, product operations, technical program management, consulting, finance, or a related role in complex, fast-moving organizations.</li>
+<li>Experience operating as a trusted partner to senior executives or leadership teams, with a track record of shaping priorities, driving decisions, and landing complex, cross-functional programs.</li>
+<li>Strong strategic judgment and systems thinking, with the ability to connect company and Ads priorities, organizational dynamics, technical realities, and execution constraints into a coherent plan.</li>
+<li>Proven ability to lead high-impact initiatives from ambiguous problem definition through measurable outcomes, including establishing clear success metrics, governance, and accountability mechanisms.</li>
+<li>Exceptional analytical skills; able to use both quantitative and qualitative data to diagnose issues, frame options, and influence decisions with clear, structured recommendations.</li>
+<li>Outstanding executive communication skills, including the ability to craft concise narratives, decision memos, business reviews, and leadership communications for technical and non-technical audiences.</li>
+<li>Demonstrated ability to influence without formal authority, build trust quickly, and drive alignment across senior stakeholders with competing priorities and perspectives.</li>
+<li>Experience designing and scaling operating mechanisms, planning processes, or organizational systems that improve focus, execution, and cross-functional alignment.</li>
+<li>High integrity, discretion, and judgment; comfortable operating with access to sensitive information and navigating nuanced people, organizational, and business situations.</li>
+<li>Comfort working at the intersection of technical, product, and business environments; you do not need to be the deepest technical expert, but you must be able to engage credibly with senior engineering and product leaders.</li>
+<li>Bachelor's degree or equivalent work experience</li>
+</ul>
+<h2>Preferred Qualifications</h2>
+<ul>
+<li>Experience partnering directly with Engineering, Product, or other technical executive teams as a Chief of Staff, strategic advisor, or senior TPM/strategic operations leader.</li>
+<li>Experience in advertising, marketplace, platform, infrastructure, or other scaled technology environments where monetization, reliability, and user experience must be balanced thoughtfully.</li>
+<li>Experience with organizational design, headcount planning, business planning, or executive-level operating rhythms (for example, OKR cycles, QBRs, investment reviews, or board/ET prep).</li>
+<li>Experience partnering with Finance, Recruiting, People, or GTM teams on business-critical initiatives that span strategy, operations, talent, and culture.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Relocation Statement:</strong></p>
+<ul>
+<li class=""p1"">This position is not eligible for relocation assistance. Visit our <a href=""https://www.pinterestcareers.com/pinflex/""><span class=""s1"">PinFlex</span></a> page to learn more about our working model.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>In-Office Requirement Statement:</strong></p>
+<ul>
+<li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.</li>
+</ul>
+<p>&nbsp;</p>
+<p>#LI-REMOTE</p>
+<p><span data-sheets-root=""1"" data-sheets-value=""{&quot;1&quot;:2,&quot;2&quot;:&quot;#LI-DM57&quot;}"" data-sheets-userformat=""{&quot;2&quot;:8705,&quot;3&quot;:{&quot;1&quot;:0},&quot;12&quot;:0,&quot;16&quot;:12}"">#LI-DM57</span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$178,561</span><span class=""divider"">&mdash;</span><span>$367,626 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=7488432,,178561,367626,USD,yearly,false,false,30,published,2026-10-14,
+Software Engineer,fulltime,Asana,,,onsite,San Francisco,,"<p>AI Teammates are Asana’s flagship AI innovation - autonomous agents embedded directly into enterprise workflows that reason, act, and proactively drive work forward. The AI Teammates Platform (AITP) team owns the execution engine and platform layer that makes these AI Teammates effective, reliable, and scalable.</p>
+<p>We build the core systems behind agentic execution: model evaluation and rollouts, proactive detection of blocked work, execution quality infrastructure, tool orchestration, and the platform APIs that power AI across all of Asana engineering. Rather than building a monolithic feature, we build a composable foundation. If a Teammate reasons, acts, or autonomously improves - that’s us.</p>
+<p>We’re looking for people who care deeply about customers and are passionate about building products that improve the way millions of teams work together. As a member of the team developing the software of a product-led company, you won’t just code — you will be an integral part of the entire product development process, from conception to post-launch reflection. Asana is helping teams become significantly more productive with our leading work management platform. You will be manifesting continuous improvements in their experience and helping us achieve our mission to enable all teams to work together effortlessly.</p>
+<p>This role is based in our San Francisco office with an office-centric hybrid schedule. The standard in-office days are Monday, Tuesday, and Thursday. Most Asanas have the option to work from home on Wednesdays. Working from home on Fridays depends on the type of work you do and the teams with which you partner. If you're interviewing for this role, your recruiter will share more about the in-office requirements.</p>
+<p><strong>What you’ll achieve</strong></p>
+<ul>
+<li>Work in a high-performance, dynamic team with a strong focus on velocity and software quality<br><br></li>
+<li>Contribute to building a complex SaaS application that is a market leader in its segment<br><br></li>
+<li>Gain exposure to Asana’s core infrastructure, particularly how data is represented, stored, and deleted in the storage layer<br><br></li>
+<li>Work with asynchronous jobs and implement algorithms that efficiently traverse the Asana Work Graph<br><br></li>
+<li>Partner with legal to implement data ownership rules, requiring simple and effective technical solutions to make this process easy and clear to customers<br><br></li>
+<li>Drive large, impactful projects, delivering features that will be rolled out and used in large organizations<br><br></li>
+<li>Support other teams and stakeholders that work in the team’s space<br><br></li>
+</ul>
+<p><strong>About you</strong><strong><br></strong></p>
+<ul>
+<li>2+ years of experience working within large, well-maintained codebases<br><br></li>
+<li>Strong communication skills for collaborating with cross-functional partners (e.g., PM, design)<br><br></li>
+<li>Sound judgment when balancing moving quickly with producing quality code and long-term code maintainability<br><br></li>
+<li>Passionate about creating an exceptional user experience and attentive to details<br><br></li>
+<li>Appreciate productivity and care deeply about helping teams collaborate more effectively and efficiently, including your own<br><br></li>
+<li>Excited to be a part of an inclusive culture where everyone brings the aspects of themselves to the workplace that they need to thrive<br><br></li>
+<li>Demonstrates curiosity about AI tools and emerging technologies, with a willingness to learn and leverage them to enhance productivity, collaboration, or decision-making</li>
+</ul>
+<p>At Asana, we're committed to building teams that include a variety of backgrounds, perspectives, and skills, as this is critical to helping us achieve our mission. If you're interested in this role and don't meet every listed requirement, we still encourage you to apply.</p>
+<p><strong>What we’ll offer</strong></p>
+<p>Our comprehensive compensation package plays a big part in how we recognize you for the impact you have on our path to achieving our mission. We believe that compensation should be reflective of the value you create relative to the market value of your role. To ensure pay is fair and not impacted by biases, we're committed to looking at market value which is why we check ourselves and conduct a yearly pay equity audit.</p>
+<p>For this role, the estimated base salary range is between $171,000 - $190,000. The actual base salary will vary based on various factors, including market and individual qualifications objectively assessed during the interview process. The listed range above is a guideline, and the base salary range for this role may be modified.</p>
+<p>In addition to base salary, your compensation package may include additional components such as equity, sales incentive pay (for most sales roles), and benefits. If you're interviewing for this role, speak with your Talent Acquisition Partner to learn more about the total compensation and benefits for this role.</p>
+<p>We strive to provide equitable and competitive benefits packages that support our employees worldwide and include:</p>
+<ul>
+<li>Mental health, wellness &amp; fitness benefits<br><br></li>
+<li>Career coaching &amp; support<br><br></li>
+<li>Inclusive family building benefits<br><br></li>
+<li>Long-term savings or retirement plans<br><br></li>
+<li>In-office culinary options to cater to your dietary preferences<br><br></li>
+</ul>
+<p>These are just some of the benefits we offer, and benefits may vary based on role, country, and local regulations. If you're interviewing for this role, speak with your Talent Acquisition Partner to learn more about the total compensation and benefits for this role.</p>
+<p>#LI-Hybrid</p>
+<p>&nbsp;</p><div class=""content-conclusion""><p><strong>About us</strong></p>
+<p data-pm-slice=""1 1 []"">Asana is a leading platform for human + AI collaboration. Millions of teams around the world rely on Asana to achieve their most important goals, faster. Asana has been named to Fortune's Best Workplaces for 7+ years and recognized by Fast Company, Forbes, and Gartner for excellence in workplace culture and innovation. We offer an exceptional office-centric culture while adopting the best elements of hybrid models to ensure that every one of our global team members can work together effortlessly. With 13+ offices all over the world, we are always looking for individuals who care about building technology that drives positive change in the world and a culture where everyone feels that they belong.</p>
+<div class=""TypographyPresentation_31345133_root TypographyPresentation_31345133_root--medium RichText3-paragraph--withVSpacingNormal RichText3-paragraph HighlightSol_1625403506_highlightSol HighlightSol_1625403506_buildingBlock"" style=""text-align: left;"">We believe in supporting people to do their best work and thrive. Our goal is to ensure that Asana upholds an environment where all people feel that they are respected and valued, whether they are applying for an open position or working at the company. We provide equal employment opportunities to all applicants without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by law.</div>
+<p data-pm-slice=""1 1 []""><strong><a class=""LinkThemeablePresentation LinkPrimaryPresentation LinkPrimaryPresentation--sentimentSelected PrimaryLink HighlightSol HighlightSol--core HighlightSol--buildingBlock"" href=""https://www.gem.com/form?formID=fbcdec8c-3442-43b9-9b45-d2b5f4ea25db"" target=""_blank"">Join Asana’s Talent Network</a></strong>&nbsp;to stay up to date on job opportunities and life at Asana.</p></div>",https://www.asana.com/jobs/apply/8194522?gh_jid=8194522,,,,,,false,false,30,published,2026-10-14,
+Senior Benefits Account Manager,fulltime,Mercury,,,remote,"San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",United States,"<p>Benefits are the promise underneath the paycheck. It doesn't make headlines, but it's what people think about when life actually happens — when a baby arrives, when a diagnosis comes, when someone finally retires. Great benefits are nearly invisible: plans chosen without confusion, forms filed without friction, questions answered by someone who actually knows the answer.</p>
+<p>At Mercury, we believe that experience should feel less like navigating bureaucracy and more like talking to a brilliant friend who understands your needs. Our customers put it better than we can: <em>""I'm so happy I never have to touch HR software again.""</em> And: <em>""10x better than our former stack.""</em> That's not just great software. That's great service, woven into the product itself.</p>
+<p>We have a generational opportunity to reinvent how companies are operated. Central (a recent Mercury acquisition) handles payroll, benefits, HR, compliance, government filings, and more — so founders can focus on the things that actually matter: curing brain cancer, making institutions more efficient, reducing our carbon footprint. As a Benefits Broker at Central, you'll be the human layer behind an extraordinary product — and a licensed broker who can actually close the deal. The software is powerful. You make it feel like magic.</p>
+<h3><strong>Here are some things you’ll do on the job:</strong></h3>
+<ul>
+<li>Guide customers through designing their benefits packages — helping them pick the right plans for their teams and their stage</li>
+<li>Own the end-to-end enrollment process: filling out and submitting insurance forms accurately and on time</li>
+<li>Keep our systems current with the right health insurance information so nothing downstream breaks</li>
+<li>Communicate proactively with customers to resolve issues before they become problems</li>
+<li>Build and refine the internal processes that ensure no enrollment ever gets missed</li>
+<li>Solve hard, ambiguous benefits problems — the ones that fall between carriers, platforms, and regulations</li>
+<li>Manage the client lifecycle at renewal, helping them choose options and running open enrollment at renewal</li>
+</ul>
+<h3><strong>You should have:</strong></h3>
+<ul>
+<li><strong>An active Life &amp; Health broker license. This is required to be considered for this role</strong></li>
+<li>Experience selling or administering small group benefits across multiple states, with a focus on SMBs and startups</li>
+<li>Exceptional detail orientation to help you build resilient systems and processes</li>
+<li>Deep customer empathy to default to what's actually best for the customer, not what's easiest for you</li>
+<li>Clear, direct communication and explain a complex benefits decision to a first-time founder in plain English</li>
+<li>Be in the top 5% of your peers, and the people who've worked with you would agree</li>
+</ul>
+<p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p>
+<p>#LI-AR2</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p>
+<p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p>
+<p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=""title"">US employees in New York City, Los Angeles, Seattle, or the San Francisco Bay Area:</div><div class=""pay-range""><span>$121,700</span><span class=""divider"">&mdash;</span><span>$152,100 USD</span></div></div><div class=""pay-input""><div class=""title"">US employees outside of New York City, Los Angeles, Seattle, or the San Francisco Bay Area:</div><div class=""pay-range""><span>$109,500</span><span class=""divider"">&mdash;</span><span>$136,900 USD</span></div></div></div>",https://job-boards.greenhouse.io/mercury/jobs/6224566004,,121700,152100,USD,yearly,false,false,30,published,2026-10-14,
+"Senior Paid Acquisition Manager, Paid Social",fulltime,"Gusto, Inc.",,,hybrid,"Burlingame, CA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><h3><span style=""font-size: 10pt;""><strong>About the Role</strong></span></h3>
+<p><span style=""font-size: 10pt;"">Gusto is looking for a seasoned Paid Acquisition Manager to own execution across paid social and emerging acquisition channels — testing new platforms, formats, and tactics to find what works before scaling. This is a high-visibility role at the intersection of performance marketing, channel experimentation, and AI-powered workflow design. You will own execution and day-to-day strategy for paid social and new channel tests, working within Gusto's demand generation framework, with clear accountability to pipeline and revenue targets.</span></p>
+<h3><span style=""font-size: 10pt;""><strong>About the Team</strong></span></h3>
+<p><span style=""font-size: 10pt;"">As a member of Gusto’s Demand Generation team, you will be embedded specifically within Paid Acquisition, a focused group responsible for driving awareness and pipeline through paid media. This team operates with high autonomy, a bias for experimentation, and a culture of cross-functional partnership. We hold ourselves to a high standard, move fast, and genuinely believe that being AI-native is part of what it means to do this job well today.</span></p>
+<h3><span style=""font-size: 10pt;""><strong>Here's what you'll do day-to-day:</strong></span></h3>
+<ul>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Own paid social strategy and execution across Meta, LinkedIn, Reddit, Quora, and TikTok, driving full-funnel campaigns from brand awareness through retargeting and conversion, with accountability to pipeline and revenue targets.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Manage significant, multi-million dollar budgets with rigor, including campaign pacing, forecasting, budget-vs-actuals analysis, and making the case for paid social investment in imperfect attribution environments.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Apply and help refine Gusto's paid acquisition measurement framework, including attribution philosophy and budget allocation principles, in partnership with the broader marketing team.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Lead creative strategy and testing at scale: briefing creative studios and agencies, structuring meaningful experiments, interpreting complex data sets to drive actionable insights, and building a clear learning roadmap.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Serve as the team's go-to expert on paid social and AI-powered marketing workflows, documenting playbooks and best practices for the paid acquisition team.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Use AI tools as a consistent, habitual part of your workflow: generating campaign briefs, developing copy variants, accelerating audience research, and building reusable systems that raise the bar for the whole team.</span></li>
+<li><span style=""font-size: 10pt;"">Identify, test, and validate new digital media channels and formats beyond core paid social — such as Google Demand Generation campaigns and ChatGPT ads — running structured pilots, defining success criteria upfront, and making the call on scale vs. kill within existing budget guardrails.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Partner with Web Marketing to align on landing page strategy, message match, and post-click conversion, because paid social performance doesn't end at the click.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Align with the Brand and Influencer team to run the organic-to-paid feedback loop — turning proven organic and influencer content into paid scale, and feeding results back to sharpen what earns that investment next.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Collaborate with Engineering to launch new pixels and tracking, troubleshoot platform-side issues, and QA implementations — keeping measurement reliable as tracking needs evolve.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Partner cross-functionally with Integrated Marketing, Product Marketing, Sales, Communications, and Web to align paid social with integrated campaigns and earned media moments, and bring performance data back upstream to influence creative production and asset strategy.</span></li>
+</ul>
+<h3><span style=""font-size: 10pt;""><strong>Here's what we're looking for:</strong></span></h3>
+<ul>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">7+ years of performance marketing experience at a B2B SaaS, performance marketing agency, or high-growth consumer organization, with deep expertise in paid social and a track record of testing and scaling new channels.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Full-funnel ownership across two or more major paid social platforms (Meta, LinkedIn, Reddit, Quora, TikTok), including deep, hands-on, in-platform execution (campaign builds, audience/targeting strategy, creative testing, bid/budget management), with significant budget responsibility and a track record of driving measurable pipeline impact.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Strong creative strategy and testing instincts: you know how to structure a test, distinguish a learning from a result, and translate performance data into creative direction.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">AI-fluent in practice, not just in theory; you use AI tools consistently in your day-to-day workflow to accelerate briefs, copy, and analysis, and have a track record of implementing AI-driven efficiencies for your team.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">Excellent cross-functional collaborator who can translate integrated briefs into paid social strategy, advocate for what the channel needs, and work effectively alongside brand, web, and comms partners.</span></li>
+<li style=""font-size: 10pt;""><span style=""font-size: 10pt;"">You are analytical and data-driven, with a clear point of view on attribution in imperfect measurement environments and comfort communicating paid social's contribution to business outcomes.</span></li>
+</ul>
+<h4><span style=""font-size: 10pt;""><strong>Compensation</strong></span></h4>
+<p><span style=""font-size: 10pt;"">Our cash compensation amount for this role is $108,570/yr to $133,000/yr in Denver and Scottsdale and $131,430/yr to $161,000/yr for San Francisco &amp; New York. Final offer amounts are determined by multiple factors including candidate location, experience and expertise, and may vary from the amounts listed above.</span></p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8282421,,,,,,false,false,30,published,2026-10-14,
+"Sr. Counsel, Commercial (Healthcare & Life Sciences)",fulltime,Databricks,,,onsite,"Chicago, Illinois; Denver, Colorado; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.",,"<p data-pm-slice=""1 1 []"">GAQ327R248</p>
+<h2>About the Role</h2>
+<p>Databricks is looking for an experienced commercial attorney to join our Commercial Legal team, with a primary focus on supporting our Healthcare and Life Sciences (HLS) sales teams.</p>
+<p>Our HLS customers - health systems, pharmaceutical and biotechnology companies, medical device and diagnostics companies, payers and health services companies, healthcare technology and data companies, and clinical research organizations - bring some of the most complex and interesting legal work on the commercial team. The customers on the other side of the table are sophisticated and heavily regulated, with specific compliance, privacy, and security requirements that need to be understood and addressed.&nbsp;</p>
+<p>You'll work side-by-side with Sales to lead negotiations, shape deal strategy, and address the issues that matter most to regulated customers - from HIPAA and data privacy to AI terms and security requirements. The role requires strong commercial judgment, the ability to build trust with sales teams and customers alike, and a practical approach to risk. You'll also have a front-row seat to how AI is transforming legal work. Our team is actively building and using AI-powered tools for contract review, research, drafting, and knowledge management, and you'll be part of shaping what that looks like. This position reports to the Senior Director &amp; Associate General Counsel, Commercial.</p>
+<h2>The impact you will have:</h2>
+<ul>
+<li>Lead complex commercial transactions from first engagement through signature, including drafting and negotiating SaaS MSAs and related security and privacy terms, as well as order forms, statements of work, and related transaction documents</li>
+<li>Negotiate healthcare-specific agreements and provisions, including business associate agreements, healthcare data privacy and security terms, and regulatory compliance requirements</li>
+<li>Partner closely with Sales, Deal Desk, Finance, Security, Privacy, Product, and other stakeholders to resolve issues that affect deal execution</li>
+<li>Advise on issues that arise in enterprise technology transactions with regulated customers, including data privacy, information security, artificial intelligence, intellectual property, open source software, and healthcare-specific regulatory requirements</li>
+<li>Help improve templates, playbooks, fallback positions, guidance, and contracting processes - including building institutional knowledge on HLS-specific deal patterns</li>
+<li>Leverage AI tools to work more efficiently and contribute to the team's adoption of AI-assisted legal workflows</li>
+<li>Provide concise, practical legal advice that balances legal risk with commercial objectives</li>
+</ul>
+<h2>What we look for:</h2>
+<ul>
+<li>7+ years of relevant technology transactions experience at a law firm and/or in-house legal department</li>
+<li>Significant experience drafting, negotiating, and closing complex sell-side software, SaaS, and cloud transactions with enterprise customers</li>
+<li>Experience supporting customers in healthcare, life sciences, or other heavily regulated industries, with a working knowledge of HIPAA and experience negotiating or advising on business associate agreements and healthcare data privacy requirements</li>
+<li>Strong familiarity with issues that commonly arise in commercial technology deals, including data privacy, information security, intellectual property, and open source software</li>
+<li>Experience advising on AI-related contract terms, data use provisions, and emerging technology issues in enterprise transactions, and a demonstrated interest in using AI tools to improve the efficiency and quality of legal work</li>
+<li>Demonstrated ability to independently manage sophisticated negotiations, exercise sound judgment, and translate legal and business risk into practical advice</li>
+<li>Strong communication and prioritization skills, and the ability to manage multiple matters effectively</li>
+<li>Experience supporting cloud, infrastructure, platform, or other technology companies is preferred</li>
+<li>Juris Doctor and active bar membership in good standing in at least one U.S. jurisdiction</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Zone 1 Pay Range</div><div class=""pay-range""><span>$219,800</span><span class=""divider"">&mdash;</span><span>$302,300 USD</span></div></div><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Zone 2 Pay Range</div><div class=""pay-range""><span>$197,800</span><span class=""divider"">&mdash;</span><span>$272,050 USD</span></div></div><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Zone 3 Pay Range</div><div class=""pay-range""><span>$186,900</span><span class=""divider"">&mdash;</span><span>$256,950 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002,,219800,302300,USD,yearly,false,false,30,published,2026-10-14,
+"Head of Strategic Partnerships, Global Systems Integrators",fulltime,Scale AI,,,onsite,"San Francisco, CA",,"<h3><strong>About Scale AI</strong></h3>
+<p>Our mission is to develop reliable AI systems for the world's most important decisions. The Enterprise AI business delivers performant, reliable, and production-grade AI applications to enterprises across all industries by providing Generative AI expertise and infrastructure.</p>
+<h3><strong>The Role</strong></h3>
+<p>Scale is looking for a seasoned world-class leader and operator to architect and expand our partnership ecosystem and transform how Scale goes to market globally. This leader will build high-impact relationships with world-class partners, focused on professional services firms, to accelerate the development of AI applications with Scale.&nbsp;&nbsp;</p>
+<p>We are looking for a revenue-minded leader to own GSI-sourced and GSI-influenced pipeline. You should be able to set the strategy and also run the operating cadence it takes to turn alliance agreements into closed revenue: joint account plans, co-sell motions, practice building, and delivery enablement. You will source, evaluate, negotiate, and execute partnerships covering go-to-market, joint solutions, and delivery areas.&nbsp;</p>
+<p>This is a highly cross-functional role, as you will collaborate across internal teams including product, engineering, finance, legal, marketing and operations.</p>
+<p><strong>You will</strong></p>
+<ul>
+<li>Define and deliver the strategy and roadmap for Scale's GSI partnership program, including partner selection, tiering, and investment priorities</li>
+<li>Build trusted relationships with alliance leaders, AI practice leads, and C-level executives at top GSIs and consultancies</li>
+<li>Structure and negotiate alliance agreements (e.g., resale, referral, co-sell, joint go-to-market, and delivery partnerships) and get cross-functional alignment on terms</li>
+<li>Build joint account plans with GSI partners for Scale's priority Enterprise accounts and drive co-selling with Scale's sales teams</li>
+<li>Help partners build Scale-certified practices: training, technical enablement, certification, reference architectures, and repeatable delivery playbooks</li>
+<li>Co-develop industry-specific solutions and offerings with partners (e.g., financial services, healthcare, public sector, telecom) that solve high-value client problems</li>
+<li>Design partner incentives, compensation alignment, and rules of engagement so Scale sales teams and GSI partners pull in the same direction</li>
+<li>Generate significant top-of-funnel pipeline through the GSI channel, with clear accountability against Enterprise revenue targets</li>
+<li>Bring partner and client feedback back to Product and Engineering so GSI delivery needs show up in the roadmap</li>
+<li>Own post-signature execution: partner onboarding, delivery quality, joint marketing, and quarterly business reviews</li>
+<li>Be measured on (1) GSI-sourced and influenced revenue, (2) number and quality of certified partner practitioners and joint wins, and (3) growth and health of the GSI ecosystem</li>
+</ul>
+<p><strong>Ideally you’d have</strong></p>
+<ul>
+<li>12+ years of experience in revenue-carrying business development, strategic partnerships, partner management, or similar roles at a technology company or payments company, with significant time spent managing GSI or major consultancy relationships (from the software vendor side, the GSI side, or both)</li>
+<li>An existing network across alliance and AI/data practice leadership at major GSIs</li>
+<li>A track record of building a GSI program that delivered measurable sourced and influenced revenue</li>
+<li>Deep understanding of how GSIs make money, staff engagements, and choose which technologies to build practices around</li>
+<li>Experience with enterprise AI, data, or cloud platform partnerships</li>
+<li>Experience negotiating complex multi-party commercial agreements</li>
+<li>Comfort working in a highly matrixed organization and influencing without direct authority</li>
+<li>Entrepreneurial drive, comfort with ambiguity, and an analytical, data-driven approach to managing a partner business</li>
+<li>Bachelor's degree required</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><em>Compensation packages at Scale for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position and may be inclusive of several career levels at Scale; it will be determined during the interview process based on work location and additional factors, including job-related skills, experience, qualifications, interview performance, and relevant education or training. Scale employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. Your recruiter can share more about the specific salary range for your preferred location during the hiring process, and confirm whether the hired role will be eligible for equity grant. You'll also receive benefits including, but not limited to: comprehensive health, dental and vision coverage, retirement benefits, a learning and development stipend, and generous PTO. Additionally, this role may be eligible for additional benefits such as a commuter stipend.</em></p></div><div class=""title"">Please reference the job posting's subtitle for where this position will be located. For pay transparency purposes, the base salary range for this full-time position in the locations of San Francisco, New York, Seattle is:</div><div class=""pay-range""><span>$134,400</span><span class=""divider"">&mdash;</span><span>$168,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong><em>PLEASE NOTE:&nbsp;</em></strong><em>Our policy requires a 90-day waiting period before reconsidering candidates for the same role. This allows us to ensure a fair and thorough evaluation of all applicants.</em></p>
+<p><strong>About Us:</strong></p>
+<p><em>At Scale, our mission is to develop reliable AI systems for the world's most important decisions. Our products provide the high-quality data and full-stack technologies that power the world's leading models, and help enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, </em><em>Ernst</em><em> </em><em>&amp;</em><em> Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. We are expanding our team to accelerate the development of AI applications.</em></p>
+<p><em>We believe that everyone should be able to bring their whole selves to work, which is why we are proud to be an inclusive and equal opportunity workplace. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability status, gender identity or Veteran status.&nbsp;</em></p>
+<p><em>We are committed to working with and providing reasonable accommodations to applicants with physical and mental disabilities. If you need assistance and/or a reasonable accommodation in the application or recruiting process due to a disability, please contact us at accommodations@scale.com. Please see the United States Department of Labor's </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights poster</em></a><em> for additional information.</em></p>
+<p><em>We comply with the United States Department of Labor's </em><em>Pay Transparency provision</em><em>.&nbsp;</em></p>
+<p><em><strong>PLEASE NOTE: </strong>We collect, retain and use personal data for our professional business purposes, including notifying you of job opportunities that may be of interest and sharing with our affiliates. We limit the personal data we collect to that which we believe is appropriate and necessary to manage applicants’ needs, provide our services, and comply with applicable laws. Any information we collect in connection with your application will be treated in accordance with our internal policies and programs designed to protect personal data. Please see our <a href=""https://scale.com/legal/privacy"" target=""_blank"">privacy policy</a> for additional information.</em></p></div>",https://job-boards.greenhouse.io/scaleai/jobs/4743368005,,134400,168000,USD,yearly,false,false,30,published,2026-10-14,
+"Early Career - Family Medicine Physician - Sign - On Bonus Available, 4 days in clinic, 1 day remote",fulltime,One Medical,,,onsite,"San Francisco, CA",,"<div class=""content-intro""><div>
+<p><strong>About Us</strong></p>
+</div>
+<div>
+<p>One Medical is a primary care solution challenging the industry status quo by making quality care more affordable, accessible and enjoyable. But this isn’t your average doctor’s office. We’re on a mission to transform healthcare, which means improving the experience for everyone involved - from patients and providers to employers and health networks. Our seamless in-office and 24/7 virtual care services, on-site labs, and programs for preventive care, chronic care management, common illnesses and mental health concerns have been delighting people for the past fifteen years.</p>
+<p>In February 2023 we marked a milestone when One Medical joined Amazon. Together, we look to deliver exceptional health care to more consumers, employers, care team members, and health networks to achieve better health outcomes. As we continue to grow and seek to impact more lives, we’re building a diverse, driven and empathetic team, while working hard to cultivate an environment where everyone can thrive.</p>
+</div></div><p>&nbsp;</p>
+<p><strong><span data-contrast=""none""><span data-ccp-props=""{&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:0,&quot;469789798&quot;:&quot;none&quot;}"">Sign-on Bonus and Relocation Available</span></span></strong></p>
+<p><strong><span data-contrast=""none"">This job posting is for current Residents / Fellows completing their training in 2026 or 2027 who are interested in any of our offices based in the San Francisco / Bay Area.</span></strong><span data-ccp-props=""{&quot;335559685&quot;:120,&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:0,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<p data-ccp-border-bottom=""0px none "" data-ccp-padding-bottom=""0px""><strong><span data-contrast=""none"">Why One Medical is the best place to launch your career in primary care:&nbsp;</span></strong><span data-contrast=""none"">One Medical is transforming healthcare, and we're looking for dedicated primary care physicians to join us right out of residency. You'll practice in a supportive, tech-enabled environment where you can build lasting patient relationships and deliver high-quality care. Our robust 12-week onboarding includes one-on-one mentoring, an individualized learning plan, and ongoing access to primary care experts nationwide. From day one through every stage of your career, we invest in your growth with continuing education and leadership development.</span><span data-ccp-props=""{&quot;335559685&quot;:120,&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<p data-ccp-border-top=""0px none #000000"" data-ccp-padding-top=""20px""><strong><span data-contrast=""none"">Employment type:</span></strong><span data-ccp-props=""{&quot;335559685&quot;:120,&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""4"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span data-contrast=""none"">Full time&nbsp;</span><span data-ccp-props=""{&quot;335559738&quot;:120,&quot;335559739&quot;:120}"">&nbsp;</span></li>
+</ul>
+<p><strong><span data-contrast=""none"">What you’ll be working on:</span></strong><span data-ccp-props=""{&quot;335559685&quot;:120,&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span data-contrast=""none"">Managing a patient panel with a broad array of patient needs; conducting a mix of acute, chronic, and well visits</span><span data-ccp-props=""{&quot;335559738&quot;:120}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""2"" data-aria-level=""1""><span data-contrast=""none"">Treating patients in-office or in testing centers as well as conducting occasional tele-health visits</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1""><span data-contrast=""none"">Continuous learning during weekly Clinical Rounds and through other modalities</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""4"" data-aria-level=""1""><span data-contrast=""none"">Ongoing collaboration with in-office teammates via daily huddles, as well as with virtual clinical teams&nbsp;</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""5"" data-aria-level=""1""><span data-contrast=""none"">Utilization of your specific clinical training and opportunities to perform in-office procedures&nbsp;</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""6"" data-aria-level=""1""><span data-contrast=""none"">Supervising one or more NP or PA colleagues</span><span data-ccp-props=""{&quot;335559739&quot;:120}"">&nbsp;</span></li>
+</ul>
+<p><strong><span data-contrast=""none"">Education, licenses, and experiences required for this role:</span></strong><span data-ccp-props=""{&quot;335559685&quot;:120,&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""2"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span data-contrast=""none"">Currently enrolled in, or completed within the last year, an accredited Family or Internal Medicine/Pediatrics residency program</span><span data-ccp-props=""{&quot;335559738&quot;:120}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""2"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""2"" data-aria-level=""1""><span data-contrast=""none"">Must presently be a Board Eligible Family Medicine or Internal Medicine/Pediatrics Resident, or have completed a Family Medicine or Internal Medicine/Pediatrics Residency Program within the last calendar year and scheduled to take the next available Board Exam</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""2"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1""><span data-contrast=""none"">State licensed in CA, obtained before your One Medical start date</span><span data-ccp-props=""{&quot;335559739&quot;:120}"">&nbsp;</span></li>
+</ul>
+<p><strong><span data-contrast=""none"">One Medical providers also demonstrate:</span></strong><span data-ccp-props=""{&quot;335559685&quot;:120,&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span data-contrast=""none"">A passion for human-centered primary care&nbsp;</span><span data-ccp-props=""{&quot;335559738&quot;:120}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""2"" data-aria-level=""1""><span data-contrast=""none"">The ability to successfully communicate with and provide care to individuals of all backgrounds&nbsp;&nbsp;&nbsp;</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1""><span data-contrast=""none"">The ability to effectively use technology to deliver high-quality care</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""4"" data-aria-level=""1""><span data-contrast=""none"">Clinical proficiency in evidence-based primary care</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""5"" data-aria-level=""1""><span data-contrast=""none"">The desire to be an integral part of a team dedicated to changing healthcare delivery</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""6"" data-aria-level=""1""><span data-contrast=""none"">An openness to feedback and reflection to gain productive insight into strengths and weaknesses</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""7"" data-aria-level=""1""><span data-contrast=""none"">The ability to confidently navigate uncertain situations with both patients and colleagues</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext=""●"" data-font=""Roboto"" data-listid=""1"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Roboto&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;●&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}"" data-aria-posinset=""8"" data-aria-level=""1""><span data-contrast=""none"">Readiness to adapt personal and interpersonal behavior to meet the needs of our patients</span><span data-ccp-props=""{&quot;335559739&quot;:120}"">&nbsp;</span></li>
+</ul>
+<p><span data-contrast=""none"">This is a full-time role based in one of our&nbsp;</span><strong><span data-contrast=""none"">San Francisco / Bay Area offices</span></strong><span data-contrast=""none"">. During your interview process, we will determine the exact office location based on your preferences and business needs.</span><span data-ccp-props=""{&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:0,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<p><span data-contrast=""none"">One Medical is committed to fair and equitable compensation practices.</span><span data-ccp-props=""{&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<p><span data-contrast=""none"">The base salary range for this role is $308,700 to $347,300 based on a full-time schedule. Final determination of starting pay may vary based on factors such as practice experience and patient care schedule. Additional pay may be determined for those candidates that exceed these specified qualifications and requirements. For more information, visit&nbsp;</span><span data-contrast=""none""><span data-ccp-charstyle=""Hyperlink""><a href=""https://www.onemedical.com/careers/"">https://www.onemedical.com/careers/</a></span></span><span data-contrast=""none"">.</span><span data-ccp-props=""{&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:0,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<p><span data-ccp-props=""{&quot;335559737&quot;:120,&quot;335559738&quot;:120,&quot;335559739&quot;:120,&quot;335572071&quot;:0,&quot;335572072&quot;:15,&quot;335572073&quot;:4278190080,&quot;469789798&quot;:&quot;none&quot;}"">&nbsp;</span></p>
+<p><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p>&nbsp;</p><div class=""content-conclusion""><p><strong>One Medical offers a robust benefits package designed to aid your health and wellness.&nbsp; All regular team members working 24+ hours per week and their dependents are eligible for benefits starting on the team member's date of hire:</strong></p>
+<p>Taking care of you today</p>
+<ul>
+<li>Paid sabbatical for every five years of service</li>
+<li>Free One Medical memberships for yourself, your friends and family</li>
+<li>Employee Assistance Program - Free confidential services for team members who need help with stress, anxiety, financial planning, and legal issues</li>
+<li>Competitive Medical, Dental and Vision plans</li>
+<li>Pre-Tax commuter benefits</li>
+<li>PTO cash outs - Option to cash out up to 40 accrued hours per year</li>
+</ul>
+<p>Protecting your future for you and your family</p>
+<ul>
+<li>401K match</li>
+<li>Credit towards emergency childcare</li>
+<li>Company paid maternity and paternity leave</li>
+<li>Paid Life Insurance - One Medical pays 100% of the cost of Basic Life Insurance</li>
+<li>Disability insurance - One Medical pays 100% of the cost of Short Term and Long Term Disability Insurance</li>
+</ul>
+<p><strong>In addition to the comprehensive benefits package outlined above, practicing clinicians also receive</strong></p>
+<ul>
+<li>Malpractice Insurance - Malpractice fees to insure your practice at One Medical is covered 100%.</li>
+<li>UpToDate Subscription - An evidence-based clinical research tool</li>
+<li>Continuing Medical Education (CME) - Receive an annual stipend for continuing medical education</li>
+<li>Rounds - Providers end patient care one hour early each week to participate in this shared learning experience</li>
+<li>Discounted rate to attend One Medical’s Annual REAL primary care conference</li>
+</ul>
+<hr>
+<p>One Medical is an equal opportunity employer, and we encourage qualified applicants of every background, ability, and life experience to contact us about appropriate employment opportunities.</p>
+<p>One Medical participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.&nbsp; Please refer to the <a href=""https://www.e-verify.gov/sites/default/files/everify/posters/EVerifyParticipationPoster.pdf"" target=""_blank"">E-Verification Poster</a> and <a href=""https://www.e-verify.gov/sites/default/files/everify/posters/IER_RightToWorkPoster%20Eng_Es.pdf"" target=""_blank"">Right to Work Poster</a> for additional information.</p>
+<p>Your work schedule could be subject to change based on business direction at any time.</p></div>",http://www.onemedical.com/careers/all-departments/8282102?gh_jid=8282102,,,,,,false,false,30,published,2026-10-14,
+Staff Machine Learning Engineer,fulltime,Pinterest,,,remote,"San Francisco, CA, US; Remote, US",United States,"<div class=""content-intro""><p><strong>About Pinterest:</strong></p>
+<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>
+<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp;<a href=""https://www.pinterestcareers.com/our-life/pinflex/"">flexibility</a> to do your best work. Creating a career you love? It’s Possible.</p>
+<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.</p>
+<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=""https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/"">here</a>.</p></div><p><strong>About Pinterest</strong></p>
+<p>Millions of people across the world come to Pinterest to find new ideas every day. It’s where they get inspiration, dream about new possibilities and plan for what matters most. Our mission is to help those people find their inspiration and create a life they love. As a Pinterest employee, you’ll be challenged to take on work that upholds this mission and pushes Pinterest forward. You’ll grow as a person and leader in your field, all the while helping users make their lives better in the positive corner of the internet.</p>
+<p><em>Our new progressive work model is called PinFlex, a term that’s uniquely Pinterest to describe our flexible approach to living and working. Visit our&nbsp;</em><a href=""https://www.pinterestcareers.com/pinflex/""><em>PinFlex</em></a><em> landing page to learn more.&nbsp;</em></p>
+<p><strong>Staff Machine Learning Engineer, Applied Science&nbsp;</strong></p>
+<p>As part of <a href=""https://www.pinterestlabs.com/"">Pinterest Labs</a>, you'll work on tackling new challenges in machine learning and artificial intelligence along with a world-class team of research scientists and machine learning engineers. In this role, you will play a central part in transforming how content is discovered on Pinterest by driving the research, architecture, scale and production deployment of Generative Recommendation System (GenRec) and Reinforcement Learning solutions.&nbsp; You will conduct research that directly applies across Pinterest engineering teams, engage in external collaborations and mentoring, and perform research in the intersection of recommendation systems, LLMs, VLMs, and reinforcement learning.</p>
+<p><strong>What you’ll do:</strong></p>
+<ul>
+<li>Contribute to cutting-edge AI/ML research that can be applied to Pinterest challenges across Ads, Discovery, Growth, and Search.</li>
+<li>Identify, scope, architect, build, and deliver full, novel ML solutions from 0 to 1 at scale. Identify timelines and obtain resources needed.</li>
+<li>Identify new and upcoming research opportunities by interacting with external and internal collaborators. Own long-term research strategy and plans to expand the impact of Applied Science.</li>
+<li>Act as a technical leader in the applied AI space. <strong>p</strong>artner with Product, Engineering, and Data Science to translate complex engineering solutions into product impact.</li>
+</ul>
+<p><strong>What we’re looking for:</strong></p>
+<ul>
+<li>MS/PhD in Computer Science, or equivalent industry experience</li>
+<li>Minimum 6 years of relevant industry experience</li>
+<li>Hands-on experience with large-scale recommendation system and reinforcement learning applications; experience with LLM/VLM post-training is a plus</li>
+<li>Technical leadership and experience in driving ambiguous research problems into production deliverables</li>
+<li>Publications at top ML conferences (e.g. KDD, NeurIPS, RecSys, etc.)</li>
+<li>Cross-functional collaborator and strong communicator</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>In-Office Requirement Statement:</strong></p>
+<ul>
+<li>We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.</li>
+<li>This role will need to be in the office for in-person collaboration 1-2 times/quarter and therefore can be situated anywhere in the country.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Relocation Statement:</strong></p>
+<ul>
+<li>This position is not eligible for relocation assistance. Visit our<a href=""https://www.pinterestcareers.com/pinflex/""> PinFlex</a> page to learn more about our working model.</li>
+</ul>
+<p>#LI-REMOTE<br><span data-sheets-root=""1"">#LI-DM57</span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.</p>
+<p><em><span style=""font-weight: 400;"">Information regarding the culture at Pinterest and benefits available for this position can be found <a href=""https://www.pinterestcareers.com/pinterest-life/"" target=""_blank"">here</a>.</span></em></p></div><div class=""title"">US based applicants only</div><div class=""pay-range""><span>$227,871</span><span class=""divider"">&mdash;</span><span>$469,147 USD</span></div></div></div><div class=""content-conclusion""><p><strong>Our Commitment to Inclusion:</strong></p>
+<div>Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete&nbsp;<a href=""https://forms.gle/sS24D4WboEKUZMQK6"">this form</a> for support.</div>
+<div>&nbsp;</div>
+<div><em>By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.</em></div></div>",https://www.pinterestcareers.com/jobs/?gh_jid=8015543,,227871,469147,USD,yearly,false,false,30,published,2026-10-14,
+"Account Executive, Product Sales, Billing (Grower)",fulltime,Stripe,,,onsite,"US-SF-HQ, US-SEA, US-CHI, US-NYC",,"<h2><strong>Who we are </strong></h2>
+<h3><strong>About Stripe</strong></h3>
+<p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>
+<h3><strong>About the team</strong></h3>
+<p>Product Sales is a team of functional and technical specialists who both lead and advise on deals for the most strategically important products in Stripe’s portfolio. Revenue suite Product Sales is tasked with attacking a $100B market opportunity for back office finance automation across billing, tax, revenue reporting, and data.</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>As a Billing Account Executive at Stripe, you'll use your sales and product expertise to help drive growth through existing Stripe customers. You'll collaborate with the core sales, marketing, product marketing, and product teams to develop deep product and industry knowledge and drive strategic deals. You'll lead in-depth product discussions with existing customers and build and execute against our go-to-market strategy.</p>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Drive revenue to achieve and overperform on targets</li>
+<li>Lead upsell conversations of Stripe for existing customers</li>
+<li>Drive strategic thought leadership within assigned territory to ensure user success and revenue growth</li>
+<li>Understand the sales process and competitors for Stripe, including software, hardware, and payments</li>
+<li>Serve as both an internal and customer-facing expert on Stripe, especially for your specialized products</li>
+<li>Synthesize and relay customer feedback and our findings to inform Stripe's product roadmap</li>
+<li>Engage with Product, Marketing, and User Operations teams to help amplify our growth trajectory</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<p><span style=""font-weight: 400;""><em>We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.<br></em></span><span style=""font-weight: 400;""><br>You're an adept salesperson, capable of engaging in business-level and technical conversations at multiple levels of the organization, including CEO, CFO, and CTO. You're used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You're as comfortable working with clients as with internal stakeholders (including executives). You're excited to become an expert and to share your knowledge. You're an organized self-starter, an excellent communicator who is detail-oriented and has a track record for improving the processes and organizations around you.<br></span></p>
+<h3><strong>Minimum requirements</strong></h3>
+<ul>
+<li>8+ years of sales or prospecting experience at a technology company and a track record of top performance</li>
+<li>Owning a direct sales quota, with direct sales experience closing new business and expanding existing users</li>
+<li>A proven ability to build strong collaborative working relationships with business partners</li>
+<li>The ability to deal with ambiguity and thrive in an unstructured, fast-moving environment</li>
+<li>A proven ability to be a self-starter capable of driving business results without significant supervision</li>
+<li>A hands-on mentality</li>
+<li>Excellent verbal and written communication skills</li>
+<li>Strong presentation skills, particularly for in-person meetings with multiple stakeholders</li>
+<li>Proven ability to lead complex negotiations involving bespoke commercial agreements</li>
+<li>Ability to understand complex technical requirements and craft solutions across multiple stakeholders</li>
+</ul>
+<h3><strong>Preferred qualifications</strong><span style=""font-weight: 400;"">&nbsp;</span></h3>
+<ul>
+<li>5+ years of experience selling financial services or similar software</li>
+<li>Experience in selling billing solutions</li>
+<li>Proven ability to sell in a fast-paced environment</li>
+</ul>",https://stripe.com/jobs/search?gh_jid=8215758,,,,,,false,false,30,published,2026-10-14,
