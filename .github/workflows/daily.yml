@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       date: {description: "Build date YYYY-MM-DD (default: today in Vancouver)", required: false}
-      skip_upload: {description: "Build + sweep check only, no Jobboardly changes", type: boolean, default: false}
+      skip_upload: {description: "Build + sweep check + login/board-switch test only, no Jobboardly changes", type: boolean, default: false}
 permissions:
   contents: write
   issues: write
@@ -53,10 +53,11 @@ jobs:
         run: python gha/sweep.py ${{ inputs.skip_upload && '--check-only' || '' }}
       - name: Upload to Jobboardly
         id: upload
-        if: steps.gate.outputs.go == 'yes' && !inputs.skip_upload
+        if: steps.gate.outputs.go == 'yes'
         env:
           JOBBOARDLY_EMAIL: ${{ secrets.JOBBOARDLY_EMAIL }}
           JOBBOARDLY_PASSWORD: ${{ secrets.JOBBOARDLY_PASSWORD }}
+          DRY_RUN: ${{ inputs.skip_upload && '1' || '0' }}
         run: python gha/upload.py "$DATE"
       - name: Health check (0 jobs 3 days)
         if: always() && steps.gate.outputs.go == 'yes'
