@@ -6,6 +6,7 @@ on:
   schedule:
     - cron: "0 13 * * *"
     - cron: "0 14 * * *"
+    - cron: "30 15 * * *"   # backup: Nov 19 2026 neither 6am cron fired; runs only if today's run left no out/DATE/uploads.json
   workflow_dispatch:
     inputs:
       date: {description: "Build date YYYY-MM-DD (default: today in Vancouver)", required: false}
@@ -19,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      - uses: actions/checkout@v4
       - name: Gate on 6am Pacific
         id: gate
         run: |
@@ -27,11 +29,10 @@ jobs:
           GO=yes
           if [ "$S" = "0 13 * * *" ] && [ "$OFF" != "-0700" ]; then GO=no; fi
           if [ "$S" = "0 14 * * *" ] && [ "$OFF" != "-0800" ]; then GO=no; fi
-          echo "go=$GO" >> $GITHUB_OUTPUT
           D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=America/Vancouver date +%F)
+          if [ "$S" = "30 15 * * *" ] && [ -e "out/$D/uploads.json" ]; then GO=no; fi
+          echo "go=$GO" >> $GITHUB_OUTPUT
           echo "DATE=$D" >> $GITHUB_ENV
-      - uses: actions/checkout@v4
-        if: steps.gate.outputs.go == 'yes'
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.go == 'yes'
         with: {python-version: "3.12", cache: pip, cache-dependency-path: gha/requirements.txt}

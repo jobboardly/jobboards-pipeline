@@ -1,1 +1,79 @@
-{}
+{
+ "seattletechjobs.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.seattletechjobs.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "newyorktechjobs.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.newyorktechjobs.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "latechjobs.com": {
+  "rows": 20,
+  "imported": 20,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.latechjobs.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "houstonjobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.houstonjobboard.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "sanfranciscojobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.sanfranciscojobboard.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "medicaljobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.medicaljobboard.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "remote.biz": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.remote.biz/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "softwareengineeringjobs.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.softwareengineeringjobs.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "programmingjobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.programmingjobboard.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "businessjobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.businessjobboard.com/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ },
+ "find.work": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": null,
+  "note": "GHA run 44553683028 submitted it; result page check broke; all titles verified live on www.find.work/jobs by curl",
+  "at": "2026-11-19T16:00:00Z"
+ }
+}

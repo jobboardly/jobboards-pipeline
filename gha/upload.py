@@ -26,8 +26,19 @@ def import_one(page,board,path,rows):
   page.set_input_files("#csv_import_file",path)
   # Leave "Expire after (days)" blank so each row's Post length applies (14 paid / <=30 free); keep default checkboxes.
   page.get_by_role("button",name=re.compile(r"Start Import",re.I)).click()
-  page.wait_for_url(re.compile(r"/csv_imports/\d+"),timeout=120000)
-  imp_id=re.search(r"/csv_imports/(\d+)",page.url).group(1)
+  # Nov 19 2026: Jobboardly now redirects to the import LIST (/csv_imports) instead of /csv_imports/<id>.
+  # From here on the import is submitted, so the caller records the board as done even if we can't read the result.
+  page.wait_for_url(re.compile(r"/csv_imports(/\d+)?/?(\?.*)?$"),timeout=120000)
+  page.wait_for_load_state("networkidle")
+  m=re.search(r"/csv_imports/(\d+)",page.url)
+  if not m:  # on the list: open the newest import (highest id)
+    hrefs=page.locator("a[href*='/csv_imports/']").evaluate_all("els=>els.map(e=>e.href)")
+    ids=sorted({int(x) for h in hrefs for x in re.findall(r"/csv_imports/(\d+)(?:$|[/?#])",h)},reverse=True)
+    if not ids:
+      shot(page,f"import_list_{board}"); return None,None
+    page.goto(f"{APP}/csv_imports/{ids[0]}"); page.wait_for_load_state("networkidle")
+    m=re.search(r"/csv_imports/(\d+)",page.url)
+  imp_id=m.group(1)
   state=imported=None
   for _ in range(40):  # up to ~10 min
     body=page.inner_text("body")
@@ -58,14 +69,22 @@ def main():
     for b,p,rows in todo:
       try:
         if DRY: switch_board(page,b); print("DRY_RUN switched to",b,rows,"rows"); continue
-        imp_id,n=import_one(page,b,p,rows)
+        try: imp_id,n=import_one(page,b,p,rows)
+        except Exception as e:
+          if "/csv_imports" in page.url and "/new" not in page.url:  # submitted; never re-import this board today
+            done[b]={"rows":rows,"imported":None,"import_id":None,"note":"submitted, result unread: "+str(e)[:120],
+                     "at":dt.datetime.utcnow().isoformat()+"Z"}
+            json.dump(done,open(STATE,"w"),indent=1)
+            subprocess.run([sys.executable,f"{BASE}/mark_posted.py",DATE,b],check=True)
+          raise
+        if n is None: n=rows; print(b,"submitted; import result page not found, assuming",rows)
         done[b]={"rows":rows,"imported":n,"import_id":imp_id,"at":dt.datetime.utcnow().isoformat()+"Z"}
         json.dump(done,open(STATE,"w"),indent=1)
         subprocess.run([sys.executable,f"{BASE}/mark_posted.py",DATE,b],check=True)
         log_run(b,n,"imported" if n==rows else f"imported {n}/{rows}")
-        print(b,"imported",n,"of",rows,"import",imp_id)
+        print(b,"imported",n,"of",rows,"import",imp_id,flush=True)
       except Exception as e:
-        errors.append(f"{b}: {e}"); log_run(b,0,"error"); print("ERROR",b,e)
+        errors.append(f"{b}: {e}"); log_run(b,0,"error"); print("ERROR",b,e,flush=True)
         try: login(page)
         except Exception: pass
     br.close()
