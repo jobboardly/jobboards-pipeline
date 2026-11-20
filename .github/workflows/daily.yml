@@ -42,7 +42,7 @@ jobs:
         run: pip install -r gha/requirements.txt && python -m playwright install --with-deps chromium
       - name: Build
         if: steps.gate.outputs.go == 'yes'
-        run: python build.py "$DATE"
+        run: if [ -e "out/$DATE/uploads.json" ]; then echo "uploads already started for $DATE; reusing its CSVs"; else python build.py "$DATE"; fi
       - name: Sweep closed jobs
         id: sweep
         if: steps.gate.outputs.go == 'yes'

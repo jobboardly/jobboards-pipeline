@@ -20,8 +20,14 @@ def log_run(board,count,status):
     if new: w.writerow(["date","board","count","status"])
     w.writerow([DATE,board,count,status])
 
+def list_ids(page):
+  hrefs=page.locator("a[href*='/csv_imports/']").evaluate_all("els=>els.map(e=>e.href)")
+  return {int(x) for h in hrefs for x in re.findall(r"/csv_imports/(\d+)(?:$|[/?#])",h)}
+
 def import_one(page,board,path,rows):
   switch_board(page,board)
+  # Nov 20 2026: "newest id on the list" read the PREVIOUS day's import (Seattle "40 of 14"); remember the ids before submitting.
+  page.goto(f"{APP}/csv_imports"); page.wait_for_load_state("networkidle"); before=list_ids(page)
   page.goto(f"{APP}/csv_imports/new")
   page.set_input_files("#csv_import_file",path)
   # Leave "Expire after (days)" blank so each row's Post length applies (14 paid / <=30 free); keep default checkboxes.
@@ -31,9 +37,12 @@ def import_one(page,board,path,rows):
   page.wait_for_url(re.compile(r"/csv_imports(/\d+)?/?(\?.*)?$"),timeout=120000)
   page.wait_for_load_state("networkidle")
   m=re.search(r"/csv_imports/(\d+)",page.url)
-  if not m:  # on the list: open the newest import (highest id)
-    hrefs=page.locator("a[href*='/csv_imports/']").evaluate_all("els=>els.map(e=>e.href)")
-    ids=sorted({int(x) for h in hrefs for x in re.findall(r"/csv_imports/(\d+)(?:$|[/?#])",h)},reverse=True)
+  if not m:  # on the list: open the import that was not there before we submitted
+    ids=[]
+    for _ in range(8):
+      ids=sorted(list_ids(page)-before,reverse=True)
+      if ids: break
+      page.wait_for_timeout(5000); page.reload(); page.wait_for_load_state("networkidle")
     if not ids:
       shot(page,f"import_list_{board}"); return None,None
     page.goto(f"{APP}/csv_imports/{ids[0]}"); page.wait_for_load_state("networkidle")

@@ -54,7 +54,7 @@ def switch_board(page,board):
   page.goto(f"{APP}/"); page.wait_for_load_state("networkidle")
   if _on_board(page,board): return
   name=BOARDS[board]; prefix=re.escape(name[:12])
-  for attempt in range(3):
+  for attempt in range(4):
     page.wait_for_timeout(1500)  # let "Signed in"/"Board changed" toasts settle; they can cover the avatar
     page.locator("#alpine-menu-button-1").click(force=attempt>0)
     menu=page.locator("#alpine-menu-items-1")
@@ -63,7 +63,12 @@ def switch_board(page,board):
       page.keyboard.press("Escape")
       if _on_board(page,board): return
       continue
-    btn.first.click(); page.wait_for_load_state("networkidle")
+    try: btn.first.click(timeout=10000,force=attempt>0)
+    except Exception:  # Nov 20 2026: menu still animating ("not stable"/"not visible"); close, reload, retry
+      page.keyboard.press("Escape"); page.goto(f"{APP}/"); page.wait_for_load_state("networkidle")
+      if _on_board(page,board): return
+      continue
+    page.wait_for_load_state("networkidle")
     if _on_board(page,board): return
   shot(page,f"switch_failed_{board}")
   raise RuntimeError(f"could not switch to board {board} (View board -> {current_board_href(page)})")

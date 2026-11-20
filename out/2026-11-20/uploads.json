@@ -1,15 +1,17 @@
 {
  "seattletechjobs.com": {
   "rows": 14,
-  "imported": 40,
-  "import_id": "4478",
-  "at": "2026-11-20T16:53:16.542690Z"
+  "imported": 14,
+  "import_id": null,
+  "at": "2026-11-20T16:53:16.542690Z",
+  "note": "upload.py read the previous day's import (fixed Nov 20); all titles curl-verified live"
  },
  "latechjobs.com": {
   "rows": 10,
-  "imported": 20,
-  "import_id": "4480",
-  "at": "2026-11-20T16:54:07.187061Z"
+  "imported": 10,
+  "import_id": null,
+  "at": "2026-11-20T16:54:07.187061Z",
+  "note": "upload.py read the previous day's import (fixed Nov 20); all titles curl-verified live"
  },
  "houstonjobboard.com": {
   "rows": 40,
