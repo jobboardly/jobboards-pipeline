@@ -30,7 +30,8 @@ jobs:
           if [ "$S" = "0 13 * * *" ] && [ "$OFF" != "-0700" ]; then GO=no; fi
           if [ "$S" = "0 14 * * *" ] && [ "$OFF" != "-0800" ]; then GO=no; fi
           D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=America/Vancouver date +%F)
-          if [ "$S" = "30 15 * * *" ] && [ -e "out/$D/uploads.json" ]; then GO=no; fi
+          # any cron (GitHub often fires them hours late) skips a day that already has uploads, so it never rebuilds that day's CSVs
+          if [ -n "$S" ] && [ -e "out/$D/uploads.json" ]; then GO=no; fi
           echo "go=$GO" >> $GITHUB_OUTPUT
           echo "DATE=$D" >> $GITHUB_ENV
       - uses: actions/setup-python@v5
