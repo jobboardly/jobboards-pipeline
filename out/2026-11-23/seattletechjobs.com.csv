@@ -1,0 +1,126 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+SAP CPI / BTP Integration Developer,fulltime,Neshent Technologies,,,onsite,"Seattle, WA",,"<p ><span >We are seeking an experienced SAP Integration Developer with strong hands-on expertise in SAP PI/PO and SAP BTP Integration Suite (CPI). The ideal candidate will be responsible for designing, developing, implementing, and supporting end-to-end integration solutions across SAP S/4HANA, SAP applications, and non-SAP systems.</span></p>
+<p ><span >The role requires strong technical expertise in integration development, API management, data transformation, connectivity, and migration of existing SAP PI/PO interfaces to SAP Integration Suite.</span></p>
+<h2><span >Key Technical Skills – Required</span></h2>
+<h3><span >SAP Integration Technologies</span></h3>
+<ul>
+<li ><span >Strong hands-on experience with SAP PI/PO.</span></li>
+<li ><span >Expertise in SAP BTP Integration Suite (Cloud Platform Integration – CPI).</span></li>
+<li ><span >Experience in designing and developing integration flows (iFlows).</span></li>
+<li ><span >Proficiency in Message Mapping, Groovy scripting, XSLT, and Java-based mappings.</span></li>
+<li ><span >Experience with PI/PO ESR and Integration Directory.</span></li>
+</ul>
+<h3><span >Adapters & Connectivity</span></h3>
+<ul>
+<li ><span >Hands-on experience with REST, SOAP, IDoc, SFTP, OData, and HTTP adapters.</span></li>
+<li ><span >Experience with ProcessDirect adapter and integration patterns.</span></li>
+<li ><span >Knowledge of SAP Cloud Connector and secure cloud-to-on-premise connectivity.</span></li>
+</ul>
+<h3><span >API & B2B Integration</span></h3>
+<ul>
+<li ><span >Experience with SAP API Management (APIM).</span></li>
+<li ><span >Knowledge of EDI and B2B integration.</span></li>
+<li ><span >Exposure to AS2/AS4 protocols is an advantage.</span></li>
+</ul>
+<h3><span >SAP Functional & Technical Exposure</span></h3>
+<ul>
+<li ><span >Experience with SAP S/4HANA integration scenarios.</span></li>
+<li ><span >SAP-to-SAP and SAP-to-non-SAP integrations.</span></li>
+<li ><span >Cloud-to-on-premise and cloud-to-cloud integrations.</span></li>
+</ul>
+<h2><span >Roles & Responsibilities</span></h2>
+<h3><span >1. SAP CPI / BTP Integration Development</span></h3>
+<ul>
+<li ><span >Design, develop, configure, and maintain end-to-end integration flows using SAP BTP Integration Suite.</span></li>
+<li ><span >Develop and enhance standard and custom iFlows.</span></li>
+<li ><span >Implement exception handling, subprocesses, routing, and reusable integration components.</span></li>
+<li ><span >Perform message transformation using Groovy scripts, XSLT, and graphical message mapping.</span></li>
+<li ><span >Implement value mapping, message enrichment, and content-based routing.</span></li>
+</ul>
+<h3><span >2. SAP PI/PO Development & Migration</span></h3>
+<ul>
+<li ><span >Develop, configure, and support SAP PI/PO interfaces using Enterprise Services Repository (ESR) and Integration Directory.</span></li>
+<li ><span >Maintain and enhance existing PI/PO integrations.</span></li>
+<li ><span >Work with Java mappings, User-Defined Functions (UDFs), and message mapping techniques.</span></li>
+<li ><span >Support migration of SAP PI/PO interfaces to SAP BTP Integration Suite (CPI).</span></li>
+<li ><span >Analyze existing interfaces and assist with migration planning and execution.</span></li>
+</ul>
+<h3><span >3. Integration & Connectivity</span></h3>
+<ul>
+<li ><span >Develop integrations between SAP and non-SAP applications across cloud and on-premise environments.</span></li>
+<li ><span >Configure and manage REST, SOAP, OData, SFTP, IDoc, HTTP, and ProcessDirect adapters.</span></li>
+<li ><span >Establish secure connectivity using SAP Cloud Connector.</span></li>
+<li ><span >Implement JSON-to-XML, XML-to-JSON, CSV, and other data format transformations.</span></li>
+</ul>
+<h3><span >4. API Management & Integration Architecture</span></h3>
+<ul>
+<li ><span >Develop, publish, and manage APIs using SAP API Management.</span></li>
+<li ><span >Design scalable, reusable, and maintainable integration solutions aligned with SAP BTP architecture.</span></li>
+<li ><span >Apply integration design patterns and best practices.</span></li>
+<li ><span >Work with event-driven integration concepts and messaging architectures.</span></li>
+</ul>
+<h3><span >5. Security & Compliance</span></h3>
+<ul>
+<li ><span >Configure and manage security artifacts, certificates, SSH keys, and credentials.</span></li>
+<li ><span >Implement encryption, decryption, and secure authentication mechanisms.</span></li>
+<li ><span >Ensure secure and reliable data exchange across integrated systems.</span></li>
+</ul>
+<h3><span >6. Testing & Production Support</span></h3>
+<ul>
+<li ><span >Perform unit testing, integration testing, and support User Acceptance Testing (UAT).</span></li>
+<li ><span >Troubleshoot integration failures and resolve production issues.</span></li>
+<li ><span >Monitor integration flows and optimize performance.</span></li>
+<li ><span >Collaborate with cross-functional teams to ensure successful integration delivery.</span></li>
+</ul>
+<h2><span >Good to Have Skills</span></h2>
+<ul>
+<li ><span >SAP Event Mesh and event-driven architecture.</span></li>
+<li ><span >Exposure to SAP BTP services such as SAP Build, Business Application Studio (BAS), Work Zone, and Cloud ALM.</span></li>
+<li ><span >Experience integrating SAP Ariba and SAP SuccessFactors.</span></li>
+<li ><span >Knowledge of SAP PI/PO to CPI migration strategies and best practices.</span></li>
+<li ><span >Understanding of cloud integration architecture and enterprise integration patterns.</span></li>
+</ul>
+<h2><span >Ideal Candidate Profile</span></h2>
+<ul>
+<li ><span >Strong hands-on development experience in SAP PI/PO and SAP CPI.</span></li>
+<li ><span >Good understanding of SAP BTP Integration Suite capabilities.</span></li>
+<li ><span >Experience delivering end-to-end SAP integration solutions.</span></li>
+<li ><span >Strong analytical, problem-solving, and troubleshooting skills.</span></li>
+<li ><span >Ability to work independently and collaborate with technical and functional teams.</span></li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3294737122__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,,,,,true,false,14,published,2026-11-19,
+Enterprise Search Developer,fulltime,2T Consulting,,,onsite,"Seattle, WA",,"<p ><span >We are seeking an Enterprise Search Developer with experience in Microsoft 365 Search, enterprise search platforms, frontend development, and API integrations. The ideal candidate should have hands-on experience with Angular, TypeScript, Microsoft Graph API, REST APIs, and Sinequa or similar enterprise search technologies.</span></p>
+<p ><span >The role involves developing enterprise search applications, integrating Microsoft 365 content sources, improving search relevance, and delivering secure, user-friendly search experiences.</span></p>
+<h5><strong><span ><span >Required Technical / Functional Skills</span></span></strong></h5>
+<ul>
+<li ><span >3+ years of software development experience using C#, Python, JavaScript, or TypeScript.</span></li>
+<li ><span >Strong experience with REST API development and integration, JSON, OAuth 2.0, authentication, and authorization.</span></li>
+<li ><span >Hands-on experience with Microsoft Graph API and Microsoft 365 integrations.</span></li>
+<li ><span >Experience with Sinequa Search or other enterprise search platforms.</span></li>
+<li ><span >2+ years of frontend development experience using Angular, TypeScript, HTML, and CSS.</span></li>
+<li ><span >Experience with AWS cloud services and application deployment.</span></li>
+<li ><span >Knowledge of Microsoft Search, SharePoint Online Search, Microsoft Graph Search API, or Microsoft Search Connectors.</span></li>
+<li ><span >Understanding of Microsoft 365 Search architecture, including search schema, managed properties, query rules, result sources, refiners, and search relevance.</span></li>
+<li ><span >Knowledge of Microsoft 365 security trimming, search ranking, and search analytics.</span></li>
+<li ><span >Familiarity with Microsoft Purview and enterprise content security.</span></li>
+</ul>
+<h5><strong><span ><span >Roles & Responsibilities</span></span></strong></h5>
+<ul>
+<li ><span >Develop and maintain enterprise search applications and Microsoft 365 Search integrations.</span></li>
+<li ><span >Build responsive search interfaces using Angular, TypeScript, and REST APIs.</span></li>
+<li ><span >Integrate enterprise content sources using Microsoft Graph API and search services.</span></li>
+<li ><span >Implement secure search experiences with appropriate authentication, authorization, and security trimming.</span></li>
+<li ><span >Configure and enhance search relevance through metadata, taxonomy, query analysis, and ranking.</span></li>
+<li ><span >Develop new features and incorporate stakeholder feedback into search applications.</span></li>
+<li ><span >Perform unit testing, functional testing, and user acceptance testing.</span></li>
+<li ><span >Deploy and maintain application features across development, testing, and production environments.</span></li>
+<li ><span >Manage development work items, track progress, and ensure timely delivery.</span></li>
+<li ><span >Collaborate with cross-functional teams to improve enterprise search functionality and user experience.</span></li>
+</ul>
+<h5><strong><span ><span >Preferred Skills</span></span></strong></h5>
+<ul>
+<li ><span >Hands-on experience with Sinequa Search implementation and customization.</span></li>
+<li ><span >Experience with Microsoft Search Connectors and SharePoint Online administration.</span></li>
+<li ><span >Knowledge of Microsoft Purview and Microsoft 365 governance.</span></li>
+<li ><span >Experience with frontend performance optimization and accessibility.</span></li>
+<li ><span >Familiarity with enterprise search analytics, bookmarks, acronyms, Q&A, and search verticals.</span></li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3268654386__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,,,,,true,false,14,published,2026-11-12,
