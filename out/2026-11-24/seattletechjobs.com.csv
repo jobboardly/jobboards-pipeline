@@ -1,0 +1,802 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Senior Product Manager, Expenses",fulltime,Brex,,,onsite,"Seattle, Washington, United States",,"<div class=""content-intro""><p><strong>Why join us</strong></p>
+<p>Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek.</p>
+<p>Working at Brex allows you to push your limits, challenge the status quo, and collaborate with some of the brightest minds in the industry. We’re committed to building a diverse team and inclusive culture and believe your potential should only be limited by how big you can dream. We make this a reality by empowering you with the tools, resources, and support you need to grow your career.</p></div><h3><strong>Product at Brex</strong></h3>
+<p>The Product team is at the forefront of Brex's mission to empower employees anywhere to make better financial decisions. With a deep understanding of the business, we identify and scope the most impactful opportunities for Brex to tackle. We align cross-functional teams—including Engineering, Legal, Compliance, and Design—on key decisions, set strategy, and drive products from inception to launch.</p>
+<h3><strong>What you’ll do</strong></h3>
+<p>Processing a single expense is becoming commoditized. Managing expenses across an enterprise is not. Companies must distribute cards broadly while controlling risk, documenting transactions, enforcing policy, routing approvals, preparing for audit, and producing ERP-ready records.</p>
+<p>As Staff Product Manager for Expenses, you will turn that complexity into one intelligent system for employees, managers, finance teams, and accountants. You will lead the strategy across documentation, policy, compliance, approvals, substantiation, audit, and accounting readiness.</p>
+<p>You will align specialized product teams across Engineering, Design, Risk, Compliance, Accounting, and GTM. Using AI and automation, you will eliminate routine work, surface meaningful exceptions, help finance teams close faster, and build capabilities that win major enterprise relationships.</p>
+<h3><strong>Where you’ll work</strong></h3>
+<p>This role will be based in either our San Francisco, Seattle, or New York office. We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home. We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday. As a perk, we also have up to four weeks per year of fully remote work!</p>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Own the end-to-end strategy for enterprise expense management.</li>
+<li>Unify documentation, policy, compliance, approvals, substantiation, audit, and ERP readiness.</li>
+<li>Define the systems, data models, configurations, and controls complex enterprises require.</li>
+<li>Align specialized product teams around the complete expense lifecycle.</li>
+<li>Use AI to automate routine work and route only judgment-heavy exceptions to people.</li>
+<li>Partner with Design to make sophisticated enterprise workflows intuitive.</li>
+<li>Align Engineering, Design, Risk, Compliance, Accounting, Sales, and Customer Success around enterprise outcomes.</li>
+<li>Own adoption, workflow completion, manual-work reduction, close speed, retention, and software revenue.</li>
+</ul>
+<h3><strong>Requirements</strong></h3>
+<ul>
+<li>A track record of leading complex enterprise workflow or systems products.</li>
+<li>Strong technical fluency in backend systems, data models, integrations, and configurable product architecture.</li>
+<li>Experience supporting extensive customer permutations without sacrificing usability.</li>
+<li>Ability to unite multiple domains under one strategy and operating model.</li>
+<li>Strong customer and Design judgment across employee, manager, finance, and accounting experiences.</li>
+<li>Concrete judgment about where AI should remove work and where human review matters.</li>
+<li>Strong cross-functional influence and an understanding of how product capabilities affect enterprise sales and adoption.</li>
+<li>Expense management experience is preferred; accounting, ERP, procurement, compliance, or adjacent enterprise-software experience can substitute.</li>
+</ul>
+<h3><strong>Compensation</strong></h3>
+<p>The expected salary range for this role is $184,000 - $230,000.&nbsp; However, the starting base pay will depend on a number of factors including the candidate’s location, skills, experience, market demands, and internal pay parity. Depending on the position offered, equity and other forms of compensation may be provided as part of a total compensation package.</p><div class=""content-conclusion""><p><em>Please be aware, job-seekers may be at risk of targeting by malicious actors looking for personal data. Brex recruiters will only reach out via LinkedIn or email with a&nbsp;<a class=""c-link"" href=""http://brex.com/"" target=""_blank"" data-stringify-link=""http://brex.com"" data-sk=""tooltip_parent"">brex.com</a>&nbsp;domain. Any outreach claiming to be from Brex via other sources should be ignored.</em></p></div>",https://www.brex.com/careers/8959594002?gh_jid=8959594002,,184000,230000,USD,yearly,false,false,30,published,2026-11-23,
+"Senior Full Stack Engineer, Credit Cards & Banking",fulltime,Robinhood,,,onsite,"Bellevue, WA; Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role&nbsp;</strong></h2>
+<p>Robinhood’s <strong>Credit Card &amp; Banking</strong> Product Engineering team conceptualizes, designs and builds our entire customer-facing product: from mobile application to underlying backend systems. Team members are trusted with full ownership over our innovative features and drive them from design to launch.</p>
+<p>As a <strong>Senior Full Stack Engineer on Credit Card &amp; Banking</strong>, you'll be expected to operate with outsized ownership and impact, leading high-leverage projects across our mobile app, backend services, and financial partner integrations. You'll partner closely with product, design, and peer engineering teams to strengthen the systems and technical foundations that let our product scale to millions of customers. The right candidate is a force multiplier: someone who drives ambiguous initiatives, shapes architecture across the stack, and raises the bar on execution for the whole team.</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Own the technical direction for major parts of Robinhood's Credit Card &amp; Banking product, from mobile app to backend services, and drive them from early design through launch and iteration.</li>
+<li>Lead the design of scalable, reliable systems that serve millions of users and integrate with world-class financial partners.</li>
+<li>Break down ambiguous, cross-functional problems into clear technical plans, and align engineers, Product, and Design around them.</li>
+<li>Set the bar for engineering quality through design reviews, code reviews, and best practices in reliability, security, and performance.</li>
+<li>Mentor and grow the engineers around you, and raise the technical level of the whole team.</li>
+<li>Partner with Product and Design to shape the roadmap, bringing an engineering view on tradeoffs, sequencing, and long-term architecture.</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>6+ years of professional software engineering experience building customer-facing applications, including significant full stack work across frontend and backend.</li>
+<li>Deep expertise with React / React Native, and a track record of shipping polished, high-quality mobile or web experiences at scale.</li>
+<li>Strong backend and distributed systems experience: designing APIs, services, and data models that are reliable and built to grow.</li>
+<li>A history of technical leadership: leading multi-engineer projects end to end, making sound architecture decisions, and delivering results in fast-moving environments.</li>
+<li>Strong product sense, and comfort influencing PMs, designers, and engineering leaders.</li>
+<li>Clear written and verbal communication, and experience mentoring other engineers.</li>
+<li>Bonus: experience in fintech, payments, banking, or other highly regulated domains.</li>
+</ul>
+<h2><strong>What we offer</strong></h2>
+<ul>
+<li data-start=""2896"" data-end=""2947"">Challenging, high-impact work to grow your career</li>
+<li data-start=""2950"" data-end=""3075"">Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>
+<li data-start=""3078"" data-end=""3205"">Best-in-class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>
+<li data-start=""3208"" data-end=""3305"">Lifestyle wallet – a highly flexible benefits spending account for wellness, learning, and more</li>
+<li data-start=""3308"" data-end=""3399"">Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>
+<li data-start=""3402"" data-end=""3503"">Time off to recharge including company holidays, paid time off, sick time, parental leave, and more</li>
+<li data-start=""3506"" data-end=""3592"">Exceptional office experience with catered meals, events, and comfortable workspaces</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$196,000</span><span class=""divider"">&mdash;</span><span>$230,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$172,000</span><span class=""divider"">&mdash;</span><span>$202,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$153,000</span><span class=""divider"">&mdash;</span><span>$179,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/7950769?t=gh_src=&gh_jid=7950769,,153000,230000,USD,yearly,false,false,30,published,2026-11-23,
+"GVP, AI Applications & Technology",fulltime,New Relic,,,onsite,"Atlanta, Georgia, USA; Denver, Colorado, USA; Portland, Oregon, USA; Salt Lake City, Utah, USA; San Francisco, California, USA; Seattle, Washington, USA",,"<div class=""content-intro""><p>At New Relic, we shape the future of intelligent observability, building technology that helps companies understand and optimize their complex systems. We are a collaborative, global team that values curiosity, mutual support, and solving hard technical challenges together. As we grow, we are looking for thoughtful problem-solvers ready to make a real impact.</p>
+<p>That open, forward-thinking approach extends to how we hire. We actively work with modern AI tools every day and support candidates using them to prepare for interviews. To keep our process authentic and fair, please review our <a href=""https://newrelic.com/about/interview-process"">Candidate AI Interview Guide</a> to see our general guidelines, including where AI is encouraged and what practices are prohibited before you apply.</p></div><p style=""line-height: 1.2;""><strong>Your opportunity<br></strong></p>
+<p>The Group Vice President of AI Applications &amp; Technology, reporting into the Chief Technology Officer, is a pivotal executive leader responsible for developing and executing the strategic vision for next-generation enterprise AI products, systems and platform architectures.&nbsp;</p>
+<p>This is a foundational builder role, and engineering executive who will be both employing existing AI models as well as building core AI capabilities. You will lead the research, pre-training/post-training, customization, and deployment of proprietary models, specialized base architectures, and autonomous agent-driven skills.You will lead a world-class team spanning AI engineering, data engineering, and applied research.</p>
+<p style=""line-height: 1.2;""><em><strong><br></strong></em><strong>What you'll do</strong></p>
+<ul>
+<li style=""line-height: 1.2;"">Select and leverage existing AI models as appropriate from a performance and cost perspective to build agentic capabilities for New Relic’s broad observability and remediation capabilities</li>
+<li style=""line-height: 1.2;"">Develop a model strategy that recognizes the speed of evolution of this important technology and adapts quickly to leverage new technology as it rapidly becomes available</li>
+<li style=""line-height: 1.2;"">Architect and operationalize high-performance, agentic-driven (AE) skills that leverage our custom models for multi-step reasoning, autonomous planning, and real-time execution.</li>
+<li style=""line-height: 1.2;"">Architect, train, and deliver our core base models optimized for our domain workflows, serving as the foundational engine for company-wide AI applications.</li>
+<li style=""line-height: 1.2;"">Design and optimize autonomous agentic skills powered by our custom models, ensuring high reasoning capability, tool-execution fidelity, low latency, and efficient compute cost.</li>
+<li style=""line-height: 1.2;"">Lead, scale, and mentor a high-performing organization of AI engineering leaders,data platform engineers, and machine learning engineers and architects.</li>
+<li style=""line-height: 1.2;"">Foster a culture of technical rigor, scientific experimentation, rapid prototyping,and production-grade software delivery.</li>
+<li style=""line-height: 1.2;"">Partner closely with peer executive leaders across the organization to embed AI capabilities into core customer offerings.</li>
+<li style=""line-height: 1.2;"">Partner with executive peers (People, Finance, Operations, Product) to democratize agentic capabilities internally, championing the transition from passive AI consumption (chatbots) to autonomous, agentic-first workflow design across the company.</li>
+<li style=""line-height: 1.2;"">Establish the internal sandbox infrastructure, API/MCP connection schemes, and enterprise agent marketplaces that allow non-engineering teams to securely build, share, and scale operational agents.</li>
+<li style=""line-height: 1.2;"">Design agent frameworks that incorporate practical human-in-the-loop gating, multi-tiered permissioning (read vs. state-changing write actions), self-correction, and drift monitoring.</li>
+<li style=""line-height: 1.2;"">Champion an organizational culture that solves operational bottlenecks through autonomous systems and workflow redesign rather than linear headcount expansion.<br><br></li>
+</ul>
+<p style=""line-height: 1.2;""><strong>This role requires</strong></p>
+<ul>
+<li style=""line-height: 1.2;"">15+ years of technology leadership experience, with 10+ years leading teams, and 5+ years in executive capacity (VP or equivalent) overseeing AI, Machine Learning, or advanced data platform organizations at scale.</li>
+<li style=""line-height: 1.2;"">Deep expertise with large-scale distributed systems</li>
+<li style=""line-height: 1.2;"">Proven track record not merely managing AI as an assistive copilot, but designing end-to-end autonomous loops that decouple business throughput from headcount.</li>
+<li style=""line-height: 1.2;"">Ability to walk through live, production-grade agentic artifacts they have designed or sponsored- including prompt architectures, API/tool-calling schemas, failure handling, and iterative fixes.</li>
+<li style=""line-height: 1.2;"">Hands-on experience development autonomous multi-agent systems, tool-use execution paradigms, agentic memory frameworks, and protocols.</li>
+<li style=""line-height: 1.2;"">Deep understanding of enterprise governance frameworks, balancing autonomous retrieval and reasoning with auditable, human-in-the-loop approval thresholds for high-stakes business actions.</li>
+<li style=""line-height: 1.2;"">Experience establishing internal AI guilds, hackathons/sprints, or modular workflow marketplaces that elevate workforce technical fluency from passive tooling to applied automation.</li>
+<li style=""line-height: 1.2;"">Comprehensive understanding of transformer architectures, attention mechanisms, loss formulations, synthetic data generation, and post-training alignment</li>
+<li style=""line-height: 1.2;"">Proven ability to translate ambiguous, cutting edge AI breakthroughs into production ready software products that drive business value and technological differentiation.</li>
+<li style=""line-height: 1.2;"">Outstanding communication and influence skills, and ability to communicate complex model architectures and technical roadmaps to C-level executives, board members, customers and other cross-functional leaders.</li>
+</ul>
+<p style=""line-height: 1.2;""><strong>Bonus points if you have<br></strong></p>
+<ul>
+<li>Advanced degree (Master’s or Ph.D.) in Computer Science, Artificial Intelligence, Machine Learning, or a related quantitative discipline.</li>
+<li>Observability experience&nbsp;<em><br><br></em></li>
+</ul>
+<p>Please note that visa sponsorship is not available for this position.<br><br></p>
+<p>#LI-<em>TK1 </em>#LI-<em>Remote</em></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The pay range below represents a reasonable estimate of the salary for the listed position. This role is eligible for a corporate bonus plan. Pay within this range varies by work location and may also depend on job-related factors such as an applicant’s skills, qualifications, and experience.</p>
+<p>New Relic provides a variety of benefits for this role, including healthcare, dental, vision, parental leave and planning, and mental health benefits, a 401(k) plan and match, flex time-off, 11 paid holidays, volunteer time-off, and other competitive benefits designed to improve the lives of our employees.</p></div><div class=""title"">Estimated Base Pay Range</div><div class=""pay-range""><span>$338,000</span><span class=""divider"">&mdash;</span><span>$420,000 USD</span></div></div></div><div class=""content-conclusion""><p>Fostering a diverse, welcoming and inclusive environment is important to us. We work hard to make everyone feel comfortable bringing their best, most authentic selves to work every day. We celebrate our talented Relics’ different backgrounds and abilities, and recognize the different paths they took to reach us – including nontraditional ones. Their experiences and perspectives inspire us to make our products and company the best they can be. We’re looking for people who feel connected to our mission and values, not just candidates who check off all the boxes.&nbsp;</p>
+<p>If you require a reasonable accommodation to complete any part of the application or recruiting process, please reach out to <a href=""mailto:resume@newrelic.com"" target=""_blank"">resume@newrelic.com</a>.</p>
+<p>We believe in empowering all Relics to achieve professional and business success through a flexible workforce model. This model allows us to work in a variety of workplaces that best support our success, including fully office-based, fully remote, or hybrid.</p>
+<p><strong>Our hiring process</strong><br><br>In compliance with applicable law, all persons hired will be required to verify identity and eligibility to work and to complete employment eligibility verification. Note: Our stewardship of the data of thousands of customers means that a criminal background check is required to join New Relic.<br><br>We will consider qualified applicants with arrest and conviction records based on individual circumstances and in accordance with applicable law including, but not limited to, the&nbsp;<a href=""https://sfgov.org/olse/sites/default/files/FCO%20poster2020.pdf"" target=""_blank"">San Francisco Fair Chance Ordinance</a>.<br><br>Headhunters and recruitment agencies may not submit resumes/CVs through this website or directly to managers. New Relic does not accept unsolicited headhunter and agency resumes, and will not pay fees to any third-party agency or company that does not have a signed agreement with New Relic.</p>
+<p>New Relic develops and distributes encryption software and technology that complies with U.S. export controls and licensing requirements. Certain New Relic roles require candidates to pass an export compliance assessment as a condition of employment in any global location. If relevant, we will provide more information later in the application process.</p>
+<p>Candidates are evaluated based on qualifications, regardless of race, religion, ethnicity, national origin, sex, sexual orientation, gender expression or identity, age, disability, neurodiversity, veteran or marital status, political viewpoint, or other legally protected characteristics.&nbsp;</p>
+<p>Review our Applicant Privacy Notice at&nbsp;<a href=""https://newrelic.com/termsandconditions/applicant-privacy-policy"" target=""_blank"">https://newrelic.com/termsandconditions/applicant-privacy-policy</a></p></div>",https://job-boards.greenhouse.io/newrelic/jobs/5492039008,,338000,420000,USD,yearly,false,false,30,published,2026-11-23,
+"Principal Software Development Engineer, AI Security (C++/Rust/Go)",fulltime,Zscaler,,,onsite,"Bellevue, Washington, USA; Santa Clara, California, USA",,"<div class=""content-intro""><p data-pm-slice=""1 1 []"">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.</p>
+<p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong></p>
+<p>We are looking for a Principal Software Development Engineer, AI Security to join our team as a founding member and foundational architect of our AI Security team. In this high-impact Hybrid role (based in Santa Clara, CA or Bellevue, WA with a 3 days in office requirement), you will report to the Director of Software Development Engineering in the AI Security department. You will be responsible for designing resilient, low-latency security infrastructure and distributed systems engineered to scale for hundreds of millions of users.</p>
+<p><strong>What You’ll Do (Role Expectations)</strong></p>
+<ul>
+<li>Architect, develop, and optimize a low-latency, high-throughput AI Security plane utilizing systems languages such as C++/Rust/Go, leveraging asynchronous I/O models and service-oriented architectures</li>
+<li>Build resilient, distributed, and horizontally scalable systems, emphasizing concurrency, fault tolerance, and robust messaging protocols</li>
+<li>Implement and maintain gRPC services and APIs to ensure seamless integration of the AI Security plane with control and orchestration infrastructure</li>
+<li>Systematically enhance performance across the entire stack, including LLM models, by employing profiling tools for both kernel-space and user-space components</li>
+<li>Lead complex, multi-functional technical initiatives, driving architectural roadmaps, system design reviews, technical documentation, code reviews, and mentorship of engineering staff</li>
+</ul>
+<p><strong>Who You Are (Success Profile)</strong></p>
+<ul>
+<li>You act like an owner. You drive the mission forward with purpose, seamlessly bridging high-level architectural strategy with detailed, hands-on execution.</li>
+<li>You thrive in ambiguity. You navigate complex, uncharted territory with confidence, seeing evolving requirements as the foundation to build scalable, meaningful systems.</li>
+<li>You are a problem-solver. You actively run toward complex technical challenges, engineering resilient solutions that deliver maximum impact.</li>
+<li>You are a high-trust collaborator. You deeply empathize with internal and external stakeholders, fostering a culture of constructive candor, mentorship, and shared ambition.</li>
+<li>You are a continuous learner. You maintain relentless technical curiosity, constantly exploring innovative ways to enhance security, scalability, and system performance.</li>
+</ul>
+<p><strong>What We’re Looking For (Minimum Qualifications)</strong></p>
+<ul>
+<li>Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain</li>
+<li>10+ years of software engineering experience designing and delivering production-grade systems</li>
+<li>Strong hands-on systems programming experience in C++/Rust/Go, with a solid grasp of concurrency, memory management, and high-performance design</li>
+<li>Proven ability to design and implement horizontally scalable, highly available, and observable distributed systems</li>
+<li>Strong command of Linux internals, including kernel-user space interaction, networking, sockets, and namespaces</li>
+<li>Demonstrated expertise in performance instrumentation, containerized environments, Git workflows, and CI/CD pipelines</li>
+</ul>
+<p><strong>What Will Make You Stand Out (Preferred Qualifications)</strong></p>
+<ul>
+<li>Experience architecting real-time threat detection, input/output sanitization, or guardrail frameworks for LLM/generative AI applications, and validating AI-driven products using MLOps principles</li>
+<li>Deep, advanced expertise in systems programming with Rust, specifically utilizing asynchronous runtimes such as Tokio or async-std for low-latency, mission-critical services</li>
+<li>Expertise in performance optimization across Linux networking stacks, Kubernetes networking, service meshes, gRPC, Protobufs, and L4-L7 protocols</li>
+</ul>
+<p>#LI-YC2 #LI-Hybrid</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training.</p>
+<p>The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits.</p></div><div class=""title"">Base Pay Range</div><div class=""pay-range""><span>$185,500</span><span class=""divider"">&mdash;</span><span>$265,000 USD</span></div></div></div><div class=""content-conclusion""><p data-pm-slice=""1 3 []"">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p>
+<p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<ul>
+<li>Various health plans</li>
+<li>Time off plans for vacation and sick time</li>
+<li>Parental leave options</li>
+<li>Retirement options</li>
+<li>Education reimbursement</li>
+<li>In-office perks, and more!</li>
+</ul>
+<div class=""has-nudge"" data-nudge-id=""5eb9419b-6a4d-4451-bfa6-e2eb96084be0"">
+<p data-pm-slice=""1 1 []"">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=""https://www.zscaler.com/candidate-resource-hub"" target=""_blank"">here</a>.</p>
+</div>
+</div>
+<p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p>
+<p class=""p1"">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=""https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf""><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p>
+<p>Pay Transparency</p>
+<p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p>
+<p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",https://job-boards.greenhouse.io/zscaler/jobs/5291926007,,185500,265000,USD,yearly,false,false,30,published,2026-11-23,
+Director - Network Software Services,fulltime,Lambda,,,onsite,"Bellevue Office, United States",,"<p style=""min-height:1.5em"">Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em"">If you'd like to build the world's best AI cloud, join us.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em"">*Note: This position requires presence in our Bellevue or San Francisco office location 4 days per week; Lambda’s designated work from home day is currently Tuesday.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em"">Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU.</p><p style=""min-height:1.5em"">Our vision is bold and is not an incremental exercise. We will continually re-evaluate and reinvent our current ways of working and the automation underneath all of it, while operating the existing network flawlessly for all customer workloads.</p><p style=""min-height:1.5em"">Lambda has 10x'd over the last three years, and the network engineering organization is scaling to match. We're looking for a Senior Director of Network Software Services to lead one or more teams building the software that enables Lambda to run a secure, performant and available AI Cloud at massive scale. We're looking for an experienced leader of leaders to own high impact outcomes end to end — and to build the organization that delivers it. You'll hire and grow a talented team of AI enabled software engineers, who will partner deeply with network engineering and product teams to shape team culture, and stay ahead of our scale ambitions.</p><p style=""min-height:1.5em"">This role will report to the VP of Cloud and AI Networking, working alongside a highly capable and passionate team of engineers. If you'd like to join a great team of customer obsessed engineers building the world's best AI cloud, come join us.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em""><strong>What You'll Do</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Own the networking services that deliver our network monitoring, security, performance, and availability goals</p></li><li><p style=""min-height:1.5em"">Own the architecture and operational excellence of large-scale distributed network systems, control planes, and data paths</p></li><li><p style=""min-height:1.5em"">Own company-level goals: programmatically improving our security posture, observability of network health, internet and backbone traffic engineering capability, and more</p></li><li><p style=""min-height:1.5em"">Set the multi-year technical strategy for network software services so it scales ahead of demand</p></li><li><p style=""min-height:1.5em"">Hire, develop, and retain engineers and the leaders who manage them, and design the team structure as the org grows</p></li><li><p style=""min-height:1.5em"">Manage through leads and senior ICs, developing both — regular 1:1s, clear performance feedback, growth planning, and sponsorship of meaningful work</p></li><li><p style=""min-height:1.5em"">Partner deeply with network engineering, operations, capacity, and product teams to build services that improve the quality of Lambda connectivity</p></li><li><p style=""min-height:1.5em"">Set the operational bar for your org: SLOs, on-call health, incident response, and blameless postmortems that change how we build</p></li><li><p style=""min-height:1.5em"">Contribute to org-wide engineering process improvements — how we plan, how we ship better code, and how we learn from incidents</p></li><li><p style=""min-height:1.5em"">Partner with Principal Engineers and technical leadership to hold a high engineering bar across design, code quality, and operational reliability</p></li><li><p style=""min-height:1.5em"">Represent your org's work and technical direction to senior leadership, and to enterprise customers and partners where appropriate</p></li></ul><p style=""min-height:1.5em""><strong>You</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Have 8+ years building highly available, large-scale distributed systems for cloud infrastructure or enterprise network architecture, including 5+ years leading software engineering teams and 2+ years managing managers</p></li><li><p style=""min-height:1.5em"">Have a software engineering background — you've shipped production systems and can engage credibly on architecture, technical tradeoffs, and code quality</p></li><li><p style=""min-height:1.5em"">Bring deep expertise across networking protocols and data-center/cloud networking (BGP, EVPN/VXLAN, software-defined networking, traffic engineering), zero-trust security, CI/CD automation, and cloud platforms such as AWS or OCI</p></li><li><p style=""min-height:1.5em"">Have a proven track record of building and scaling engineering organizations that deliver mission-critical, high-performance cloud connectivity at scale</p></li><li><p style=""min-height:1.5em"">Foster a data-driven, automation-first, AI-enabled, high-velocity organization</p></li><li><p style=""min-height:1.5em"">Translate ambiguous business and product goals into clear team priorities and executable engineering plans</p></li><li><p style=""min-height:1.5em"">Show strong judgment about when to go deep technically, when to delegate, and when to escalate</p></li><li><p style=""min-height:1.5em"">Have a track record of project and product delivery in fast-paced, high-pressure environments</p></li><li><p style=""min-height:1.5em"">Communicate excellently in writing and in person — you use high-quality written artifacts to drive high-quality decisions and to get alignment on problems and solutions</p></li><li><p style=""min-height:1.5em"">Hold a BS or MS in Computer Science, Electrical Engineering, or a related field, or have equivalent practical experience</p></li></ul><p style=""min-height:1.5em""><strong>Nice to Have</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Experience in GPU cloud, HPC, or AI/ML infrastructure environments</p></li><li><p style=""min-height:1.5em"">Deep familiarity with large-scale data center or cloud networking — fabric build-out, capacity modelling, or network supply chain</p></li><li><p style=""min-height:1.5em"">Familiarity with networking fundamentals and configuration management is highly desirable.</p></li><li><p style=""min-height:1.5em"">Prior experience at a high-growth infrastructure or cloud company</p></li></ul><p style=""min-height:1.5em""><strong>Salary Range Information</strong></p><p style=""min-height:1.5em"">The annual salary range for this position has been set based on market data and other factors. However, a salary higher or lower than this range may be appropriate for a candidate whose qualifications differ meaningfully from those listed in the job description.<br /></p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em""><strong>About Lambda</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Founded in 2012, with 500+ employees, and growing fast</p></li><li><p style=""min-height:1.5em"">Our investors notably include TWG Global, US Innovative Technology Fund (USIT), Andra Capital, SGW, Andrej Karpathy, ARK Invest, Fincadia Advisors, G Squared, In-Q-Tel (IQT), KHK &amp; Partners, NVIDIA, Pegatron, Supermicro, Wistron, Wiwynn, Gradient Ventures, Mercato Partners, SVB, 1517, and Crescent Cove</p></li><li><p style=""min-height:1.5em"">We have research papers accepted at top machine learning and graphics conferences, including NeurIPS, ICCV, SIGGRAPH, and TOG</p></li><li><p style=""min-height:1.5em"">Our values are publicly available: <a target=""_blank"" rel=""noopener noreferrer nofollow"" href=""https://lambda.ai/careers"">https://lambda.ai/careers</a></p></li><li><p style=""min-height:1.5em"">We offer generous cash &amp; equity compensation</p></li><li><p style=""min-height:1.5em"">Health, dental, and vision coverage for you and your dependents</p></li><li><p style=""min-height:1.5em"">Wellness and commuter stipends for select roles</p></li><li><p style=""min-height:1.5em"">401k Plan with 2% company match (USA employees)</p></li><li><p style=""min-height:1.5em"">Flexible paid time off plan that we all actually use</p></li></ul><p style=""min-height:1.5em""><strong>Equal Opportunity Employer</strong></p><p style=""min-height:1.5em"">Lambda is an Equal Opportunity employer. Applicants are considered without regard to race, color, religion, creed, national origin, age, sex, gender, marital status, sexual orientation and identity, genetic information, veteran status, citizenship, or any other factors prohibited by local, state, or federal law.</p>",https://jobs.ashbyhq.com/Lambda/818551a6-385c-4462-b60b-faf5a06fd2be,,399000,590000,USD,yearly,false,false,30,published,2026-11-23,
+AI Enablement Specialist,fulltime,PitchBook Data,,,onsite,"Seattle, Washington, United States",,"<div class=""content-intro""><p style=""text-align: left;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">At PitchBook, a Morningstar company, we are always looking forward. We continue to innovate, evolve, and invest in ourselves to bring out the best in everyone. We’re deeply collaborative and thrive on the excitement, energy, and fun that reverberates throughout the company.&nbsp;</span></p>
+<p style=""text-align: left;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Our extensive learning programs and mentorship opportunities help us create a culture of curiosity that pushes us to always find new solutions and better ways of doing things. The combination of a rapidly evolving industry and our high ambitions means there’s going to be some ambiguity along the way, but we excel when we challenge ourselves. We’re willing to take risks, fail fast, and do it all over again in the pursuit of excellence. </span></p>
+<p style=""text-align: left;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">If you have a good attitude and are willing to roll up your sleeves to get things done, PitchBook is the place for you.&nbsp;</span></p></div><p><span style=""font-family: arial, helvetica, sans-serif; font-size: 14pt;""><strong>About the Role:</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span class=""TextRun Highlight SCXW14323107 BCX0"" lang=""EN-US"" data-contrast=""none""><span class=""NormalTextRun SCXW14323107 BCX0"" data-ccp-charstyle=""normaltextrun"" data-ccp-charstyle-defn=""{&quot;ObjectId&quot;:&quot;ac0262f4-8a9e-5820-b908-2d943c5f7113|1&quot;,&quot;ClassId&quot;:1073872969,&quot;Properties&quot;:[201342446,&quot;1&quot;,201342447,&quot;5&quot;,201342448,&quot;1&quot;,201342449,&quot;1&quot;,469777841,&quot;Calibri&quot;,469777842,&quot;&quot;,469777843,&quot;Calibri&quot;,469777844,&quot;Calibri&quot;,201341986,&quot;1&quot;,469769226,&quot;Calibri&quot;,268442635,&quot;22&quot;,469775450,&quot;normaltextrun&quot;,201340122,&quot;1&quot;,134233614,&quot;true&quot;,469778129,&quot;normaltextrun&quot;,335572020,&quot;1&quot;,469778324,&quot;Default Paragraph Font&quot;]}"">The PitchBook IT Team provides our end-users with top-notch customer service and efficiency. Our team is highly collaborative in supporting our </span><span class=""NormalTextRun SCXW14323107 BCX0"" data-ccp-charstyle=""normaltextrun"">worldwide users</span><span class=""NormalTextRun SCXW14323107 BCX0"" data-ccp-charstyle=""normaltextrun""> in person, as well as remotely. We share a passion for technology and happily share our </span><span class=""NormalTextRun SCXW14323107 BCX0"" data-ccp-charstyle=""normaltextrun"">expertise</span><span class=""NormalTextRun SCXW14323107 BCX0"" data-ccp-charstyle=""normaltextrun""> among ourselves and our customers.</span></span></span><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span class=""EOP Selected SCXW14323107 BCX0"" data-ccp-props=""{&quot;201341983&quot;:0,&quot;335559739&quot;:60,&quot;335559740&quot;:264}"">&nbsp;</span></span></span></p>
+<p><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-contrast=""none"">The AI Enablement Specialist helps PitchBook employees become confident, effective, and responsible users of AI. Working primarily with non-technical teams, this role teaches practical AI skills, helps employees build agents, prompts, and workflows, and scales high-impact use cases across the organization. Beyond hands-on support, the role extends PitchBook's AI governance and adoption program - reinforcing responsible-use practices, supporting the connector/MCP intake and delivery process, and contributing to the metrics that demonstrate AI's value to leadership.</span></span></p>
+<p><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-contrast=""none"">This position operates in a service-oriented model with a specialty in AI education, enablement, and best practices, with success measured by adoption and business outcomes rather than activity alone. This is an enablement and end-user support role, not an infrastructure or platform-engineering role. It does not include building or maintaining underlying AI infrastructure, model hosting, or CI/CD pipelines.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 14pt;""><strong>Primary Job Responsibilities:</strong></span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-contrast=""auto""><span data-ccp-parastyle=""List Bullet"">Provide hands-on AI support to </span><span data-ccp-parastyle=""List Bullet"">primarily </span><span data-ccp-parastyle=""List Bullet"">non-technical employees using Copilot, Claude, and ChatGPT</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-ccp-parastyle=""List Bullet"">Help employees build and refine AI agents, prompts, shortcuts, and&nbsp;</span><span data-ccp-parastyle=""List Bullet"">efficiency</span><span data-ccp-parastyle=""List Bullet""> workflows</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-ccp-parastyle=""List Bullet"">Translate AI concepts into clear, practical guidance that employees can apply&nbsp;</span><span data-ccp-parastyle=""List Bullet"">immediately</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Design and deliver role-specific enablement sessions and office hours grounded in the actual job functions of the team being trained, rather than generic AI overviews</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-ccp-parastyle=""List Bullet"">Build scalable enablement mechanisms — a champions/ambassador network, recorded training, reusable templates, and integration of AI onboarding into the&nbsp;</span><span data-ccp-parastyle=""List Bullet"">employee</span><span data-ccp-parastyle=""List Bullet""> experience</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Own the AI connector/MCP lifecycle from request through approval, installation, connectivity, validation, and user training — closing the gap between ""approved"" and ""actually working."" Reinforce data-sensitivity and governance practices throughout</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-ccp-parastyle=""List Bullet"">Partner with Technology and People teams to&nbsp;</span><span data-ccp-parastyle=""List Bullet"">identify</span><span data-ccp-parastyle=""List Bullet""> and scale high-impact AI use cases</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Stay current on AI capabilities, limitations, and responsible-use guidelines</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Contribute to an AI impact scorecard tracking adoption, productivity gains, and business outcomes</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Provide ongoing insights to leadership on AI trends, risks, and opportunities relevant to the business</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Support the vision and values of the company through role modeling and encouraging desired behaviors</span></li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""9"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">Participate in various company initiatives and projects as requested</span>&nbsp;</li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 14pt;""><strong>Basic Qualifications:&nbsp;</strong></span></p>
+<ul>
+<li><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Minimum 6 months hands-on experience using Microsoft Copilot, Claude, and ChatGPT in a professional environment — e.g., building agents, automating multi-step workflows, connecting AI tools to other systems, and analyzing data to produce usable outputs</span></li>
+<li><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Minimum of 6 months of leading AI enablement programs&nbsp;</span></li>
+<li><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Minimum of 6 months experience with AI governance and risk frameworks and the judgement to apply them sensibly in day-to-day enablement and connector work&nbsp;</span></li>
+<li><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Must be authorized to work in the United States without the need for visa sponsorship now or in the future&nbsp;</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 14pt;""><strong>Preferred Qualifications:</strong></span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-contrast=""auto"">Bachelor’s degree</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Experience supporting end users in a service, help desk, enablement, or training role</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Portfolio of AI tools, automations, or agents you have personally built (professional or personal)</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-ccp-parastyle=""List Bullet"">Ability to guide&nbsp;</span><span data-ccp-parastyle=""List Bullet"">users on</span><span data-ccp-parastyle=""List Bullet""> when and how to use different AI tools effectively</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Experience helping non-technical users build AI-driven workflows, agents, or automations</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Strong understanding of AI best practices, responsible use, and data sensitivity</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Comfort working within data classification and governance frameworks, and sound judgment about data sensitivity</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span data-ccp-parastyle=""List Bullet"">Comfortable performing hands-on configuration and connectivity setup for AI integrations (connectors, MCP servers, authentication), not just&nbsp;</span><span data-ccp-parastyle=""List Bullet"">advising on</span><span data-ccp-parastyle=""List Bullet""> them</span></span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Excellent customer service skills; patient, approachable, and empathetic communicator</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">Strong written and verbal communication skills</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-leveltext="""" data-font=""Symbol"" data-listid=""5"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:1080,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"" data-ccp-parastyle=""List Bullet"">High curiosity and continuous learning mindset related to AI technologies</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 14pt;""><strong>Benefits + Compensation at PitchBook:</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Physical Health&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Comprehensive health benefits</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Additional medical wellness incentives&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">STD, LTD, AD&amp;D, and life insurance</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Emotional Health&nbsp;</span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Paid sabbatical program after four years</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Paid family and paternity leave&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Annual educational stipend</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Ability to apply for tuition reimbursement</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">CFA exam stipend&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Robust training programs on industry and soft skills&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Employee assistance program</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Generous allotment of vacation days, sick days, and volunteer days</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Social Health&nbsp;</span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Matching gifts program</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Employee resource groups</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Subsidized emergency childcare&nbsp;&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Dependent Care FSA</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Company-wide events</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Employee referral bonus program&nbsp;&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Quarterly team building events</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Financial Health&nbsp;</span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">401k match</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Shared ownership employee stock program&nbsp;</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Monthly transportation stipend</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;""><em>*Please be aware the above PitchBook benefit and perk offerings are subject to corresponding plan and policy documents and may change during the course of your employment.</em></span><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;""><em>&nbsp;</em></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Compensation</span></p>
+<ul>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Annual base salary: $93,000-$110,000</span></li>
+<li style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;""><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">Target annual bonus percentage: 7.5%</span></li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 14pt;""><strong>Working Conditions:</strong></span></p>
+<p><span style=""font-size: 12pt; font-family: arial, helvetica, sans-serif;"">At the heart of our company is a belief in the power of in-person collaboration. Being together in the office fuels our creativity, strengthens our connections, and drives the innovation that sets us apart. Our culture is built on spontaneous moments—those hallway conversations, whiteboard brainstorms, and shared celebrations in each of our global offices—that simply can’t be replicated remotely. This role is expected to be in the office 5 days a week.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">The job conditions for this position are in a standard office setting. Employees in this position use PC and phone on an on-going basis throughout the day. Limited corporate travel may be required to remote offices or other business meetings and events.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">We are excited to get to know you and your background. Concerned that you might not meet every requirement? We encourage you to still apply as you might be the right candidate for the role or other roles at PitchBook.</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">#LI-TK1</span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif; font-size: 12pt;"">#LI-Onsite</span></p>",https://job-boards.greenhouse.io/pitchbookdata/jobs/4730402006,,,,,,false,false,30,published,2026-11-23,
+Senior Embedded Software Engineering Manager,fulltime,Echodyne Corp,,,onsite,"Kirkland, WA",,"<div class=""content-intro""><hr>
+<h3>Radar Reinvented.</h3>
+<blockquote>
+<p><span style=""font-size: 10pt;"">Echodyne offers the world’s first compact solid-state true beam-steering radar for a wide range of industries and applications. Our high-performance radars work in all weather and are designed for autonomous vehicles, uncrewed aircraft &amp; drones, and security of borders, critical infrastructure, and smart cities. The company combines the patented technology of metamaterials with powerful software to create a radar sensor with unprecedented performance at commercial price points. Echodyne offers its radars to companies working in Automotive, Transportation, Critical Infrastructure Protection, Border Security, Smart Cities, Uncrewed Aircraft Systems (UAS), and Airspace Management including Urban Air Mobility (UTM).</span></p>
+</blockquote>
+<hr></div><h2><span style=""color: #005cb9;"" data-darkreader-inline-color="""">Echodyne is seeking a Senior Embedded Software Engineering Manager, C++ / Rust / BSP to lead the functional capability for embedded platform software across Echodyne's radar product portfolio.</span></h2>
+<h3><strong><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color="""">ROLE OVERVIEW</span></strong></h3>
+<p>In this role, you will manage and develop embedded software engineers while partnering closely with product technical leads who retain ownership of committed product delivery. You will build the systems, standards, backup depth, and allocation discipline that allow multiple radar products to move forward in parallel without depending on a few overloaded subject matter experts.<br><br>You will work in a cross-discipline environment with firmware, FPGA, hardware, product, security, manufacturing test, and operations partners. This role requires strong people leadership, embedded systems judgment, and the ability to turn scattered technical load into a healthier functional capability.</p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>RESPONSIBILITIES</strong></span></h3>
+<ul>
+<li>Manage and develop embedded software engineers across C++, Rust, BSP, Yocto, and platform software.</li>
+<li>Build skill depth, backup coverage, and onboarding plans for critical product and platform areas.</li>
+<li>Partner with product technical leads on staffing, priorities, delivery risk, and technical tradeoffs.</li>
+<li>Set practical standards for C++/Rust, BSP, boot, board bring-up, drivers, and platform integration.</li>
+<li>Steward rotating release/pipeline ownership for build health, CI/CD visibility, signing, and release flow.</li>
+<li>Coordinate product security implementation with security stakeholders.</li>
+<li>Hire, calibrate, and grow embedded software talent in a collaborative engineering culture.</li>
+</ul>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">REQUIRED SKILLS / EXPERIENCE</span></strong></h3>
+<ul>
+<li>Experience managing or formally leading embedded software engineers.</li>
+<li>Strong embedded Linux development background in C++ and/or Rust.</li>
+<li>Solid systems programming fundamentals: debugging, concurrency, memory, diagnostics, and performance.</li>
+<li>Working knowledge of BSP, Yocto/BitBake, boot, board bring-up, drivers, or hardware/software interfaces.</li>
+<li>Ability to set review standards, coach engineers, and assess performance.</li>
+<li>Experience partnering across product, program, hardware, FPGA, test, security, and operations.</li>
+<li>Familiarity with CI/CD, build reproducibility, signing, release packaging, or embedded release flow.</li>
+</ul>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>DESIRED SKILLS / EXPERIENCE&nbsp;<br>(Looking for one or more as a complement to the core skills)</strong>&nbsp;</span></h3>
+<ul>
+<li>Radar, RF, aerospace, defense, robotics, medical device, automotive, or other hardware device product experience.</li>
+<li>Experience reducing SME dependency through documentation, ownership, and backup plans.</li>
+<li>SSDLC, secure boot, signing, HSM, or key management exposure.</li>
+<li>Embedded release pipeline, test automation, or developer tooling experience.</li>
+<li>Manufacturing test, production diagnostics, calibration tooling, or product handoff experience.</li>
+<li>Python or scripting experience for automation, diagnostics, testing, or tooling.</li>
+<li>Experience recruiting, onboarding, and developing senior embedded software talent.</li>
+</ul>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>QUALIFICATIONS&nbsp;</strong></span></h3>
+<ul>
+<li>Bachelor of Science degree in electrical engineering, computer engineering, computer science, or equivalent military / industry experience.</li>
+<li>8+ years of experience designing, implementing, integrating, building, and testing embedded software solutions in real-time and/or Linux environments.</li>
+<li>5+ years of experience managing engineers or serving in a formal technical leadership role with responsibility for coaching, allocation, and delivery outcomes.</li>
+<li>Software architecture experience, including assessing, describing, and implementing new software designs compliant with industry standard design patterns and processes.</li>
+<li>Demonstrated ability to operate across both people leadership and deep technical domains without losing execution focus.</li>
+</ul>
+<blockquote>
+<p><span style=""font-size: 12pt; color: #000000;"" data-darkreader-inline-color="""">Echodyne’s technology is export controlled by the U.S. Government and we must evaluate an applicant’s eligibility to handle export-controlled information or obtain required Government authorizations.  Therefore, we will ask you as part of the application process to identify whether you are a U.S. Citizen or green card holder, or have asylum/refugee status in the U.S.&nbsp;</span></p>
+</blockquote>
+<hr>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">WHAT WE OFFER</span></strong></h3>
+<h3>This is an exempt role.<br>This role is hybrid working from our office in Kirkland, WA.<br>Compensation Range: $164,594 - $246,788</h3><div class=""content-conclusion""><p><strong>If your skills generally align but not perfectly, please apply anyway. There may be another role that’s a great fit for you!</strong></p>
+<p><strong>We offer competitive compensation and benefits to our full-time, US-based employees, including:</strong></p>
+<ul>
+<li>RSU (Restricted Stock Units)</li>
+<li>Generous Benefits:</li>
+<ul>
+<li>Fully-paid medical, dental, and vision insurance premiums for you&nbsp;</li>
+<ul>
+<li>Choice of PPO or HDHP/HSA</li>
+<li>Virtual Care – 98Point6</li>
+<li>Employee Assistance Program</li>
+</ul>
+</ul>
+<li>Mental Health coverage through Springhealth &amp; Talkspace (Premera)</li>
+<li>Travel Assistance Insurance</li>
+<li>Company Paid Life Insurance</li>
+<li>Company Paid Short &amp; Long Term Disability</li>
+<li>Flexible PTO (exempt) / 15 days per year (non-exempt)</li>
+<li>401(k) match</li>
+<li>Pet Insurance</li>
+<li>Prepaid Legal Program</li>
+<li>Commuter Benefits</li>
+<li>Paid Company Holidays</li>
+</ul>
+<hr>
+<p>&nbsp;</p>
+<p><span style=""color: #005cb9;""><strong>All qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, status as a protected veteran or any other characteristic protected by law.</strong></span></p>
+<hr>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/echodynecorp/jobs/4725770006,,164594,246788,USD,yearly,false,false,30,published,2026-11-23,
+Embedded Software Engineering Manager,fulltime,Echodyne Corp,,,onsite,"Kirkland, WA",,"<div class=""content-intro""><hr>
+<h3>Radar Reinvented.</h3>
+<blockquote>
+<p><span style=""font-size: 10pt;"">Echodyne offers the world’s first compact solid-state true beam-steering radar for a wide range of industries and applications. Our high-performance radars work in all weather and are designed for autonomous vehicles, uncrewed aircraft &amp; drones, and security of borders, critical infrastructure, and smart cities. The company combines the patented technology of metamaterials with powerful software to create a radar sensor with unprecedented performance at commercial price points. Echodyne offers its radars to companies working in Automotive, Transportation, Critical Infrastructure Protection, Border Security, Smart Cities, Uncrewed Aircraft Systems (UAS), and Airspace Management including Urban Air Mobility (UTM).</span></p>
+</blockquote>
+<hr></div><h2><span style=""color: #005cb9;"" data-darkreader-inline-color="""">Echodyne is seeking an Embedded Software Engineering Manager, C++ / Rust / BSP to lead the functional capability for embedded platform software across Echodyne's radar product portfolio.</span></h2>
+<h3><strong><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color="""">ROLE OVERVIEW</span></strong></h3>
+<p>In this role, you will manage and develop embedded software engineers while partnering closely with product technical leads who retain ownership of committed product delivery. You will build the systems, standards, backup depth, and allocation discipline that allow multiple radar products to move forward in parallel without depending on a few overloaded subject matter experts.<br><br>You will work in a cross-discipline environment with firmware, FPGA, hardware, product, security, manufacturing test, and operations partners. This role requires strong people leadership, embedded systems judgment, and the ability to turn scattered technical load into a healthier functional capability.</p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>RESPONSIBILITIES</strong></span></h3>
+<p>Manage and develop embedded software engineers across C++, Rust, BSP, Yocto, and platform software.</p>
+<ul>
+<li>Build skill depth, backup coverage, and onboarding plans for critical product and platform areas.</li>
+<li>Partner with product technical leads on staffing, priorities, delivery risk, and technical tradeoffs.</li>
+<li>Set practical standards for C++/Rust, BSP, boot, board bring-up, drivers, and platform integration.</li>
+<li>Steward rotating release/pipeline ownership for build health, CI/CD visibility, signing, and release flow.</li>
+<li>Coordinate product security implementation with security stakeholders.</li>
+<li>Hire, calibrate, and grow embedded software talent in a collaborative engineering culture.</li>
+</ul>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">REQUIRED SKILLS / EXPERIENCE</span></strong></h3>
+<ul>
+<li>Experience managing or formally leading embedded software engineers.</li>
+<li>Strong embedded Linux development background in C++ and/or Rust.</li>
+<li>Solid systems programming fundamentals: debugging, concurrency, memory, diagnostics, and performance.</li>
+<li>Working knowledge of BSP, Yocto/BitBake, boot, board bring-up, drivers, or hardware/software interfaces.</li>
+<li>Ability to set review standards, coach engineers, and assess performance.</li>
+<li>Experience partnering across product, program, hardware, FPGA, test, security, and operations.</li>
+<li>Familiarity with CI/CD, build reproducibility, signing, release packaging, or embedded release flow.</li>
+</ul>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>DESIRED SKILLS / EXPERIENCE&nbsp;<br>(Looking for one or more as a complement to the core skills)</strong>&nbsp;</span></h3>
+<ul>
+<li>Radar, RF, aerospace, defense, robotics, medical device, automotive, or other hardware device product experience.</li>
+<li>Experience reducing SME dependency through documentation, ownership, and backup plans.</li>
+<li>SSDLC, secure boot, signing, HSM, or key management exposure.</li>
+<li>Embedded release pipeline, test automation, or developer tooling experience.</li>
+<li>Manufacturing test, production diagnostics, calibration tooling, or product handoff experience.</li>
+<li>Python or scripting experience for automation, diagnostics, testing, or tooling.</li>
+<li>Experience recruiting, onboarding, and developing senior embedded software talent.</li>
+</ul>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>QUALIFICATIONS&nbsp;</strong></span></h3>
+<ul>
+<li>Bachelor of Science degree in electrical engineering, computer engineering, computer science, or equivalent military / industry experience.</li>
+<li>8+ years of experience designing, implementing, integrating, building, and testing embedded software solutions in real-time and/or Linux environments.</li>
+<li>2+ years of experience managing engineers or serving in a formal technical leadership role with responsibility for coaching, allocation, and delivery outcomes.</li>
+<li>Software architecture experience, including assessing, describing, and implementing new software designs compliant with industry standard design patterns and processes.</li>
+<li>Demonstrated ability to operate across both people leadership and deep technical domains without losing execution focus.</li>
+</ul>
+<blockquote>
+<p><span style=""font-size: 12pt; color: #000000;"" data-darkreader-inline-color="""">Echodyne’s technology is export controlled by the U.S. Government and we must evaluate an applicant’s eligibility to handle export-controlled information or obtain required Government authorizations.  Therefore, we will ask you as part of the application process to identify whether you are a U.S. Citizen or green card holder, or have asylum/refugee status in the U.S.&nbsp;</span></p>
+</blockquote>
+<hr>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">WHAT WE OFFER</span></strong></h3>
+<h3>This is an exempt role.<br>This role is hybrid working from our office in Kirkland, WA.<br>Compensation Range: $137,196 - $205,382</h3><div class=""content-conclusion""><p><strong>If your skills generally align but not perfectly, please apply anyway. There may be another role that’s a great fit for you!</strong></p>
+<p><strong>We offer competitive compensation and benefits to our full-time, US-based employees, including:</strong></p>
+<ul>
+<li>RSU (Restricted Stock Units)</li>
+<li>Generous Benefits:</li>
+<ul>
+<li>Fully-paid medical, dental, and vision insurance premiums for you&nbsp;</li>
+<ul>
+<li>Choice of PPO or HDHP/HSA</li>
+<li>Virtual Care – 98Point6</li>
+<li>Employee Assistance Program</li>
+</ul>
+</ul>
+<li>Mental Health coverage through Springhealth &amp; Talkspace (Premera)</li>
+<li>Travel Assistance Insurance</li>
+<li>Company Paid Life Insurance</li>
+<li>Company Paid Short &amp; Long Term Disability</li>
+<li>Flexible PTO (exempt) / 15 days per year (non-exempt)</li>
+<li>401(k) match</li>
+<li>Pet Insurance</li>
+<li>Prepaid Legal Program</li>
+<li>Commuter Benefits</li>
+<li>Paid Company Holidays</li>
+</ul>
+<hr>
+<p>&nbsp;</p>
+<p><span style=""color: #005cb9;""><strong>All qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, status as a protected veteran or any other characteristic protected by law.</strong></span></p>
+<hr>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/echodynecorp/jobs/4725760006,,137196,205382,USD,yearly,false,false,30,published,2026-11-23,
+"Staff Software Engineer, Web & Email Infrastructure",fulltime,Gradial,,,onsite,"Seattle, WA",,"<div class=""content-intro""><p>Gradial is building the AI-native system of work for enterprise marketing. Our agents turn ideas into live campaigns by executing across the tools, teams, and workflows enterprises already use—from content authoring and campaign assembly to quality assurance and brand compliance. We give marketers and creatives more time to shape brands, understand customers, and create work that moves people.<br><br>We’re tackling some of the hardest problems in applied AI: building agent harnesses, sandboxed execution environments, and orchestration that enable agents to plan, act, and verify their work reliably at enterprise scale. We’re growing rapidly, winning Fortune 500 and enterprise customers including AWS, T-Mobile, and Prudential. Our $65 million Series C led by Insight Partners is accelerating that momentum.<br><br>Join us to help define how people and AI agents work together. We move with urgency, reason from first principles, and take ownership from idea to customer impact. You’ll shape the product, own consequential problems, and build systems that some of the world’s leading brands depend on every day.</p></div><h2 data-pm-slice=""1 3 []"">The Role</h2>
+<p data-pm-slice=""1 1 []"">Gradial is looking for a <strong>Staff Software Engineer</strong> to build and scale systems that power web and email experiences for enterprise customers. You'll solve complex challenges across web performance, email deliverability and distributed systems, improving the speed, reliability and scalability of our customers' digital operations.</p>
+<p>This is a hands-on IC role for an engineer with deep expertise in either web or email technologies. You'll own critical technical decisions, develop new platform capabilities and integrate with complex enterprise environments. You'll work closely with engineering and product to shape how enterprises manage and optimize digital experiences with AI.</p>
+<h2>What You’ll Own</h2>
+<ul>
+<li>Architect and build scalable systems that support web and email workflows at enterprise scale</li>
+<li>Design solutions that improve website performance, reliability and delivery across distributed and edge environments</li>
+<li>Develop capabilities supporting high-volume email operations, including authentication, routing and deliverability</li>
+<li>Build integrations with customer systems and enterprise technology platforms</li>
+<li>Identify and resolve performance bottlenecks across cloud, networking and distributed systems</li>
+<li>Drive technical architecture and develop new capabilities from 0→1, balancing scalability, reliability and customer impact</li>
+<li>Collaborate with engineering and product teams to translate complex requirements into effective technical solutions</li>
+<li>Lead through hands-on development, technical mentorship and ownership of production systems</li>
+</ul>
+<h2>What We Need</h2>
+<ul>
+<li>8+ years of software engineering experience building and operating large-scale systems</li>
+<li>Deep expertise in at least one area: web performance and delivery, or email systems and deliverability</li>
+<li>For web-focused engineers, strong knowledge of DNS, HTTP, NGINX, CDNs, caching, load balancing or edge computing</li>
+<li>For email-focused engineers, strong knowledge of SMTP, SPF, DKIM, DMARC, high-volume sending systems or deliverability optimization</li>
+<li>Strong understanding of cloud architecture, networking and distributed computing</li>
+<li>Proven ability to independently lead complex technical projects from design through deployment</li>
+<li>Experience building new systems from 0→1 and making pragmatic decisions in ambiguous environments</li>
+<li>Strong communication skills, technical judgment and ability to influence engineering direction across teams</li>
+</ul>
+<h2>Nice to Have</h2>
+<ul>
+<li>Experience building products or infrastructure involving AI/ML systems, LLMs or agentic workflows</li>
+<li>Experience in high-growth or early-stage startups where technical scope and priorities change quickly</li>
+<li>Experience at cloud providers, CDN platforms, email service providers or companies operating high-scale web or messaging systems</li>
+</ul>
+<p>The salary range for this position is<strong> $175,000 – $265,000 annually</strong>. Final compensation will be determined based on factors such as experience, skills, and qualifications.</p><div class=""content-conclusion""><h2><strong>What we offer</strong></h2>
+<ul>
+<li>Performance-based annual bonus</li>
+<li>Meaningful equity awards</li>
+<li>Medical, dental &amp; vision (fully covered for employees with 75% for dependents)</li>
+<li>Fertility &amp; family-planning support</li>
+<li>401k plan</li>
+<li>Unlimited PTO</li>
+<li>A beautiful Seattle office with a gym, sauna, and bike parking</li>
+<li>Free lunch three days a week in our HQ</li>
+<li>A front-row seat to building category-defining AI infrastructure</li>
+</ul>
+<h2><strong>You'll thrive here if you</strong></h2>
+<ul>
+<li>Learn quickly, actively seek out new challenges, and regularly reconsider “how it’s always been done.”</li>
+<li>Want to have real impact with zero bureaucracy.</li>
+<li>Have an innate drive for being 1% better than the day before, building towards greatness.</li>
+<li>Embrace AI as a core tool for problem-solving, innovation, and scale.</li>
+<li>Show customer-obsession (internal or external), high ownership/accountability, and bias for action.</li>
+<li>Communicate clearly, directly, with curiosity, and assuming good intentions.</li>
+<li>Thrive in fast-paced, hyper-growth environments where building better &gt; maintaining status quo.</li>
+</ul>
+<h2><strong>AI Literacy &amp; Interviewing Tools</strong></h2>
+<p>As an AI-first company, we prioritize AI literacy as a core competency in our hiring decisions. We’re excited by candidates who thoughtfully apply AI tools in their work, but during interviews we’re focused on<em> </em>you. This is your opportunity to show how you think, communicate, and solve problems. Over-reliance on AI-generated responses during the interview process (especially when it obscures your own voice) will result in disqualification. We want to understand your unique perspective and how you approach challenges, both with and without AI.</p>
+<p>Gradial is dedicated to creating an environment where diverse perspectives are valued and all team members can grow. We offer competitive compensation, equity, flexible work hours, comprehensive benefits, and a collaborative culture focused on learning and impact.</p></div>",https://job-boards.greenhouse.io/gradial/jobs/4519628009,,175000,265000,USD,yearly,false,false,30,published,2026-11-23,
+"Software Engineer, Ground Network (Starlink)",fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SOFTWARE ENGINEER, GROUND NETWORK (STARLINK)</strong></p>
+<p>As a Software Engineer on the Ground Network team, you will own software systems that enable capacity planning for the next generation of Starlink’s global ground infrastructure. This includes thousands of ground stations, points of presence, data centers, fiber, and associated hardware. You will build tools, models, and services that let us forecast demand, optimize deployments, quantify costs, and scale the network to serve tens of millions of users while maintaining reliability and cost efficiency.<br><br><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Design, build, and maintain highly reliable software for capacity planning, forecasting, and optimization of the Starlink Ground Network.</li>
+<li>Develop scalable data pipelines, and backend services that ingest telemetry, inventory, cost, and usage data to produce actionable capacity models and KPIs.</li>
+<li>Create simulation, optimization, and forecasting engines that predict future ground-network needs, identify bottlenecks, and recommend deployment strategies.</li>
+<li>Collaborate with network engineers, operators, software teams, and external partners to close the loop between planning models and real-world performance.</li>
+<li>Own the full software lifecycle: architecture, implementation, testing, deployment, monitoring, and rapid iteration in a fast-changing environment.</li>
+<li>Apply first-principles thinking to deep-dive into capacity, cost, and scaling problems; prototype solutions and quantify technical constraints.</li>
+</ul>
+<p><span data-teams=""true""><strong>BASIC QUALIFICATIONS:</strong><br></span></p>
+<ul>
+<li>Bachelor’s degree in computer science, engineering, math, physics, or a STEM discipline; OR 3+ years of professional software development experience in lieu of a degree (internship experience is applicable).</li>
+<li>1+ years of professional experience in software engineering, data engineering, or related fields.</li>
+<li>Development experience in an object-oriented or systems programming language (C++, Python, Go, Java, C#, or similar).</li>
+</ul>
+<p><span data-teams=""true""><strong>PREFERRED SKILLS AND EXPERIENCE:</strong><br></span></p>
+<ul>
+<li>Experience building capacity-planning, forecasting, or optimization systems (inventory, logistics, supply-chain, or network infrastructure).</li>
+<li>Strong backend experience with APIs, data pipelines, and in-stream processing of structured/semi-structured data (Kafka, Spark, Flink, or similar).</li>
+<li>Experience with relational and non-relational databases, data lakes, and ETL/ELT pipelines.</li>
+<li>Familiarity with Kubernetes, Docker, and production deployment/monitoring practices.</li>
+<li>Experience with data visualization and dashboarding tools (Grafana, Metabase, PowerBI, or similar).</li>
+<li>Knowledge of networking principles, OSI model, or large-scale infrastructure.</li>
+<li>Experience with numerical optimization, graph algorithms, simulation, or predictive modeling.</li>
+<li>Ability to take initiative, work in ambiguous/dynamic environments, and deliver end-to-end solutions.</li>
+<li>Excellent communication and cross-functional collaboration skills.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 1: $125,000.00 - $165,000.00<br>Level 2: $145,000.00 - $200,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002,,125000,200000,USD,yearly,false,false,30,published,2026-11-23,
+Senior AI Infrastructure Engineer,fulltime,Anduril Industries,,,onsite,"Boston, Massachusetts, United States; Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",,"<div class=""content-intro""><p>Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.</p></div><p><strong><span data-contrast=""none""><span data-ccp-parastyle=""heading 3"">ABOUT THE TEAM</span></span></strong><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;335559738&quot;:281,&quot;335559739&quot;:281}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">The Air Dominance &amp; Strike team at Anduril develops aerial and multi-domain robotic systems. The team&nbsp;is responsible for&nbsp;taking products like Fury (unmanned fighter jet) and Barracuda (air-breathing cruise missile) from concept to product. The team also develops Lattice for Mission Autonomy, Anduril’s premier software platform that enables masses of Fury, Barracuda, and other first and&nbsp;third party&nbsp;robots to collaborate across various missions. We work in close coordination with specialist teams like Perception, Motion Planning, Hardware, and Test Engineering to solve some of the hardest problems facing our customers. We are looking for software engineers and roboticists excited about creating a powerful autonomy software stack that includes computer vision, motion planning, SLAM, controls, estimation, and secure communications.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""none""><span data-ccp-parastyle=""heading 3"">ABOUT THE JOB</span></span></strong><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;335559738&quot;:281,&quot;335559739&quot;:281}"">&nbsp;</span></p>
+<p>We are looking for a Senior AI Infrastructure Engineer to build, scale, and optimize the end-to-end machine learning platform that powers Anduril’s autonomous systems.</p>
+<p>In this role, you will own critical components of our ML platform and MLOps tooling. You will build and operate the infrastructure required to train, evaluate, host, and serve complex AI models (including LLMs, computer vision, and RL agents) across cloud environments and air-gapped, edge-deployed networks. Working closely with AI Research Scientists and Platform Engineers, you will eliminate friction in model development, optimize hardware utilization, and ensure robust delivery of models into safety-critical operational environments.</p>
+<p><strong><span data-contrast=""none""><span data-ccp-parastyle=""heading 3"">WHAT YOU’LL DO</span></span></strong><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;335559738&quot;:281,&quot;335559739&quot;:281}"">&nbsp;</span></p>
+<ul>
+<li class=""text-start "">Build, optimize, and maintain scalable training, orchestration, and experimentation infrastructure to accelerate state-of-the-art model development.</li>
+<li class=""text-start "">Identify and resolve bottlenecks in the ML lifecycle by developing tooling for experiment tracking, automated profiling, and hyperparameter tuning.</li>
+<li class=""text-start "">Implement and scale robust data pipelines (ETL) to process multi-modal data (video feeds, radar, flight telemetry, and simulation logs) captured from physical assets and test sites.</li>
+<li class=""text-start "">Deploy high-throughput, low-latency model serving frameworks optimized for both cloud environments and resource-constrained, air-gapped tactical edge hardware.</li>
+<li class=""text-start "">Develop robust CI/CD pipelines for ML models, including automated regression testing, validation benchmarks, and safe rollout/rollback strategies.</li>
+<li class=""text-start "">Implement pipelines for model evaluation, validation, and reinforcement learning alignment loops (RLHF/DPO) to ensure predictability and safety in mission-critical deployments.</li>
+<li class=""text-start "">Partner with AI Researchers and Computer Vision engineers to translate modeling requirements into scalable, reusable infrastructure.</li>
+<li class=""text-start "">Mentor peers, conduct thorough design and code reviews, and champion engineering best practices across the team.</li>
+</ul>
+<p><strong><span data-contrast=""none""><span data-ccp-parastyle=""heading 3"">REQUIRED QUALIFICATIONS</span></span></strong><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;335559738&quot;:281,&quot;335559739&quot;:281}"">&nbsp;</span></p>
+<ul>
+<li class=""text-start "">5+ years of software engineering experience with demonstrated success in building and operating production-scale machine learning infrastructure or distributed systems.</li>
+<li class=""text-start "">Proficiency in Python, Go, or C++, with a strong grasp of software engineering fundamentals, systems design, and concurrent programming.</li>
+<li class=""text-start "">Hands-on experience with container orchestration (Docker, Kubernetes) and distributed training frameworks (e.g., PyTorch Distributed, Ray, Slurm, or Megatron-LM).</li>
+<li class=""text-start "">Experience building and maintaining distributed data pipelines handling large-scale unstructured or multi-modal datasets.</li>
+<li class=""text-start "">Track record of owning projects end-to-end—from technical design to production deployment and operational monitoring.</li>
+<li class=""text-start "">Eligible to obtain and maintain an active U.S. Top Secret security clearance.</li>
+</ul>
+<p><strong><span data-contrast=""none""><span data-ccp-parastyle=""heading 3"">PREFERRED QUALIFICATIONS</span></span></strong><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;134245418&quot;:true,&quot;134245529&quot;:true,&quot;335559738&quot;:281,&quot;335559739&quot;:281}"">&nbsp;</span></p>
+<ul>
+<li class=""text-start "">Experience deploying ML infrastructure, model serving, or artifacts in secure, air-gapped, or regulated environments (e.g., IL5/IL6, GovCloud).</li>
+<li class=""text-start "">Hands-on experience profiling GPU/accelerator workloads, resolving hardware/network bottlenecks, and optimizing compute utilization.</li>
+<li class=""text-start "">Experience supporting workloads for Large Language Models, Generative AI, or Reinforcement Learning (RL) pipelines.</li>
+<li class=""text-start "">Experience with multi-tenant cluster management, including fair scheduling, GPU slicing, and quota enforcement.</li>
+<li class=""text-start "">Familiarity with production ML observability frameworks, including data drift detection and automated evaluation pipelines.</li>
+</ul>
+<p><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559685&quot;:720,&quot;335559738&quot;:0,&quot;335559739&quot;:0}"">&nbsp;</span></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">US Salary Range</div><div class=""pay-range""><span>$220,000</span><span class=""divider"">&mdash;</span><span>$292,000 USD</span></div></div></div><div class=""content-conclusion""><p><span data-contrast=""auto"">The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including:</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">&nbsp;</span></p>
+<p>&nbsp;</p>
+<h3 class=""detailElios""><strong>Benefits</strong></h3>
+<p><span data-contrast=""auto"">At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you’re supported in health, recovery, and whatever comes next.&nbsp;</span><em><span data-contrast=""auto"">For more information, <a href=""https://www.anduril.com/careers"">Explore Our Benefits</a>.</span></em></p>
+<p>&nbsp;</p>
+<div class=""RichText column1"">
+<h3 class=""detailElios""><strong>Protecting Yourself from Recruitment Scams</strong></h3>
+<p class=""detailElios"">Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information.</p>
+</div>
+<div class=""RichText column2"">
+<p class=""detailElios"">To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind:</p>
+<ul>
+<li>
+<p class=""detailElios""><strong>No Financial Requests:&nbsp;</strong>Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates.</p>
+</li>
+<li><strong>Please always verify communications:</strong>
+<ul>
+<li>Direct from Anduril: If you receive an email from one of our recruiters, it will <em>only</em> come from an <code>@anduril.com</code> address.</li>
+<li>Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to <a href=""mailto:contact@anduril.com"">contact@anduril.com</a>.&nbsp;</li>
+</ul>
+</li>
+<li>
+<p class=""detailElios""><strong>Exercise Caution with Unsolicited Outreach:</strong>&nbsp;If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links.</p>
+</li>
+<li>
+<p class=""detailElios""><strong>What to Do If You Suspect Fraud:</strong>&nbsp;Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to&nbsp;<a href=""mailto:contact@anduril.com"">contact@anduril.com</a>. Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts.</p>
+</li>
+</ul>
+</div>
+<h3>&nbsp;</h3>
+<h3><strong>Data Privacy</strong></h3>
+<p><span data-contrast=""auto"">To view Anduril's candidate data privacy policy, please visit </span><span data-contrast=""none""><span data-ccp-charstyle=""Hyperlink""><a href=""https://anduril.com/applicant-privacy-notice/"">https://anduril.com/applicant-privacy-notice/</a></span></span><span data-contrast=""auto"">.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">&nbsp;</span></p>
+<p>&nbsp;</p>
+<p><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security.</span></p></div>",https://boards.greenhouse.io/andurilindustries/jobs/5123976007?gh_jid=5123976007,,220000,292000,USD,yearly,false,false,30,published,2026-11-23,
+"Sr Director, UX Design",fulltime,Qualtrics,,,onsite,"Seattle, Washington,  United States",,"<p>At Qualtrics, we create software the world’s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform—we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for convention—but most of all it requires close-knit, high-functioning teams with an unwavering dedication to serving our customers.</p>
+<p>When you join one of our teams, you’ll be part of a nimble group that’s empowered to set aggressive goals and move fast to achieve them. Strategic risks are encouraged and complex problems are solved together, by passing the mic and iterating until the best solution comes to light. You won’t have to look to find growth opportunities—ready or not, they’ll find you. From retail to government to healthcare, we’re on a mission to bring humanity, connection, and empathy back to business. Join over 5,000 people across the globe who think that’s work worth doing.&nbsp;</p>
+<h3 style=""text-align: center;""><strong>Senior Director, User Experience &amp; Design</strong></h3>
+<h3><strong>Why We Have This Role</strong></h3>
+<p>We are seeking a visionary Senior Director of User Experience based in Seattle to shape the future of customer interactions across our entire product ecosystem. This role is pivotal in defining and implementing an overarching UX strategy that aligns with our business goals and enhances our competitive edge. As a leader in our organization, you’ll drive cross-functional collaboration, foster a customer-first mindset, and build products that resonate with users. Reporting directly to our Head of UX, you’ll be at the forefront of UX innovation, ensuring that our products are not only functional but also delightful to use.</p>
+<h3><strong>How You’ll Find Success</strong></h3>
+<p>Success in this role will mean achieving excellence across several critical areas:</p>
+<ul>
+<li><strong>Strategic Leadership</strong>: Define and implement a compelling UX vision that aligns with our product and business goals, inspiring stakeholders to prioritize user-centric design.</li>
+<li><strong>Team Leadership &amp; Development</strong>: Build, mentor, and manage a high-performing UX team, fostering a collaborative environment that drives exceptional results.</li>
+<li><strong>Customer-Centric Design</strong>: Champion a user-first mentality and partner closely with product and engineering teams to integrate UX best practices into every stage of the product lifecycle.</li>
+<li><strong>Cross-Functional Collaboration</strong>: Collaborate with leaders in product management, engineering, marketing, and sales to create a cohesive approach to product design and customer experience.</li>
+<li><strong>Research &amp; Insights</strong>: Leverage user research, usability studies, and analytics to continually refine and enhance user experience, driving data-driven design improvements.</li>
+<li><strong>Innovation</strong>: Stay abreast of UX trends, tools, and technologies, driving innovation in design practices to maintain our competitive advantage.</li>
+<li><strong>Operational Excellence</strong>: Manage UX budgets and resources effectively, developing processes and methodologies to optimize design execution.</li>
+<li><strong>Executive Reporting</strong>: Provide regular updates to the C-suite on UX performance metrics, customer feedback, and the impact of UX on business KPIs such as user adoption, satisfaction, and retention.</li>
+</ul>
+<h3><strong>How You’ll Grow</strong></h3>
+<p>This role offers opportunities for personal and professional growth through:</p>
+<ul>
+<li>Expanding strategic thinking and leadership capabilities in a fast-paced environment.</li>
+<li>Leading a dynamic team and shaping their development.</li>
+<li>Engaging with cutting-edge UX trends and AI first tooling that will continuously enhance your expertise and modernize your team.</li>
+<li>Collaborating with multiple functionalities, thus broadening your understanding of business operations.</li>
+</ul>
+<h3><strong>Things You’ll Do</strong></h3>
+<ul>
+<li>Define and communicate a clear UX vision and strategy for our Understand intelligence system teams.</li>
+<li>Mentor and support your UX team in developing their skills and careers.</li>
+<li>Analyze user research to inform design decisions.</li>
+<li>Facilitate collaboration across departments to ensure consistency and quality in user experiences.</li>
+<li>Monitor and report on UX performance metrics to inform stakeholders about progress and areas for improvement.</li>
+</ul>
+<h3><strong>What We’re Looking For On Your Resume</strong></h3>
+<ul>
+<li>A minimum of 15+ years in user experience, product design, or a related field, with at least 5 years in a senior leadership role within a B2B software company.</li>
+<li>Demonstrated success leading UX efforts at scale for enterprise-level software products.</li>
+<li>Expertise in modern UX design principles, usability testing, and design thinking methodologies.</li>
+<li>Leading and designing for complex BI platforms, with expertise in AI first text analytics, natural language processing and agentic frameworks is strongly preferred.&nbsp;</li>
+<li>Proven ability to lead and inspire cross-functional teams, with strong interpersonal and collaboration skills.</li>
+<li>Excellent communication and presentation skills, with a talent for conveying complex design strategies to diverse audiences.</li>
+<li>Hands-on experience with today’s UX/UI design tools including Figma, Cursor and Claude Code as well as JIRA.</li>
+<li>Bachelor’s or Master’s degree in Human-Computer Interaction (HCI), Design, or a related field is preferred.</li>
+</ul>
+<h3><strong>What You Should Know About This Team</strong></h3>
+<p>Our UX team is passionate about creating exceptional user experiences that meet our users' needs and drive business success. We prioritize collaboration and innovation, believing that the best solutions come from diverse perspectives. Our work environment fosters creativity, encourages risk-taking, and promotes continuous learning, making it an exciting place for those who want to leave a mark on UX within our product ecosystem.</p>
+<h3><strong>Our Team's Favorite Perks and Benefits&nbsp;</strong></h3>
+<ul>
+<li>We take pride in our offices design aiming at cultivating creativity from our rooftop views to open and collaborative work spaces</li>
+<li>On top of the standard benefits package (medical, dental, vision, life insurance, etc) we provide snacks, drinks, and free lunches in our office</li>
+<li>We believe in sharing Qualtrics success which is part of the compensation for all employees</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>The Qualtrics Hybrid Work Model: </strong>Our hybrid work model is elegantly simple: we all gather in the office three days a week; Mondays and Thursdays, plus one day selected by your organizational leader. These purposeful in-person days in thoughtfully designed offices help us do our best work and harness the power of collaboration and innovation. For the rest of the week, work where you want, owning the integration of work and life. #hybrid</p>
+<p>Qualtrics is an equal opportunity employer meaning that all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other protected characteristic.</p>
+<p>​​​​​​​Applicants in the United States of America have rights under Federal Employment Laws:<a href=""https://www.dol.gov/agencies/whd/posters/fmla"">Family &amp; Medical Leave Act</a>,<a href=""https://www.eeoc.gov/poster"">Equal Opportunity Employment</a>,<a href=""https://www.dol.gov/agencies/whd/posters/employee-polygraph-protection-act"">Employee Polygraph Protection Act</a></p>
+<p>Qualtrics is committed to the inclusion of all qualified individuals. As part of this commitment, Qualtrics will ensure that persons with disabilities are provided with reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please let your Qualtrics contact/recruiter know.</p>
+<p>Not finding a role that’s the right fit for now? Qualtrics Insiders is the one-stop shop for all things Qualtrics Life. Sign up for exclusive access to content created with you in mind and get the scoop on what we have going on at Qualtrics - upcoming events, behind the scenes stories from the team, interview tips, hot jobs, and more. No spam - we promise! You'll hear from us two times a month max with fresh, totally tailored info - so be sure to stay connected as you explore your best role and company fit.</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><em>For full-time positions</em>, this pay range is for base per year; however, base pay offered within this range may vary depending on location, job-related knowledge, education, skills, and experience. A sign-on bonus and restricted stock units may be included in an employment offer. Full-time employees are eligible for medical, dental, vision, life and disability, 401(k) with match, paid time off, a wellness reimbursement, and mental health benefits. For a detailed look at our benefits, visit&nbsp;<a href=""https://www.qualtrics.com/careers/us/en/us-benefits"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://www.qualtrics.com/careers/us/en/us-benefits&amp;source=gmail&amp;ust=1755200530444000&amp;usg=AOvVaw1522Gxx7Bd4fPUPsJHFTHD"">Qualtrics US Benefits</a>.</p></div><div class=""title"">Washington State Base Annual Pay Transparency Range</div><div class=""pay-range""><span>$264,500</span><span class=""divider"">&mdash;</span><span>$321,000 USD</span></div></div></div>",https://www.qualtrics.com/careers/us/en/job/8403198?gh_jid=8403198,,264500,321000,USD,yearly,false,false,30,published,2026-11-23,
+"Software Engineer, Data Warehouse Analytics",fulltime,Stripe,,,onsite,"Seattle, WA",,"<h2><strong>Who we are</strong></h2>
+<h3><strong>About Stripe&nbsp;</strong></h3>
+<p>Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.</p>
+<h2><strong>What you’ll do</strong></h2>
+<h3><strong>Responsibilities</strong></h3>
+<ul>
+<li>Design, build, and maintain APIs, services, and systems across the company’s engineering teams using some or all of Python, Java, and Go programming languages.</li>
+<li>Build software infrastructure, which includes development, tests and deployment.</li>
+<li>Design and develop software systems, using scientific analysis and mathematical models to predict and measure outcome and consequences of design.</li>
+<li>Debug production issues across services and multiple levels of the stack.</li>
+<li>Analyze user needs and software requirements to determine the feasibility of design within time and cost constraints.</li>
+<li>Work with engineers across the company to build new features at large-scale.</li>
+<li>Build new systems to securely store sensitive data, improve engineering standards, tooling, and processes.</li>
+</ul>
+<h2><strong>Who you are</strong></h2>
+<h3><strong>Minimum requirements</strong></h3>
+<p>Must have a Bachelor's degree or foreign equivalent in Computer Science, or a related field, plus four (4) years of related experience in Software Development.</p>
+<p>Must also have four (4) years of experience in each of the following:</p>
+<ul>
+<li>Working with Python, Java, or Go programming languages;</li>
+<li>Implementing industry standard design patterns;</li>
+<li>SQL and related query languages to perform data analysis;</li>
+<li>Testing and shipping production infrastructure code; and</li>
+<li>Working with modern cloud environments, including AWS, Azure or GCP.</li>
+</ul>
+<p>Must also have two (2) years of experience in each of the following:</p>
+<ul>
+<li>Developing, testing, and delivering scalable software systems;</li>
+<li>Designing and developing distributed systems with high availability, fault tolerance, and scalability;</li>
+<li>Designing and implementing APIs for scalable applications; and</li>
+<li>Object-oriented analysis and design.</li>
+</ul>
+<p>Salary: $174,595 - $235,200/yr.</p>
+<p>This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary.</p>
+<p>40 hrs/week</p>
+<p>50% Telecommuting permitted.</p>
+<p>Multiple positions available.</p>
+<p>Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. <strong>WA104</strong></p>
+<h3><strong>#LI-DNI</strong></h3>",https://stripe.com/jobs/search?gh_jid=8411927,,174595,235200,USD,yearly,false,false,30,published,2026-11-23,
+"Principal Software Engineer, Harness Engineering",fulltime,Snowflake,,,hybrid,US-WA-Bellevue,,"<p style=""min-height:1.5em"">At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.</p><h1>About the team</h1><p style=""min-height:1.5em"">Engineering Systems is the team redefining how Snowflake builds. We develop AI-powered tools, platforms, and workflows that accelerate delivery, strengthen reliability, and drive deeper developer satisfaction. Now, we’re unlocking the next frontier, bringing AI transformation to boost productivity, elevate the developer experience, and set a new standard for engineering efficiency across Snowflake.</p><h1>What you will do</h1><p style=""min-height:1.5em""><strong>Global Context &amp; Memory:</strong> Give agents the context they need to operate independently &amp; efficiently at every step of the product lifecycle. Enable long horizon tasks via a tiered memory system.</p><p style=""min-height:1.5em""><strong>Next-Gen AI Tooling &amp; Ecosystem:</strong> Scale the core components of our AI developer toolkit, including experimental frameworks, the MCP ecosystem, and seamless skill distribution through our internal plugin marketplace.</p><p style=""min-height:1.5em""><strong>Model Enablement &amp; Smart Routing:</strong> Onboard cutting-edge models and intelligent routing solutions that optimize for performance, quality, and efficiency.</p><p style=""min-height:1.5em""><strong>Rigorous Evaluation &amp; Verification:</strong> Design and execute evaluation pipelines to assess model cost-efficiency, ensure strict reliability standards, and continually protect developer productivity.</p><p style=""min-height:1.5em""><strong>Cost Optimization &amp; Scale:</strong> Partner directly with cross-functional leaders on cost-curve bending initiatives, bringing transparency and efficiency to massive-scale AI infrastructure.</p><h1>Our ideal candidate</h1><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">12+ years of industry experience building developer infrastructure, tools, test frameworks or CI systems for large, complex codebases.</p></li><li><p style=""min-height:1.5em"">Hands on experience with building and scaling AI solutions. Experience with building fully self-driving codebases is a plus.</p></li><li><p style=""min-height:1.5em"">A data-driven approach to quality: experience analyzing incidents and defect data to identify quality escapes and systemic themes, and driving practice changes that reduce them.</p></li><li><p style=""min-height:1.5em"">Strong passion for making developers highly productive, and for building platforms that let many teams move faster while keeping systems maintainable and safe.</p></li><li><p style=""min-height:1.5em"">A strategic mindset and a strong sense of what to prioritize for maximum impact; comfort leading through ambiguity and influencing without authority across a large engineering organization.</p></li><li><p style=""min-height:1.5em"">Excellent problem-solving skills and strong CS fundamentals, including data structures, algorithms, and distributed systems.</p></li><li><p style=""min-height:1.5em"">Ability to work in a team environment, collaborate well, and mentor engineers at all levels.</p></li><li><p style=""min-height:1.5em"">Excellent interpersonal, written, and oral English communication skills.</p></li></ul><p style=""min-height:1.5em"">Snowflake is growing fast, and we’re scaling our team to help enable and accelerate our growth. We are looking for people who share our values, challenge ordinary thinking, and push the pace of innovation while building a future for themselves and Snowflake.</p><p style=""min-height:1.5em"">How do you want to make your impact?</p><p style=""min-height:1.5em"">For jobs located in the United States, please visit the job posting on the Snowflake Careers Site for salary and benefits information: <a target=""_blank"" rel=""noopener noreferrer nofollow"" href=""http://careers.snowflake.com"">careers.snowflake.com</a></p>",https://jobs.ashbyhq.com/snowflake/1f8252af-5383-44ad-ae97-4c555bc48adc,,264000,379500,USD,yearly,false,false,30,published,2026-11-23,
+Staff Software Engineer,fulltime,Okta,,,onsite,"Bellevue, WA, United States",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">This role supports Okta's U.S. federal environments and requires U.S. federal eligibility, including U.S. citizenship.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>The Team</strong></span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Okta Workflows is a no-code automation platform that lets IT and security teams automate identity processes at scale: onboarding and offboarding, access requests, event-driven responses to security signals, and integrations across hundreds of SaaS applications. Every one of those automations ultimately runs on a single execution engine, and that is where this team lives.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>The Opportunity</strong></span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">The Engine Kernel team owns the runtime that executes every Okta Workflow. Our engine treats a workflow the way an operating system treats a process: it schedules, pauses, resumes, and coordinates executions across a high-throughput, multi-region distributed system. The engine is written in Rust and runs on Kubernetes.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">We are accountable for the reliability, scale, performance, and cost of the core workflow lifecycle, and we hold a very high bar for availability because our customers' identity automation depends on it.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Some of the problems you would work on:</span></p>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>Durable execution:</strong> evolving how the engine persists and recovers workflow state so long-running automations are resilient by design.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>Smarter scheduling:</strong> reducing the cost of durability so the engine can checkpoint work cheaply and keep latency low and predictable.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>Resilience under load:</strong> building adaptive throttling and backpressure directly into the runtime.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>Efficiency at scale:</strong> cutting I/O, compute, and infrastructure cost as workflow volume grows, without giving up performance.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>Operational excellence:</strong> improving observability, tooling, and automation so we find and fix issues before customers notice.</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>AI Assisted Engineering</strong></span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">We actively use AI coding assistants (such as Claude, GitHub Copilot, and Gemini) to move faster across the development lifecycle: prototyping, refactoring, generating tests, and documenting complex systems. We are looking for an engineer who uses these tools well and has the judgment to review, debug, and harden AI-generated code before it reaches a system that runs our customers' identity automation.</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>What you’ll be doing&nbsp;</strong></span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">As a Staff Software Engineer on the Engine Kernel team, you will:</span></p>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Own large engine projects end to end, from design and spikes through implementation, rollout, monitoring, and alerting, and deliver them on time with a high bar for quality.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Design components of a high-throughput distributed runtime independently, bring them through design review, and make sound trade-offs between latency, durability, cost, and complexity.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Use proofs of concept, benchmarks, and production observability tools to make data-driven decisions about engine behavior and performance.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Participate in the team's Guardian and vulnerability triage rotations: independently troubleshoot production incidents, identify root causes, and drive remediation.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Drive operational improvement projects, such as reducing alert noise, closing monitoring gaps, and hardening the infrastructure the engine runs on.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Identify tech debt in a mature, evolving codebase, explain its impact on team velocity, and lead the work to pay it down.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Partner with adjacent Workflows teams (API, routing, data layer, connectors, infrastructure, SRE) and with Product to shape requirements for reliability, performance, and resilience.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Help customers have a great experience by working with Support, Customer Success, and the field on escalations that reach the engine.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Raise the bar for the team through thoughtful code reviews, mentoring, and sharing knowledge widely.</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>What you’ll bring to the role</strong></span></p>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">U.S. citizenship and the ability to meet U.S. federal eligibility requirements for this role.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">6+ years of professional software engineering experience building and operating backend or distributed systems in production.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Strong proficiency in <strong>Rust</strong>, or deep experience in another systems language (C++) and a clear interest in becoming productive in Rust quickly.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Solid understanding of asynchronous and concurrent programming: event loops, async runtimes (for example, Tokio), thread pools, and the performance trade-offs between I/O-bound and CPU-bound work.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Hands-on experience with distributed systems building blocks such as message brokers (RabbitMQ, Kafka, or similar), in-memory data stores (Redis, or similar), and object storage, including failure modes like duplicate delivery, races, lock contention, and head-of-line blocking.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Experience running services on <strong>Kubernetes</strong> in a major cloud provider (AWS and/or GCP), with Docker and Linux and networking fundamentals.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">A track record of owning production systems: designing for observability, writing meaningful alerts, participating in on-call, and leading incident root cause analysis.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Comfort jumping into large, unfamiliar codebases and quickly becoming productive.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Clear written and verbal communication: you share status, surface risks early, and can explain a design to both engineers and non-engineers.</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><strong>And extra credit if you have experience in any of the following!&nbsp;</strong></span></p>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Experience building workflow engines, job schedulers, actor systems, or durable execution platforms (for example, Temporal, Cadence, or similar).</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Experience with event sourcing, shared logs, optimistic concurrency control, or other techniques for building recoverable stateful systems.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Experience with cost optimization or multi-cloud deployments.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Familiarity with OpenTelemetry, Splunk, or other observability tooling at scale, and with defining and operating SLIs and SLOs.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Experience with Node.js / TypeScript services, or with migrating legacy systems to Rust.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Experience working on systems subject to FedRAMP or other regulated compliance environments.</span></li>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Contributions to open source, conference talks, or technical writing.</span></li>
+</ul>
+<div><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Must attend in-person onboarding the first week of employment in San Francisco, CA.<br><br></span></div>
+<ul>
+<li style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;""><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">Must go to office 2 days a week</span></li>
+</ul>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">#P24514_3612823</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">#LI-KR3</span></p>
+<p><span style=""font-family: helvetica, arial, sans-serif; font-size: 10pt;"">#LI-Hybrid</span></p>
+<p>&nbsp;</p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit:<a href=""https://rewards.okta.com/us""> https://rewards.okta.com/us</a>.&nbsp;&nbsp;&nbsp;</p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$180,000</span><span class=""divider"">&mdash;</span><span>$247,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871,,180000,247000,USD,yearly,false,false,30,published,2026-11-18,
+"Staff Product Manager, AI",fulltime,Robinhood,,,onsite,"Bellevue, WA; Menlo Park, CA",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p>We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.</p>
+<p>Our AI team builds the models, agents, and platforms behind Robinhood's products and the tools our employees use every day. We work in small groups where product, engineering, and research sit together and ship in weeks, not quarters. We partner closely with design, data science, legal, and compliance, because financial products need to be useful and safe. We value clear writing, direct feedback, and decisions backed by data. It's an exciting time to join us!</p>
+<p>As a Staff Product Manager, AI, you will set the product direction for an internal platform that drives measurable business impact. You will start with two of three focus areas: the developer lifecycle, personalization, and agent products. This is not a traditional product line PM role. You will build the platforms that make Robinhood's engineers faster and power what our customers experience. You will decide which problems are worth solving, write clear specs, and define how we know a model or agent is working, including quality, speed, cost, and safety. You will work every day with engineers, researchers, designers, and data scientists to turn early prototypes into products that people trust. As the area grows, you will coach other product managers and help lead a senior product manager, with room to expand your scope over time. We can't wait to see what you build!</p>
+<p><strong>This role is based in our Menlo Park, CA and Seattle, WA offices, with in-person attendance expected at least 3 days per week.</strong></p>
+<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.&nbsp;</p>
+<h2><strong>What you’ll do</strong></h2>
+<ul>
+<li>Own the vision, strategy, and roadmap for an internal platform that improves developer productivity, and explain the plan clearly to senior leaders in writing and in person</li>
+<li>Tie platform work to business results by defining the metrics that show how developer and platform improvements drive outcomes for Robinhood and its customers</li>
+<li>Turn open-ended problems into specs with goals, success metrics, and launch criteria</li>
+<li>Define how AI features and agents are evaluated, including accuracy, response time, cost per request, and safety, and work with engineers and researchers to improve each one</li>
+<li>Influence engineering teams across the company, and build a strong developer community that adopts and contributes to the platform</li>
+<li>Ship in small steps with engineering, design, and data science, and learn from how people use each release</li>
+<li>Partner with legal, compliance, and security so AI features meet financial regulations and Robinhood's standards</li>
+<li>Track product metrics and run experiments, then use the results to decide what to build, change, or stop</li>
+<li>Mentor other product managers, and as the area grows, help hire and lead a senior product manager</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<ul>
+<li>8+ years of product management experience, including prior experience as a platform product manager setting the vision and roadmap for internal platforms that improve developer productivity</li>
+<li>3+ years shipping AI or machine learning products, such as features built on large language models, agents, personalization, recommendations, or ML platforms</li>
+<li>A track record of taking a product from idea to launch and growing its use, with results you can describe in numbers</li>
+<li>Experience influencing teams across the company without direct authority, to drive adoption and business impact</li>
+<li>Working knowledge of how large language models are built, evaluated, and deployed, and the ability to discuss tradeoffs with engineers and researchers</li>
+<li>Strong written communication, including explaining technical choices to people outside engineering</li>
+<li>Comfort with data, including SQL or a similar tool, product metrics, experiment design, and metric definition</li>
+<li>The ability and interest to grow into managing a senior product manager</li>
+<li>Bachelor's degree or equivalent practical experience</li>
+</ul>
+<p><strong>Nice to have:</strong></p>
+<ul>
+<li>Experience in fintech, brokerage, payments, or another regulated industry</li>
+<li>Experience building AI agents or internal AI platforms</li>
+</ul>
+<h2><strong>What we offer</strong></h2>
+<ul>
+<li>Challenging, high-impact work to grow your career</li>
+<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>
+<li>Top Tier benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>
+<li>Access to the Robinhood Employee Fund that gives eligible US employees the opportunity to invest in a private employee fund that provides exposure to Robinhood Ventures funds.</li>
+<li>Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not.&nbsp;</li>
+<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more</li>
+<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>
+<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>
+<li>Exceptional office experience with catered meals, events, and comfortable workspaces.&nbsp;</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$191,000</span><span class=""divider"">&mdash;</span><span>$225,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$168,000</span><span class=""divider"">&mdash;</span><span>$198,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$150,000</span><span class=""divider"">&mdash;</span><span>$176,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579,,150000,225000,USD,yearly,false,false,30,published,2026-11-17,
