@@ -1,0 +1,3462 @@
+{
+ "seattletechjobs.com": [
+  {
+   "id": "gh:spacex:8962799002",
+   "title": "Sr. Software Engineer, Low Latency Computing (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962799002?gh_jid=8962799002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8962786002",
+   "title": "Sr. Software Engineer, High Performance Computing (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962786002?gh_jid=8962786002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:stripe:8417797",
+   "title": "Staff Software Engineer, Batch Compute",
+   "company": "Stripe",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8417797",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:doordashusa:8417670",
+   "title": "Principal Engineer AI/ML Platform",
+   "company": "DoorDash USA",
+   "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8417670",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:brex:8962370002",
+   "title": "Embedded Implementation Consultant",
+   "company": "Brex",
+   "apply_url": "https://www.brex.com/careers/8962370002?gh_jid=8962370002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:okta:8415766",
+   "title": "Senior Software Engineer, Actions  (Auth0)",
+   "company": "Okta",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8415766?gh_jid=8415766",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:openai:e1823ba3-a94c-410f-b064-217a1d71c866",
+   "title": "Software Engineer, Space Foundations \u2014 Real-Time Systems",
+   "company": "OpenAI",
+   "apply_url": "https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:openai:f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
+   "title": "Software Engineer, Space Foundations \u2014 Search & Databases",
+   "company": "OpenAI",
+   "apply_url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:nscaleoperationsukltd:5047137101",
+   "title": "Supply Chain Analyst, AI Sourcing",
+   "company": "Nscale",
+   "apply_url": "https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/5047137101",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:expeditors:744000163537049",
+   "title": "Contracts Manager, Third-Party Software & Systems Sourcing (3PSS)",
+   "company": "Expeditors",
+   "apply_url": "https://jobs.smartrecruiters.com/Expeditors/744000163537049-contracts-manager-third-party-software-systems-sourcing-3pss-",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:stripe:8414532",
+   "title": "Infrastructure Engineer, Workflow Engine",
+   "company": "Stripe",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8414532",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:bff2ec4318fa",
+   "title": "Software Development Engineer III",
+   "company": "Blue Origin",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325366158__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f0178076f04f",
+   "title": "Confluent - Senior Software Engineer - Cloud Compute Platform",
+   "company": "IBM",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324891185__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26091",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:4771064c330c",
+   "title": "Additive Machine Programmer I (Early Career)",
+   "company": "Blue Origin",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325376821__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:fe94058ddca0",
+   "title": "Confluent - Staff Software Engineer - Stream Processing & Analytics",
+   "company": "IBM",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324892883__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26091",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:3ad62bf7fcda",
+   "title": "Confluent - Staff Software Engineer - Control Plane Core Infrastructure",
+   "company": "JobAdX",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3323139918__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26091",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:2b43cda9aca4",
+   "title": "Senior Salesforce Agentforce Developer",
+   "company": "2T Consulting",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3249093664__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125",
+   "published": "2026-11-06",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:40a1d7647163",
+   "title": "Java Full Stack Developer",
+   "company": "PB consulting",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3190551837__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125",
+   "published": "2026-10-22",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "newyorktechjobs.com": [
+  {
+   "id": "ab:sailorhealth:4eaccdbc-ff5f-426d-bb5a-a4a9c4d78b62",
+   "title": "Founding Designer",
+   "company": "Sailor Health",
+   "apply_url": "https://jobs.ashbyhq.com/sailorhealth/4eaccdbc-ff5f-426d-bb5a-a4a9c4d78b62",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cityofnewyork:3743990017103626",
+   "title": "Lead Data Scientist, Justice Processes",
+   "company": "City of New York",
+   "apply_url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103626-lead-data-scientist-justice-processes",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:kalshi:6effc9f0-068c-4cea-a255-35fcb801b10c",
+   "title": "Security Engineer",
+   "company": "Kalshi",
+   "apply_url": "https://jobs.ashbyhq.com/kalshi/6effc9f0-068c-4cea-a255-35fcb801b10c",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:mongodb:7870848",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7870848",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8355577",
+   "title": "Software Engineer, Web, Government Products",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:fanaticsfbg:4524233009",
+   "title": "Senior Creative Technologist, AI",
+   "company": "Fanatics Betting & Gaming",
+   "apply_url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4524233009",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:duolingo:8962924002",
+   "title": "Principal AI Research Engineer",
+   "company": "Duolingo",
+   "apply_url": "https://careers.duolingo.com/jobs/8962924002?gh_jid=8962924002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:nbcuniversal3:744000163756299",
+   "title": "Director, Global Benefits - Platform & Experience, Leave & Disability Delivery",
+   "company": "NBCUniversal",
+   "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163756299-director-global-benefits-platform-experience-leave-disability-delivery",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:nbcuniversal3:744000163754319",
+   "title": "Director, Global Benefits - Platform & Experience, Product Experience",
+   "company": "NBCUniversal",
+   "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163754319-director-global-benefits-platform-experience-product-experience",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:morganmorganjobsapplynow:6271379004",
+   "title": "Senior Graphic Designer",
+   "company": "Morgan & Morgan, P.A.",
+   "apply_url": "https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6271379004",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:brex:8958834002",
+   "title": "Embedded Implementation Consultant",
+   "company": "Brex",
+   "apply_url": "https://www.brex.com/careers/8958834002?gh_jid=8958834002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:intercom:8417303",
+   "title": "Senior Forward Deployed Product Manager (NYC)",
+   "company": "Fin",
+   "apply_url": "https://job-boards.greenhouse.io/intercom/jobs/8417303",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:fanduel:8412180",
+   "title": "Staff Experimentation Platform Manager",
+   "company": "FanDuel",
+   "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8412180",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:equinox:744000163709109",
+   "title": "Security Platform Engineer (NYC BASED)",
+   "company": "Equinox",
+   "apply_url": "https://jobs.smartrecruiters.com/Equinox/744000163709109-security-platform-engineer-nyc-based-",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:asana:8369137",
+   "title": "Staff Product Designer",
+   "company": "Asana",
+   "apply_url": "https://www.asana.com/jobs/apply/8369137?gh_jid=8369137",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:sailorhealth:08f8ea5b-348c-4204-8093-fc3cb69ba8dc",
+   "title": "Founding Product Manager",
+   "company": "Sailor Health",
+   "apply_url": "https://jobs.ashbyhq.com/sailorhealth/08f8ea5b-348c-4204-8093-fc3cb69ba8dc",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8355591",
+   "title": "Software Engineer, Full Stack, Government Products",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:zocdoc:8415008",
+   "title": "Senior Software Engineer, Care Access Network",
+   "company": "Zocdoc",
+   "apply_url": "https://job-boards.greenhouse.io/zocdoc/jobs/8415008",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:zocdoc:8415009",
+   "title": "Staff Software Engineer, Care Access Network",
+   "company": "Zocdoc",
+   "apply_url": "https://job-boards.greenhouse.io/zocdoc/jobs/8415009",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:duolingo:8960882002",
+   "title": "Senior Data Scientist, Forecasting",
+   "company": "Duolingo",
+   "apply_url": "https://careers.duolingo.com/jobs/8960882002?gh_jid=8960882002",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:fanaticscollectibles:4518863009",
+   "title": "Senior Packaging Designer",
+   "company": "Fanatics Collectibles",
+   "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4518863009",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:datadog:8414413",
+   "title": "Senior Platform Product Manager, FinOps",
+   "company": "Datadog",
+   "apply_url": "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:thetradedesk:5294066007",
+   "title": "Front-End Engineer II - Data Marketplace Experiences",
+   "company": "The Trade Desk",
+   "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:stripe:8394936",
+   "title": "Software Engineer, Experimental Projects",
+   "company": "Stripe",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8394936",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:eliseai:20a34eb4-d3bd-4a29-90db-782bccd25ea5",
+   "title": "Founding Senior Product Manager | Healthcare",
+   "company": "EliseAI",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/20a34eb4-d3bd-4a29-90db-782bccd25ea5",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:openai:b6736e0a-db0b-428f-ad14-448353a92243",
+   "title": "Cyber AI Partner Director",
+   "company": "OpenAI",
+   "apply_url": "https://jobs.ashbyhq.com/openai/b6736e0a-db0b-428f-ad14-448353a92243",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:fanduel:8407303",
+   "title": "Senior Staff Security Engineer",
+   "company": "FanDuel",
+   "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8407303",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:signalfire:b177c235-7465-4eff-9361-93d58ecedb3b",
+   "title": "Data Engineer - VC Backed Startups",
+   "company": "SignalFire",
+   "apply_url": "https://jobs.ashbyhq.com/SignalFire/b177c235-7465-4eff-9361-93d58ecedb3b",
+   "published": "2026-11-17",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:signalfire:8fd97f3e-c6ac-4b83-9072-cf8f5127c7d0",
+   "title": "Principal AI/ML Engineer - VC Backed Startups",
+   "company": "SignalFire",
+   "apply_url": "https://jobs.ashbyhq.com/SignalFire/8fd97f3e-c6ac-4b83-9072-cf8f5127c7d0",
+   "published": "2026-11-17",
+   "post_length": 30,
+   "paid": false
+  }
+ ],
+ "latechjobs.com": [
+  {
+   "id": "gh:spacex:8962601002",
+   "title": "Principal Security Software Engineer (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962601002?gh_jid=8962601002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:hadrian-automation:3bbe0596-80ce-4702-8a54-4f55e2afab74",
+   "title": "Technical Program Manager, Shared Software",
+   "company": "Hadrian Automation",
+   "apply_url": "https://jobs.ashbyhq.com/hadrian-automation/3bbe0596-80ce-4702-8a54-4f55e2afab74",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8963078002",
+   "title": "Software Engineer, Flight Software (Starship)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:aloyoga:6112595004",
+   "title": "Designer, Sweaters",
+   "company": " ALO",
+   "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6112595004?gh_jid=6112595004",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:vardaspace:8216815003",
+   "title": "Senior Spacecraft Embedded Software Engineer",
+   "company": "Varda Space Industries",
+   "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8216815003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:aloyoga:6270759004",
+   "title": "Sr. Product Manager - App (Contract)",
+   "company": " ALO",
+   "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6270759004?gh_jid=6270759004",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:relativity:8961568002",
+   "title": "Staff Data Scientist & Robotics Engineer",
+   "company": "Relativity Space",
+   "apply_url": "https://boards.greenhouse.io/relativity/jobs/8961568002?gh_jid=8961568002",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "lv:matchgroup:6f9a93c5-1792-4def-bb24-c5651687a8a0",
+   "title": "Staff Product Manager, IRL Events Platform (6-Month Contract)",
+   "company": "Match Group",
+   "apply_url": "https://jobs.lever.co/matchgroup/6f9a93c5-1792-4def-bb24-c5651687a8a0",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:la28careers:8209016003",
+   "title": "Senior Designer, LNS Design Studio, Venue Look of the Game",
+   "company": "LA28 (Web)",
+   "apply_url": "https://job-boards.greenhouse.io/la28careers/jobs/8209016003",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:e574eafa4a87",
+   "title": "Full Stack Developer",
+   "company": "Skill",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368043__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1740",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:8445573b5def",
+   "title": "Senior Crm/Ivr Developer",
+   "company": "Techvilla Solutions",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324888736__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1805",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:b8e6473d798a",
+   "title": "Site Reliability Engineering Technical Leader",
+   "company": "Cisco Systems, Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368771__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1807",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:56e8df8a05a6",
+   "title": "Confluent - Staff Software Engineer - Control Plane Core Infrastructure",
+   "company": "IBM",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324892869__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1762",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:e55629a81ff8",
+   "title": "Senior Cnc Programmer",
+   "company": "Freeform",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324892103__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1744",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:287780d1c421",
+   "title": "Computational Chemist - Ai Trainer",
+   "company": "DataAnnotation",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324752308__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1805",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "houstonjobboard.com": [
+  {
+   "id": "gh:oosmanagementcorp:4524597009",
+   "title": "BCBA (In-Person, In-Home) - Texas - $65-$90/hr",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524597009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:oosmanagementcorp:4524593009",
+   "title": "Spanish-Speaking Behavior Technician (RBT / BT) - Houston, TX",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524593009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tysonmendesllp:5495148008",
+   "title": "Senior Counsel",
+   "company": "Tyson & Mendes LLP",
+   "apply_url": "https://job-boards.greenhouse.io/tysonmendesllp/jobs/5495148008",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:sonicautomotive:744000163800179",
+   "title": "Warranty Admin Manager - Lone Star Chevrolet",
+   "company": "Sonic Automotive",
+   "apply_url": "https://jobs.smartrecruiters.com/SonicAutomotive/744000163800179-warranty-admin-manager-lone-star-chevrolet",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:dominos:744000163797846",
+   "title": "Customer Service Rep  (06658) - 14520 Memorial Dr. Ste J",
+   "company": "Domino's",
+   "apply_url": "https://jobs.smartrecruiters.com/Dominos/744000163797846-customer-service-rep-06658-14520-memorial-dr-ste-j",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:equus:744000163777069",
+   "title": "Compliance Quality Supervisor (925699)",
+   "company": "Equus",
+   "apply_url": "https://jobs.smartrecruiters.com/Equus/744000163777069-compliance-quality-supervisor-925699-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:sonicautomotive:744000163762025",
+   "title": "Transmission Technician - Baytown Ford",
+   "company": "Sonic Automotive",
+   "apply_url": "https://jobs.smartrecruiters.com/SonicAutomotive/744000163762025-transmission-technician-baytown-ford",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:priviahealth:744000163756399",
+   "title": "Triage Licensed Vocational Nurse- OB/GYN Medical Center Associates",
+   "company": "Privia Health",
+   "apply_url": "https://jobs.smartrecruiters.com/PriviaHealth/744000163756399-triage-licensed-vocational-nurse-ob-gyn-medical-center-associates",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:dungarvin:744000163756024",
+   "title": "Float Direct Support Professional (DSP)",
+   "company": "Dungarvin",
+   "apply_url": "https://jobs.smartrecruiters.com/Dungarvin/744000163756024-float-direct-support-professional-dsp-",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:rrdonnelley:744000163752959",
+   "title": "A6620 Print Production Spec",
+   "company": "RR Donnelley",
+   "apply_url": "https://jobs.smartrecruiters.com/RRDonnelley/744000163752959-a6620-print-production-spec",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:usphysicaltherapy2:3743990017093016",
+   "title": "Physical Therapy Assistant",
+   "company": "US Physical Therapy",
+   "apply_url": "https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017093016-physical-therapy-assistant",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:rexel1:744000163738249",
+   "title": "Assistant Branch Manager",
+   "company": "REXEL",
+   "apply_url": "https://jobs.smartrecruiters.com/REXEL1/744000163738249-assistant-branch-manager",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:smithsgroup2:744000163734894",
+   "title": "Mechanical-Applications Engineer (Couplings)",
+   "company": "Smiths Group",
+   "apply_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000163734894-mechanical-applications-engineer-couplings-",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:silverado:5308766007",
+   "title": "Full Time Hospice Licensed Vocational Nurse, LVN (AM)",
+   "company": "Silverado",
+   "apply_url": "https://job-boards.greenhouse.io/silverado/jobs/5308766007",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:smithsgroup2:744000163724880",
+   "title": "Customer Reliability Engineer (Entry level)",
+   "company": "Smiths Group",
+   "apply_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000163724880-customer-reliability-engineer-entry-level-",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:transgrid-energy:d2a739c5-bf4f-4d0f-823b-1cb15b1856ef",
+   "title": "AI Solutions Architect",
+   "company": "TransGrid Energy",
+   "apply_url": "https://jobs.ashbyhq.com/transgrid-energy/d2a739c5-bf4f-4d0f-823b-1cb15b1856ef",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:equinox:744000163556239",
+   "title": "Studio Crew, Houston",
+   "company": "Equinox",
+   "apply_url": "https://jobs.smartrecruiters.com/Equinox/744000163556239-studio-crew-houston",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:skilledwoundcare:8215692003",
+   "title": "Wound Care Nurse LVN \u2013 Regional Liaison",
+   "company": "Skilled Wound Care",
+   "apply_url": "https://job-boards.greenhouse.io/skilledwoundcare/jobs/8215692003",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:trace3:8412324",
+   "title": "Associate Integration Technician (Onsite)",
+   "company": "Trace3",
+   "apply_url": "https://job-boards.greenhouse.io/trace3/jobs/8412324",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:sapitbusinesssysteme:744000163535929",
+   "title": "Senior Account Executive - Corporate Field - Public Services",
+   "company": "SAP IT Business Systeme",
+   "apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163535929-senior-account-executive-corporate-field-public-services",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:nationalvision1:744000163535519",
+   "title": "Sales Associate \u2013 Optical \u2013 Part Time \u2013 Bilingual Spanish",
+   "company": "National Vision",
+   "apply_url": "https://jobs.smartrecruiters.com/NationalVision1/744000163535519-sales-associate-optical-part-time-bilingual-spanish",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "lv:simonmed:07037927-ece5-41cd-a03f-b0686f7faa5d",
+   "title": "Operations Lead",
+   "company": "SimonMed Imaging",
+   "apply_url": "https://jobs.lever.co/simonmed/07037927-ece5-41cd-a03f-b0686f7faa5d",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:silverado:5308357007",
+   "title": "Full Time Housekeeper (AM)",
+   "company": "Silverado",
+   "apply_url": "https://job-boards.greenhouse.io/silverado/jobs/5308357007",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:sapitbusinesssysteme:744000163524744",
+   "title": "SAP Business AI Platform Architect - Integration",
+   "company": "SAP IT Business Systeme",
+   "apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163524744--sap-business-ai-platform-architect-integration",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:carvana:8414625",
+   "title": "Lot Assistant",
+   "company": "Carvana",
+   "apply_url": "https://www.carvana.com/careers/apply?gh_jid=8414625",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:43b621c99a6b",
+   "title": "Account Manager Small Business Sales",
+   "company": "Verizon",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325377324__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24101",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:2528fcddac77",
+   "title": "Senior Office & HR Administrator",
+   "company": "Skill",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325372769__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:6edb785698ba",
+   "title": "Manager of Regulatory and Product Compliance",
+   "company": "The Friedkin Group",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325370746__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:56a524aae83f",
+   "title": "Regional Sales Manager",
+   "company": "Staffmark Group",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368738__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:0ffe48d1eab0",
+   "title": "Production Manager Metal Fabrication & Welding",
+   "company": "Atkore International",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325367622__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:1be1e888bad4",
+   "title": "Direct Market Reseller (DMR) Channel Manager - US East Coast",
+   "company": "Promethean, Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325365367__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:5b75a7491ff5",
+   "title": "CTL Machine Operator",
+   "company": "Staffmark Group",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327291293__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:766cbaf0889c",
+   "title": "Aircraft Mechanic III - NDI Technician II",
+   "company": "Yulista",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327290936__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:69afdc7c6451",
+   "title": "Day Janitorial Cleaner - Empleado de limpieza I-10 N Eldridge Parkway 2026-39781",
+   "company": "Harvard Maintenance, Inc",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327290624__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:d10c8585a1fa",
+   "title": "IT Project Manager IV",
+   "company": "Spectraforce Technologies",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327290380__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f0baefeca5bf",
+   "title": "seasonal package handler - part time (warehouse like)",
+   "company": "FedEx",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326425055__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:48e50a680b8f",
+   "title": "Truck Driver - CDL Class A - Penske Logistics",
+   "company": "Penske Truck Leasing",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326424456__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:1c25dfcbb56d",
+   "title": "Yard Truck Driver - Class A - Penske Logistics",
+   "company": "Penske Truck Leasing",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326424454__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:880869021f04",
+   "title": "Hair Stylist/Barber",
+   "company": "Sport Clips",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325625989__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:bb8907b1a351",
+   "title": "Neonatal Critical Care Nursing Operations Manager (RN)",
+   "company": "HireNow Staffing - Your Journey. Our Priority",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326945551__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24003",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "sanfranciscojobboard.com": [
+  {
+   "id": "gh:intercom:8419409",
+   "title": "Senior Director, Forward Deployed Engineering",
+   "company": "Fin",
+   "apply_url": "https://job-boards.greenhouse.io/intercom/jobs/8419409",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:c8595313-ea5d-4979-a569-07539886ebe4",
+   "title": "Founding GTM",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/c8595313-ea5d-4979-a569-07539886ebe4",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:5b869f6c-cca6-42dc-a382-6bd3d2fab6fd",
+   "title": "Senior Founding Engineer",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/5b869f6c-cca6-42dc-a382-6bd3d2fab6fd",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:brex:8963608002",
+   "title": "Engineering Manager, FinCrime Risk",
+   "company": "Brex",
+   "apply_url": "https://www.brex.com/careers/8963608002?gh_jid=8963608002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tysonmendesllp:5495113008",
+   "title": "Senior Counsel",
+   "company": "Tyson & Mendes LLP",
+   "apply_url": "https://job-boards.greenhouse.io/tysonmendesllp/jobs/5495113008",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:airwallex:f7875f0d-421c-4ab8-9837-e17ed078d108",
+   "title": "Product Design Lead, Developer Platform",
+   "company": "Airwallex",
+   "apply_url": "https://jobs.ashbyhq.com/airwallex/f7875f0d-421c-4ab8-9837-e17ed078d108",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8375545",
+   "title": "Sourcing Manager",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8375545?t=gh_src=&gh_jid=8375545",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8331424",
+   "title": "Crypto Compliance Lead, DeFi",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:equinox:744000163802279",
+   "title": "Account Executive, Palo Alto",
+   "company": "Equinox",
+   "apply_url": "https://jobs.smartrecruiters.com/Equinox/744000163802279-account-executive-palo-alto",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:twitch:8962406002",
+   "title": "Incident Manager",
+   "company": "Twitch",
+   "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8962406002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:fanaticscollectibles:4466605009",
+   "title": "Conveyors Supervisor - 3rd Shift",
+   "company": "Fanatics Collectibles",
+   "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4466605009",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:discord:8942144002",
+   "title": "Data Engineer",
+   "company": "Discord",
+   "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:airbnb:8360678",
+   "title": "Creative Lead, Design",
+   "company": "Airbnb",
+   "apply_url": "https://careers.airbnb.com/positions/8360678?gh_jid=8360678",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8962800002",
+   "title": "Sr. Software Engineer, Low Latency Computing (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962800002?gh_jid=8962800002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8962788002",
+   "title": "Sr. Software Engineer, High Performance Computing (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962788002?gh_jid=8962788002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:perplexity:9dfec7e8-33eb-490a-af21-263602426826",
+   "title": "Creator & Influencer Marketing Lead",
+   "company": "Perplexity",
+   "apply_url": "https://jobs.ashbyhq.com/Perplexity/9dfec7e8-33eb-490a-af21-263602426826",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:eurofins:744000163776709",
+   "title": "TEM Asbestos Analyst - Eurofins Built Environment Testing, Emeryville, CA",
+   "company": "Eurofins",
+   "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000163776709-tem-asbestos-analyst-eurofins-built-environment-testing-emeryville-ca",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:intuitive:744000163776440",
+   "title": "Director, Global Credit & Reporting",
+   "company": "Intuitive",
+   "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163776440-director-global-credit-reporting",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:eurofins:744000163776425",
+   "title": "Asbestos PLM Analyst - Eurofins Built Environment Testing - Emeryville, CA",
+   "company": "Eurofins",
+   "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000163776425-asbestos-plm-analyst-eurofins-built-environment-testing-emeryville-ca",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:intuitive:744000163776509",
+   "title": "Director SEC Reporting & Technical Accounting",
+   "company": "Intuitive",
+   "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163776509-director-sec-reporting-technical-accounting",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:perplexity:9f9f7f1a-df07-4b40-8e2b-bcf453af6c85",
+   "title": "Customer Marketing Manager",
+   "company": "Perplexity",
+   "apply_url": "https://jobs.ashbyhq.com/Perplexity/9f9f7f1a-df07-4b40-8e2b-bcf453af6c85",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:coreweave:4732168006",
+   "title": "Staff Mechanical Engineer",
+   "company": "CoreWeave",
+   "apply_url": "https://coreweave.com/careers/job?4732168006&board=coreweave&gh_jid=4732168006",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:fanaticscollectibles:4517191009",
+   "title": "Maintenance Mechanic",
+   "company": "Fanatics Collectibles",
+   "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4517191009",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:lusternational:5453462008",
+   "title": "Cost Controls Manager",
+   "company": "Luster National",
+   "apply_url": "https://job-boards.greenhouse.io/lusternational/jobs/5453462008",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:benchling:396b361c-90c4-4ca8-af36-fa806e94b8bc",
+   "title": "Partner Enablement Manager",
+   "company": "Benchling",
+   "apply_url": "https://jobs.ashbyhq.com/benchling/396b361c-90c4-4ca8-af36-fa806e94b8bc",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:95759248b9cf",
+   "title": "Manager, Agentic Strategic Initiatives",
+   "company": "Visa",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325373686__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:25eea37466ce",
+   "title": "Account Manager",
+   "company": "Skill",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325373228__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=28482",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:64daf63cc140",
+   "title": "Sr Manager, Account Executive - Global Remitters",
+   "company": "Visa",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325372002__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:48ca916cbd01",
+   "title": "Case Manager (RN) - Stanyan",
+   "company": "University of California - San Francisco",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325371368__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:3aacb8f65043",
+   "title": "Senior Product Marketing Manager - Confluent",
+   "company": "IBM",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324891212__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:b06442d6b1c4",
+   "title": "Senior Manager, Talent Acquisition",
+   "company": "Sila",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325269785__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2253",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:7a7ee51101f3",
+   "title": "Manager, Nurse Midwife",
+   "company": "Kaiser Permanente",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3323976376__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2302",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:c74cd5e44921",
+   "title": "Frontier Agent Engineering Manager, Enterprise",
+   "company": "Scale AI, Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327290643__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:1bcf00f26a9c",
+   "title": "Data Analyst - Cloud Financial Operations",
+   "company": "Planet Labs PBC",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327290159__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:d4ca533df880",
+   "title": "Senior Paralegal",
+   "company": "O'Melveny & Myers",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325626135__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:2705a15eab07",
+   "title": "Business Operations",
+   "company": "HireNow Staffing - Your Journey. Our Priority",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326945668__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:d48a5389e951",
+   "title": "Founding Senior HR Generalist / People Operations Lead",
+   "company": "HireNow Staffing - Your Journey. Our Priority",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326945664__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:3e96413d7f1c",
+   "title": "Customer Success Engineer",
+   "company": "Mercor",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326944814__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:5eb2a4632b21",
+   "title": "Search Systems Engineer - Expert - AI Trainer",
+   "company": "Mercor",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326944811__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f03c07b192d1",
+   "title": "Senior Machine Learning Research Engineer",
+   "company": "Premier Global Links",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326944658__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "medicaljobboard.com": [
+  {
+   "id": "sr:williamoslerhealthsystem1:744000163924619",
+   "title": "Registered Practical Nurse - Medicine Cardiology",
+   "company": "William Osler Health System",
+   "apply_url": "https://jobs.smartrecruiters.com/WilliamOslerHealthSystem1/744000163924619-registered-practical-nurse-medicine-cardiology",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:williamoslerhealthsystem1:744000163924239",
+   "title": "Registered Nurse - Coronary Critical Care",
+   "company": "William Osler Health System",
+   "apply_url": "https://jobs.smartrecruiters.com/WilliamOslerHealthSystem1/744000163924239-registered-nurse-coronary-critical-care",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:haltonhealthcare1:3743990017109136",
+   "title": "Clinical Resource Nurse",
+   "company": "Halton Healthcare",
+   "apply_url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017109136-clinical-resource-nurse-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:universityhealthnetwork:744000163918175",
+   "title": "Clinical Research Coordinator I",
+   "company": "University Health Network",
+   "apply_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163918175-clinical-research-coordinator-i",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:universityhealthnetwork:744000163916229",
+   "title": "Registered Nurse - Medical Surgical Neurosurgical ICU",
+   "company": "University Health Network",
+   "apply_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163916229-registered-nurse-medical-surgical-neurosurgical-icu",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:haltonhealthcare1:3743990017108896",
+   "title": "Registered Nurse - Emergency - Float Pool",
+   "company": "Halton Healthcare",
+   "apply_url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017108896-registered-nurse-emergency-float-pool",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:oosmanagementcorp:4524962009",
+   "title": "RBT / ABA Therapist: In-Home, Bronx, NY (10462)",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524962009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:bayada:8963467002",
+   "title": "LPN -Overnights 1:1",
+   "company": "BAYADA Home Health Care",
+   "apply_url": "https://jobs.bayada.com/en/jobs?gh_jid=8963467002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:bayada:8963459002",
+   "title": "LPN - Home Care",
+   "company": "BAYADA Home Health Care",
+   "apply_url": "https://jobs.bayada.com/en/jobs?gh_jid=8963459002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:monarchcommunities:744000163869124",
+   "title": "Wellness Nurse (LPN) - Per Diem",
+   "company": "Monarch Communities",
+   "apply_url": "https://jobs.smartrecruiters.com/MonarchCommunities/744000163869124-wellness-nurse-lpn-per-diem",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:mosaic-dental-collective:E4F0263F57",
+   "title": "Associate Dentist - Chalet Dental",
+   "company": "Mosaic Dental Collective, LLC",
+   "apply_url": "https://apply.workable.com/j/E4F0263F57",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cityofnewyork:3743990017103616",
+   "title": "Junior Public Health Nurse, Bureau of School Health",
+   "company": "City of New York",
+   "apply_url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103616-junior-public-health-nurse-bureau-of-school-health",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cityofnewyork:3743990017103526",
+   "title": "Administrative Nurse, Gender Affirming Care, Bureau of Public Health Clinics",
+   "company": "City of New York",
+   "apply_url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103526-administrative-nurse-gender-affirming-care-bureau-of-public-health-clinics",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:abbvie:3743990017101256",
+   "title": "Medical Director, Aesthetics Clinical Development",
+   "company": "AbbVie",
+   "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017101256-medical-director-aesthetics-clinical-development",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:ennoblecare:4732393006",
+   "title": "Behavioral Health Care Coordinator / Scheduler",
+   "company": "Ennoble Care",
+   "apply_url": "https://job-boards.greenhouse.io/ennoblecare/jobs/4732393006",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tia:8217191003",
+   "title": "Primary Care Physician (MD/DO) | Women\u2019s Health (32 Hours/Week)",
+   "company": "Tia",
+   "apply_url": "https://job-boards.greenhouse.io/tia/jobs/8217191003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tia:8217190003",
+   "title": "Nurse Practitioner / Physician Assistant | Primary Care & Women\u2019s Health (32 Hours/Week)",
+   "company": "Tia",
+   "apply_url": "https://job-boards.greenhouse.io/tia/jobs/8217190003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:convenientmd:5495020008",
+   "title": "New Grad - Physician Associate/Assistant (PA) - Urgent Care",
+   "company": "ConvenientMD",
+   "apply_url": "https://job-boards.greenhouse.io/convenientmd/jobs/5495020008",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:convenientmd:5495017008",
+   "title": "New Grad - Family Nurse Practitioner (FNP) - Urgent Care",
+   "company": "ConvenientMD",
+   "apply_url": "https://job-boards.greenhouse.io/convenientmd/jobs/5495017008",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:onemedical:8418171",
+   "title": "Medical Assistant",
+   "company": "One Medical",
+   "apply_url": "http://www.onemedical.com/careers/all-departments/8418171?gh_jid=8418171",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:spectrumretirementcommunities:3743990017099406",
+   "title": "Wellness Nurse - Full-Time",
+   "company": "Spectrum Retirement Communities, LLC",
+   "apply_url": "https://jobs.smartrecruiters.com/SpectrumRetirementCommunities/3743990017099406-wellness-nurse-full-time",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:onemedical:8418155",
+   "title": "Medical Assistant (French Creek)",
+   "company": "One Medical",
+   "apply_url": "http://www.onemedical.com/careers/all-departments/8418155?gh_jid=8418155",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:stanfordmedicinechildrenshealth:3743990017099076",
+   "title": "Medical Assistant II - Women's Care",
+   "company": "Stanford Medicine Children's Health",
+   "apply_url": "https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017099076-medical-assistant-ii-women-s-care",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:covista:744000163767519",
+   "title": "Complex Adult Health/Critical Care Clinical Faculty (Part-Time)- Wichita, KS",
+   "company": "Covista",
+   "apply_url": "https://jobs.smartrecruiters.com/Covista/744000163767519-complex-adult-health-critical-care-clinical-faculty-part-time-wichita-ks",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:specialty1:4731139006",
+   "title": "Dental Assistant",
+   "company": "Specialty1 Partners",
+   "apply_url": "https://job-boards.greenhouse.io/specialty1/jobs/4731139006",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:0817c3c83d65",
+   "title": "Family Nurse Practitioner",
+   "company": "Hometown Healthcare",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324891434__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1670",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:2956e4390597",
+   "title": "Family Nurse Practitioner",
+   "company": "West Cecil Health Center Inc",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326256970__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=10175",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:7af7bae97cb5",
+   "title": "Family Nurse Practitioner (APRN)",
+   "company": "PhyicianOne Urgent Care",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326255588__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3323",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:a30791e377ff",
+   "title": "NP / Nurse Practitioner / California / Locum or Permanent / Family Nurse Practitioner",
+   "company": "Physician Job Board!",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325268058__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=28910",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:cf51f3fe5778",
+   "title": "NP / Nurse Practitioner / Alaska / Permanent / Family Nurse Practitioner for Anchorage, AK",
+   "company": "Samuel Contract Staffing LLC",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325267751__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=53",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:d25f9ae5ea1d",
+   "title": "NP / Family Practice / Mississippi / Permanent / Family Nurse Practitioner",
+   "company": "Kurz Solutions",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3323848822__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=13773",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:58d86b892248",
+   "title": "NP / Nurse Practitioner / Virginia / Permanent / Family Nurse Practitioner Needed",
+   "company": "CompHealth.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3323836407__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=25433",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:38d9eeab5a86",
+   "title": "NP / Family Practice / California / Permanent / Family Nurse Practitioner",
+   "company": "Kurz Solutions",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3323832710__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1792",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:0e02bca20877",
+   "title": "Physician",
+   "company": "MaineHealth",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325371946__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=10847",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:cf3a35c8f025",
+   "title": "Neurology - Physician",
+   "company": "PracticeLink",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324893854__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2080",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:85b5bc19c2c3",
+   "title": "Research - Physician",
+   "company": "PracticeLink",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324809575__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24455",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:332dbdbeb149",
+   "title": "Hospitalist Physician",
+   "company": "MedExcellence",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325284754__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2232",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:4822e114df1b",
+   "title": "Ophthalmology Physician",
+   "company": "Geisinger",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325280521__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=21436",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:a41dda61e8ed",
+   "title": "Dermatology Physician",
+   "company": "UCSF",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325280123__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2251",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:b41565507b94",
+   "title": "Pediatrics Physician",
+   "company": "Locums National",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3323985049__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=19149",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "remote.biz": [
+  {
+   "id": "ab:whippy:32f11a25-0dc3-4572-877d-6c6938289234",
+   "title": "Quantitative Marketing Manager",
+   "company": "Whippy",
+   "apply_url": "https://jobs.ashbyhq.com/whippy/32f11a25-0dc3-4572-877d-6c6938289234",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:lambda:445d8104-0fc5-4fbd-befb-26b29058506a",
+   "title": "Director, EHS, Community & Sustainability",
+   "company": "Lambda",
+   "apply_url": "https://jobs.ashbyhq.com/Lambda/445d8104-0fc5-4fbd-befb-26b29058506a",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:lambda:a55429d0-baeb-4ce2-af9f-22cc6bd52318",
+   "title": "VP, Data Center Power & Site Development",
+   "company": "Lambda",
+   "apply_url": "https://jobs.ashbyhq.com/Lambda/a55429d0-baeb-4ce2-af9f-22cc6bd52318",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:haltonhealthcare1:3743990017108796",
+   "title": "Physiotherapist",
+   "company": "Halton Healthcare",
+   "apply_url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017108796-physiotherapist",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:elevenlabs:945abd50-09e6-4adb-b59b-0f0d17b9d507",
+   "title": "Product Marketing - Agents",
+   "company": "ElevenLabs",
+   "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:8a39dc9a-7e2b-4094-b4bf-f1a39932c756",
+   "title": "Developer Relations",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/8a39dc9a-7e2b-4094-b4bf-f1a39932c756",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:a9f37d65-e187-47de-ac96-181d9152ee2c",
+   "title": "Werkstudent Content & Brand",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/a9f37d65-e187-47de-ac96-181d9152ee2c",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:mozilla:8419405",
+   "title": "Senior Security GRC Engineer",
+   "company": "Mozilla",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8419405",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:skelar:508b6b26-295e-4f33-9991-fbc1574b3694",
+   "title": "User Acquisition Manager - Storyby",
+   "company": "SKELAR",
+   "apply_url": "https://jobs.ashbyhq.com/SKELAR/508b6b26-295e-4f33-9991-fbc1574b3694",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:elevenlabs:ab51c926-63fe-43ff-b7f1-7859e6032b12",
+   "title": "Sales Development - UK/I",
+   "company": "ElevenLabs",
+   "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/ab51c926-63fe-43ff-b7f1-7859e6032b12",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:samsara:8386022",
+   "title": "Manager I, Inside Sales Engineering",
+   "company": "Samsara",
+   "apply_url": "https://www.samsara.com/company/careers/roles/8386022?gh_jid=8386022",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:1password:d8094ce5-97a1-4c81-8ea7-72b681adfd1e",
+   "title": "Senior Manager, Go To Market (GTM) Strategy & Planning (15-Month Contract)",
+   "company": "1Password",
+   "apply_url": "https://jobs.ashbyhq.com/1password/d8094ce5-97a1-4c81-8ea7-72b681adfd1e",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:trm-labs:3bfc31e0-b115-499d-9636-daf0d4529cb7",
+   "title": "Customer Success Manager, Israel",
+   "company": "TRM Labs",
+   "apply_url": "https://jobs.ashbyhq.com/trm-labs/3bfc31e0-b115-499d-9636-daf0d4529cb7",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:pfm:6271873004",
+   "title": "Regulatory and Start Up Specialist",
+   "company": "Precision for Medicine",
+   "apply_url": "https://job-boards.greenhouse.io/pfm/jobs/6271873004",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:precisionmedicinegroup:6270119004",
+   "title": "Regulatory and Start Up Specialist",
+   "company": "Precision Medicine Group",
+   "apply_url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6270119004",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:pragmatike:7d5bf95b-7adb-40aa-8d3d-dbe0fdb36ce5",
+   "title": "Lead SOC Analyst (EMEA Remote)",
+   "company": "Pragmatike",
+   "apply_url": "https://jobs.ashbyhq.com/pragmatike/7d5bf95b-7adb-40aa-8d3d-dbe0fdb36ce5",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "lv:aogarciaagency:5f156739-baf9-402c-aafc-637c2075fcc3",
+   "title": "Home-Based Family Protection Advisor",
+   "company": "AO Garcia Agency",
+   "apply_url": "https://jobs.lever.co/aogarciaagency/5f156739-baf9-402c-aafc-637c2075fcc3",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "lv:aogarciaagency:6360005f-2975-4f8a-80f0-4d5bf85ed402",
+   "title": "Client Care Coordinator - Work From Home",
+   "company": "AO Garcia Agency",
+   "apply_url": "https://jobs.lever.co/aogarciaagency/6360005f-2975-4f8a-80f0-4d5bf85ed402",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:cohere:82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
+   "title": "Account Executive Korea",
+   "company": "Cohere",
+   "apply_url": "https://jobs.ashbyhq.com/cohere/82bd297a-9fc4-48f7-ac05-ea39e51c74d2",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:snowflake:357d22a5-666d-476d-9f39-a5d5c120dbab",
+   "title": "Senior Solution Engineer - Acquisition",
+   "company": "Snowflake",
+   "apply_url": "https://jobs.ashbyhq.com/snowflake/357d22a5-666d-476d-9f39-a5d5c120dbab",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:sweat-pants-agency:3F219A5E4F",
+   "title": "PPC Marketing Specialist (Remote)",
+   "company": "Sweat Pants Agency",
+   "apply_url": "https://apply.workable.com/j/3F219A5E4F",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:valsoft-corp:AA2F34AFCC",
+   "title": "Business Development Manager (Account Executive) - East Coast",
+   "company": "Valsoft Corporation",
+   "apply_url": "https://apply.workable.com/j/AA2F34AFCC",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:valsoft-corp:75B69EE371",
+   "title": "Business Development Manager (Account Executive) - West Coast",
+   "company": "Valsoft Corporation",
+   "apply_url": "https://apply.workable.com/j/75B69EE371",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:samsara:8417306",
+   "title": "Senior Sales Engineer - UK",
+   "company": "Samsara",
+   "apply_url": "https://www.samsara.com/company/careers/roles/8417306?gh_jid=8417306",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:supabase:e1880633-5d58-4f38-833e-1bdef24d0bf9",
+   "title": "Platform Engineer - Database",
+   "company": "Supabase",
+   "apply_url": "https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:f52645f74af9",
+   "title": "Casino Tools Reviewer - Remote, Part-Time",
+   "company": "Reeledge",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326307906__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=15845",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:8ed5e1e472cc",
+   "title": "Sales and Revenue Operations Analyst (Remote | $40\u2013$85/hr)",
+   "company": "Synthires",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780725__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f488f2e2dedf",
+   "title": "Remote Direct Sales & Marketing Executive",
+   "company": "DirectSalesDomination",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780428__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:4b3d0ac05c07",
+   "title": "Independent Freight Agent\u2013 1099 Remote",
+   "company": "Tallgrass Freight Company",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780175__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:b29ad2d1fe07",
+   "title": "Dental Sales Representative | Remote | Commission Only",
+   "company": "Wave",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780071__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:51e2a6d64a50",
+   "title": "Virtual Insurance Sales *Fully Remote* $75k-$150k",
+   "company": "The Grandsard Agency",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325779943__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:255f253a7cae",
+   "title": "Sales Specialist (Remote | $60 \u2013$120/hr)",
+   "company": "Synthires",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3324363206__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:e96690f033c4",
+   "title": "Virtual Assistant (Remote)",
+   "company": "Workada",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325288183__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=4062",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:cacecba6cb9f",
+   "title": "Remote Client Benefits Advisor (Training Provided, Flexible Schedule)",
+   "company": "The Wayland Agency",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3322122599__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:536925bdd591",
+   "title": "Entry Level Insurance Agent (Remote)",
+   "company": "Fine Agency",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3322122577__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:947902144ebf",
+   "title": "Customer Service Representative - Work from Home",
+   "company": "NexRep",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3315124046__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=24872",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:6a83f5132bc1",
+   "title": "Benefit Representative | Work From Home",
+   "company": "Hire Standard Staffing",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3315277693__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1469",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:a1e6079decaf",
+   "title": "Insurance Sales Representative Work From Home",
+   "company": "Hire Standard Staffing",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3315161541__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1499",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:8a5176a265af",
+   "title": "Work from Home Customer Service - Set Your Own Schedule",
+   "company": "NexRep",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3315053388__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14425",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f35e86c9adc8",
+   "title": "Insurance Sales Agent | Remote",
+   "company": "MITRU & PARTNERS AGENCY",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3319861013__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "softwareengineeringjobs.com": [
+  {
+   "id": "ab:clera:35bf77a1-e27e-4c40-b947-9e595d6348c8",
+   "title": "Senior Backend/Full Stack Engineer",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/35bf77a1-e27e-4c40-b947-9e595d6348c8",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:5d11c8a8-d649-4444-81ca-185aad4e78a0",
+   "title": "Principal Robotics Software Engineer",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/5d11c8a8-d649-4444-81ca-185aad4e78a0",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:brex:8963609002",
+   "title": "Engineering Manager, FinCrime Risk",
+   "company": "Brex",
+   "apply_url": "https://www.brex.com/careers/8963609002?gh_jid=8963609002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:miratech1:744000163850349",
+   "title": "Senior Full-Stack Java Engineer (CX domain)",
+   "company": "Miratech",
+   "apply_url": "https://jobs.smartrecruiters.com/Miratech1/744000163850349-senior-full-stack-java-engineer-cx-domain-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:vardaspace:8217429003",
+   "title": "Spacecraft Avionics Test Engineer II",
+   "company": "Varda Space Industries",
+   "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8217429003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:vardaspace:8217430003",
+   "title": "Senior Spacecraft Avionics Test Engineer",
+   "company": "Varda Space Industries",
+   "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8217430003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:accenturefederalservices:4732401006",
+   "title": "Senior Cloud SRE",
+   "company": "Accenture Federal Services",
+   "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4732401006?gh_jid=4732401006",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:accenturefederalservices:4732400006",
+   "title": "Senior SRE - Lead",
+   "company": "Accenture Federal Services",
+   "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4732400006?gh_jid=4732400006",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:discord:8958889002",
+   "title": "Senior Software Engineer, Enterprise Platform",
+   "company": "Discord",
+   "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8958889002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8962790002",
+   "title": "Sr. Software Engineer, Beam Planning (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962790002?gh_jid=8962790002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8938574002",
+   "title": "Software Engineer, Starlink Network",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:coinbase:8417630",
+   "title": "Senior Software Engineer, Native Mobile",
+   "company": "Coinbase",
+   "apply_url": "https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:trueanomalyinc:5309645007",
+   "title": "Engineering Manager, Application Security",
+   "company": "True Anomaly",
+   "apply_url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5309645007",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:coinbase:8417596",
+   "title": "Staff Software Engineer, Native Mobile",
+   "company": "Coinbase",
+   "apply_url": "https://www.coinbase.com/careers/positions/8417596?gh_jid=8417596",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:parallel:8b4ff118-444c-425a-b33b-f38d8338d87c",
+   "title": "Early Career Software Engineer, Developer Experience",
+   "company": "Parallel Web Systems",
+   "apply_url": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:notion:c777ed1e-e23f-4b76-bc21-039aaf06c1de",
+   "title": "Staff Software Engineer, AI Agents",
+   "company": "Notion",
+   "apply_url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:xai:5308947007",
+   "title": "Lead Software Engineer, X Chat",
+   "company": "SpaceXSI",
+   "apply_url": "https://job-boards.greenhouse.io/xai/jobs/5308947007",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:xai:5308958007",
+   "title": "Principal Software Engineer, X Chat",
+   "company": "SpaceXSI",
+   "apply_url": "https://job-boards.greenhouse.io/xai/jobs/5308958007",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:valtech:5048802101",
+   "title": "Cloud Engineer",
+   "company": "Valtech",
+   "apply_url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5048802101",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:crusoe:977f93a5-c789-44e5-b79a-1c727c5b7c26",
+   "title": "Senior Staff Software Engineer, Automation",
+   "company": "Crusoe",
+   "apply_url": "https://jobs.ashbyhq.com/Crusoe/977f93a5-c789-44e5-b79a-1c727c5b7c26",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:horizon3ai:c344b838-1743-484a-8536-84439eedeb49",
+   "title": "Engineering Manager, RBEM",
+   "company": "Horizon3 AI",
+   "apply_url": "https://jobs.ashbyhq.com/horizon3ai/c344b838-1743-484a-8536-84439eedeb49",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:nbcuniversal3:744000163743261",
+   "title": "Software Engineer (Atlassian Platform Support)",
+   "company": "NBCUniversal",
+   "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163743261-software-engineer-atlassian-platform-support-",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:sonyinteractiveentertainmentglobal:6271371004",
+   "title": "Software Engineer II",
+   "company": "PlayStation Global",
+   "apply_url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6271371004",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:reddit:8415553",
+   "title": "Software Engineer, Ads",
+   "company": "Reddit",
+   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8415553",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8381244",
+   "title": "Staff Software Engineer, Customer Care Platforms (SupportX & Agentic Systems)",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8381244?t=gh_src=&gh_jid=8381244",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:intuitive:744000163734433",
+   "title": "Machine Learning Engineer",
+   "company": "Intuitive",
+   "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163734433-machine-learning-engineer",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:andurilindustries:5309020007",
+   "title": "Flight Software Engineer",
+   "company": "Anduril Industries",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:renesaselectronics:744000163705185",
+   "title": "Senior Software Engineer",
+   "company": "Renesas Electronics",
+   "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000163705185-senior-software-engineer",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:pragmatike:4cc505dc-2b19-4278-97d5-49c2e532068c",
+   "title": "Senior Site Reliability Engineer / Kubernetes (Remote)",
+   "company": "Pragmatike",
+   "apply_url": "https://jobs.ashbyhq.com/pragmatike/4cc505dc-2b19-4278-97d5-49c2e532068c",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:pragmatike:eb7b6f20-9562-4fd8-97bf-0f8377bcd688",
+   "title": "Senior Site Reliability Engineer (Remote)",
+   "company": "Pragmatike",
+   "apply_url": "https://jobs.ashbyhq.com/pragmatike/eb7b6f20-9562-4fd8-97bf-0f8377bcd688",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:doordashusa:8416784",
+   "title": "Engineering Manager, Advertiser Experience",
+   "company": "DoorDash USA",
+   "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8416784",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:2246893000f9",
+   "title": "Software Engineer",
+   "company": "Surescripts",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327291209__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=11861",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:397b134a6899",
+   "title": "Software Engineer",
+   "company": "Leidos Inc",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325371095__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=525",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:d4acbd2f8626",
+   "title": "Software Engineer II",
+   "company": "Iridium Satellite LLC",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325370018__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1495",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:7edd714e0db9",
+   "title": "Software Engineer, Front End (Software Engineer)",
+   "company": "Redwire Space",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368776__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=25052",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:6f40209435c4",
+   "title": "Software Engineer",
+   "company": "Cisco Systems, Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325366755__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=8261",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:c3c3e4f52ebd",
+   "title": "Software Engineer",
+   "company": "Boeing Careers",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325977418__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14673",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:550894da7558",
+   "title": "Software Engineer",
+   "company": "KESTREL Vision",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325274760__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=18759",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:01e9fa836e8c",
+   "title": "Embedded Software Engineer",
+   "company": "PB consulting",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3320154016__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=6222",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:3b0b2e631cee",
+   "title": "Senior Software Engineer Mission Systems Software Developer",
+   "company": "Boeing Careers",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3314987617__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3443",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "programmingjobboard.com": [
+  {
+   "id": "sr:miratech1:744000163850254",
+   "title": "Senior Full-Stack Java Engineer (CX domain)",
+   "company": "Miratech",
+   "apply_url": "https://jobs.smartrecruiters.com/Miratech1/744000163850254-senior-full-stack-java-engineer-cx-domain-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8962773002",
+   "title": "Sr. Software Engineer, Beam Planning (Starlink)",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962773002?gh_jid=8962773002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:spacex:8938556002",
+   "title": "Software Engineer, Starlink Network",
+   "company": "SpaceX",
+   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:coinbase:8417588",
+   "title": "Senior Staff Software Engineer, Native Mobile",
+   "company": "Coinbase",
+   "apply_url": "https://www.coinbase.com/careers/positions/8417588?gh_jid=8417588",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:harvarduniversity:3743990017098446",
+   "title": "Programmer",
+   "company": "Harvard University",
+   "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017098446-programmer",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:accenturefederalservices:4732256006",
+   "title": "SAP ABAP Developer",
+   "company": "Accenture Federal Services",
+   "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4732256006?gh_jid=4732256006",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:mozilla:8402874",
+   "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
+   "company": "Mozilla",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:vardaspace:8216821003",
+   "title": "Senior Spacecraft Mission Software Engineer",
+   "company": "Varda Space Industries",
+   "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8216821003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:vardaspace:8216816003",
+   "title": "Senior Spacecraft Flight Software Engineer",
+   "company": "Varda Space Industries",
+   "apply_url": "https://job-boards.greenhouse.io/vardaspace/jobs/8216816003",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:harvarduniversity:3743990017079526",
+   "title": "SAS Programmer",
+   "company": "Harvard University",
+   "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017079526-sas-programmer",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:instacart:8415777",
+   "title": "Senior Staff Software Engineer, AI Productivity",
+   "company": "Instacart",
+   "apply_url": "https://instacart.careers/job/?gh_jid=8415777",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:adaption:bfa3d1cc-92d6-4f3a-bc0e-58cb5fb3b11e",
+   "title": "Developer Community Lead",
+   "company": "adaption",
+   "apply_url": "https://jobs.ashbyhq.com/adaption/bfa3d1cc-92d6-4f3a-bc0e-58cb5fb3b11e",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:baseten:a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
+   "title": "Software Engineer, Core Platform (Agent Infra)",
+   "company": "Baseten",
+   "apply_url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:instacart:8415557",
+   "title": "Staff Software Engineer, Developer Experience",
+   "company": "Instacart",
+   "apply_url": "https://instacart.careers/job/?gh_jid=8415557",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "lv:veeva:7272b636-1a5e-4e4b-a0af-763d2951429f",
+   "title": "Associate Software Engineer - 2027 Start Dates",
+   "company": "Veeva",
+   "apply_url": "https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8355584",
+   "title": "Senior Software Engineer, Full Stack, Government Products",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:openai:d22b6934-3bdc-459f-b801-87195d79be8a",
+   "title": "Software Engineer, Backend \u2014 ChatGPT Voice",
+   "company": "OpenAI",
+   "apply_url": "https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:openai:0d06daee-298b-4594-a67b-8955d07adb22",
+   "title": "Software Engineer, Full Stack \u2014 ChatGPT Voice",
+   "company": "OpenAI",
+   "apply_url": "https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:toast:8395668",
+   "title": "Senior Software Engineer, Backend",
+   "company": "Toast",
+   "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8395668",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:accenturefederalservices:4732114006",
+   "title": "PowerApps Developer",
+   "company": "Accenture Federal Services",
+   "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4732114006?gh_jid=4732114006",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:toast:8395666",
+   "title": "Staff Software Engineer",
+   "company": "Toast",
+   "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8395666",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:andurilindustries:5308703007",
+   "title": "Staff Software Engineer",
+   "company": "Anduril Industries",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5308703007?gh_jid=5308703007",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:epicgames:6270596004",
+   "title": "Senior Engine Programmer, Verse Framework",
+   "company": "Epic Games",
+   "apply_url": "https://epicgames.com/careers/jobs/6270596004?gh_jid=6270596004",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:hellofresh:8395235",
+   "title": "Senior Software Engineer [OPERATIONS TECHNOLOGY]",
+   "company": "HelloFresh",
+   "apply_url": "https://careers.hellofresh.com/global/en/job/8395235?gh_jid=8395235",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:andurilindustries:5287086007",
+   "title": "Software Engineer - Command and Control A600",
+   "company": "Anduril Industries",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:crusoe:60071b80-d9b6-4dc7-bae2-077e1e0137a4",
+   "title": "Staff Software Engineer, Platform Engineering",
+   "company": "Crusoe",
+   "apply_url": "https://jobs.ashbyhq.com/Crusoe/60071b80-d9b6-4dc7-bae2-077e1e0137a4",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:crusoe:2b914d2b-1543-44b7-8393-cd9def4f3c6a",
+   "title": "Senior Staff Software Engineer, Platform Engineering",
+   "company": "Crusoe",
+   "apply_url": "https://jobs.ashbyhq.com/Crusoe/2b914d2b-1543-44b7-8393-cd9def4f3c6a",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:robinhood:8412800",
+   "title": "Staff Software Engineer, Observability",
+   "company": "Robinhood",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800",
+   "published": "2026-11-24",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:510565cad68a",
+   "title": "Java Developer",
+   "company": "Skill",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368113__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23397",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:5caf6daf129a",
+   "title": "Java Developer - Senior",
+   "company": "Skill",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368088__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23739",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:72902b69e73c",
+   "title": "Python Developer",
+   "company": "Leisnoi, Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325365463__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=53",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:b4502293f9fa",
+   "title": "Delivery Lead / Full Stack Python Developer",
+   "company": "BC Forward",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325286134__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=15788",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:d8aaff960908",
+   "title": "Software Developer",
+   "company": "Leidos Inc",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325371157__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=19423",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:c5c4fcdbd50b",
+   "title": "Senior Software Developer",
+   "company": "Leisnoi, Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325365277__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=53",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:82b089c37224",
+   "title": "Web Developer",
+   "company": "The Creative Agency",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780762__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=2763",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:118ec77ad1df",
+   "title": "Patriot Senior Software Engineer, Python Development",
+   "company": "Raytheon",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3319302037__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=9738",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:a65f5837eae6",
+   "title": "Genesys Developer",
+   "company": "Neshent Technologies",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3315398069__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=18416",
+   "published": "2026-11-24",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f576fb326bab",
+   "title": "ReactJS Developer",
+   "company": "2T Consulting",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3301993071__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23406",
+   "published": "2026-11-21",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:3ad7bc220bb7",
+   "title": "Java Developer",
+   "company": "Long Finch Technologies",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3297661219__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=16744",
+   "published": "2026-11-20",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:683ba0f68d00",
+   "title": "AI/ML Java Developer",
+   "company": "Techvilla Solutions",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3288896980__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23406",
+   "published": "2026-11-17",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "businessjobboard.com": [
+  {
+   "id": "ab:clera:5a6002f9-049a-43f8-ab6e-33466471fccc",
+   "title": "Growth Marketing Lead",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/5a6002f9-049a-43f8-ab6e-33466471fccc",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:5f353a9d-d94d-47a4-acd7-d88caef92ea7",
+   "title": "Marketing & Events Lead",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/5f353a9d-d94d-47a4-acd7-d88caef92ea7",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:1800gotjunk:4524996009",
+   "title": "Junk Removal & Sales",
+   "company": "1-800-GOT-JUNK?",
+   "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524996009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:1800gotjunk:4524991009",
+   "title": "Junk Laborer and Sales",
+   "company": "1-800-GOT-JUNK?",
+   "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524991009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:airwallex:295b46b0-9377-4e09-8f2e-8bd69894f1ef",
+   "title": "Senior Director, Revenue Strategy & Operations, Americas",
+   "company": "Airwallex",
+   "apply_url": "https://jobs.ashbyhq.com/airwallex/295b46b0-9377-4e09-8f2e-8bd69894f1ef",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cima2:744000163903929",
+   "title": "Senior Project Manager, Landscape Architect",
+   "company": "CIMA+",
+   "apply_url": "https://jobs.smartrecruiters.com/CIMA2/744000163903929-senior-project-manager-landscape-architect",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:universityhealthnetwork:744000163902949",
+   "title": "Charge Guard - Security Operations",
+   "company": "University Health Network",
+   "apply_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163902949-charge-guard-security-operations",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:universityhealthnetwork:744000163902779",
+   "title": "Administrative Assistant I",
+   "company": "University Health Network",
+   "apply_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163902779-administrative-assistant-i",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:elevenlabs:73818bfa-8a36-4b28-b250-5acaf72e099e",
+   "title": "Field Marketing Manager, Digital Natives",
+   "company": "ElevenLabs",
+   "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/73818bfa-8a36-4b28-b250-5acaf72e099e",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cima2:744000163882178",
+   "title": "Analyste de donn\u00e9es en comptabilit\u00e9 de projet (temporaire 12 mois)",
+   "company": "CIMA+",
+   "apply_url": "https://jobs.smartrecruiters.com/CIMA2/744000163882178-analyste-de-donnees-en-comptabilite-de-projet-temporaire-12-mois-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "lv:aogarciaagency:a40f64fe-443e-44e7-bc72-6867bc147f0e",
+   "title": "Work From Home - Financial Protection Advisor",
+   "company": "AO Garcia Agency",
+   "apply_url": "https://jobs.lever.co/aogarciaagency/a40f64fe-443e-44e7-bc72-6867bc147f0e",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:sweat-pants-agency:9B158B545F",
+   "title": "PPC Marketing Specialist (Remote)",
+   "company": "Sweat Pants Agency",
+   "apply_url": "https://apply.workable.com/j/9B158B545F",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:valsoft-corp:20E23AD815",
+   "title": "International Payroll Manager | Gestionnaire de la paie internationale",
+   "company": "Valsoft Corporation",
+   "apply_url": "https://apply.workable.com/j/20E23AD815",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wk:valsoft-corp:F047DD3501",
+   "title": "Responsable des Ventes | Head of Sales",
+   "company": "Valsoft Corporation",
+   "apply_url": "https://apply.workable.com/j/F047DD3501",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cityofnewyork:3743990017103596",
+   "title": "HR Workforce Operations Representative",
+   "company": "City of New York",
+   "apply_url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103596-hr-workforce-operations-representative",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cityofnewyork:3743990017103556",
+   "title": "Computer Associate Operations, II",
+   "company": "City of New York",
+   "apply_url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103556-computer-associate-operations-ii",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tysonmendesllp:5495169008",
+   "title": "Senior Counsel (Sexual Torts Defense)",
+   "company": "Tyson & Mendes LLP",
+   "apply_url": "https://job-boards.greenhouse.io/tysonmendesllp/jobs/5495169008",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tysonmendesllp:5495168008",
+   "title": "Senior Counsel (Part-time)",
+   "company": "Tyson & Mendes LLP",
+   "apply_url": "https://job-boards.greenhouse.io/tysonmendesllp/jobs/5495168008",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:oosmanagementcorp:4524599009",
+   "title": "BCBA (In-Person, In-Home) - Georgia - $65-$90/hr",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524599009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:oosmanagementcorp:4524598009",
+   "title": "BCBA (In-Person, In-Home) - Virginia - $65-$90/hr",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4524598009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:intuitive:744000163802829",
+   "title": "Service Operations Technician 2",
+   "company": "Intuitive",
+   "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163802829-service-operations-technician-2",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:intuitive:744000163802649",
+   "title": "Service Operations Tech 2- Graveyard",
+   "company": "Intuitive",
+   "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000163802649-service-operations-tech-2-graveyard",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:equinox:744000163802209",
+   "title": "Membership Sales Advisors, Los Angeles",
+   "company": "Equinox",
+   "apply_url": "https://jobs.smartrecruiters.com/Equinox/744000163802209-membership-sales-advisors-los-angeles",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:boxinc:8394016",
+   "title": "Large Enterprise Account Executive",
+   "company": "Box",
+   "apply_url": "https://job-boards.greenhouse.io/boxinc/jobs/8394016",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:tailscale:4758795005",
+   "title": "Senior Compensation Analyst",
+   "company": "Tailscale",
+   "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4758795005",
+   "published": "2026-11-25",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:36ba310826d4",
+   "title": "Regional Sales Manager",
+   "company": "Smithfield Foods",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325370029__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=10159",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:199d29599580",
+   "title": "Regional Sales Manager",
+   "company": "Wieland Group",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325365884__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:cd0d144b9f78",
+   "title": "Market Sales Manager",
+   "company": "Liberty Coke",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326421393__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=16765",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:e07c0a0b9edb",
+   "title": "Non commercial sales manager",
+   "company": "Pederson's Natural",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780153__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23848",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:48b4a5c9d799",
+   "title": "Territory Sales Manager - Michigan",
+   "company": "PFERD North America",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325779843__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14789",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:ce9a5b9a27f2",
+   "title": "Financial Analyst",
+   "company": "University of California - Los Angeles (UCLA)",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325372010__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:5ad90593405b",
+   "title": "Senior Financial Analyst",
+   "company": "Vaco by Highspring",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325780408__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=28965",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:a23a393e8604",
+   "title": "Private Client Account Manager, Personal Insurance",
+   "company": "The Partners Group",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327290887__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=19995",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:acb3fff0d93d",
+   "title": "Client Account Manager II, Travel",
+   "company": "Pinterest",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3325368921__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:fab33d763ec5",
+   "title": "Account Manager Sales",
+   "company": "Central Florida Division",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3326425177__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3612",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:8646f850261a",
+   "title": "National Account Manager- McDonald's & Dot Food",
+   "company": "Heartland Food Products Group",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724690__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=5760",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:ba556f3f76be",
+   "title": "B2B Sales Representative",
+   "company": "FSMG",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3321343006__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=16925",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:94ad4851f934",
+   "title": "Independent Sales Representative (Commission based Role)",
+   "company": "Puffy",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3321342860__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14789",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:2fbd1bdea356",
+   "title": "Area Sales Manager",
+   "company": "Saint James Iced Tea",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3322122667__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14789",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:836bb2bf24e7",
+   "title": "Area Sales Manager",
+   "company": "Kensington360",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3322122641__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=12556",
+   "published": "2026-11-25",
+   "post_length": 14,
+   "paid": true
+  }
+ ],
+ "find.work": [
+  {
+   "id": "sr:universityhealthnetwork:744000163928579",
+   "title": "Manager of Professional Practice, MSNICU, Krembil Brain Institute & Mental Health Program",
+   "company": "University Health Network",
+   "apply_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163928579-manager-of-professional-practice-msnicu-krembil-brain-institute-mental-health-program",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:hellofresh:8419615",
+   "title": "Maintenance Technician II",
+   "company": "HelloFresh",
+   "apply_url": "https://careers.hellofresh.com/global/en/job/8419615?gh_jid=8419615",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:faire:8959279002",
+   "title": "Senior Product Engineer - Brand",
+   "company": "Faire",
+   "apply_url": "https://boards.greenhouse.io/faire/jobs/8959279002?gh_jid=8959279002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:1800gotjunk:4525078009",
+   "title": "Junk Removal & Customer Service",
+   "company": "1-800-GOT-JUNK?",
+   "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525078009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:eataly:744000163925429",
+   "title": "Grocery/Warehouse Associate (Full-Time) - Eataly Sherway Gardens",
+   "company": "Eataly North America",
+   "apply_url": "https://jobs.smartrecruiters.com/Eataly/744000163925429-grocery-warehouse-associate-full-time-eataly-sherway-gardens",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cima2:744000163924489",
+   "title": "Senior Hydrogeologist & Water Supply Technical Lead (Candidate Pool)",
+   "company": "CIMA+",
+   "apply_url": "https://jobs.smartrecruiters.com/CIMA2/744000163924489-senior-hydrogeologist-water-supply-technical-lead-candidate-pool-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:hellofresh:8419574",
+   "title": "FSQA Technician",
+   "company": "HelloFresh",
+   "apply_url": "https://careers.hellofresh.com/global/en/job/8419574?gh_jid=8419574",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:universityhealthnetwork:744000163923600",
+   "title": "Postdoctoral Researcher Level I",
+   "company": "University Health Network",
+   "apply_url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163923600-postdoctoral-researcher-level-i",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:aecom2:744000163923539",
+   "title": "Civil Specialist - Graduate Opportunity",
+   "company": "AECOM",
+   "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000163923539-civil-specialist-graduate-opportunity",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:oosmanagementcorp:4525059009",
+   "title": "\ud83d\udce2 IMMEDIATE OPENING: EXPERIENCED FEMALE RBT \u2013 BETHEL, CT (06801)",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4525059009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:linenchest:744000163922179",
+   "title": "Conseiller(\u00e8re) \u00e0 la vente | Temps partiel | Boucherville",
+   "company": "Linen Chest",
+   "apply_url": "https://jobs.smartrecruiters.com/LinenChest/744000163922179-conseiller-ere-a-la-vente-temps-partiel-boucherville",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:linenchest:744000163922128",
+   "title": "Conseiller(\u00e8re) \u00e0 la vente | Temps plein | Boucherville",
+   "company": "Linen Chest",
+   "apply_url": "https://jobs.smartrecruiters.com/LinenChest/744000163922128-conseiller-ere-a-la-vente-temps-plein-boucherville",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:sofi:8197871003",
+   "title": "Data Scientist",
+   "company": "SoFi",
+   "apply_url": "https://sofi.com/careers/job/8197871003?gh_jid=8197871003",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:oosmanagementcorp:4525055009",
+   "title": "Female Paraprofessional (RBT) \u2013 Marlborough, Connecticut (06447)",
+   "company": "OOS Management Corp.",
+   "apply_url": "https://job-boards.greenhouse.io/oosmanagementcorp/jobs/4525055009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:faire:8963694002",
+   "title": "Product Engineer - Ads Bidding",
+   "company": "Faire",
+   "apply_url": "https://boards.greenhouse.io/faire/jobs/8963694002?gh_jid=8963694002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:lambda:8d9e41af-f726-43dc-adec-8b29f8074202",
+   "title": "VP, Engineering - Data Center Design",
+   "company": "Lambda",
+   "apply_url": "https://jobs.ashbyhq.com/Lambda/8d9e41af-f726-43dc-adec-8b29f8074202",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:hmgroup:744000163916049",
+   "title": "H&M Responsable de d\u00e9partement (Assistant.e g\u00e9rant.e)",
+   "company": "H&M Group",
+   "apply_url": "https://jobs.smartrecruiters.com/HMGroup/744000163916049-h-m-responsable-de-departement-assistant-e-gerant-e-",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:haltonhealthcare1:3743990017108867",
+   "title": "Unit Clerk",
+   "company": "Halton Healthcare",
+   "apply_url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017108867-unit-clerk",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:hmgroup:744000163913770",
+   "title": "Marchandiseur.euse Visuel.le",
+   "company": "H&M Group",
+   "apply_url": "https://jobs.smartrecruiters.com/HMGroup/744000163913770-marchandiseur-euse-visuel-le",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:haltonhealthcare1:3743990017108756",
+   "title": "Physiotherapist",
+   "company": "Halton Healthcare",
+   "apply_url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017108756-physiotherapist",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:4cd4fdfd-2440-435b-a5d7-27514bc810a1",
+   "title": "Head of Growth",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/4cd4fdfd-2440-435b-a5d7-27514bc810a1",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "ab:clera:0ed8d996-10e3-4d70-a76b-d779eb9337d9",
+   "title": "Talent AI Operator",
+   "company": "Clera",
+   "apply_url": "https://jobs.ashbyhq.com/Clera/0ed8d996-10e3-4d70-a76b-d779eb9337d9",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:brex:8963610002",
+   "title": "Engineering Manager, FinCrime Risk",
+   "company": "Brex",
+   "apply_url": "https://www.brex.com/careers/8963610002?gh_jid=8963610002",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "sr:cima2:744000163907519",
+   "title": "Ing\u00e9nieure ou ing\u00e9nieur en \u00c9lectricit\u00e9 du b\u00e2timent",
+   "company": "CIMA+",
+   "apply_url": "https://jobs.smartrecruiters.com/CIMA2/744000163907519-ingenieure-ou-ingenieur-en-electricite-du-batiment",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "gh:1800gotjunk:4524993009",
+   "title": "Junk Removal & Sales",
+   "company": "1-800-GOT-JUNK?",
+   "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524993009",
+   "published": "2026-11-26",
+   "post_length": 30,
+   "paid": false
+  },
+  {
+   "id": "wj:wj:4d29a27541bf",
+   "title": "Lifestyle Manager",
+   "company": "Chesapeake Search Partners",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724762__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=10216",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:75995206b0df",
+   "title": "General Manager",
+   "company": "Giant Oil Inc.",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724760__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=28111",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:84568a437b24",
+   "title": "General Manager",
+   "company": "Primoz Pizza",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724756__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=18759",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:0b118a4972ee",
+   "title": "Client Concierge & E-Commerce Sales Specialist",
+   "company": "Well Society",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724754__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3691",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:c052296324ee",
+   "title": "Entry-Level Event Assistant",
+   "company": "Lionsgate Acquisitions",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724749__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1467",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:63d778eefffd",
+   "title": "Venue Assistant",
+   "company": "Supplyhouse DC Event Venue",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724747__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3336",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:f74f70bfe383",
+   "title": "Front of House Manager",
+   "company": "Dickie Brennan & Company",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724746__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=9049",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:e8ca48171741",
+   "title": "Greeter",
+   "company": "Gainor Staffing",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724678__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=35",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:9f00f62d1bcf",
+   "title": "General Manager",
+   "company": "Melton Hospitality Advisors",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724674__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=16048",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:e9c3715e4afc",
+   "title": "Marketing Manager-Restaurant Group",
+   "company": "Gecko Hospitality (Corporate)",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724672__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=5760",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:99f08a1a9610",
+   "title": "General Manager",
+   "company": "Wings Over",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724667__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26025",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:c4c45a28aaeb",
+   "title": "Assistant General Manager",
+   "company": "Talently",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724664__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3576",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:94bb45105bc7",
+   "title": "Entry Level Events Assistant",
+   "company": "BOL Partners Inc",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724663__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26715",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:281f088f238e",
+   "title": "General Manager",
+   "company": "Hickory",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724662__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=16932",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  },
+  {
+   "id": "wj:wj:92e9baf18c6c",
+   "title": "General Manager",
+   "company": "Papa Johns",
+   "apply_url": "https://www.whatjobs.com/pub_api__cpl__3327724645__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=14720",
+   "published": "2026-11-26",
+   "post_length": 14,
+   "paid": true
+  }
+ ]
+}
