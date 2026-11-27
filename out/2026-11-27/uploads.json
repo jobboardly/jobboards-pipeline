@@ -1,0 +1,68 @@
+{
+ "seattletechjobs.com": {
+  "rows": 5,
+  "imported": 5,
+  "import_id": "4608",
+  "at": "2026-11-27T13:09:52.663830Z"
+ },
+ "newyorktechjobs.com": {
+  "rows": 3,
+  "imported": 3,
+  "import_id": "4609",
+  "at": "2026-11-27T13:10:16.200313Z"
+ },
+ "latechjobs.com": {
+  "rows": 3,
+  "imported": 3,
+  "import_id": "4610",
+  "at": "2026-11-27T13:10:38.307574Z"
+ },
+ "houstonjobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4611",
+  "at": "2026-11-27T13:11:13.650295Z"
+ },
+ "sanfranciscojobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4612",
+  "at": "2026-11-27T13:11:47.954306Z"
+ },
+ "medicaljobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4613",
+  "at": "2026-11-27T13:12:28.003322Z"
+ },
+ "remote.biz": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4614",
+  "at": "2026-11-27T13:13:04.527598Z"
+ },
+ "softwareengineeringjobs.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4615",
+  "at": "2026-11-27T13:13:41.236999Z"
+ },
+ "programmingjobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4616",
+  "at": "2026-11-27T13:14:18.859882Z"
+ },
+ "businessjobboard.com": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4617",
+  "at": "2026-11-27T13:14:54.656625Z"
+ },
+ "find.work": {
+  "rows": 40,
+  "imported": 40,
+  "import_id": "4618",
+  "at": "2026-11-27T13:15:30.964005Z"
+ }
+}
