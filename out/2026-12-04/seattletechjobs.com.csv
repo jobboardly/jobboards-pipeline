@@ -1,0 +1,668 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Sr. Staff Software Engineer,fulltime,Coupang,,,onsite,"Seattle, USA",,"<p><strong><span data-contrast=""auto"">Company Introduction&nbsp;</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">Coupang, Inc. is a Fortune 150 global technology company headquartered in Seattle and listed on the New York Stock Exchange (NYSE: CPNG). Operating across more than 190 countries and territories with offices worldwide, we are redefining how people shop, eat, stream and pay. Our global portfolio includes Coupang, Rocket Delivery, Coupang Eats, Coupang Play, Coupang Pay, FARFETCH and Rocket Now.&nbsp;</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">Powered by our proprietary AI, software and global fulfillment and logistics infrastructure, we solve complex problems at extraordinary scale and deliver wow experiences to customers around the world. Join us to move fast, build from the ground up and shape the future of global commerce.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">Job Overview:</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">As a Sr. Staff Backend Engineer - Cloud Infrastructure, this role will focus on Cloud Platform Infrastructure, Services and processes at its best to enhance Cloud infrastructure reliability &amp; system efficiencies, productivity, availability, scalability and system quality at 10X scale. This role will be responsible for diving deep into business problems, understanding current customer pain points, system domain, current Platform limitations (if exists) and then work closely with engineering teams / leaders to design and architect new system / services leveraging cloud infrastructure that can scale 10X better in terms of reliability, availability performance and efficiency. This includes providing system architecture artifacts, accountability on cloud infrastructure choices that can perform and scale at 10X level but are still efficient, guidance on using right machine type, network designs, deployment automation etc . You will be part of a Global team working from different locations but still works as a central connected unit.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">Key Skills and Role Responsibilities:</span></strong><span data-ccp-props=""{&quot;335559685&quot;:0}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""9"" data-aria-level=""1""><span data-contrast=""auto"">Deep expertise in cloud infrastructure, DevOps, and automation across AWS, Azure, and GCP using Terraform, CloudFormation, Ansible, Python, Kubernetes, Docker, Linux, Jenkins, GitHub, and CI/CD tooling.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""10"" data-aria-level=""1""><span data-contrast=""auto"">Builds and scales self-service platforms with end-to-end deployment automation, infrastructure as code, and operational excellence practices.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""11"" data-aria-level=""1""><span data-contrast=""auto"">Owns the architecture, design, deployment, reliability, scalability, security, and performance of cloud platforms and services.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""12"" data-aria-level=""1""><span data-contrast=""auto"">Develops cloud infrastructure roadmaps and long-term technical strategies to support highly available, resilient systems with 99.999% uptime targets.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""13"" data-aria-level=""1""><span data-contrast=""auto"">Solves complex infrastructure and distributed systems challenges, driving improvements in performance, automation, observability, and cost efficiency.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""14"" data-aria-level=""1""><span data-contrast=""auto"">Partners with engineering leaders and stakeholders to deliver mission-critical cloud initiatives and influence technical direction across multiple teams.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""15"" data-aria-level=""1""><span data-contrast=""auto"">Evaluates and optimizes networking, security, identity management, CDN, domain management, and cloud governance frameworks.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""28"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559682&quot;:28,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""16"" data-aria-level=""1""><span data-contrast=""auto"">Strong analytical and problem-solving skills with expertise in designing scalable, high-performance systems and modern platform engineering practices.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<p><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">Basic Qualifications:</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""14"" data-aria-level=""1""><span data-contrast=""auto"">Bachelor's degree in Computer Science, Engineering, or related technical field.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""15"" data-aria-level=""1""><span data-contrast=""auto"">12+ years of hands-on experience in Cloud Infrastructure, Platform Engineering, SRE, DevOps, or related disciplines.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""16"" data-aria-level=""1""><span data-contrast=""auto"">Experience building and operating highly available, scalable, and secure cloud-based platforms.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""17"" data-aria-level=""1""><span data-contrast=""auto"">Strong expertise in cloud technologies, infrastructure automation, and Infrastructure as Code (Terraform, CloudFormation, or equivalent).</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""18"" data-aria-level=""1""><span data-contrast=""auto"">Proficiency in at least one programming language such as Python, Go, or Java.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""19"" data-aria-level=""1""><span data-contrast=""auto"">Experience designing and supporting large-scale distributed systems in AWS, Azure, or hybrid cloud environments.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""20"" data-aria-level=""1""><span data-contrast=""auto"">Strong troubleshooting, analytical, and problem-solving skills.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""21"" data-aria-level=""1""><span data-contrast=""auto"">Proven ability to partner across organizations and drive technical initiatives to successful outcomes.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<p><span data-ccp-props=""{&quot;335559685&quot;:720}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">Preferred Qualifications:</span></strong><span data-ccp-props=""{&quot;335559685&quot;:0}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""22"" data-aria-level=""1""><span data-contrast=""auto"">Experience designing and operating high-performance, highly available distributed systems with stringent reliability and uptime requirements.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""23"" data-aria-level=""1""><span data-contrast=""auto"">Experience managing hybrid cloud environments across public and private cloud platforms.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""24"" data-aria-level=""1""><span data-contrast=""auto"">Proven technical leadership experience, including mentoring engineers and influencing technical strategy across multiple teams.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""25"" data-aria-level=""1""><span data-contrast=""auto"">AWS Professional Certifications (Solutions Architect Professional, DevOps Engineer Professional, or equivalent cloud certifications).</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""23"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""26"" data-aria-level=""1""><span data-contrast=""auto"">Strong verbal and written communication skills with demonstrated success partnering with engineering, product, security, and executive stakeholders.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:300}"">&nbsp;</span></li>
+</ul>
+<p><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">Pay &amp; Benefits</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">Our compensation reflects the cost of living across several US geographic markets. At Coupang, your base pay is one part of your total compensation.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">The base pay for this position ranges from $174,000/year to $299,000/year. Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience. Annual bonus is 0-20% of the base salary.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">General Description of All Benefits</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""11"" data-aria-level=""1""><span data-contrast=""auto"">Medical/Dental/Vision/Life, AD&amp;D insurance</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""12"" data-aria-level=""1""><span data-contrast=""auto"">Flexible Spending Accounts (FSA) &amp; Health Savings Account (HSA)</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""13"" data-aria-level=""1""><span data-contrast=""auto"">Long-term/Short-term Disability</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""14"" data-aria-level=""1""><span data-contrast=""auto"">Employee Assistance Program (EAP) program</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""15"" data-aria-level=""1""><span data-contrast=""auto"">401K Plan with Company Match</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""16"" data-aria-level=""1""><span data-contrast=""auto"">18-21 days of the Paid Time Off (PTO) a year based on the tenure</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""17"" data-aria-level=""1""><span data-contrast=""auto"">12 Paid Holidays</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""18"" data-aria-level=""1""><span data-contrast=""auto"">up to 6 weeks of Paid Parental leave</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""19"" data-aria-level=""1""><span data-contrast=""auto"">Pre-tax commuter benefits</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""24"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""20"" data-aria-level=""1""><span data-contrast=""auto"">MTV - [Free] Electric Car Charging Station</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<p><strong><span data-contrast=""auto"">General Description of Other Compensation</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">“Other Compensation” includes, but is not limited to, bonuses, equity, or other forms of compensation that would be offered to the hired applicant in addition to their established salary range or wage scale.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><strong><span data-contrast=""auto"">Recruitment Process</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""27"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""4"" data-aria-level=""1""><span data-contrast=""auto"">Application Review - Job Fit Interview - Focus Interview – Offer</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""27"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""5"" data-aria-level=""1""><span data-contrast=""auto"">The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""27"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""6"" data-aria-level=""1""><span data-contrast=""auto"">Interview schedules and the results will be informed to the applicant via the e-mail address submitted at the application stage.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<p><strong><span data-contrast=""auto"">Details to Consider</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""26"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""4"" data-aria-level=""1""><span data-contrast=""auto"">This job posting may be closed prior to the stated end date for application if all openings are filled.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""26"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""5"" data-aria-level=""1""><span data-contrast=""auto"">Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""26"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""6"" data-aria-level=""1""><span data-contrast=""auto"">Those eligible for employment protection (recipients of veteran’s benefits, the disabled, etc.) may receive preferential treatment for employment in accordance with applicable laws.</span><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<p><strong><span data-contrast=""auto"">Privacy Notice</span></strong><span data-ccp-props=""{}"">&nbsp;</span></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""25"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559683&quot;:0,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""2"" data-aria-level=""1""><span data-contrast=""auto"">Your personal information will be collected and managed by Coupang as stated in the Application Privacy Notice located below: </span><a href=""https://www.coupang.jobs/privacy-policy/""><span data-contrast=""none""><span data-ccp-charstyle=""Hyperlink"">https://www.coupang.jobs/privacy-policy/</span></span></a><span data-ccp-props=""{}"">&nbsp;</span></li>
+</ul>
+<p><span data-contrast=""auto"">Coupang is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, or gender (including pregnancy, gender identity, gender expression, sexual orientation, transgender status), national origin, age, disability, medical condition, HIV/AIDS or Hepatitis C status, marital status, military or veteran status, use of a trained dog guide or service animal, political activities, or affiliations, citizenship, or any other characteristic or class protected by the laws or regulations in the locations where we operate. If you need assistance and/or reasonable accommodation in the recruiting process due to a disability, please contact us at </span><a href=""mailto:usrecruiting@coupang.com""><span data-contrast=""none""><span data-ccp-charstyle=""Hyperlink"">usrecruiting@coupang.com</span></span></a><span data-contrast=""auto"">.</span><span data-ccp-props=""{}"">&nbsp;</span></p>
+<p><span data-contrast=""auto"">Job Requisition ID: 8991</span><span data-ccp-props=""{}"">&nbsp;</span></p>",https://www.coupang.jobs/en/jobs/?gh_jid=8444589,,,,,,false,false,30,published,2026-12-04,
+"Software Engineer, Data Platform",fulltime,SoFi,,,onsite,"Seattle, Washington",,"<div class=""content-intro""><p><a href=""https://www.sofi.com/sofi-employee-applicant-privacy-notice/"" target=""_blank""><strong>Employee Applicant Privacy Notice</strong></a></p>
+<p><strong>Who we are:</strong></p>
+<div>
+<p>Shape a brighter financial future with us.</p>
+<p>Together with our members, we’re changing the way people think about and interact with personal finance.</p>
+<p>We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. <strong>Join us to invest in yourself, your career, and the financial world.</strong></p>
+</div></div><p><span style=""font-size: 10pt;""><strong><span style=""color: #000000;"">The Role</span></strong></span></p>
+<p><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">SoFi is seeking a Software Engineer to help build systems that make member data usable, secure, and compliant. Within Data Trust, the Privacy Engineering team develops platforms for privacy rights fulfillment, data access controls, data classification, masking, and retention across Snowflake and other data systems.<br></span></p>
+<p><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">You’ll work with experienced engineers and partners across Privacy, Legal, Compliance, Product, and Data Platform to operate reliable systems in a regulated financial-services environment.</span></p>
+<p><span style=""font-size: 10pt;""><strong><span style=""color: #000000;"">What You’ll Do</span></strong></span></p>
+<ul>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Build and maintain services supporting CCPA/GDPR access and deletion workflows.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Implement data access controls, classification, masking, and retention capabilities.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Troubleshoot production issues across applications, databases, workflows, and cloud infrastructure.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Write tests, monitoring, alerts, and operational documentation for the systems you support.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Participate in design reviews, code reviews, incident response, and on-call activities.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Translate requirements from Privacy, Legal, Compliance, and engineering partners into practical technical solutions.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Improve system reliability, performance, auditability, and operational efficiency.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Collaborate with senior engineers and contribute to projects through design, implementation, testing, and production support.</span></li>
+</ul>
+<p><span style=""font-size: 10pt;""><strong><span style=""color: #000000;"">What You’ll Need</span></strong></span></p>
+<ul>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Bachelor’s degree and 2 years of experience, or master’s degree and 0 years of experience, in software engineering, computer science, or a related field.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Proficiency in Python, Java, Kotlin, or a similar programming language.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Familiarity with Git and software development practices.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Understanding of relational databases, SQL, and data modeling.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience troubleshooting software or data-platform systems.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Familiarity with cloud infrastructure, storage, and compute services.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Ability to write clear technical documentation and explain issues to technical and non-technical partners.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Strong communication skills and a collaborative, customer-focused mindset.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Willingness to participate in an on-call rotation.</span></li>
+</ul>
+<p><span style=""font-size: 10pt;""><strong><span style=""color: #000000;"">Nice to Have</span></strong></span></p>
+<ul>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience with cloud data warehouses, preferably Snowflake.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience with workflow orchestration such as Airflow or Temporal.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience with monitoring and observability tools.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience with infrastructure as code, CI/CD, or scripting and automation.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience with identity and access management systems.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Experience working in fintech or another regulated industry.</span></li>
+<li style=""color: rgb(0, 0, 0) !important; font-size: 10pt;""><span style=""color: rgb(0, 0, 0); font-size: 10pt;"">Familiarity with CCPA, GDPR, GLBA, or FCRA requirements.</span></li>
+</ul><div class=""content-conclusion""><div class=""gmail_default""><strong>Compensation and Benefits</strong></div>
+<div class=""gmail_default"">The base pay range for this role is listed below. Final base pay offer will be determined based on individual factors such as the candidate’s experience, skills, and location.&nbsp;</div>
+<div class=""gmail_default"">&nbsp;</div>
+<div class=""gmail_default"">To view all of our comprehensive&nbsp;and competitive&nbsp;benefits, visit our&nbsp;<strong><a href=""https://sofietyinfo.sofi.com/sofi-benefits"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=https://sofietyinfo.sofi.com/sofi-benefits&amp;source=gmail&amp;ust=1667318410571000&amp;usg=AOvVaw0ZqbRtznVe1JsWWUOWQUnN"">Benefits at SoFi</a>&nbsp;</strong>page!</div>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion (including religious dress and grooming practices), sex (including pregnancy, childbirth and related medical conditions, breastfeeding, and conditions related to breastfeeding), gender, gender identity, gender expression, national origin, ancestry, age (40 or over), physical or medical disability, medical condition, marital status, registered domestic partner status, sexual orientation, genetic information, military and/or veteran status, or any other basis prohibited by applicable state or federal law.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">The Company hires the best qualified candidate for the job, without regard to protected characteristics.</span></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</span></h5>
+<h5 style=""text-align: center;""><a href=""https://dol.ny.gov/system/files/documents/2022/02/ls740_1.pdf"" target=""_blank""><span style=""font-weight: 400;"">New York applicants: Notice of Employee Rights</span></a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">SoFi is committed to an inclusive culture. As part of this commitment, </span><span style=""font-weight: 400;"">SoFi </span><span style=""font-weight: 400;"">offers reasonable accommodations to candidates with physical or mental disabilities. If you need accommodations to participate in the job application or interview process, please let your recruiter know or email </span><a href=""mailto:accommodations@sofi.com"" target=""_blank"">accommodations@sofi.com.</a></h5>
+<h5 style=""text-align: center;""><span style=""font-weight: 400;"">We are unable to accommodate remote work from Hawaii, Alaska or Puerto Rico at this time.</span></h5>
+<div class=""gmail_default""><strong>Internal Employees</strong></div>
+<div class=""gmail_default"">If you are a current employee, do not apply here - please navigate to our Internal Job Board in Greenhouse to apply to our open roles.</div></div>",https://sofi.com/careers/job/8223788003?gh_jid=8223788003,,,,,,false,false,30,published,2026-12-03,
+Senior Staff Cloud Backend Engineer,fulltime,Coupang,,,onsite,"Seattle, USA",,"<p data-pm-slice=""1 1 []""><strong>Company Introduction</strong></p>
+<p>Coupang Corp. is a Korea-based subsidiary of Coupang, Inc. (NYSE: CPNG), a Fortune 150 global technology company headquartered in Seattle. Serving more than 25 million active customers across Korea, we design products and services around daily life through Coupang, Rocket Delivery, Coupang Eats, Coupang Play and Coupang Pay. <br><br>Powered by our proprietary AI, engineering and end-to-end fulfillment and logistics infrastructure, our teams move fast to solve complex problems at massive scale. Join us to build from the ground up and shape what comes next for millions of customers every day.</p>
+<p>&nbsp;</p>
+<p><strong>Role Overview:</strong></p>
+<p>• Implement SRE best practices to improve the reliability, scalability, and performance of datacenter services.<br>• Develop and maintain automation scripts for infrastructure provisioning, monitoring, and management.<br>• Conduct root cause analysis and post-mortem reviews to prevent recurrence of incidents.<br>• Design, implement, and maintain observability solutions for datacenter infrastructure.<br>• Develop, deploy, and maintain the operational and reliability components of a large-scale Observability and Telemetry collection platform, emphasizing performance at scale, real-time monitoring, logging, and alerting.<br>• Participate in and enhance the entire lifecycle of services, from inception and design to deployment, operation, and refinement.<br>• Develop and optimize monitoring systems to ensure high availability and performance.<br>• Create and manage dashboards, alerts, and reports to provide visibility into system health and performance.<br>• Ensure that observability and reliability solutions comply with security policies and industry standards.<br>• Implement and maintain security measures to protect data and infrastructure.<br>• Provide support for observability and reliability-related issues, including debugging and resolving hardware and software problems.<br>• Develop and maintain documentation for troubleshooting procedures and best practices.<br><br><br><strong>Qualifications:&nbsp;</strong><br><br></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1"">Bachelor's degree in Computer Science, Electrical Engineering, Math, or a closely related field</li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1"">8 years of experience in backend software development</li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1"">Experience working in cloud environments, particularly AWS</li>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""3"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559684&quot;:-2,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""3"" data-aria-level=""1"">Demonstrated experience in building and maintaining highly available, distributed systems</li>
+</ul>
+<p><br><strong>Preferred Qualification:</strong><br><br>• Proficiency in observability tools and technologies (e.g., Prometheus, Grafana, ELK Stack).<br>• Experience with SRE practices and tools (e.g., Kubernetes, Docker, Terraform).<br>• Strong programming and scripting skills (e.g., Python, Go, Bash).<br>• Familiarity with cloud platforms (AWS, Azure, GCP) and their observability and reliability services.<br>• Strong problem-solving skills and attention to detail.<br>• Excellent communication and collaboration skills.<br>• Ability to work in a fast-paced, dynamic environment.</p>
+<p>&nbsp;</p>
+<p class=""x_MsoNormal""><strong>Pay &amp; Benefits&nbsp; </strong>&nbsp;</p>
+<p class=""x_MsoNormal"">Our compensation reflects the cost of living across several US geographic markets. At Coupang, your base pay is one part of your total compensation.&nbsp;</p>
+<p class=""x_MsoNormal"">The base pay for this position ranges from $174,00/year to $299,000/year. Pay is based on several factors including market location and may vary depending on job-related knowledge, skills, and experience.</p>
+<p class=""x_MsoNormal""><strong>General Description of All Benefits </strong>&nbsp;</p>
+<ul type=""disc"">
+<li class=""x_MsoNormal"">Medical/Dental/Vision/Life, AD&amp;D insurance &nbsp;</li>
+<li class=""x_MsoNormal"">Flexible Spending Accounts (FSA) &amp; Health Savings Account (HSA)</li>
+<li class=""x_MsoNormal"">Long-term/Short-term Disability</li>
+<li class=""x_MsoNormal"">Employee Assistance Program (EAP) program</li>
+<li class=""x_MsoNormal"">401K Plan with Company Match</li>
+<li class=""x_MsoNormal"">18-21 days of the Paid Time Off (PTO) a year based on the tenure</li>
+<li class=""x_MsoNormal"">12 Public Holidays</li>
+<li class=""x_MsoNormal"">Paid Parental leave</li>
+<li class=""x_MsoNormal"">Pre-tax commuter&nbsp;benefits</li>
+<li class=""x_MsoNormal"">MTV - [Free] Electric Car Charging Station&nbsp;</li>
+</ul>
+<p><strong>General Description of Other Compensation</strong></p>
+<p> “Other Compensation” includes, but is not limited to, bonuses, equity, or other forms of compensation that would be offered to the hired applicant in addition to their established salary range or wage scale.  </p>
+<p><strong>Recruitment Process</strong></p>
+<ul>
+<li>Application Review - Phone Interview - Onsite (or Virtual Onsite) Interview – Offer</li>
+<li>The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances.</li>
+<li>Interview schedules and the results will be informed to the applicant via the e-mail address submitted at the application stage.</li>
+</ul>
+<p><strong>Details to Consider</strong></p>
+<ul>
+<li>This job posting may be closed prior to the stated end date for application if all openings are filled.</li>
+<li style=""text-align: left;"">Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process.</li>
+<li>Those eligible for employment protection (recipients of veteran’s benefits, the disabled, etc.) may receive preferential treatment for employment in accordance with applicable laws.</li>
+</ul>
+<p><strong>Privacy Notice</strong></p>
+<ul>
+<li>Your personal information will be collected and managed by Coupang as stated in the Application Privacy Notice located below: https://www.coupang.jobs/privacy-policy/</li>
+</ul>
+<p>Coupang is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, or gender (including pregnancy, gender identity, gender expression, sexual orientation, transgender status), national origin, age, disability, medical condition, HIV/AIDS or Hepatitis C status, marital status, military or veteran status, use of a trained dog guide or service animal, political activities, or affiliations, citizenship, or any other characteristic or class protected by the laws or regulations in the locations where we operate. If you need assistance and/or reasonable accommodation in the recruiting process due to a disability, please contact us at usrecruiting@coupang.com.</p>
+<p>Job Requisition ID: R0082388</p>
+<p>&nbsp;</p>",https://www.coupang.jobs/en/jobs/?gh_jid=8436646,,,,,,false,false,30,published,2026-12-03,
+"Senior Software Engineer, OIN",fulltime,Okta,,,onsite,"Bellevue, WA, United States",,"<div class=""content-intro""><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><div class=""SingleJob-content"">
+<p><strong>The Okta Integration Network (OIN) Team</strong></p>
+<p>The Okta Integration Network (OIN) is the platform that lets Okta customers discover, connect, and manage third-party applications and identity providers — from single sign-on and provisioning to newer, higher-order integration patterns as the ecosystem of connected software (including AI agents) continues to grow. It's core infrastructure: the workflows OIN powers run continuously for a very large share of Okta's customer base.</p>
+<p>Our team builds and operates all of OIN — from the foundational data model, APIs, and security posture every integration in the network is built on, to the tools partners and customers use to build, test, and ship integrations, to the systems that power what those integrations can actually do once connected. In practice that spans connector metadata and provisioning primitives, partner-facing tooling, and the infrastructure work that keeps a very large, long-lived system fast, secure, and easy to extend as the network grows.</p>
+<p>We're actively expanding OIN's scope beyond its original SSO-and-provisioning core — including new integration patterns as AI agents and machine-to-machine access become part of the identity landscape, and a lower-friction path for partners to bring new integrations into the network. You'd be joining at a point where the platform's scope is visibly widening, working closely with product, architecture, and design to help figure out what ""right"" looks like as much as building it.</p>
+<p><strong>The Senior Software Engineer Opportunity</strong></p>
+<p>As a Senior Software Engineer on the OIN team, you'll be responsible for a platform a very large share of Okta's customers depend on every day. You'll independently own complex, ambiguous problems end-to-end — from technical scoping through design, delivery, and production operation — partnering closely with product, architecture, and design to help figure out what ""right"" looks like as much as building it. You'll also be expected to raise the technical bar for the engineers around you, not just deliver your own code.</p>
+<p>We're looking for self-motivated engineers who think from first principles, take pride in high-quality software, and are genuinely kind and collaborative to work with.</p>
+<p><strong>What you’ll be doing&nbsp;</strong></p>
+<ul>
+<li>Lead discovery and technical scoping for new requirements, turning ambiguous product asks into a concrete architecture, phased delivery plans, and credible estimates, in close partnership with product, architecture, and design.</li>
+<li>Design and evolve the APIs, data models, and security posture that OIN's integrations depend on, with an eye toward backward compatibility and long-term extensibility.</li>
+<li>Drive technical decisions across ambiguous, multi-team dependencies, aligning stakeholders across engineering, product, and other parts of the business when the ""right answer"" isn't obvious yet.</li>
+<li>Modernize and evolve a large, long-lived production system incrementally without disrupting the customers and integrations that depend on it every day.</li>
+<li>Maintain a high bar for security, testing, and code quality, including vulnerability remediation and threat-aware design, while keeping a real sense of urgency on customer-impacting work.</li>
+<li>Own the production health of the systems you build by writing root-cause analyses when things break, driving follow-through on the fixes, and building the observability that prevents repeat incidents.</li>
+<li>Champion AI-native engineering practices by using AI coding assistants and AI-augmented workflows as a core part of how you design, build, review, and ship software, and helping the team adopt them well.</li>
+<li>Mentor and raise the technical bar for the engineers around you, and represent the team's technical point of view in cross-functional forums.</li>
+</ul>
+<p><strong>What you’ll bring to the role</strong></p>
+<ul>
+<li>6+ years of professional software development experience, with a demonstrated history of technical leadership and mentorship.</li>
+<li>Deep proficiency in Java (our primary backend language) or a comparable strongly-typed backend language/framework, with the judgment to know when and how to modernize a large, long-lived codebase without disrupting the customers depending on it.</li>
+<li>Proven experience designing, building, and operating complex, large-scale distributed systems in a cloud environment (AWS, GCP, or Azure), including caching, asynchronous processing, and data migrations at scale.</li>
+<li>Real depth in identity and access protocols (OAuth 2.0/OIDC, SAML, and/or SCIM) and the security instincts that come from having built systems that other companies' software authenticates against.</li>
+<li>Experience designing and evolving APIs and integration frameworks that external developers or partners build on, not just internal consumers. You think about backward compatibility, versioning, and developer experience as first-class concerns.</li>
+<li>Comfortable driving technical direction across ambiguous, multi-team dependencies. You can align product, architecture, and other engineering teams around a plan when the ""right answer"" isn't obvious yet.</li>
+<li>A security- and compliance-aware mindset — comfortable working on systems where correctness failures have real customer or compliance consequences, not just availability ones.</li>
+<li>Applies AI tools thoughtfully across the development lifecycle, from code generation to review to testing, and can help a team adopt them well, not just use them personally.</li>
+<li>Excellent written communication — you bring structure to ambiguous problems and drive them to closure using first principles, in writing that others can act on without you in the room.</li>
+</ul>
+<p><strong>And extra credit if you have experience in any of the following!&nbsp;</strong></p>
+<ul>
+<li>Experience integrating with large, specialized third-party enterprise systems that carry their own strict compliance or data-handling requirements.</li>
+<li>Experience running or contributing to a self-serve developer platform or partner/ISV ecosystem.</li>
+<li>Front-end proficiency (React or similar) is a big positive.</li>
+<li>Bachelor's degree in Computer Science or equivalent experience.</li>
+</ul>
+<p><strong>Additional requirements:</strong></p>
+<ul>
+<li>U.S. soil status - the employee must be on U.S. soil, which means the 50 states, the District of Columbia, or outlying areas of the United States, as defined in Federal Acquisition Regulation (FAR) 2.101, and be a U.S. person.</li>
+<li>U.S. person status - the employee must be either a U.S. citizen as defined in 42 U.S. Code § 9102; a natural person who is a lawful permanent resident as defined in 8 U.S.C. 1101(a)(20) or who is a protected individual as defined by 8 U.S.C. 1324b(a)(3); or a U.S. national (i.e. includes citizens and non-citizens born in outlying possessions such as American Samoa and Swains Island), green card holders, refugees, and asylees. <strong>Working on a U.S. visa does NOT qualify as a U.S. person.</strong></li>
+</ul>
+<p>#REQ5296</p>
+</div><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The annual base salary range for this position for candidates located in the San Francisco Bay area is between:  </div><div class=""pay-range""><span>$170,000</span><span class=""divider"">&mdash;</span><span>$234,300 USD</span></div></div><div class=""pay-input""><div class=""description""><p><span style=""font-weight: 400;"">Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York and Washington. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: </span><a href=""https://rewards.okta.com/us""><span style=""font-weight: 400;"">https://rewards.okta.com/us</span></a><span style=""font-weight: 400;"">.&nbsp;&nbsp;&nbsp;<br></span></p></div><div class=""title"">The annual base salary range for this position for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York, and Washington is between:</div><div class=""pay-range""><span>$152,000</span><span class=""divider"">&mdash;</span><span>$209,000 USD</span></div></div></div><div class=""content-conclusion""><p><strong>The Okta Experience</strong></p>
+<ul>
+<li><a href=""http://rewards.okta.com"">Supporting Your Well-Being</a>&nbsp;</li>
+<li><a href=""https://www.okta.com/company/okta-for-good/"">Driving Social Impact&nbsp;</a></li>
+<li><a href=""https://www.okta.com/company/talent-connection-community/"">Developing Talent and Fostering Connection + Community</a></li>
+</ul>
+<p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=""https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit"">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=""https://talent.okta.com/new-york-city-aedt-notice.html"">click here</a> to view our full NYC AEDT Notice.</p></div>",https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097,,152000,234300,USD,yearly,false,false,30,published,2026-12-03,
+Marketing Manager – Critical Infrastructure,fulltime,Echodyne Corp,,,onsite,"Kirkland, WA",,"<div class=""content-intro""><hr>
+<h3>Radar Reinvented.</h3>
+<blockquote>
+<p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA® technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you’ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p>
+</blockquote>
+<hr></div><h2><span style=""color: #005cb9;"" data-darkreader-inline-color="""">Echodyne is seeking a Marketing Manager, Critical Infrastructure to join our fast-growing team.&nbsp;</span></h2>
+<h3><strong><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color="""">ROLE OVERVIEW</span></strong></h3>
+<p>Echodyne is seeking a highly organized, execution-oriented Marketing Manager to support integrated marketing programs across critical infrastructure, drone-as-first-responder, and related commercial and technology markets. This is a hands-on individual-contributor role for a marketer who can move effectively between campaign execution, content development, event support, technical learning, and day-to-day coordination with internal teams.<br><br>Reporting to the Vice President of Marketing, the Marketing Manager will work closely with colleagues across Marketing, Sales, Business Development, Product Management, and Sales Enablement. The successful candidate will be comfortable managing multiple competing priorities, communicating tradeoffs, and maintaining a high standard of follow-through in a fast-paced environment.<br><br>A significant part of the role involves representing Echodyne at industry events, customer engagements, and demonstrations. The Marketing Manager must be able to quickly grasp technical radar concepts and confidently explain Echodyne’s MESA radar systems portfolio to audiences ranging from individual visitors and customer teams to large groups at trade shows and conferences.</p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>RESPONSIBILITIES</strong></span></h3>
+<ul>
+<li>Manage multiple concurrent marketing projects with shifting deadlines and stakeholders; prioritize work, track dependencies, communicate risks, and deliver assigned tasks on time.</li>
+<li>Collaborate closely with the broader Marketing team to coordinate campaigns, content, events, digital activities, product messaging, and sales-enablement priorities.</li>
+<li>Partner with Sales and Business Development teams to understand customer needs, regional opportunities, strategic priorities, and upcoming engagements, then translate those needs into practical marketing support.</li>
+<li>Support planning and execution for trade shows, conferences, customer demonstrations, and partner events, including schedules, booth operations, staffing, materials, vendors, lead capture, and post-event follow-up.</li>
+<li>Represent Echodyne at industry events and engage professionally with large and diverse groups of customers, partners, government representatives, media, and other stakeholders.</li>
+<li>Deliver clear product overviews and portfolio presentations that explain the value and applications of Echodyne’s MESA radar systems to both technical and non-technical audiences.</li>
+<li>Develop working knowledge of radar fundamentals, customer missions, competitive technologies, and Echodyne product capabilities through collaboration with technical subject-matter experts and independent study.</li>
+<li>Translate complex technical concepts into accurate, accessible customer-facing content, including presentations, collateral, event materials, case studies, web content, email campaigns, and sales tools.</li>
+<li>Coordinate with Product Management and technical teams to validate claims, maintain message accuracy, and ensure external materials reflect current product capabilities and positioning.</li>
+<li>Execute digital and outbound marketing activities across web, email, CRM, marketing automation, and related channels; maintain organized campaign and contact data.</li>
+<li>Monitor campaign, event, and engagement performance; summarize results and recommend practical improvements to messaging, process, and resource allocation.</li>
+<li>Support agency, contractor, partner, and vendor coordination as needed, while maintaining brand consistency and high-quality execution.</li>
+</ul>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">REQUIRED SKILLS / EXPERIENCE</span></strong></h3>
+<ul>
+<li>4+ years of B2B marketing, field marketing, product marketing, event marketing, communications, or related experience in a technology-focused environment.</li>
+<li>2+ years of experience in Defense, Security, or Drone-related industries.</li>
+<li>Demonstrated ability to organize and complete multiple competing tasks while maintaining attention to detail, responsiveness, and sound judgment about priorities.</li>
+<li>Strong interpersonal skills and a collaborative working style, with experience supporting Sales, Business Development, Product, or other cross-functional teams.</li>
+<li>Excellent written and verbal communication skills, including confidence presenting to groups and engaging with customers in busy event environments.</li>
+<li>Ability and motivation to learn technical topics quickly, ask effective questions, retain key details, and explain complex concepts clearly and accurately.</li>
+<li>Hands-on experience supporting trade shows, conferences, demonstrations, customer meetings, or other field-marketing activities.</li>
+<li>Willingness and ability to travel approximately 50% of the time, including multi-day events and occasional international travel as business needs require.</li>
+<li>Bachelor’s degree in marketing, communications, business, engineering, or a related discipline, or equivalent practical experience.</li>
+</ul>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>DESIRED SKILLS / EXPERIENCE&nbsp;<br>(Looking for one or more as a complement to the core skills)</strong>&nbsp;</span></h3>
+<ul>
+<li>Experience in defense technology, aerospace, autonomy, robotics, sensors, critical infrastructure, advanced mobility, or another technically complex industry.</li>
+<li>Familiarity with U.S. defense, federal civilian, public-safety, or government customer environments and long-cycle technical buying processes.</li>
+<li>Experience creating customer-facing technical content in collaboration with engineers, product managers, or technical subject-matter experts.</li>
+<li>Experience with Salesforce Account Engagement or a comparable CRM and marketing-automation platform.</li>
+<li>Comfort working in a lean, fast-growing organization where priorities evolve and team members contribute beyond narrow functional boundaries.</li>
+</ul>
+<p>&nbsp;</p>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>WORK ENVIRONMENT &amp; EXPECTATIONS<br></strong></span></h3>
+<ul>
+<li>Office-based or remote work arrangement, with regular virtual collaboration and periodic in-person meetings as required.</li>
+<li>Approximately 50% travel to support industry events, customer and partner engagements, demonstrations, and internal collaboration.</li>
+<li>Role may require standing for extended periods, moving event materials, and supporting setup and teardown activities at trade shows and demonstrations.</li>
+</ul>
+<h3><span style=""font-size: 12pt; color: #000000;"" data-darkreader-inline-color="""">Echodyne’s technology is export controlled by the U.S. Government and we must evaluate an applicant’s eligibility to handle export-controlled information or obtain required Government authorizations.  Therefore, we will ask you as part of the application process to identify whether you are a U.S. Citizen or green card holder, or have asylum/refugee status in the U.S.&nbsp;</span></h3>
+<p>&nbsp;</p>
+<hr>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">WHAT WE OFFER</span></strong></h3>
+<h3>This is an exempt role.</h3><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The expected annual salary range for this role is</div><div class=""pay-range""><span>$104,030</span><span class=""divider"">&mdash;</span><span>$155,839 USD</span></div></div></div><div class=""content-conclusion""><p><strong>If your skills generally align but not perfectly, please apply anyway. There may be another role that’s a great fit for you!</strong></p>
+<p><strong>We offer competitive compensation and benefits to our full-time, US-based employees, including:</strong></p>
+<ul>
+<li>RSU (Restricted Stock Units)</li>
+<li>Generous Benefits:</li>
+<ul>
+<li>Fully-paid medical, dental, and vision insurance premiums for you&nbsp;</li>
+<ul>
+<li>Choice of PPO or HDHP/HSA</li>
+<li>Virtual Care – 98Point6</li>
+<li>Employee Assistance Program</li>
+</ul>
+</ul>
+<li>Mental Health coverage through Springhealth &amp; Talkspace (Premera)</li>
+<li>Travel Assistance Insurance</li>
+<li>Company Paid Life Insurance</li>
+<li>Company Paid Short &amp; Long Term Disability</li>
+<li>Flexible PTO (exempt) / 15 days per year (non-exempt)</li>
+<li>401(k) match</li>
+<li>Pet Insurance</li>
+<li>Prepaid Legal Program</li>
+<li>Commuter Benefits</li>
+<li>Paid Company Holidays</li>
+</ul>
+<hr>
+<p>&nbsp;</p>
+<p><span style=""color: #005cb9;""><strong>All qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, status as a protected veteran or any other characteristic protected by law.</strong></span></p>
+<hr>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/echodynecorp/jobs/4733238006,,104030,155839,USD,yearly,false,false,30,published,2026-12-03,
+Senior Graphic Designer - Contractor,fulltime,Endurance Energy,,,onsite,"Seattle, WA",,"<h1>About Endurance</h1><p style=""min-height:1.5em"">Endurance is building the world's first modular subsea geothermal power plants, converting vast thermal resources under the ocean into gigawatts of baseload power. Backed by Founders Fund, Felicis, First Round Capital, and Point72 Ventures, our founding team includes veterans from SpaceX, Helion, Blue Origin, and Apple. We have completed multiple deep-ocean deployments to subsea volcanoes and are launching a long-term demonstration project this fall. By leveraging modular design, manufacturing scale, efficient drilling, and latent cooling on the seafloor, we are pioneering a new category of energy that outperforms traditional sources on environmental impact, deployment speed, and cost.</p><p style=""min-height:1.5em""></p><h1>What you'll be doing</h1><p style=""min-height:1.5em"">At Endurance, we are building hardware that has never existed before. Communicating how it works, why it matters, and what it makes possible is a creative challenge in its own right.</p><p style=""min-height:1.5em"">We are looking for an exceptional contract graphic designer with a passion for science, engineering, and visual storytelling. Someone who is as excited by the challenge of illustrating a subsea drilling operation as they are by building a beautiful brand.</p><p style=""min-height:1.5em"">You will partner directly with our Head of Creative to translate our brand vision and creative direction into world-class work.  Your work will range from illustrating technology operating a mile beneath the ocean to designing investor presentations, shaping our digital presence, and developing the VisID of the hardware we send to sea. Your job is to make the complex understandable, the unfamiliar tangible, and the extraordinary credible.</p><p style=""min-height:1.5em""></p><h1>Key Responsibilities</h1><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Translate Endurance's brand vision and creative direction into compelling, cohesive work across digital, print, presentations, hardware, apparel, and physical environments.</p></li><li><p style=""min-height:1.5em"">Partner directly with engineers and scientists to develop scientifically accurate illustrations, technical schematics, cross-sections, cutaways, maps, system diagrams, and infographics.</p></li><li><p style=""min-height:1.5em"">Interpret engineering drawings, CAD models, technical documentation, and scientific research to develop clear and compelling visual explanations.</p></li><li><p style=""min-height:1.5em"">Develop visual narratives that explain how our technology works, from the geology of hydrothermal systems to the deployment and operation of subsea power plants.</p></li><li><p style=""min-height:1.5em"">Communicate complex technical concepts to audiences with varying levels of scientific understanding, including investors, policymakers, regulators, coastal communities, prospective employees, and the general public.</p></li><li><p style=""min-height:1.5em"">Design exceptional presentations, publications, digital experiences, and communication materials that balance clarity, storytelling, and visual craft.</p></li><li><p style=""min-height:1.5em"">Own projects from concept to delivery, identifying the communication challenge, gathering technical context, exploring creative solutions, and managing execution.</p></li><li><p style=""min-height:1.5em"">Maintain an exceptionally high standard of composition, typography, layout, color, information hierarchy, and attention to detail.</p></li><li><p style=""min-height:1.5em"">Help evolve Endurance's visual language as our technology, hardware, and company grow.</p></li><li><p style=""min-height:1.5em"">Develop reusable design systems, illustration standards, templates, and shared asset libraries that allow the team to move quickly without sacrificing quality.</p></li></ul><p style=""min-height:1.5em""></p><h1>Qualifications</h1><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">6+ years of professional experience in graphic design, brand design, scientific illustration, information design, or a related creative discipline.</p></li><li><p style=""min-height:1.5em"">An exceptional portfolio demonstrating strong visual craft, conceptual thinking, and the ability to communicate complex ideas through design.</p></li><li><p style=""min-height:1.5em"">Strong illustration and information design capabilities, with demonstrated experience translating technical or abstract concepts into clear, engaging visuals.</p></li><li><p style=""min-height:1.5em"">Advanced proficiency in Adobe Creative Cloud, particularly Illustrator, Photoshop, and InDesign, as well as Figma.</p></li><li><p style=""min-height:1.5em"">A sophisticated understanding of typography, composition, color, layout, visual hierarchy, and design systems.</p></li><li><p style=""min-height:1.5em"">Intellectual curiosity and the ability to rapidly develop a working understanding of unfamiliar scientific and engineering concepts.</p></li><li><p style=""min-height:1.5em"">Strong visual storytelling instincts, including an understanding of how to sequence information, establish context, and communicate ideas without unnecessary complexity.</p></li><li><p style=""min-height:1.5em"">Exceptional attention to detail and a commitment to scientific and technical accuracy.</p></li><li><p style=""min-height:1.5em"">Strong written and verbal communication skills, with the ability to collaborate across disciplines and articulate the reasoning behind design decisions.</p></li><li><p style=""min-height:1.5em"">Proven ability to work autonomously, navigate ambiguous problems, take creative ownership, and give and receive constructive feedback.</p></li></ul><p style=""min-height:1.5em""></p><h1>Preferred Skills</h1><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Experience in scientific illustration, technical visualization, geological illustration, engineering communication, or educational information design.</p></li><li><p style=""min-height:1.5em"">Familiarity with orthographic and isometric illustration, perspective, spatial relationships, scale, and mechanical systems.</p></li><li><p style=""min-height:1.5em"">Experience interpreting or working with CAD models and engineering drawings.</p></li><li><p style=""min-height:1.5em"">Experience with 3D visualization and rendering tools such as Cinema 4D, Blender, KeyShot, or Unreal Engine.</p></li><li><p style=""min-height:1.5em"">Experience with motion graphics, technical animation, After Effects, or interactive web-based storytelling (Lottie).</p></li><li><p style=""min-height:1.5em"">Familiarity with data visualization and the communication of quantitative or scientific information.</p></li><li><p style=""min-height:1.5em"">Interest in energy, oceanography, geology, aerospace, robotics, or emerging hardware technologies.</p></li><li><p style=""min-height:1.5em"">Experience incorporating emerging creative technologies, including AI, into professional design workflows. Not generatively but as a force multiplier.</p></li><li><p style=""min-height:1.5em"">Experience working in an early-stage startup or engineering-driven organization.</p></li></ul><p style=""min-height:1.5em""></p><h1>Compensation, Benefits, &amp; Perks</h1><p style=""min-height:1.5em"">As a pre-revenue startup, Endurance Energy offers competitive base salaries and generous equity packages for full-time employees. Final base salary will be determined by an array of factors including internal equity, job-related knowledge, skills, and work experience.</p><p style=""min-height:1.5em"">A key aspect of our compensation philosophy is that value creation should be aligned with rewards. Right now this means equity is a significant portion of every full-time employee's compensation. As the company matures, there will be continued evolution and changes to the total rewards and total compensation package. What will always be true is that if we win, we win together. Equity is granted to every full-time employee as a meaningful piece of ownership. We believe the people building the company should share directly in the value they create.</p><p style=""min-height:1.5em"">In addition to a competitive base salary and equity, employees will receive all of our other great benefits and perks, including:</p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em""><strong>Benefits</strong>: Health, Dental, and Vision insurance coverage</p></li><li><p style=""min-height:1.5em""><strong>Time Away: </strong>Flexible PTO including 12 paid company holidays</p></li><li><p style=""min-height:1.5em""><strong>Global Fieldwork</strong>: Travel to fascinating deployment sites along oceanic ridges in locations like the Pacific Northwest, Hawaii, Iceland, Japan, New Zealand, and the Azores</p></li><li><p style=""min-height:1.5em""><strong>Hands-on Experience</strong>: Participate in sea trials and deployment operations in partnership with leading oceanographic institutions</p></li><li><p style=""min-height:1.5em""><strong>Cutting-edge Development</strong>: Work with technology that spans high-power electronics, marine systems, and clean energy</p></li><li><p style=""min-height:1.5em""><strong>Impactful Work</strong>: Help solve one of the world's most pressing challenges</p></li><li><p style=""min-height:1.5em""><strong>Dive Certification</strong>: Company-sponsored recreational dive certification</p></li><li><p style=""min-height:1.5em""><strong>Other Perks:</strong> Access to the company boat, free meals and snacks, and the list goes on!</p></li></ul><p style=""min-height:1.5em"">If you’re selected for consideration, a recruiter will be able to discuss in greater detail.</p>",https://jobs.ashbyhq.com/endurance-energy/b277268d-dfad-488e-a5e8-ec252c047aa8,,130000,180000,USD,yearly,false,false,30,published,2026-12-03,
+Software Engineer III - Backend/Kotlin (Remote),fulltime,Fanatics Betting & Gaming,,,onsite,"Austin, TX, United States; Baltimore, MD, United States; Los Angeles, CA, United States; New York, NY, United States; San Francisco, CA, United States; Seattle, WA, United States; Washington, DC, United States",,"<div class=""content-intro""><h2 class=""job-details__description-header text-color-secondary font-family-secondary"" data-bind=""i18n: 'job-details.employer-description-title'"">About Us</h2>
+<div class=""job-details__description-content basic-formatter"" data-bind=""html: pageData().job.corporateDescription"">
+<p>Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectibles, Fanatics Betting &amp; Gaming, Fanatics Events, Fanatics Advertising, Fanatics Markets and Fanatics Studios — maximize the presence and reach for hundreds of partners globally and create a one-stop experience that allows fans to buy, bet, collect, and earn, while engaging with sports in deeper, more immersive ways. This includes licensed fan gear and lifestyle products, sportsbook and iGaming, physical and digital trading cards, live events, premium sports entertainment content, credit card offerings and more. Together, they form a powerful, integrated ecosystem — connected by the Fanatics ONE loyalty program and FanCash, the currency of sport — delivering personalized experiences to over 100 million fans worldwide. Fanatics holds partnerships with over 900 sports properties, from professional leagues and players’ associations to teams, colleges and retail partners; over 7,000 athletes and celebrities; and over 2,000 retail locations, including all Lids stores. Backed by a team of more than 22,000 employees, Fanatics is committed to relentlessly enhancing the fan experience.</p>
+</div>
+<p>&nbsp;</p></div><h2 data-bind=""i18n: 'job-details.organization-description-title'"">About the Team</h2>
+<p>Launched in 2021, Fanatics Betting and Gaming is the online and retail sports betting subsidiary of Fanatics, a global digital sports platform. The Fanatics Sportsbook is available to 95% of the addressable online sports bettor market in the U.S. Fanatics Casino is currently available online in Michigan, New Jersey, Pennsylvania and West Virginia. Fanatics Betting and Gaming operates twenty-two retail sports betting locations, including the only sportsbook inside an NFL stadium at Northwest Stadium. Fanatics Betting and Gaming is headquartered in New York with offices in Denver, Leeds and Dublin.</p>
+<p>As a Software Engineer III at Fanatics Betting &amp; Gaming (FBG), you’ll be part of teams responsible for building the client-facing service layers that power our Sportsbook and Casino experiences. These services sit between live sports data, internal platforms, and consumer applications, enabling fast, reliable, and personalized experiences for millions of fans.</p>
+<p>In this role, you are a strong individual contributor who takes ownership of backend services and APIs from design through production. You’ll collaborate closely with mobile engineers, product managers, and platform teams to deliver backend-for-frontend (BFF) services that support real-time betting, discovery, gameplay, and account experiences.&nbsp;You bring solid engineering fundamentals and growing expertise in service-oriented and distributed systems. You’re comfortable working in ambiguous problem spaces, making thoughtful technical tradeoffs, and improving systems for performance, reliability, and scale. We value engineers who care deeply about operational excellence, observability, and building systems that perform under real-time, high-traffic conditions.</p>
+<h2><strong>Responsibilities</strong></h2>
+<ul>
+<li>Power consumer-facing mobile Sportsbook and Casino experiences</li>
+<li>Own backend-for-frontend (BFF) services that aggregate, transform, and optimize data for mobile clients</li>
+<li>Collaborate closely with mobile engineers, product managers, and platform teams to define API contracts and deliver end-to-end features</li>
+<li>Implement new backend features from functional requirements through production readiness, including testing and monitoring</li>
+<li>Contribute to service architecture decisions, data flow design, and performance optimizations for real-time systems</li>
+<li>Participate in an on-call rotation to troubleshoot, debug, and resolve production issues, and improve overall system reliability</li>
+<li>Apply best practices for observability, including logging, metrics, tracing, and alerting</li>
+<li>Participate in code reviews to maintain high standards for code quality, reliability, and maintainability</li>
+<li>Contribute to team planning, estimation, and technical design discussions</li>
+<li>Continuously deepen understanding of the business domain, including sports event hierarchies, betting workflows, and data quality considerations</li>
+<li>Collaborate effectively with teammates and contribute to a positive, inclusive engineering culture</li>
+<li>Be open to occasional travel to Fanatics offices or industry events for collaboration and team-building<br><br></li>
+</ul>
+<h2><strong>Required Qualifications</strong></h2>
+<ul>
+<li><strong>3+ years of professional software development experience</strong>, primarily focused on backend or service-oriented systems</li>
+<li><strong>Strong programming fundamentals</strong> with hands-on experience in Kotlin or Java</li>
+<li><strong>Experience building and maintaining backend services and RESTful APIs</strong>, ideally using Spring (Spring Boot, Spring Web, etc.) or similar frameworks</li>
+<li><strong>Solid understanding of microservices architecture</strong>, service-to-service communication, and API design principles</li>
+<li><strong>Experience working with databases (SQL or NoSQL)</strong> and comfortable with data modeling and caching strategies</li>
+<li><strong>Familiarity with production operations</strong>, including monitoring, alerting, incident response, and CI/CD pipelines</li>
+<li><strong>Ability to take ownership of services</strong> and features from development through production support</li>
+<li><strong>Strong problem-solving skills</strong> and the ability to reason through complex technical challenges</li>
+<li><strong>Comfortable working in fast-paced environments</strong> with ambiguity and evolving requirements</li>
+<li><strong>Strong communication skills</strong> and ability to collaborate cross-functionally in a remote-first environment<br><br></li>
+</ul>
+<h2><strong>Preferred Qualifications</strong></h2>
+<ul>
+<li>Experience designing or operating distributed systems or event-driven architectures</li>
+<li>Familiarity with Apache Kafka or similar messaging/streaming platforms</li>
+<li>Exposure to Pekko (or Akka), reactive programming models, or asynchronous processing</li>
+<li>Experience building backend-for-frontend (BFF) layers for mobile applications</li>
+<li>Knowledge of cloud platforms such as GCP or AWS and containerized environments (Docker, Kubernetes)</li>
+<li>Experience optimizing systems for low latency, high throughput, or real-time data delivery</li>
+<li>Background working with data-intensive services, live feeds, or real-time processing pipelines</li>
+<li>Interest in sports, gaming, or highly interactive consumer products</li>
+</ul>
+<p>Depending on the role, your interview and onboarding experience may include in-person components, such as onsite interviews or Launching into Better: LIVE—a multi-day cultural immersion in New York City for full-time, non-seasonal hires. These sessions are designed to build connection and bring our culture to life, though specific travel and participation requirements will be confirmed based on your role and location. Your recruiter will provide clear guidance at each stage of the process.</p>
+<p>For information about our benefits, please visit&nbsp;<a href=""https://benefitsatfanatics.com/"">https://benefitsatfanatics.com/</a></p><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>Ranges will change based on country and state of residence, which are reflected in Geographical Zones defined by Fanatics Betting and Gaming. The range incorporates all of our Geographical Compensation Zones and is subject to change as the Zone associated with the actual offer is confirmed. In addition to the base and bonus, full-time employment, and more. For information about our benefits, please visit&nbsp;<a href=""https://benefitsatfanatics.com/"">https://benefitsatfanatics.com/</a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div><div class=""title"">Salary Range</div><div class=""pay-range""><span>$121,000</span><span class=""divider"">&mdash;</span><span>$181,000 USD</span></div></div></div><div class=""content-conclusion""><p></p>
+<p>By submitting your application, you agree to our terms of service and acknowledge you have read our <a href=""https://static1.squarespace.com/static/5ff494b9931735466ce28d5b/t/69de53bde2c02c25e9c38758/1776178110037/Candidate+Privacy+Policy+April+2026.pdf"" target=""_blank"">Candidate Privacy Policy.</a></p>
+<p><em>Fanatics will never ask candidates for money, banking information, or other sensitive personal information as part of the interview process. If you receive a suspicious message claiming to be from Fanatics recruiting, please do not respond and report it&nbsp;</em><a href=""mailto:recruiting-fraud@fanaticsinc.com""><em>here</em></a><em>.</em></p>
+<p></p></div>",https://job-boards.greenhouse.io/fanaticsfbg/jobs/4533037009,,121000,181000,USD,yearly,false,false,30,published,2026-12-03,
+Network Operations Engineer (Starlink Mobile),fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>NETWORK OPERATIONS ENGINEER (STARLINK MOBILE)</strong></p>
+<p>Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. Starlink Mobile extends that network to unmodified LTE phones through mobile network operator partnerships. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for best-in-class engineers and operators to help develop the systems that enable providing service in new markets and even greater system performance and growth potential.</p>
+<p>As an Operations Development Engineer on the Starlink Mobile partnership team, you will engineer the operational systems and processes used to support LTE partner networks as they scale global operations. You will collaborate with multiple departments while developing and owning the data pipelines, monitoring and alerting.&nbsp; You will drive these processes from proposal to testing to deployment to support. A successful Network Operations Engineer will be able to develop these tools while also engaging with partnerships and triaging network issues – ultimately reducing manual intervention and network downtime to a minimum. Successful engineers will also be able to drive communication and live bridges with partners as needed while assisting technicians with tickets and triage.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Build endpoints or other collaborative work dealing with customer facing tools</li>
+<li>Build ETLs and data pipelines</li>
+<li>Own alert implementation and telemetry plumbing</li>
+<li>Own mapping tables and KPI formula versioning</li>
+<li>Maintain operational procedures</li>
+<li>Assist technicians with tickets and triage; own structured RCA, operations dashboards, and change-impact analysis</li>
+<li>Drive communication and live bridges with partners should the need arise</li>
+<li>Build AI agents that will help the partnership and pre-sales technical team</li>
+<li>Automate Tier 1: ticket enrichment, end-to-end log analysis, KPI metric diagnosis, and partner notification templates</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor’s degree in a STEM discipline; OR 2+ years of professional experience in software development or data analysis in lieu of a degree</li>
+<li>Experience utilizing SQL for data analysis</li>
+<li>Experience with Python</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>2+ years of experience developing software, analysis, processes, or projects in a rapidly changing, highly demanding environment, with the ability to run these projects independently</li>
+<li>Experience owning production health of APIs/endpoints, data pipelines, or operational platforms</li>
+<li>Experience implementing alerts, telemetry, and operational automation</li>
+<li>Experience building or operating AI agents or similar automation for technical support or pre-sales workflows</li>
+<li>Strong design and problem-solving skills, with a focus on operations at scale</li>
+<li>Proficiency with statistics, data analysis, data visualization, and cost-benefit analysis</li>
+<li>Understand data engineering and the design and implementation of systems used for collecting, storing, and analyzing large volumes of data</li>
+<li>Experience with operational open-source technologies such as Prometheus, Grafana, PostgreSQL, Spark SQL, PowerBI, Jupyter, Datahub, and AirFlow</li>
+<li>Ability to work cross-functionally with operations, engineering, partnership, and pre-sales teams</li>
+<li>Experience creating detailed documentation and procedures from scratch</li>
+<li>Experience optimizing and automating operational processes and workflows</li>
+<li>Experience with end-to-end log analysis and KPI metric diagnosis</li>
+<li>Experience with C#</li>
+<li>Experience supporting LTE networks at an operator, vendor, or satellite provider</li>
+<li>Experience working within complex software-defined networking (SDN) and/or network function virtualization (NFV) environments</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be able to participate in on-call rotation to support critical operations as needed</li>
+</ul>
+
+<strong>COMPENSATION AND BENEFITS:</strong><br><br>
+Pay Range:<br>
+Level 1: $105,000.00 - $145,000.00<br>Level 2: $120,000.00 - $175,000.00<br><br>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8970732002?gh_jid=8970732002,,105000,175000,USD,yearly,false,false,30,published,2026-12-03,
+Sr. RF Front-End Module Design Engineer (RFIC Engineering),fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. RF FRONT-END MODULE DESIGN ENGINEER (RFIC ENGINEERING)</strong></p>
+<div>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for best-in-class engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+</div>
+<div>
+<p>We are seeking a motivated and technically excellent Sr. RF Front-End Module Design Engineer to develop cutting-edge RF modules for deployment into the Starlink Mobile network. You would be responsible for the specification, material-selection, design, simulation, integration, fabrication, production, measurement, debug, and optimization of compact, multi-chip modules (MCMs) containing custom RF front-end components. Come join us and contribute to RF systems that will expand the performance and capabilities of Starlink Mobile.</p>
+</div>
+<p><strong>RESPONSIBILITIES:</strong>&nbsp;</p>
+<ul>
+<li>Design and develop RF front-end MCMs for 5G NR, LTE, and Wi-Fi applications</li>
+<li>Integrate RFICs (PAs, LNAs, switches), power management ICs, BAW/SAW filters, printed passives, and SMDs into compact MCMs</li>
+<li>Design custom passives (inductors, couplers, etc.) printed into module laminates</li>
+<li>Specify RFIC and BAW filter performances; define pin-to-pin lineups, linearity performances, and coupling specifications of RF modules</li>
+<li>Work closely with BAW filter designers, RFIC designers, and package/layout engineers in module floor-planning</li>
+<li>Perform detailed circuit and EM simulations, and co-simulation of the full module with sub-components</li>
+<li>Conduct lab bring-up, characterization, and debugging of module prototypes; drive learnings into improving and optimizing subsequent prototype iterations</li>
+<li>Manage laminate and assembly suppliers</li>
+<li>Develop ATE test plans and coordinate with OSAT teams on implementation</li>
+<li>Support the integration of RF modules into production PCBAs</li>
+<li>Perform yield analysis and implement design improvements for high-volume production</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong>&nbsp;</p>
+<ul>
+<li>Bachelor's degree in electrical engineering, computer engineering, or computer science&nbsp;</li>
+<li>5+ years of research and/or industry experience in RF/Microwave engineering or RFIC engineering</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Master’s degree or PhD in an engineering discipline with emphasis in RF/microwave circuits/systems, BAW/SAW resonators, advanced semiconductor packaging, or electromagnetic theory</li>
+<li>Experience in designing multi-chip RF modules for cellular or Wi-Fi applications</li>
+<li>Familiar with MCM substrate/packaging technologies (e.g. double-sided BGA), and manufacturing processes</li>
+<li>BAW filter design experience</li>
+<li>Thorough understanding of RF passive components and EM principles</li>
+<li>Experience in the design of linear and non-linear circuits such as power amplifiers, low noise amplifiers, mixers, filters and PLLs</li>
+<li>Module/RF/microwave design using ADS, HFSS, AWR (or similar tools)</li>
+<li>Experience in MATLAB, Python or equivalent tools for modeling and analyzing RF systems</li>
+<li>Familiar with radio related test equipment such as spectrum analyzers, vector signal analyzers, vector signal generator, network analyzers</li>
+<li>Experience characterizing radio performance for cellular and Wi-Fi systems</li>
+<li>Python programming experience for test automation</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong> &nbsp;</p>
+<ul>
+<li>Ability to work long hours and weekends as necessary to meet critical project milestones</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $165,000.00 - $270,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8961321002?gh_jid=8961321002,,165000,270000,USD,yearly,false,false,30,published,2026-12-02,
+"Senior Security Engineer, Cloud Security",fulltime,CoreWeave,,,onsite,"Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",,"<div class=""content-intro""><div>
+<div>
+<div class=""gmail_quote"">
+<div>
+<div><span id=""m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b"">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at&nbsp;<a href=""http://www.coreweave.com/"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=http://www.coreweave.com&amp;source=gmail&amp;ust=1762613132717000&amp;usg=AOvVaw3D-UOhNaqEvF5BEWxjYyAU"">www.coreweave.com</a>.</span></div>
+</div>
+</div>
+</div>
+</div></div><p><strong>What You’ll Do</strong></p>
+<p>As a Cloud Security Engineer at CoreWeave, you'll drive the security related efforts related to the design, implementation, and maintenance of secure cloud environments. This role requires deep expertise You’ll use your deep expertise in public cloud security principles, best practices, and cutting edge technologies to define secure baselines, enforce policies, and embed security into public cloud architectures. You’ll be a champion of automation and everything-as-code. You’ll more than likely <a href=""https://www.danielzarick.com/blog/draw-the-owl/"" target=""_blank"">draw the owl</a> as well.</p>
+<ul>
+<li>Design, implement, and maintain scalable and robust security solutions for public cloud environments, utilizing guardrails, policies, and industry-leading practices</li>
+<li>Define and maintain comprehensive security baseline requirements, policies, and standards for public cloud platforms (e.g., AWS, Azure, GCP)</li>
+<li>Lead the design, implementation, and automation of security controls in public cloud environments, including primitives such as IAM, detection and monitoring, configuration management, and data protection</li>
+<li>Utilize everything-as-code tools such as Terraform, to automate as much toil as possible</li>
+<li>Collaborate effectively with cross-functional teams, such as Product Engineering, and internal security teams</li>
+</ul>
+<p>Investing in our people is one of our top priorities, and we value candidates who can bring their diversified experiences to our teams. Here are some qualities we’ve found compatible with our team. We'd love to talk about whether this aligns with your experience and interests and what you’re excited to work on next.</p>
+<p><strong>Who You Are</strong></p>
+<p>Minimum Qualifications</p>
+<ul>
+<li>5+ years of progressive experience in cloud security architecture and engineering</li>
+<li>Bachelor’s degree in Computer Science or related field&nbsp;</li>
+<li>Deep and demonstrable understanding of public cloud platforms (e.g., GCP, AWS, Azure)</li>
+<li>Proven experience in designing, implementing, and automating security controls in cloud environments across the entire stack</li>
+<li>Proficient in Go and/or Python (you can write software in one of these languages)</li>
+<li>A track record of creating meaningful technical documentation that teammates actually want to read</li>
+<li>Familiarity with modern CI/CD practices and Infrastructure-as-Code tooling, especially Terraform</li>
+</ul>
+<p>Preferred Qualifications</p>
+<ul>
+<li>Open-source contributions in the public cloud security space</li>
+<li>Experience with operationalizing CSPM tooling (like Wiz)</li>
+<li>Strong understanding of threat modeling and secure design principles</li>
+<li>Strong knowledge and experience with modern container orchestration technologies</li>
+</ul>
+<p>The base salary range for this role is $153,000 to $204,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility).&nbsp;</p><div class=""content-conclusion""><p><strong>What We Offer</strong></p>
+<p>In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include:</p>
+<ul>
+<li>Medical, dental, and vision insurance - 100% paid for by CoreWeave</li>
+<li>Company-paid Life Insurance&nbsp;</li>
+<li>Voluntary supplemental life insurance&nbsp;</li>
+<li>Short and long-term disability insurance&nbsp;</li>
+<li>Flexible Spending Account</li>
+<li>Health Savings Account</li>
+<li>Tuition Reimbursement&nbsp;</li>
+<li>Ability to Participate in Employee Stock Purchase Program (ESPP)</li>
+<li>Mental Wellness Benefits through Spring Health&nbsp;</li>
+<li>Family-Forming support provided by Carrot</li>
+<li>Paid Parental Leave&nbsp;</li>
+<li>Flexible, full-service childcare support with Kinside</li>
+<li>401(k) with a generous employer match</li>
+<li>Flexible PTO</li>
+<li>Catered lunch each day in our office and data center locations</li>
+<li>A casual work environment</li>
+<li>A work culture focused on innovative disruption</li>
+</ul>
+<p><strong>California Applicants</strong></p>
+<p><a href=""https://drive.google.com/file/d/1gPBRBhUNAMBmj7Yn4_M-hCugm7ZJD4hr/view?usp=sharing"" target=""_blank"">California Consumer Privacy Act&nbsp;</a></p>
+<p><strong>Equal Opportunity &amp; Accommodations</strong></p>
+<p><em>CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information.</em></p>
+<p><em>As part of this commitment and consistent with the </em><a href=""https://www.eeoc.gov/laws/guidance/fact-sheet-disability-discrimination"" target=""_blank""><em>Americans with Disabilities Act (ADA)</em></a><em>, CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: <a href=""mailto:careers@coreweave.com"">careers@coreweave.com</a>.</em></p>
+<p><strong>Export Control Compliance</strong></p>
+<p><em>This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.</em></p></div>",https://coreweave.com/careers/job?4733362006&board=coreweave&gh_jid=4733362006,,153000,204000,USD,yearly,false,false,30,published,2026-12-02,
+"Senior Security Engineer, Enterprise Security",fulltime,CoreWeave,,,onsite,"New York, NY / Sunnyvale, CA / Bellevue, WA",,"<div class=""content-intro""><div>
+<div>
+<div class=""gmail_quote"">
+<div>
+<div><span id=""m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b"">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at&nbsp;<a href=""http://www.coreweave.com/"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=http://www.coreweave.com&amp;source=gmail&amp;ust=1762613132717000&amp;usg=AOvVaw3D-UOhNaqEvF5BEWxjYyAU"">www.coreweave.com</a>.</span></div>
+</div>
+</div>
+</div>
+</div></div><p><strong>About the Team</strong></p>
+<p>Like the AI industry, CoreWeave moves quickly, and the tools our teams use are changing just as fast. The Enterprise Security team makes it possible to adopt new AI tools, SaaS applications, and ways of working with confidence. We build, design, and deploy practical controls that protect company data and devices while letting people do their best work at the cutting edge of the industry.</p>
+<p>As a Senior Security Engineer, you’ll design and build controls that secure how CoreWeave works. You’ll contribute directly to one or more of our focus areas: SaaS platforms, employee endpoints, IAM, and enterprise AI workflows. Within your area of focus, you’ll lead projects from investigating recurring risks through implementation and measurement, working with IT, platform engineering, and other security teams to deploy solutions that scale.</p>
+<p><strong>Key Responsibilities:</strong></p>
+<ul>
+<li><strong>Enable enterprise AI safely.</strong> Evaluate how employees use AI tools and agents across internal and SaaS services and endpoints. Design and build reusable controls for the data AI tools and agents can access, the permissions they receive, and the actions they can take.</li>
+<li><strong>Strengthen endpoint trust.</strong> Partner with IT and Endpoint teams to improve device posture and policies that can be deployed and measured across employee and contractor devices.&nbsp;</li>
+<li><strong>Secure our SaaS environment.</strong> Codify and evolve security baselines for critical applications, assess new services and integrations, and improve visibility into configuration, access, data sharing, and third-party permissions. Build ways to automatically detect drift and help application owners close gaps.</li>
+<li><strong>Protect data across these systems.</strong> Improve policies and technical controls for sensitive data in collaboration platforms, AI workflows, and endpoints. Work with detection and response teams to turn activity from these systems into useful signals.</li>
+<li><strong>Above all, build for scale and speed.</strong> Use infrastructure as code, APIs, and automation to deploy and maintain security controls consistently and respond quickly to threats. Look for classes of problems - such as risky SaaS integrations, configuration drift, or unmanaged software - and build solutions that address the pattern across systems and teams.</li>
+</ul>
+<h3><strong>Minimum Qualifications:</strong></h3>
+<ul>
+<li>5+ years of experience in security engineering, enterprise security, or a closely related field.</li>
+<li>Hands-on experience securing business-critical SaaS applications, including configuration, integrations, permissions, audit and event logs, and data sharing controls.</li>
+<li>Experience with endpoint security or device management tools, and an understanding of how device posture affects access to company systems.</li>
+<li>Experience assessing or securing enterprise AI tools, AI agents, model/MCP gateways, or the data and actions available to them.</li>
+<li>Experience building and deploying security controls through code, infrastructure as code, APIs, or automation, including solutions that address recurring issues across multiple systems.</li>
+<li>Experience taking a security initiative from an ambiguous problem through design, implementation, and adoption.</li>
+<li>Clear communication skills and a collaborative approach to working with IT, engineering, security, and business teams.</li>
+</ul>
+<h3><strong>Preferred Skills:&nbsp;</strong></h3>
+<ul>
+<li>Project experience designing, testing, deploying and operating technical policy enforcement points across various enterprise technology&nbsp; surfaces.</li>
+<li>Familiarity with SaaS security posture management, OAuth integration risk, DLP, and/or data classification.</li>
+<li>Hands-on experience with MDM, EDR, software execution controls, or device-based access policies across multiple OS platforms and form factors.&nbsp;&nbsp;</li>
+<li>Working knowledge of identity and access concepts such as SSO, provisioning, least privilege, and conditional access.</li>
+<li>Experience building detections or investigations from SaaS, endpoint, or AI activity.</li>
+</ul>
+<h2><strong>Wondering If You’re a Good Fit?</strong></h2>
+<p>You don’t need to have worked with every tool or solved every problem listed here. We’d like to hear from people who enjoy building useful security controls, can learn a new system quickly, and know how to work across teams to make a design real. If you’re excited by the challenge of securing how a fast-growing company uses SaaS, AI, and endpoints, we’d love to talk.</p>
+<p>The base salary range for this role is $182,000 to $242,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility).&nbsp;</p><div class=""content-conclusion""><p><strong>What We Offer</strong></p>
+<p>In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include:</p>
+<ul>
+<li>Medical, dental, and vision insurance - 100% paid for by CoreWeave</li>
+<li>Company-paid Life Insurance&nbsp;</li>
+<li>Voluntary supplemental life insurance&nbsp;</li>
+<li>Short and long-term disability insurance&nbsp;</li>
+<li>Flexible Spending Account</li>
+<li>Health Savings Account</li>
+<li>Tuition Reimbursement&nbsp;</li>
+<li>Ability to Participate in Employee Stock Purchase Program (ESPP)</li>
+<li>Mental Wellness Benefits through Spring Health&nbsp;</li>
+<li>Family-Forming support provided by Carrot</li>
+<li>Paid Parental Leave&nbsp;</li>
+<li>Flexible, full-service childcare support with Kinside</li>
+<li>401(k) with a generous employer match</li>
+<li>Flexible PTO</li>
+<li>Catered lunch each day in our office and data center locations</li>
+<li>A casual work environment</li>
+<li>A work culture focused on innovative disruption</li>
+</ul>
+<p><strong>California Applicants</strong></p>
+<p><a href=""https://drive.google.com/file/d/1gPBRBhUNAMBmj7Yn4_M-hCugm7ZJD4hr/view?usp=sharing"" target=""_blank"">California Consumer Privacy Act&nbsp;</a></p>
+<p><strong>Equal Opportunity &amp; Accommodations</strong></p>
+<p><em>CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information.</em></p>
+<p><em>As part of this commitment and consistent with the </em><a href=""https://www.eeoc.gov/laws/guidance/fact-sheet-disability-discrimination"" target=""_blank""><em>Americans with Disabilities Act (ADA)</em></a><em>, CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: <a href=""mailto:careers@coreweave.com"">careers@coreweave.com</a>.</em></p>
+<p><strong>Export Control Compliance</strong></p>
+<p><em>This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.</em></p></div>",https://coreweave.com/careers/job?4732101006&board=coreweave&gh_jid=4732101006,,182000,242000,USD,yearly,false,false,30,published,2026-12-02,
