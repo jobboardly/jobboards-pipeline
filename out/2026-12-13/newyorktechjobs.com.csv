@@ -1,0 +1,102 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Founding Backend Engineer,fulltime,Clera,,,onsite,"New York City, United States",,"<h3>About the Role</h3><p style=""min-height:1.5em"">Join a small, senior AI engineering team as its founding backend engineer, reporting to the CTO. You will own the real-time infrastructure powering AI agents on live video calls, building systems that respond in under a second and scale reliably as call volume grows.</p><h3>What You'll Do</h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Build and maintain a fast, stable live-call pipeline for real-time voice, video, and browser streaming.</p></li><li><p style=""min-height:1.5em"">Own infrastructure decisions, including deployments, scaling, observability, incident response, and cost optimization.</p></li><li><p style=""min-height:1.5em"">Design and operate the Postgres and Redis data layer used by live calls.</p></li><li><p style=""min-height:1.5em"">Participate in on-call and respond to production incidents to maintain reliability.</p></li><li><p style=""min-height:1.5em"">Ship product features alongside infrastructure work and engage directly with customers.</p></li></ul><h3>What We're Looking For</h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">At least 3 years of experience building and operating production backend systems, with personal ownership of reliability.</p></li><li><p style=""min-height:1.5em"">Strong backend and infrastructure skills, including CI/CD, observability, deployment, and scaling on a major cloud provider.</p></li><li><p style=""min-height:1.5em"">Experience shipping product features in addition to infrastructure work.</p></li><li><p style=""min-height:1.5em"">Real-time systems experience, such as WebRTC, media servers, streaming, voice or video, low-latency systems, game servers, trading systems, or high-throughput APIs.</p></li><li><p style=""min-height:1.5em"">Experience with TypeScript, Node.js, Postgres, and Redis; 5 to 10 or more years of experience is listed for this role.</p></li><li><p style=""min-height:1.5em"">Startup experience, especially as a founder or early engineer at a company that brought a product to real customers. Experience in real-time audio or video, or voice and avatar AI, is a plus.</p></li><li><p style=""min-height:1.5em"">Strong computer science fundamentals and a record of stable professional experience.</p></li></ul><h3>Compensation &amp; Benefits</h3><p style=""min-height:1.5em"">Base salary is $200,000 to $250,000 annually, plus 1% to 2% equity. Health insurance is included. Visa sponsorship is not available; existing US work authorization is required. OPT, STEM OPT, H-1B transfers, and TN status are accepted.</p><h3>Location</h3><p style=""min-height:1.5em"">On-site in New York City, with at least 4 days per week in the office.</p>",https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec,,200000,250000,USD,yearly,false,false,30,published,2026-12-12,
+"Security Software Engineer, Claude Code",fulltime,Anthropic,,,onsite,"San Francisco, CA | New York City, NY",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the Team</h2>
+<p>Claude Code lets developers hand real work to Claude in their terminal, IDE, desktop and the cloud. It reads code, runs commands and changes files on a developer's behalf. Keeping that safe is one of the hardest and most important problems the team works on, and security is part of how we build the product from the start.</p>
+<p>Security on Claude Code works the way performance does on many teams: every engineer contributes, and a small group of security experts sets the direction. Much of the work is greenfield. There is little prior art for securing an agent that writes and runs code, so you will help define the approach.</p>
+<h2>Key responsibilities</h2>
+<ul>
+<li>Own the security model for Claude Code across its command line, IDE, desktop and cloud surfaces, and write the security and threat models the team builds from</li>
+<li>Scope, design and build complex security systems end to end, maintaining them through production and driving through ambiguous technical challenges with minimal oversight</li>
+<li>Coach and unblock product engineers, review designs, and make security a shared responsibility across the team</li>
+<li>Partner with security experts across Anthropic on vulnerability response, detection and shared infrastructure</li>
+</ul>
+<h2>Examples of work you might take on</h2>
+<ul>
+<li><strong>Agent isolation and sandboxing</strong>
+<ul>
+<li>Design and build sandboxing and isolation that let the agent work freely on a developer's machine or in the cloud while keeping their systems, data and credentials safe</li>
+<li>Make it safe to run Claude Code on untrusted code, repositories and inputs, including defenses against malicious content and prompt injection</li>
+</ul>
+</li>
+<li><strong>Security of the cloud infrastructure that runs Claude Code remotely</strong>
+<ul>
+<li>Secure the cloud environments where Claude Code runs remotely, keeping each user's sessions, code and credentials isolated from other users and from the wider infrastructure</li>
+<li>Harden the services and networking behind remote sessions, from how sessions start and authenticate to what they can reach</li>
+</ul>
+</li>
+<li><strong>Enterprise and customer trust</strong>
+<ul>
+<li>Build the security controls enterprise customers need to deploy Claude Code with confidence</li>
+<li>Make sure what we tell customers about Claude Code's security matches what the product does</li>
+</ul>
+</li>
+</ul>
+<h2>You may be a good fit if you have</h2>
+<ul>
+<li>Bachelor's degree in Computer Science or equivalent industry experience</li>
+<li>Strong programming skills in at least one language such as TypeScript, Rust, Go or C/C++</li>
+<li>Deep expertise in at least one of: operating system and systems security, sandboxing and isolation, application security, client or browser security, or applied cryptography and secure protocols</li>
+<li>Experience designing security architectures and threat models for software used by many developers or customers</li>
+<li>Outstanding communication skills, translating technical risk into practical decisions for engineers and leaders</li>
+<li>A track record of bringing clarity and ownership to ambiguous technical problems and driving them to resolution</li>
+<li>Passion for AI safety and the role security engineering plays in building trustworthy AI systems</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>At least 8 years of software engineering experience with deep security expertise, including leading complex security initiatives independently</li>
+<li>Built or hardened sandboxes, virtual machines or other isolation&nbsp; mechanism</li>
+<li>Deep understanding of operating system internals on Linux, macOS or Windows</li>
+<li>Worked on security for developer tools, IDEs, browsers or other software that handles untrusted content on user machines</li>
+<li>Experience with software supply chain security, including code signing, secure updates and transparency logs</li>
+<li>Experience with the security of LLM applications and agents, such as prompt injection and tool-use risks</li>
+<li>Privacy engineering experience</li>
+<li>Experience with memory-safe languages like Rust, or moving systems to them</li>
+<li>Built enterprise security controls such as admin policy, audit logging and data protection</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$320,000</span><span class=""divider"">&mdash;</span><span>$485,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5501749008,,320000,485000,USD,yearly,false,false,30,published,2026-12-04,
+"Sr. Software Engineer, X Developer Platform",fulltime,SpaceX,,,onsite,"New York City, NY",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><span style=""font-family: arial, helvetica, sans-serif;"">SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</span></p>
+<p><strong><span style=""font-family: arial, helvetica, sans-serif;"">SR. SOFTWARE ENGINEER, X DEVELOPER PLATFORM</span></strong></p>
+<p>The X Developer Platform team owns the partner ecosystem that connects X with B2B and B2C developers around the world. X reaches more than 500 million active users who produce billions of posts every week, and that activity generates signals and capabilities that go far beyond a conversation to listen to: real-time knowledge of what is happening in the world, rich media, commerce, communities, and the connective tissue between people, businesses, and now agents. Our job is to make that value available to developers as the everything API, so that anyone can build products on top of X.</p>
+<p>Our mission is to help achieve the X Everything app and make X the clear digital townsquare of Earth. We do this by making X data and functionality available through a consistent and reliable API suite, so that developers and the emerging world of agents can realize its full potential. Behind the scenes we collect, process, enrich, and deliver hundreds of billions of signals a day. The products we build are highly available, scalable, optimized, respectful of X's user base, and essential to the customers who depend on them. We work closely with our Product and Business counterparts and directly with customers to shape what we build next.</p>
+<p><strong><span style=""font-family: arial, helvetica, sans-serif;"">RESPONSIBILITIES:</span></strong></p>
+<ul>
+<li>Collaborate with engineering, product leadership, business leadership, and engineers across the company</li>
+<li>Maintain and improve the systems that serve our existing customers while designing and shipping new products that expand what the platform can do</li>
+<li>Design clean, reliable, well-abstracted solutions to problems of scale, correctness, and developer experience</li>
+<li>Help shape the architecture of the platform as it grows to serve new categories of consumers, including agents and automated systems</li>
+</ul>
+<p><strong><span style=""font-family: arial, helvetica, sans-serif;"">BASIC QUALIFICATIONS:</span></strong></p>
+<ul>
+<li>Bachelor's or master's degree in computer science</li>
+<li>5+ years of industry experience working on commercial software application or services</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Distributed systems experience (Kafka experience is a plus)</li>
+<li>Experience working with RPC frameworks and microservices</li>
+<li>Understanding of core CS concepts, such as, common data structures and algorithms</li>
+<li>Experience with front-end development technologies (e.g., HTML, CSS, JavaScript</li>
+<li>Experience with cloud platforms and services (e.g., AWS, Azure, Google Cloud)</li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif;""><strong>COMPENSATION AND BENEFITS:</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif;"">$180,000 - $330,000 USD</span></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8955822002?gh_jid=8955822002,,180000,330000,USD,yearly,false,false,30,published,2026-11-30,
