@@ -1,0 +1,611 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+Senior Infrastructure Engineer,fulltime,"Apex Technology, Inc.",,,onsite,"Los Angeles, United States",,"<p style=""min-height:1.5em"">Spacecraft represent the most pressing unmet need across the entire aerospace industry. As more launch vehicles come online and the cost to orbit decreases, more companies launching payloads to space continue to emerge.</p><p style=""min-height:1.5em"">For the first time in history, this influx of payload companies combined with reduced launch costs has resulted in a massive increase in need for commercial spacecraft platforms, known as satellite buses. These buses hold the payloads of our customers and are flown on launch vehicles.</p><p style=""min-height:1.5em"">Apex manufactures these satellite buses at scale using a combination of software, vertical integration, and hardware that is designed for manufacturing. Our spacecraft enable the future of society: ranging from earth observation to communications and more.</p><p style=""min-height:1.5em"">We’d love for you to join us on our mission of providing humankind access to the galaxy beyond our planet. </p><p style=""min-height:1.5em""></p><h1>About the Role</h1><p style=""min-height:1.5em"">The Senior IT Engineer is responsible for the design, implementation, administration, and optimization of Apex's technology infrastructure. This role encompasses systems engineering, network management, cloud operations, cybersecurity practices, and cross-functional project delivery. This position focuses on owning architecture decisions, driving engineering solutions, and leading infrastructure lifecycle management across the organization.</p><p style=""min-height:1.5em""><strong>Key Responsibilities</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Own and lead hands-on engineering, administration, and troubleshooting of systems, networks, endpoints, and cloud infrastructure.</p></li><li><p style=""min-height:1.5em"">Design, deploy, and manage cloud infrastructure on AWS; architect and optimize services including EC2, VPC, IAM, S3, Lambda, RDS, and CloudFormation.</p></li><li><p style=""min-height:1.5em"">Administer and troubleshoot Windows, macOS, iOS, Android, and Linux environments, including various Linux distributions.</p></li><li><p style=""min-height:1.5em"">Understand and troubleshoot network issues as they relate to systems and infrastructure; collaborate with the Network Engineering team on DNS, DHCP, VPN, routing, and load balancer configurations that affect IT systems.</p></li><li><p style=""min-height:1.5em"">Administer and support Microsoft 365, SharePoint, Entra ID, Intune, Jira/Confluence, and Slack environments.</p></li><li><p style=""min-height:1.5em"">Develop and maintain automation and administrative scripts using PowerShell, Bash, and Python.</p></li><li><p style=""min-height:1.5em"">Automate infrastructure provisioning and configuration management using tools such as Terraform, CloudFormation, and Ansible.</p></li><li><p style=""min-height:1.5em"">Administer and troubleshoot on-premises server infrastructure where required, supporting hybrid environments alongside cloud-first operations.</p></li><li><p style=""min-height:1.5em"">Evaluate solutions, drive technology decisions, and implement fixes while minimizing operational impact.</p></li><li><p style=""min-height:1.5em"">Lead IT infrastructure projects end-to-end, ensuring delivery on time, accurately, and within established requirements.</p></li><li><p style=""min-height:1.5em"">Provide Tier 3 technical support and serve as an escalation point for complex issues across IT teams.</p></li><li><p style=""min-height:1.5em"">Mentor junior and mid-level IT staff, sharing expertise and supporting their technical development.</p></li><li><p style=""min-height:1.5em"">Drive documentation standards for configurations, troubleshooting procedures, solutions, and project changes.</p></li></ul><p style=""min-height:1.5em""><strong>Required Skills &amp; Qualifications</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Strong hands-on technical engineering and troubleshooting experience with a proven track record of owning complex infrastructure.</p></li><li><p style=""min-height:1.5em"">In-depth knowledge of Windows, macOS, iOS, Android, and various Linux operating systems.</p></li><li><p style=""min-height:1.5em"">Working knowledge of server architecture and administration, including on-premises and hybrid environments.</p></li><li><p style=""min-height:1.5em"">Working knowledge of common networking protocols and topology; ability to diagnose and troubleshoot DNS, DHCP, VLANs, and VPN issues as they impact systems and infrastructure.</p></li><li><p style=""min-height:1.5em"">Strong, hands-on AWS experience; proficiency with core services such as EC2, VPC, IAM, S3, Lambda, RDS, and CloudFormation.</p></li><li><p style=""min-height:1.5em"">Hands-on experience with Microsoft Azure; ability to operate effectively across multi-cloud environments.</p></li><li><p style=""min-height:1.5em"">Experienced with Microsoft 365, SharePoint, Entra ID, Intune, Jira/Confluence, and Slack.</p></li><li><p style=""min-height:1.5em"">Experience with infrastructure as code tools (Terraform, CloudFormation) and configuration management (Ansible).</p></li><li><p style=""min-height:1.5em"">Proficiency with Git-based workflows and source control platforms such as GitHub or GitLab.</p></li><li><p style=""min-height:1.5em"">Proficiency with PowerShell, Bash, and Python scripting.</p></li><li><p style=""min-height:1.5em"">Experience with monitoring and observability tools such as AWS CloudWatch, Datadog, or similar platforms.</p></li><li><p style=""min-height:1.5em"">Strong troubleshooting skills with the ability to dig into complex issues, identify root causes, and develop multiple solutions.</p></li><li><p style=""min-height:1.5em"">Ability to lead multiple technical projects simultaneously and drive them to completion.</p></li><li><p style=""min-height:1.5em"">Strong analytical, problem-solving, documentation, and communication skills.</p></li><li><p style=""min-height:1.5em"">Demonstrated ability to mentor technical staff and contribute to team development.</p></li></ul><p style=""min-height:1.5em""><strong>Education Requirement</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Bachelor's degree in Computer Science, Information Technology, or a related technical field is preferred.</p></li></ul><p style=""min-height:1.5em""><strong>Experience Requirement</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">8-12 years of progressive hands-on experience in IT engineering, systems administration, network engineering, or a related technical discipline.</p></li></ul><p style=""min-height:1.5em""><strong>Additional Requirements</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Must be a US Citizen</p></li><li><p style=""min-height:1.5em"">Must be willing to work on-site in the Los Angeles office (Playa Vista).</p></li></ul><p style=""min-height:1.5em"">#LI-JC1</p><h1><strong>Why Join Apex?</strong></h1><p style=""min-height:1.5em"">Apex believes in creating a work environment that you look forward to embracing every day. Our employees love working at Apex, and we want you to love it too. We're a fast-growing startup that has raised more than $500M in funding, and we invest heavily in our people from day one.</p><p style=""min-height:1.5em""></p><h2><strong>What We Offer For Full-time Employees:</strong></h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em""><strong>Shared upside: </strong>Receive equity in Apex, letting you benefit from the work you create</p></li><li><p style=""min-height:1.5em""><strong>Cash bonus eligibility:</strong> share in Apex’s success with eligibility for a performance-based cash bonus on top of your salary, rewarding the impact you make</p></li><li><p style=""min-height:1.5em""><strong>Best-in-class healthcare: </strong>100% company-paid medical, dental, and vision for you and your dependents, plus $100k life insurance at no cost</p></li><li><p style=""min-height:1.5em""><strong>Comprehensive PTO package: </strong> Starting at 15 days vacation, growing to 20+ days annually, plus 10 paid holidays</p></li><li><p style=""min-height:1.5em""><strong>Competitive 401(k) plan: </strong>Generous matching - 100% match on first 3%, 50% on next 2%</p></li><li><p style=""min-height:1.5em""><strong>8 weeks paid parental leave:</strong> Plus childcare reimbursement up to $350/day for work-related travel</p></li><li><p style=""min-height:1.5em""><strong>Daily catered lunch and unlimited snacks:</strong> To keep you fueled throughout the day</p></li><li><p style=""min-height:1.5em""><strong>Vibrant community: </strong>Monthly office socials, pickleball tournaments, run club, and gatherings for you and your family</p></li><li><p style=""min-height:1.5em""><strong>Your dream desk setup:</strong> All the tools you need to be your most productive self</p></li><li><p style=""min-height:1.5em""><strong>World-class Playa Vista office:</strong> With the benefit of in-person collaboration with amazing coworkers and flexibility to integrate work and life</p></li><li><p style=""min-height:1.5em""><strong>Real impact opportunity:</strong> Work alongside experts from aerospace, new space, and other cutting-edge industries to make a lasting difference</p></li></ul><p style=""min-height:1.5em""></p><h1>Additional Information: </h1><p style=""min-height:1.5em"">Compensation ranges are set by role, level, location, and alignment with market data. A candidate's specific level and base pay are determined case by case and may vary with job-related skills, education, experience, technical capabilities, and internal equity. Beyond base salary, full-time hires are also eligible for long-term incentives in the form of stock options, along with medical, dental, and vision coverage and a 401(k) retirement plan.</p><p style=""min-height:1.5em""></p><h1><strong>ITAR Requirements</strong></h1><p style=""min-height:1.5em"">Apex's work is governed by U.S. export control laws, including the International Traffic in Arms Regulations (ITAR) and the Export Administration Regulations (EAR). To be eligible for this role, applicants must either (1) qualify as a U.S. Person, meaning a U.S. citizen or national, a lawful permanent resident (green card holder), a refugee admitted under 8 U.S.C. § 1157, or an individual granted asylum under 8 U.S.C. § 1158, or (2) be able to obtain the required export authorizations from the U.S. Department of State, the U.S. Department of Commerce, or another applicable U.S. government agency. You can learn more about ITAR <a target=""_blank"" rel=""noopener noreferrer nofollow"" href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>.</p><p style=""min-height:1.5em""></p><h1>Equal Opportunity Employer</h1><p style=""min-height:1.5em"">Apex Technology, Inc. is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. Candidates and employees are always evaluated based on merit, qualifications, and performance. We will never discriminate on the basis of race, color, gender, national origin, ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability, or any other legally protected status.</p>",https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c,,125000,180000,USD,yearly,false,false,30,published,2026-12-13,
+"Sr. Site Reliability Engineer, Observability (Starlink)",fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. SITE RELIABILITY ENGINEER, OBSERVABILITY (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to million of users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for the world’s best engineers to help maximize Starlink’s utility for communities and businesses around the globe.</p>
+<p>As a Sr. Site Reliability Engineer on the Starlink program, you will be solving challenges that improve our ability to fully utilize the hardware we have deployed. Our goal is to provide customers with the best possible satellite internet experience, often providing under-served communities with affordable, life-changing broadband internet access.&nbsp;The success of the missions at SpaceX depends on the software that you and your team produce. These positions cover a variety of areas ranging from Developer Operations, to Site Reliability and managing our Kubernetes environment. You will develop automation to deploy and manage on-premise compute resources, create highly scalable and maintainable software products, and directly collaborate with engineering across Starlink. This specific role specializes in managing the infrastructure of our observability systems that support and provide visibility of the Starlink Network.</p>
+<p><strong>RESPONSIBILITES:</strong></p>
+<ul>
+<li data-uuid=""9f997f75-05d1-4b70-9013-85f992d101fd"">Upgrade existing distributed systems to become sharded and geo-redundant in multiple data centers&nbsp;</li>
+<li data-uuid=""ab345f56-3465-47f3-a576-f58fbea1b23e"">Advance existing deployment, monitoring, and alerting infrastructure to support a multi-region environment&nbsp;</li>
+<li data-uuid=""12905975-ea5e-403e-9f6b-0ac88632b6fb"">Manage terabyte scale kubernetes compute clusters&nbsp;</li>
+<li data-uuid=""e0c3d3a1-eacb-4425-8c2b-abe3e4fec708"">Closely collaborate with engineers across all programs to create highly operable, scalable, and maintainable products&nbsp;</li>
+<li data-uuid=""bd3d5f52-4905-4640-8cde-0d63b9d554c7"">Engage throughout the whole software development lifecycle of services -- from inception to design, deployment, operation, and iterative refinement&nbsp;</li>
+<li data-uuid=""b257ea13-f9a2-45e8-8e68-9b29ac34ae95"">Focus on performance bottlenecks and performance improvement techniques&nbsp;</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li data-uuid=""645d6c8a-76ba-461c-aff8-12987bbdbdb8"">Bachelor's degree in computer science, engineering, math, or scientific discipline and 5 years of software development experience; OR 7+ years of professional experience building software with site reliability or DevOps in lieu of a degree&nbsp;</li>
+<li data-uuid=""b085ffce-418e-4389-8b81-a5792a06f271"">Experience with Linux operating systems&nbsp;</li>
+<li data-uuid=""d5a4ba2f-6d94-4609-ae97-20d6cc3cbd30"">Development experience in Python, Go, C++ or C</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li data-uuid=""abd73129-d41e-453b-a06b-e6c2f6b6bb51""><span class=""ui-provider a b c d e f g h i j k l m n o p q r s t u v w x y z ab ac ae af ag ah ai aj ak"">5+ years of rigorous experience with site reliability or DevOps</span></li>
+<li data-uuid=""d24e3f10-aefa-4ccf-b393-356b9445ba00"">Experience building monitoring and alerting with Prometheus, Grafana, and Alertmanager, including writing custom exporters</li>
+<li data-uuid=""a6fd51b2-db19-47c8-82ee-5fc21d8bf291"">Experience with observability specific tools such as Grafana, Mimir, Loki, Victoria Metrics, or Clickhouse</li>
+<li data-uuid=""2cbb897e-088a-4611-9782-177cd6b34149"">Knowledge of Linux boot process and systems configuration</li>
+<li data-uuid=""a65200f3-424a-4b11-886c-def1a0a78432"">Deep understanding of testing, continuous integration, build, deployment &amp; continuous monitoring</li>
+<li data-uuid=""08cb65a8-c644-4dcb-86ac-a4432db3363b"">Strong understanding of relevant technologies, such as:
+<ul>
+<li>Bazel or other build systems</li>
+<li>Linux, Docker, Kubernetes, or similar technologies</li>
+</ul>
+</li>
+<li data-uuid=""a27db918-cd91-4f98-9d70-7dad4153b5b5"">Focus on performance bottlenecks and performance improvement techniques</li>
+<li data-uuid=""fe363de8-951b-4bee-95db-4a30c52de60a"">Experience with automatically managing and deploying dozens, hundreds, or thousands of servers (eg: Argo, Terraform, or Ansible)</li>
+<li data-uuid=""4c38c694-e260-456f-9688-57a73f52d114"">Experience troubleshooting hardware and network-layer issues</li>
+<li data-uuid=""21e12176-7d83-4fb7-bb35-a32797b627b8"">Experience with containerization technologies (i.e. Docker, Kubernetes)</li>
+<li data-uuid=""044365ea-090a-4387-aad9-4e9e38458fa5"">Development experience in Python, Go, C++ or C</li>
+<li data-uuid=""63b727cf-9e01-4d72-a53d-7faa894d4650"">Strong networking knowledge of TCP/IP</li>
+<li data-uuid=""9dcd2984-cc9c-4de4-bb4b-d9ba64455e17"">Excellent communications skills with the ability to communicate with customers, peers, management etc. in both formal and informal situations</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li data-uuid=""461d3265-1118-489a-a412-78d4a68dedba"">Willing to work extended hours and weekends when needed</li>
+<li data-uuid=""42ed43e8-82c8-4277-9293-8b2d14887741"">Must be willing to participate in on-call rotations</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:</p>
+<p>Level 3: $185,000.00 - $265,000.00</p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8959057002?gh_jid=8959057002,,185000,265000,USD,yearly,false,false,30,published,2026-11-30,
+"Site Reliability Engineer, Observability (Starlink)",fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SITE RELIABILITY ENGINEER, OBSERVABILITY (STARLINK)</strong></p>
+<p>At SpaceX we’re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world’s most advanced broadband internet system. Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system – thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for best-in-class engineers to help maximize Starlink’s utility for communities and businesses around the globe.&nbsp;</p>
+<p>As an engineer focused on Starlink’s software and network infrastructure, you will design, operate and scale the infrastructure we use to run the world’s largest satellite constellation and manage a network that handles millions of daily users worldwide. These positions cover a variety of areas ranging from Developer Operations, to Site Reliability and managing our Kubernetes environment. You will develop automation to deploy and manage on-premise compute resources, create highly scalable and maintainable software products, and directly collaborate with engineering across the board. This role specializes i<span class=""inline-comment-marker"" data-ref=""72b37d6a-bc2c-4cb4-9b3f-c60e377414a5"">n</span> managing the infrastructure of our observability systems that support and provide visibility of the Starlink Network.</p>
+<p><strong>RESPONSIBILITES:</strong></p>
+<ul>
+<li data-uuid=""c5faa0b0-0c34-443f-971e-6e6ec16d1f8d"">Develop automation to deploy and manage on-premise compute resources</li>
+<li data-uuid=""17fd5c61-9578-4d16-b0bd-e703c0bafa30"">Deploy and manage core infrastructure such as monitoring and distributed storage</li>
+<li data-uuid=""689a16e0-7eed-4725-a36b-e2f2bfd98f80"">Closely collaborate with software engineers to create highly scalable, operable and maintainable products</li>
+<li data-uuid=""57062206-c599-41c5-89ca-97acbae1fc14"">Engage in and improve the whole lifecycle of services -- from inception and design, through deployment, operation and refinement</li>
+<li data-uuid=""004dbaec-7636-4845-b101-5e9bfcec8ab5"">Invent tools and processes that enable fast, accurate, and easy-to-use development and deployment systems</li>
+<li data-uuid=""f94f4e2f-d2ea-4532-9cdd-f24376f7d8ac"">Monitoring and data analysis in support of a continuous integration and release system</li>
+<li data-uuid=""99d842dd-9d71-4665-b6c9-5e195d2892b3"">Hands-on integration and troubleshooting across the entire Starlink stack&nbsp;</li>
+<li data-uuid=""3e47fc44-63c1-41d4-bd21-e878ca252640"">Create and manage core infrastructure such as platforms and software libraries</li>
+<li data-uuid=""41d05f3b-8f50-4dde-b664-b470d58695e0"">Identify areas for improvement and create innovative solutions that enable high developer velocity</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li data-uuid=""e593e766-43b1-48ac-ae50-25c35588bee9"">Bachelor’s degree in computer science, information systems/IT, or an engineering discipline and 1+ years of professional experience in systems administration, site reliability engineering, or DevOps; OR 3+ years of professional experience in systems administration, site reliability engineering, or DevOps in lieu of a degree</li>
+<li data-uuid=""24a0c9e7-b9c1-4c22-a5c4-3beef97c2f54"">1+ years of professional experience with Linux operating systems</li>
+<li data-uuid=""d5a4ba2f-6d94-4609-ae97-20d6cc3cbd30"">Development experience in Python, Go, C++ or C</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li data-uuid=""c50e8914-d434-4a7b-944d-211a5328090f"">1+ years of experience with Python and Python-based development frameworks</li>
+<li data-uuid=""25c79797-7759-4834-b747-3aa2e0a98606"">Experience building monitoring and alerting with Prometheus, Grafana, and Alertmanager, including writing custom exporters</li>
+<li data-uuid=""e979136e-2309-4d1b-a6c4-ff45cbb7f381"">Experience with observability specific tools such as Grafana, Mimir, Loki, Victoria Metrics, or Clickhouse</li>
+<li data-uuid=""36c7092b-08ba-43d5-9829-ed3bcf47e88b"">Knowledge of Linux boot process and systems configuration</li>
+<li data-uuid=""d5ca1e30-14ef-4739-be81-c7a8a716a6a8"">Deep understanding of testing, continuous integration, build, deployment &amp; continuous monitoring</li>
+<li data-uuid=""53bf5bda-3960-43de-a5fd-78c4b26027aa"">Strong understanding of relevant technologies, such as:
+<ul>
+<li>Bazel or other build systems</li>
+<li>Linux, Docker, Kubernetes, or similar technologies</li>
+</ul>
+</li>
+<li data-uuid=""c2e6db73-041f-4b6e-82bc-882870898928"">Focus on performance bottlenecks and performance improvement techniques</li>
+<li data-uuid=""b0c43ce6-6942-4a95-9f26-1af0cae2eedb"">Experience with automatically managing and deploying dozens, hundreds, or thousands of servers (eg: Argo, Terraform, or Ansible)</li>
+<li data-uuid=""1d052028-025d-4a8d-8bed-4d26b5f3cbef"">Experience troubleshooting hardware and network-layer issues</li>
+<li data-uuid=""e320d312-7e33-4b38-8a8a-d8a726d62a79"">Experience with containerization technologies (i.e. Docker, Kubernetes)</li>
+<li data-uuid=""272218f7-924a-49e2-a512-b9b882c12fee"">Experience with Terraform, Ansible, or other infrastructure tools</li>
+<li data-uuid=""6ed93c97-dde5-40f4-8bde-ceb7f63cb9f2"">Development experience in Python, Go, C++ or C</li>
+<li data-uuid=""4c3b3bd1-514d-475c-8d16-f9d2126ec2e9"">Strong networking knowledge of TCP/IP</li>
+<li data-uuid=""79a11e96-1794-4699-818f-772bc078112e"">Excellent communications skills with the ability to communicate with customers, peers, management etc. in both formal and informal situations</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li data-uuid=""8db3ef47-f695-424f-aaa6-38cb40846fb4"">Must be willing to work extended hours and weekends as needed</li>
+<li data-uuid=""b98c4d3a-3adf-42aa-8ca5-6b58447c83cc""><span class=""inline-comment-marker"" data-ref=""d0009f93-f779-4181-b891-9e7f58ede7f8"">Must be willing to participate in on-call rotations</span></li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong></p>
+<div>Pay Range:&nbsp;</div>
+<div>Level 1: $135,000.00 - $160,000.00</div>
+<div>Level 2: $155,000.00 - $195,000.00</div>
+<div>&nbsp;</div>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002,,135000,195000,USD,yearly,false,false,30,published,2026-11-30,
+Copyright Attorney for AI Training,fulltime,Confidential,,,onsite,"Los Angeles, CA",,"<strong>Role Overview</strong><p>Apply your US copyright law expertise to develop and validate legal annotation work that helps train advanced AI systems. This remote contract opportunity centers on real-world copyright issues, including infringement, licensing, fair use, intellectual property ownership, and legal disputes. Prior AI experience is not required.</p><strong>Key Responsibilities</strong><ul><li>Create and review legal data-annotation tasks involving copyright infringement, licensing agreements, and fair use.</li><li>Analyze legal documents, identify central copyright issues, and ensure accurate content labeling.</li><li>Draft, edit, and validate hypothetical scenarios based on copyright disputes and ownership questions.</li><li>Advise on annotation-guideline structure and clarity to support legally accurate, usable AI training materials.</li><li>Evaluate work submissions for completeness, legal relevance, and adherence to copyright-law best practices.</li><li>Provide written explanations of nuanced US copyright-law issues relevant to project materials.</li><li>Collaborate asynchronously with project managers and other legal experts through written and verbal communication.</li></ul><strong>Qualifications</strong><ul><li>Active US bar membership with a strong copyright-law practice focus.</li><li>Demonstrated expertise in copyright infringement analysis, fair use, licensing, and intellectual property ownership.</li><li>Experience drafting or reviewing copyright or intellectual-property legal documentation.</li><li>Exceptional written and verbal communication skills, with the ability to explain complex legal concepts clearly and concisely.</li><li>Meticulous attention to detail and a commitment to accuracy.</li><li>Ability to work independently in a remote, asynchronous environment.</li><li>Experience contributing to or reviewing legal content for technology, media, or data-focused projects is a plus.</li></ul><strong>Work Terms</strong><ul><li>Remote, independent-contractor engagement.</li><li>Designed for US-based copyright attorneys.</li></ul><strong>Compensation</strong><p>$80 to $130 per hour.</p><strong>Eligibility</strong><p>Applicants must be qualified to practice law in the United States and maintain an active US bar membership.</p>",https://www.whatjobs.com/pub_api__cpl__3391145644__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,80,130,USD,hourly,true,false,14,published,2026-12-14,
+Municipal Law Attorney for AI Training,fulltime,Confidential,,,onsite,"Los Angeles, CA",,"<p><strong>Role Overview</strong></p><p>Apply municipal and local government law expertise to legal research and data annotation that helps improve AI systems. This remote contractor role focuses on interpreting complex legal concepts and producing precise, real-world guidance. No prior AI experience is required.</p><p><strong>Key Responsibilities</strong></p><ul><li>Analyze, interpret, and annotate municipal ordinances, administrative codes, and policy documents.</li><li>Develop and review legal data sets covering public procurement, contracting, and compliance matters.</li><li>Create and quality-check annotation tasks related to open meetings laws and public records, including FOIA requirements.</li><li>Draft detailed explanations of legal concepts, procedures, and requirements for AI training modules.</li><li>Identify legal ambiguities, risks, and edge cases within local government regulatory frameworks.</li><li>Conduct targeted legal research to support accurate annotation work.</li><li>Collaborate with project managers and technical specialists to improve annotation guidelines and workflows.</li></ul><p><strong>Qualifications</strong></p><ul><li>Active law license in the United States or Canada.</li><li>Expertise in municipal or local government law, including ordinance drafting, administrative procedure, or municipal counsel work.</li><li>Strong knowledge of public procurement, contracting, open meetings, and public records compliance.</li><li>Experience with land use, zoning, or related local public agency regulatory matters.</li><li>Excellent written and verbal communication skills, with precision and clarity in legal drafting.</li><li>Experience preparing, reviewing, or analyzing legal research products or annotated legal documents.</li><li>Ability to work independently in a remote setting while managing multiple assignments within project timelines.</li></ul><p><strong>Work Terms</strong></p><ul><li>Remote independent contractor engagement.</li><li>Apply to be considered for this legal data annotation and research project.</li></ul><p><strong>Compensation</strong></p><p>$80 to $180 per hour.</p>",https://www.whatjobs.com/pub_api__cpl__3389156808__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,80,180,USD,hourly,true,false,14,published,2026-12-14,
+Data Engineer - Analytics & AI,fulltime,Spectraforce Technologies,,,onsite,"Los Angeles, CA",,"<strong>Role: Data Engineer - Analytics & AI</strong><br />
+<strong>Location: Complete Remote</strong><br />
+<strong>Duration: 11 + Months</strong><br />
+ <br />
+<strong>Job Description</strong>
+
+<ul>
+	<li>Serve as a founding Data Engineer, partnering with internal and cross-functional teams to define analytical product features and requirements.</li>
+	<li>Write and optimize SQL queries to retrieve and analyze large-scale datasets, surfacing actionable business insights.</li>
+	<li>Design and build end-to-end ETL pipelines on cloud infrastructure using Python.</li>
+	<li>Develop interactive dashboards in Tableau to visualize key metrics and support data-driven decision-making.</li>
+	<li>Conduct ad-hoc analysis using SQL and Python to answer business questions and support partner teams.</li>
+	<li>Train and test machine learning models for clustering, prediction, and other analytical use cases.</li>
+	<li>Contribute to AI agent development using MCPs and APIs; test and optimize their performance.</li>
+	<li>Develop RAG-based agents leveraging vector search and knowledge retrieval to support AI-driven insight discovery.</li>
+</ul>
+ <strong>Minimum Qualifications:</strong>
+
+<ul>
+	<li>Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, or a related field.</li>
+	<li>5+ years of hands-on experience with Python programming for building scalable data pipelines and ETL workflows on cloud infrastructure.</li>
+	<li>5+ years of experience with SQL query writing and performance optimization on large-scale datasets, using modern cloud data warehouse platforms (e.g., Snowflake, BigQuery, Redshift).</li>
+	<li>5+ years of experience building interactive data visualization dashboards (e.g., Tableau, Power BI, or similar tools).</li>
+	<li>4+ years of experience building and evaluating machine learning models using common frameworks (e.g., PyTorch, TensorFlow, scikit-learn).</li>
+</ul>
+ <strong>Preferred Qualifications</strong>
+
+<ul>
+	<li>Master's degree in Computer Science, Artificial Intelligence, Machine Learning, or a related field.</li>
+	<li>1+ year of hands-on experience developing GenAI/LLM-powered applications (e.g., GPT, Claude, Gemini), including designing AI agents, RAG pipelines, vector search/retrieval systems, and MCP or API integrations</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3388731908__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,,,,,true,false,14,published,2026-12-13,
+Creative Developer - Media Technology & Tools Design,fulltime,Skill,,,onsite,"Culver City, CA",,"<h2>Overview</h2>
+            
+
+
+<p>
+    <p>
+        <p>Placement Type:</p>
+        <p>Temporary</p>
+    </p>
+
+            <p>
+            <p>Salary:</p>
+            <p>$90-93.50 Hourly</p>
+            <p></p>
+        </p>
+    
+            <p>
+            <p>Start Date:</p>
+            <p>Jan 1, 2027</p>
+        </p>
+    
+            <p>
+            <p>Duration:</p>
+            <p>5 months</p>
+        </p>
+    </p>
+
+            <p>Partnering with Aquent, a premier global media and technology organization, we are seeking a visionary developer to step into a high-impact role where your code will directly shape the visual experiences of millions of users globally. In this dynamic position, you will bridge the gap between visionary design and scalable engineering, moving beyond manual asset creation to architect intelligent, automated rendering systems and bespoke creative tools that empower design teams and elevate digital content at an unprecedented scale.</p>
+
+<p>The Opportunity</p>
+<p>As a key member of a world-class design organization, you will collaborate closely with visual designers and backend engineers to turn complex, layered creative concepts into automated, server-side production pipelines. Instead of generating static assets, you will build the engine that renders dynamic, real-time composites-such as live sports matchup graphics and catalog-wide artwork templates-across a massive global media ecosystem. This is a unique opportunity to sit at the heart of creative innovation, building custom web applications, design-tool plugins, and native utilities that eliminate repetitive workflows and allow design decisions to cascade seamlessly across entire content catalogs.</p>
+
+<p>Key Responsibilities</p>
+<ul>
+  <li>Engineer robust artwork automation pipelines, translating complex layered templates from design tools into server-side rendering instructions that handle blend modes, masking, gradients, and dynamic data APIs.</li>
+  <li>Design and develop internal web applications, custom design-tool plugins, and lightweight native utilities to streamline editorial and design production workflows.</li>
+  <li>Leverage agentic AI development tools daily to accelerate prototyping, automate media asset workflows, perform code reviews, and rapidly deploy production-grade tools.</li>
+  <li>Manage end-to-end delivery across multiple concurrent projects, guiding initiatives from initial technical feasibility checks through engineering handoff, quality assurance, and ongoing tool support.</li>
+</ul>
+
+<p>Required Skills & Experience</p>
+<ul>
+  <li>A strong visual portfolio demonstrating shipped work, case studies, or live demos that showcase your aesthetic sensibility alongside your specific technical contributions and engineering impact.</li>
+  <li>Deep engineering foundation in React (TypeScript) and server-side development using Node.js or Python, including robust REST API integration.</li>
+  <li>Proven experience automating visual production with code, such as dynamic image/video compositing, batch processing, template engines, or design-to-code pipelines for high-volume platforms.</li>
+  <li>Solid working knowledge of design systems and tools, specifically layer structures, masking, and blend modes in Sketch and Photoshop.</li>
+  <li>Practical, day-to-day experience utilizing agentic AI tools for software engineering and creative media automation.</li>
+  <li>Strong engineering rigor, including proficiency with Git/GitHub, shell environments (Bash/Zsh), and a commitment to shipping clean, maintainable, production-grade code.</li>
+</ul>
+
+<p>Preferred Qualifications</p>
+<ul>
+  <li>Experience building native macOS applications using Swift or SwiftUI, or developing custom plugins for Sketch, Photoshop, or Figma.</li>
+  <li>Familiarity with Figma is highly desirable.</li>
+  <li>A background in motion/interaction engineering, 3D/AR graphics, or designing in alignment with industry-standard human interface guidelines.</li>
+  <li>Familiarity with localization workflows, digital accessibility standards, or database technologies such as Postgres and MongoDB.</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3388734653__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1740,,,,,,true,false,14,published,2026-12-13,
+Creative Developer - Media Technology & Tools Design Organization,fulltime,Skill,,,onsite,"Culver City, CA",,"<h2>Overview</h2>
+            
+
+
+<p>
+    <p>
+        <p>Placement Type:</p>
+        <p>Temporary</p>
+    </p>
+
+            <p>
+            <p>Salary:</p>
+            <p>$75.60-84 Hourly</p>
+            <p></p>
+        </p>
+    
+            <p>
+            <p>Start Date:</p>
+            <p>Jan 1, 2027</p>
+        </p>
+    
+            <p>
+            <p>Duration:</p>
+            <p>12 months </p>
+        </p>
+    </p>
+
+            <p>Imagine stepping into a role where your code directly empowers the world's most talented designers to shape the future of digital media and entertainment. As a key member of a forward-thinking creative development team, you will bridge the gap between cutting-edge technology and brilliant design, rapidly prototyping innovative web applications, native desktop tools, and AI-assisted workflows that eliminate creative friction and redefine how stunning digital content is made and seen by millions of users worldwide.</p>
+
+<p>About Our Client & Aquent</p>
+
+<p>Aquent has partnered with a global pioneer in technology and digital entertainment known for its commitment to premium user experiences, stunning design, and technological innovation. Together, we are looking for talented individuals who want to push the boundaries of what is possible at the intersection of technology and design. By joining this team through Aquent, you will gain access to industry-leading projects, a highly collaborative culture, and the opportunity to make a massive impact on products that touch lives daily.</p>
+
+<p>The Opportunity</p>
+
+<p>In this role, you will join a creative development team that builds purpose-built tools and automated artwork pipelines to empower content design and production teams. Operating at the intersection of applied machine learning, software engineering, and visual design, you will take complex creative bottlenecks-such as processing thousands of video assets to extract and format editorial keyframes-and transform them from initial R&D feasibility into scalable production workflows.</p>
+
+<p>We are looking for a grounded engineer with strong creative intuition who can evaluate ML models with rigor, justify trade-offs around cost, latency, and token efficiency, and build intuitive web or native interfaces that keep designers in control of the final aesthetic output.</p>
+
+<p>Key Responsibilities</p>
+
+<ul>
+	<li>Conduct rapid R&D on emerging ML and generative techniques-including silhouetting, background removal, inpainting, outpainting, relighting, and video keyframe extraction-and implement winning solutions into production pipelines at scale.</li>
+	<li>Assess and benchmark internal and approved external models, choosing the right tool for the job rather than defaulting to the largest frontier model.</li>
+	<li>Architect multi-agent workflows (e.g., coordinating orchestrator agents with specialized agents for segmentation and edge cleanup) while respecting strict security, privacy, and token-budget constraints.</li>
+	<li>Stand up fast, reliable web applications, native utilities, and design-software plugins (such as Photoshop, After Effects, Figma, or Sketch) that integrate with internal content APIs and editorial publishing pipelines.</li>
+	<li>Partner directly with content designers to translate visual direction and design guidelines into deterministic code and automated templates, maintaining human-in-the-loop review checkpoints.</li>
+	<li>Support tactical tools that remain with the design team as models and software evolve, and deliver clean specifications and documentation when prototypes graduate into core engineering infrastructure.</li>
+</ul>
+
+<p>Required Qualifications</p>
+
+<ul>
+	<li>5+ years of experience building production-ready tools using Python or Node.js (REST APIs) alongside modern web frameworks like React and TypeScript.</li>
+	<li>Proficiency in Bash/Zsh and Git.</li>
+	<li>Hands-on experience deploying computer vision, ML, or generative image/video models in real production pipelines (e.g., segmentation, masking, keyframe extraction, OCR, or generative fill), with the ability to explain your model selection and optimization rationale.</li>
+	<li>A strong grasp of typography, layout, and digital imaging fundamentals-specifically Photoshop concepts like blend modes, masking, hue/luminance/saturation, and color temperature-to collaborate seamlessly with designers in their own language.</li>
+	<li>Experience automating asset pipelines or building scripts/plugins for tools such as Photoshop, After Effects, Figma, or Sketch.</li>
+	<li>Experience using agentic coding tools (such as Claude Code) to accelerate development, paired with the engineering discipline to thoroughly review, debug, and own the underlying architecture.</li>
+	<li>A portfolio or detailed case studies demonstrating how you solved complex visual or production problems. (Note: If past work is under NDA, detailed architectural walkthroughs of your research, model trade-offs, and production outcomes are welcome in place of visual samples.)</li>
+</ul>
+
+<p>Preferred Qualifications</p>
+
+<ul>
+	<li>Experience building native applications using Swift and SwiftUI.</li>
+	<li>Experience connecting LLMs and multi-agent systems to structured APIs and internal documentation.</li>
+	<li>Familiarity with datastores such as Postgres or MongoDB for persisting ML annotations and metadata.</li>
+	<li>Understanding of user interface guidelines, localization workflows, and accessibility standards.</li>
+	<li>Bachelor's degree in Computer Science, a related technical field, or equivalent practical experience.</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3388734557__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1740,,,,,,true,false,14,published,2026-12-13,
+Infrastructure Engineering - Supply Chain Analyst III,fulltime,Spectraforce Technologies,,,onsite,"Los Angeles, CA",,"<strong>Job Title: Supply Chain Analyst</strong><br />
+<strong>Duration: 12 Months</strong><br />
+<strong>Location: US Remote (PST Preferred)</strong><br />
+ <br />
+The Supply Chain Analyst is responsible for <strong>Clear to Build (CTB) readiness</strong>, including material tracking and management. The analyst will create scalable reporting and modeling for material readiness, standardize processes, and analyze supplier-provided data to report material shortages, identify escalation requirements, monitor supplier build performance, support commodity capacity and risk mitigation, and assist with tooling integration.<br />
+The scope may also include facilitating purchase orders, hardware receiving, and driving continuous process improvements in supplier material management.<br />
+ <br />
+<strong>Key Responsibilities</strong>
+
+<ul>
+	<li>Review and potentially optimize suppliers based on material readiness.</li>
+	<li>Identify root causes for shortages, lead-time trends, and other relevant supply chain factors.</li>
+	<li>Support the end-to-end Clear to Build management process.</li>
+	<li>Collaborate with NPI Materials Managers to identify risks, determine escalation needs, and track progress through resolution.</li>
+	<li>Support NPI scalability by understanding and aggregating data requirements to drive continuity of supply.</li>
+	<li>Assess and drive broker-buy purchases.</li>
+	<li>Drive automation initiatives on an aggressive timeline.</li>
+	<li>Develop and maintain effective working relationships with key decision-makers and cross-functional stakeholders.</li>
+	<li>Facilitate NPI purchase order and hardware receiving processes, including:
+	<ul>
+		<li>Tracking and supporting part-number creation.</li>
+		<li>Supporting Engineering Change Order (ECO) releases and changes.</li>
+		<li>Coordinating hardware transfers within systems and tools.</li>
+		<li>Managing product Bill of Materials (BOM) and cost-related information.</li>
+	</ul>
+	</li>
+	<li>Analyze supply chain tools and document observed processes to identify continuous improvement and standardization opportunities.</li>
+	<li>Align NPI BOMs to maintain Meta's approved vendor list.</li>
+	<li>Support Total Cost of Ownership (TCO) analysis to ensure project costs meet or outperform cost objectives.</li>
+	<li>Communicate forecasts and verify fulfillment from a materials perspective.</li>
+	<li>Propose solutions to eliminate shortages that impact hardware build and shipping schedules.</li>
+</ul>
+ <br />
+<strong>Required Qualifications / Must-Have Skills</strong>
+
+<ul>
+	<li>Strong verbal and written communication skills, attention to detail, and interpersonal skills.</li>
+	<li><strong>5-10 years of supply chain or materials experience.</strong></li>
+	<li>Ability to analyze material Clear to Build reports, lead times, and other technical data.</li>
+	<li>Knowledge of applicable purchasing laws and regulations.</li>
+	<li>Advanced Excel skills, including:
+	<ul>
+		<li>Pivot tables.</li>
+		<li>Macros and VBA.</li>
+		<li>Data simulations.</li>
+		<li>Conditional formatting.</li>
+	</ul>
+	</li>
+	<li>Previous experience with AI, computer applications, and reporting tools.</li>
+	<li>Ability to learn quickly, adapt to changing priorities, and operate as a self-starter.</li>
+	<li>Willingness to ask questions and seek help when needed.</li>
+	<li>Experience working with <strong>Original Design Manufacturers (ODMs) supporting hyperscale hardware</strong>.</li>
+</ul>
+ <br />
+<strong>Preferred Qualifications / Nice-to-Have Skills</strong>
+
+<ul>
+	<li>Cost analysis experience.</li>
+	<li>Knowledge of EMS, ODM, JDM, and OEM business models.</li>
+	<li>Experience with consignment and turnkey materials management.</li>
+	<li>Knowledge of cost modeling, supply chain design, and reverse logistics.</li>
+	<li>Previous Meta experience or comparable experience at companies such as Intel, Microsoft, Google, or Cisco.</li>
+</ul>
+ <br />
+<strong>Education</strong>
+
+<ul>
+	<li>Bachelor's degree in Supply Chain Management or a related business field is required.</li>
+</ul>
+ <br />
+<strong>Team Collaboration</strong><br />
+The analyst will partner closely with:
+<ul>
+	<li>NPI Materials Managers.</li>
+	<li>Commodity Sourcing Managers.</li>
+	<li>Demand Planners.</li>
+</ul>
+The role requires close cross-functional collaboration to maintain material readiness, resolve shortages, mitigate supply risks, and support hardware build and deployment schedules.<br />
+ <br />
+<br />
+<br />",https://www.whatjobs.com/pub_api__cpl__3388742797__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,,,,,true,false,14,published,2026-12-13,
+Machine Learning Lecturer - Master of Quantitative Economics,fulltime,University of California - Los Angeles (UCLA),,,onsite,"Los Angeles, CA",,"<h3>Position overview</h3>
+
+  <strong>Position title:</strong>
+  Lecturer
+
+
+  <p>
+    <strong>Salary range:</strong>
+    Table 15
+
+  </p>
+
+
+
+
+
+
+            <dt>
+            <h3>Application Window</h3>
+          </dt>
+          <dd>
+            <p>
+              <strong>Open date: </strong>December 11, 2026
+            </p>
+          </dd>
+          <dd>
+            <p>
+              <strong>Next review date:</strong> Sunday, Jan 3, 2027 at 11:59pm (Pacific Time)<br>
+              Apply by this date to ensure full consideration by the committee.
+            </p>
+          </dd>
+          <dd>
+            <p>
+              <strong>Final date: </strong>Sunday, Jan 3, 2027 at 11:59pm (Pacific Time)<br>
+                Applications will continue to be accepted until this date.
+            </p>
+          </dd>
+
+
+  <h3>Position description</h3>
+
+  <p><p>The UCLA Master of Quantitative Economics program (MQE) invites applications for Lecturers with domain expertise in machine learning emphasizing applications to the elds of economics and nance for the 2027-2028 academic year. This is a non-tenure teaching track appointment, on a part-time basis, based on instructional needs. A reasonable estimate for this position is $73,817- $207,711.<br><br>
+The instructor will develop and teach this applied Machine Learning course within the Master of Quantitative Economics program.<br><br>
+Responsibilities of the position will include developing the syllabus and course; delivering lectures and applied lessons; holding regularly scheduled weekly office hours; being responsive and helpful to students; developing and grading assignments and providing guidance to students involved in co-curricular applied projects.  </p>
+</p>
+
+
+
+
+
+  <h3>Qualifications</h3>
+
+<p>
+  <strong>Basic qualifications</strong> <small></small>
+  <p>* Master's degree or higher in economics, data analytics, statistics, computer science, electrical engineering or equivalent.<br>
+* Experience applying a variety of machine learning techniques in industry, such as supervised and unsupervised learning, regression, classication, clustering, and deep learning. Applications in economics and nance are a strong plus.<br>
+* Excellent verbal communication skills, capable of leading lectures of 75+ students<br>
+* Advanced knowledge of the application of technical or mathematical concepts to professional settings</p>
+
+</p>
+
+
+
+
+  
+  <h3>Application Requirements</h3>
+
+    <p>
+        <p>
+          <strong>Document requirements</strong>
+          
+          <ul><li><p>Curriculum Vitae -   Your most recently updated C.V. </p>
+</li><li><p>Cover Letter</p>
+</li><li><p>Statement of Research</p>
+</li><li><p>UCLA Mission Statement -   As the nation's premier public research university, UC's mission is the creation, dissemination, preservation and application of knowledge for the betterment of our global society. We have a particular responsibility to the people of California which we express in the excellence of the education we provide, the impact of the research we do, the comprehensive, life-saving medical services we provide, and the public service mission we are devoted to. The University of California promotes the social mobility of its students, equips them with the tools and experience that furthers their ambitions, and regards their accomplishments across the life span as evidence of the profoundly positive impact of higher education. </p>
+
+<p>The UCLA campus has expressed these goals in its strategic plan as follows: </p>
+
+<p>Deepen our engagement with Los Angeles <br>
+ Expand our reach as a global university <br>
+ Enhance our research and creative activities <br>
+ Elevate how we teach <br>
+ Become a more effective institution </p>
+
+<p><strong>Prompt for candidates for recruitment:</strong> </p>
+
+<p>Reflecting on your personal and professional experiences, highlight your past contributions and future commitments to advancing UCLA's mission as embodied in the 2023-28 strategic plan. These accomplishments and ambitions may be discussed in the context of describing your teaching, scholarship, and service </p>
+</li><li><p>Statement of Teaching</p>
+</li></ul>
+        </p>
+
+      <p><strong>Reference requirements</strong></p><p>Applicants will be asked to name references to complete their application, but the references will not be asked to provide letters unless the analyst requests them.</p>
+
+
+        <strong>Apply link:</strong>
+        JPF11500
+</p>
+  <p><strong>Help contact:</strong> </p>
+
+
+
+  <h3>About UCLA</h3>
+<p>
+  <p>As a University employee, you will be required to comply with all applicable University policies and/or collective bargaining agreements, as may be amended from time to time.  Federal, state, or local government directives may impose additional requirements.  </p>
+
+<p>The University of California is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, protected veteran status, or other protected status under state or federal law.</p>
+
+<p>As a condition of employment, the finalist will be required to disclose if they are subject to any final administrative or judicial decisions within the last seven years determining that they committed any misconduct.</p>
+
+<ul>
+<li>""Misconduct"" means any violation of the policies or laws governing conduct at the applicant's previous place of employment, including, but not limited to, violations of policies or laws prohibiting sexual harassment, sexual assault, or other forms of harassment, discrimination, dishonesty, or unethical conduct, as defined by the employer.</li>
+<li>
+UC Sexual Violence and Sexual Harassment Policy </li>
+<li>
+UC Anti-Discrimination Policy for Employees, Students and Third Parties </li>
+<li>APM - 035: Affirmative Action and Nondiscrimination in Employment</li>
+</ul>
+
+</p>
+
+
+
+    <h3>Job location</h3>
+    <p>Los Angeles, CA</p>",https://www.whatjobs.com/pub_api__cpl__3388737988__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,73817,207711,USD,yearly,true,false,14,published,2026-12-13,
+RTG Postdoctoral Fellows in Statistics & Data Science for 2027-28,fulltime,University of California - Los Angeles (UCLA),,,onsite,"Los Angeles, CA",,"<h3>Position overview</h3>
+
+
+  <p>
+    <strong>Salary range:</strong>
+    $84,000 to $94,000
+
+  </p>
+
+
+
+
+
+
+            <dt>
+            <h3>Application Window</h3>
+          </dt>
+          <dd>
+            <p>
+              <strong>Open date: </strong>December 11, 2026
+            </p>
+          </dd>
+          <dd>
+            <p>
+              <strong>Next review date:</strong> Saturday, Jan 9, 2027 at 11:59pm (Pacific Time)<br>
+              Apply by this date to ensure full consideration by the committee.
+            </p>
+          </dd>
+          <dd>
+            <p>
+              <strong>Final date: </strong>Wednesday, Mar 31, 2027 at 11:59pm (Pacific Time)<br>
+                Applications will continue to be accepted until this date, but those received after the review date will only be considered if the position has not yet been filled.
+            </p>
+          </dd>
+
+
+  <h3>Position description</h3>
+
+  <p><p>The Department of Statistics & Data Science at the University of California, Los Angeles, invites applications for three RTG Postdoctoral Fellow positions in the NSF Research Training Group Statistics and Data Theory - Engaging the Future of Data Science.</p>
+
+<p>Appointments will be effective July 1, 2027 or later and will be for two years, with a teaching load of three one-quarter courses per academic year. </p>
+
+<p>The positions combine RTG fellowship support with a teaching appointment in the Department of Statistics & Data Science. Fellows will pursue independent research and collaborate with participating UCLA faculty. We seek candidates with strong research potential and evidence of effective teaching or promise as an instructor. Applicants' research should align with one or more of the RTG's three themes:</p>
+
+<ul>
+<li> Theoretical Foundations of Artificial Intelligence</li>
+<li> Biotechnology Empowered by Mathematical and Biological Principles</li>
+<li> Use-Inspired Statistical Research in Our Changing World</li>
+</ul>
+
+<p>Fellows will participate in the RTG's research and training activities, with opportunities to mentor undergraduate researchers and help organize seminars, workshops, and summer schools.</p>
+
+<p>Inquiries may be sent to </p>
+</p>
+
+
+
+
+
+  <h3>Qualifications</h3>
+
+<p>
+  <strong>Basic qualifications</strong> <small></small>
+  <p>Applicants must hold a Ph.D. in statistics, mathematics, or a closely related field by the start of the appointment. To receive NSF RTG support, applicants must be U.S. citizens, U.S. nationals, or permanent residents. RTG postdoctoral trainees are typically expected to have held their doctorate for no more than three years as of January 1, 2027.</p>
+
+</p>
+
+
+
+
+  
+  <h3>Application Requirements</h3>
+
+    <p>
+        <p>
+          <strong>Document requirements</strong>
+          
+          <ul><li><p>Curriculum Vitae -   Your most recently updated C.V. </p>
+</li><li><p>Cover Letter</p>
+</li><li><p>Statement of Research</p>
+</li><li><p>Statement of Teaching</p>
+</li><li><p>UCLA Mission Statement -   As the nation's premier public research university, UC's mission is the creation, dissemination, preservation and application of knowledge for the betterment of our global society. We have a particular responsibility to the people of California which we express in the excellence of the education we provide, the impact of the research we do, the comprehensive, life-saving medical services we provide, and the public service mission we are devoted to. The University of California promotes the social mobility of its students, equips them with the tools and experience that furthers their ambitions, and regards their accomplishments across the life span as evidence of the profoundly positive impact of higher education. </p>
+
+<p>The UCLA campus has expressed these goals in its strategic plan as follows: </p>
+
+<p>Deepen our engagement with Los Angeles <br>
+ Expand our reach as a global university <br>
+ Enhance our research and creative activities <br>
+ Elevate how we teach <br>
+ Become a more effective institution </p>
+
+<p><strong>Prompt for candidates for recruitment:</strong> </p>
+
+<p>Reflecting on your personal and professional experiences, highlight your past contributions and future commitments to advancing UCLA's mission as embodied in the 2023-28 strategic plan. These accomplishments and ambitions may be discussed in the context of describing your teaching, scholarship, and service </p>
+</li></ul>
+        </p>
+
+      <p><strong>Reference requirements</strong></p><ul><li>3 letters of reference required</li></ul><p>Letters should discuss research promise.</p>
+
+
+        <strong>Apply link:</strong>
+        JPF11529
+</p>
+  <p><strong>Help contact:</strong> </p>
+
+
+
+  <h3>About UCLA</h3>
+<p>
+  <p>As a University employee, you will be required to comply with all applicable University policies and/or collective bargaining agreements, as may be amended from time to time.  Federal, state, or local government directives may impose additional requirements.  </p>
+
+<p>The University of California is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, protected veteran status, or other protected status under state or federal law.</p>
+
+<p>As a condition of employment, the finalist will be required to disclose if they are subject to any final administrative or judicial decisions within the last seven years determining that they committed any misconduct.</p>
+
+<ul>
+<li>""Misconduct"" means any violation of the policies or laws governing conduct at the applicant's previous place of employment, including, but not limited to, violations of policies or laws prohibiting sexual harassment, sexual assault, or other forms of harassment, discrimination, dishonesty, or unethical conduct, as defined by the employer.</li>
+<li>
+UC Sexual Violence and Sexual Harassment Policy </li>
+<li>
+UC Anti-Discrimination Policy for Employees, Students and Third Parties </li>
+<li>APM - 035: Affirmative Action and Nondiscrimination in Employment</li>
+</ul>
+
+</p>
+
+
+
+    <h3>Job location</h3>
+    <p>Los Angeles, CA</p>",https://www.whatjobs.com/pub_api__cpl__3388737987__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1734,,84000,94000,USD,yearly,true,false,14,published,2026-12-13,

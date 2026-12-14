@@ -1,0 +1,238 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Software Engineer, Kernels/CUDA (C++)",fulltime,SpaceX,,,onsite,"Seattle, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p>SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p>
+<p><strong>SOFTWARE ENGINEER, KERNELS/CUDA (C++)</strong></p>
+<p>We are building one of the world’s largest AI supercomputers from the ground up. As part of the Compute Infrastructure team, you will own both the raw GPU supercomputer and the platform layer that runs on top of it. You will work across the full stack — from low-level GPU kernel optimizations and Linux kernel internals to massive-scale orchestration and virtualization — to make training and inference at SpaceXSI as fast, reliable, and scalable as possible.<br>This is a broad, high-impact role that combines hardcore supercompute and compute infrastructure work. Your contributions will directly accelerate Grok’s training speed and overall AI progress.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Design, build, and optimize massive GPU clusters for extreme-scale training and inference workloads</li>
+<li>Develop and tune low-level CUDA kernels (GeMM, Attention, etc.), using CUTLASS, Tensor Cores, and Nsight for maximum performance</li>
+<li>Profile, debug, and eliminate bottlenecks across GPU memory hierarchy, networking fabric, filesystems, and multi-GPU operation</li>
+<li>Collaborate closely with AI research teams to deliver production-grade performance and scalability</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>1+ years of experience with low-level system programming in C/C++</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Deep low-level systems programming (C/C++/PTX/SASS)</li>
+<li>Strong experience with large-scale GPU clusters or distributed compute infrastructure at production scale</li>
+<li>Hands-on work with GPU kernel optimization (CUTLASS, custom kernels, Nsight profiling)</li>
+<li>Track record of building or running high-performance infrastructure for AI workloads (training or inference platforms)</li>
+<li>Ability to reason from first principles and optimize for both memory-bound and compute-bound scenarios</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong></p>
+<p>$160,000 - $250,000 USD</p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002,,160000,250000,USD,yearly,false,false,30,published,2026-11-30,
+"Software Engineer, Linux Kernel",fulltime,SpaceX,,,onsite,"Seattle, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p>SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.</p>
+<p><strong>SOFTWARE ENGINEER, LINUX KERNEL</strong></p>
+<p>At SpaceXSI, we design, build, and operate the largest AI supercomputers in the world, from the ground up. As a member of the Platform Core team, you will be responsible for the lowest layers of the software stack on the devices setting the pace for how fast we can push the frontier of AI. Our team’s software interfaces directly with the core hardware of the supercomputer and its network fabric. Our mission is to expose the full capability of that hardware — limited only by physics — to the rest of the stack, all while retaining the smallest, most robust footprint possible.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Build and maintain the lean, high-reliability Linux-based operating system that underpins our supercomputer network fabric</li>
+<li>Write (or rewrite) high-performance device drivers to extract the maximum physical capability from our network and compute hardware</li>
+<li>Manage deployment, operation, and debugging of our platform in production, including: rigorous resolution and root-causing of anomalies to ensure the system is constantly improving in reliability and developing and constantly improving our tools for observability and configuration management</li>
+<li>Collaborate with our hardware teams and external partners to design the next generation of supercomputer hardware – and then bring up our OS and software stack on it</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>1+ years of hands-on systems programming experience in C or C++</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Strong operating systems fundamentals (scheduling, memory management, I/O) — you must be able to articulate in extreme detail how a computer works, from the hardware all the way up to high-level applications</li>
+<li>Understanding of computer networking, both in the host (OS stack) as well as common network devices like switches and routers</li>
+<li>Excellent written and verbal communication skills</li>
+<li>Deep knowledge of the Linux kernel and its networking stack — transferable experience with another production-grade kernel is okay, too!</li>
+<li>Proficiency with debugging tools spanning kernel, network, and userspace (e.g., ftrace, perf, Wireshark/tcpdump, eBPF, gdb, and more)</li>
+<li>Experience bringing up new hardware from scratch — you have flashed bare-metal software on a microcontroller with JTAG, or bootstrapped a Linux kernel and rootfs on new hardware</li>
+<li>Demonstrated track record of developing and optimizing device/peripheral drivers — ideally for high-speed interfaces, or with advanced considerations like DMA and cache coherency</li>
+<li>Understanding of major peripheral hardware interface standards (Ethernet, PCIe, I2C, SPI, etc.) — you can critically review a schematic, and debug these interfaces if needed</li>
+<li>Experience with product security, OS/system hardening, and secure boot schemes</li>
+</ul>
+<p><span style=""font-family: arial, helvetica, sans-serif;""><strong>COMPENSATION AND BENEFITS:</strong></span></p>
+<p><span style=""font-family: arial, helvetica, sans-serif;"">$140,000 - $225,000 USD</span></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002,,140000,225000,USD,yearly,false,false,30,published,2026-11-30,
+UX/UI Developer,fulltime,Skill,,,onsite,"Redmond, WA",,"<h2>Overview</h2>
+            
+
+
+<p>
+    <p>
+        <p>Placement Type:</p>
+        <p>Temporary</p>
+    </p>
+
+            <p>
+            <p>Salary:</p>
+            <p>$58-63 Hourly</p>
+            <p>up to $63/hr</p>
+        </p>
+    
+            <p>
+            <p>Start Date:</p>
+            <p>Jan 4, 2027</p>
+        </p>
+    
+    </p>
+
+            <p>Step into a pivotal role where your creative vision and technical expertise will directly shape the future of business intelligence for a global leader in technology and innovation. Partnering with Aquent, you will have the unique opportunity to design, build, and modernize high-impact internal business applications and data solutions that empower executive leaders to make critical, data-driven decisions at a massive global scale.</p>
+
+<p>About the Opportunity</p>
+
+<p>Aquent has partnered with one of the world's most influential technology organizations-a company dedicated to empowering every person and organization on the planet to achieve more. In this collaborative role, you will work alongside a high-performing strategy and planning data analytics team, translating complex data into intuitive, highly functional user interfaces that drive executive-level strategy. This is your chance to work at the intersection of user experience and advanced data systems, leveraging cutting-edge tools to optimize global operations and elevate the user experience.</p>
+
+<p>Your Impact and Responsibilities</p>
+
+<p>As a key driver of innovation, you will engage deeply with business stakeholders to understand complex challenges and translate them into elegant, user-centric digital solutions. You will lead the end-to-end modernization of internal applications, utilizing AI-assisted development to accelerate design and deployment. By designing robust application and data architectures, you will ensure seamless integration and build data-driven interfaces that make complex datasets accessible and actionable.</p>
+
+<ul>
+	<li>Collaborate early with business development teams and stakeholders to deeply understand business goals and user needs.</li>
+	<li>Analyze user requirements to determine technical feasibility, design constraints, and optimal software architecture.</li>
+	<li>Design, develop, and modify application and data architectures, including data models, security, access controls, and integrations.</li>
+	<li>Modernize legacy internal applications, transitioning them to modern platforms such as Microsoft Fabric.</li>
+	<li>Build end-to-end features using cutting-edge AI-assisted development tools like GitHub Copilot and Claude Code.</li>
+	<li>Manage code repositories, conduct peer reviews, and oversee releases within Azure DevOps and Git.</li>
+	<li>Document system designs and hand-off procedures to ensure seamless team support and long-term application viability.</li>
+</ul>
+
+<p>What You Bring</p>
+
+<ul>
+	<li>Bachelor's degree in Computer Science, Computer Engineering, or a related technical field.</li>
+	<li>5 to 7 years of professional experience in software design, UI development, and data-driven application development.</li>
+	<li>Proven hands-on experience building production-ready applications using AI coding assistants such as GitHub Copilot or Claude Code.</li>
+	<li>Strong expertise in Web Design and UX Design principles, with a portfolio or history of creating highly intuitive user interfaces.</li>
+	<li>Demonstrated experience working with Microsoft Fabric, Power Platform (including Dataverse), and Power BI.</li>
+	<li>Solid understanding of Git and CI/CD workflows, preferably within Azure DevOps.</li>
+	<li>Excellent communication and problem-solving skills, with the ability to explain complex system-level designs in detail.</li>
+</ul>
+
+<p>Bonus Points</p>
+
+<ul>
+	<li>Prior professional experience working with financial data or within a corporate finance analytics environment.</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3391451934__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26114,,,,,,true,false,14,published,2026-12-14,
+"Manager, eShop - Publisher Developer Relations",fulltime,Nintendo of America Inc.,,,onsite,"Redmond, WA",,"<p></p>
+<p><strong>Nintendo of America</strong></p>
+<p><strong>About Nintendo of America</strong>:From the launch of the Nintendo Entertainment System<sup></sup>more than 30 years ago, Nintendo's mission has been to create smiles through unique entertainment experiences. Here at Nintendo of America Inc., we deliver on this mission by partnering closely with Nintendo Co., Ltd., to bring Nintendo's iconic and cherished franchises including<em>Mario</em><sup></sup>,<em>Donkey Kong</em><sup></sup>,<em>The Legend of Zelda</em><sup></sup>,<em>Metroid</em><sup></sup>,<em>Animal Crossing</em><sup></sup>,<em>Pikmin</em><sup></sup>and<em>Splatoon</em><sup></sup>across the Americas through our video games, hardware systems, and collaborations with partners on a range of other entertainment initiatives like feature films and theme parks.</p>
+<p>We are an equal opportunity employer offering a welcoming and inclusive environment in service to one another, our products, and the diverse consumers and communities we call home. For more information about Nintendo, please visit the company's website athttps://www.nintendo.com/.</p>
+<p></p>
+<p><strong>DESCRIPTION OF DUTIES</strong></p>
+<ul>
+<li>Plans and aligns with leadership on strategic direction of digital operations business.</li>
+<li>Defines and ensures operational best practices to ensure quality customer experience for all digitalinitiatives.</li>
+<li>Leads the strategy for day-to-day games release operations for Nintendo eShop including tracking,planning, and execution.</li>
+<li>Manages and drives deliverables for content management tools with Nintendo Company Limited (NCL) counterparts and system development teams.</li>
+<li>Communicates across internal and external project team members, stakeholders and NCL.</li>
+<li>Provides overall direction and manages the team to maximize productivity, optimize workflows, and ensuretimely releases.</li>
+<li>Establish and manage goals, objectives and metrics for the function and team.</li>
+<li>Develop team members to execute on their line of business independently.</li>
+<li>Develops and drives QA protocols and product release process for all content released in eShop.</li>
+<li>Manages backend and setup processes for product and feature launches.</li>
+<li>Ensures issues are identified, tracked, reported and resolved in timely manner including root causeanalysis.</li>
+<li>Ensures the quality of deliverables conforms to Nintendo of America (NOA) standards (legal, tax, finance,etc.).</li>
+</ul>
+<p><strong>SUMMARY OF REQUIREMENTS</strong></p>
+<ul>
+<li>6 years of digital operations experience.</li>
+<li>1-2 years of management experience.</li>
+<li>Ability to work with, present to and influence senior leadership.</li>
+<li>Excellent English/Japanese bilingual skills (verbal and written) for bilingual positions.</li>
+<li>Experience with cross-functional teams and strategic planning processes.</li>
+<li>Strong Microsoft Office proficiency, including Excel and PowerPoint.</li>
+<li>Experience with standard analytics tools and packages, such as Google Analytics or Tableau.</li>
+<li>Video Games industry experience a plus.</li>
+<li>Bilingual abilities in Japanese is a plus</li>
+<li>Familiarity with Japanese business practices preferred</li>
+<li>Undergraduate degree in a related field, or equivalent experience.</li>
+<li>PMP certification desired.</li>
+</ul>
+<p>Applicants must be legally eligible to work in the United States to be considered. Visa sponsorship is not available for this role.</p>
+<p>This position is hybrid in Redmond, WA. Hybrid positions require regular onsite work following the schedule and guidelines for their division. This position is not open to fully remote status at this time.<strong></strong></p><p><p><p><p>This position includes the base pay range listed below, potential for a semi-annual discretionary performance bonus, and a comprehensive benefits package that includes medical, dental, vision, 401(k), and paid time off.</p></p><p>Pay Range:</p><p>$120,900—$217,650 USD</p></p></p>",https://www.whatjobs.com/pub_api__cpl__3388733269__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26114,,,,,,true,false,14,published,2026-12-13,
+Algorithm Developer IV,fulltime,Spectraforce Technologies,,,onsite,"Redmond, WA",,"<strong>Job Title: </strong>Algorithm Developer IV<br />
+<strong>Duration: </strong>12 Months<br />
+<strong>Locations:</strong> Redmond, WA (Onsite/Hybrid - 3 days onsite)<br />
+<strong>Summary: </strong>
+
+<ul>
+	<li>The main function of an algorithm developer is to design and implement algorithms for machine learning. The typical developer will be able to test the effectiveness of routines against requirements. In addition, embedded firmware efforts are needed to deploy the developed algorithms to hardware.</li>
+</ul>
+<strong>Must-Have Skills </strong>
+
+<ul>
+	<li>Algorithm development (PyTorch, TensorFlow)</li>
+	<li>Object-oriented programming in C++ or other languages</li>
+	<li>Embedded systems (e.g., Raspberry Pi, NVidia Jetson, FPGA)</li>
+	<li>Deploying algorithms to hardware by porting to firmware</li>
+	<li>Machine learning toolkits and platforms</li>
+	<li>Ability to manage projects autonomously</li>
+</ul>
+<strong>Nice-to-have Skills</strong>
+
+<ul>
+	<li>Prev Meta is a plus</li>
+	<li>AI learning, LLM skills is a plus</li>
+</ul>
+<strong>Degrees/certifications required</strong>
+
+<ul>
+	<li>Bachelor's Degree in Computer Science, Mathematics, or related field (Master's preferred)</li>
+</ul>
+<strong>Job Responsibilities: </strong>
+
+<ul>
+	<li>Develop and apply advanced methods, theories, and research techniques of algorithms related to Deep Learning</li>
+	<li>Designs, implements and tests algorithms for a variety of machine learning (deep learning) tasks</li>
+	<li>Design statistical models and algorithms for analysing workload performance</li>
+	<li>Synthesize algorithm needs and designs for customer requirements.</li>
+	<li>Identify, troubleshoot, and resolve issues found with software</li>
+	<li>Deploy algorithms to hardware.</li>
+	<li>Improve software performance</li>
+</ul>
+<strong>Skills: </strong>
+
+<ul>
+	<li>Experience with algorithm development (PyTorch, Tensorflow)</li>
+	<li>Experience with object-oriented programming in C++ or other languages</li>
+	<li>Experience with embedded systems (e.g. Raspberry Pi, NVidia Jetson, FPGA) and deploy algorithms to hardware</li>
+	<li>Experience with machine learning toolkits and platforms</li>
+	<li>Ability to deploy algorithms to hardware by porting them to firmware</li>
+	<li>Ability to manage projects autonomously.</li>
+</ul>
+<strong>Education: </strong>
+
+<ul>
+	<li>(Minimum) Bachelor's Degree in computer science, mathematics, or related field preferred, Masters preferred</li>
+</ul>
+<strong>Surrounding team & key projects </strong>
+
+<ul>
+	<li>Designing and implementing algorithms for machine learning; deploying developed algorithms to hardware via embedded firmware.</li>
+</ul>
+<strong>How will performance be measured</strong>
+
+<ul>
+	<li>Meeting deadlines, executing tasks with accuracy, etc.</li>
+</ul>
+<strong>Interview Process </strong>
+
+<ul>
+	<li>How many rounds of interviews: 1 round possibly 2</li>
+	<li>Types of Interviews: Technical/Behavioral</li>
+	<li>Interview Duration: 30 min</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3388731984__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26114,,,,,,true,false,14,published,2026-12-13,
+Sr. Satellite Flight Software Engineer - TeraWave,fulltime,Blue Origin,,,onsite,"Seattle, WA",,"<p>Application close date:</p>Applications will be accepted on an ongoing basis until the requisition is closed.<p></p><p>At Blue Origin, we envision millions of people living and working in space for the benefit of Earth. We're working to develop reusable, safe, and low-cost space vehicles and systems within a culture of safety, collaboration, and inclusion. Join our team of problem solvers as we add new chapters to the history of spaceflight!</p><p></p><p></p>Blue Origin is pioneering the future of space-basedconnectivitywithTeraWave, a revolutionary satellite communications network designed to deliver symmetrical data speeds of up to 6Tbpsanywhere on Earth.This network will service tens of thousands of enterprise, data center, and government users who require reliable connectivity for critical operations.<p></p><p></p><p><b>Job Description:</b></p><p>This position is part of Blue Origin's TeraWave business unit, a newly announced satellite communications network designed to deliver symmetrical data speeds of up to 6 Tbps anywhere on Earth. TeraWave consists of 5,408 optically interconnected satellites in low Earth orbit (LEO) and medium Earth orbit (MEO), providing enterprise-grade connectivity for critical operations.</p><br /><p>We are seeking a Senior Satellite Flight Software Engineer to provide technical expertise for TeraWave's Satellite Flight Software Subsystem. This role will be instrumental in developing robust, scalable flight software to support the growth of TeraWave into a 5,408-vehicle constellation. The ideal candidate is a hands-on flight software architect who will shape software architecture, drive cross-functional integration, and establish high standards for software quality, verification, security, and maintainability across the full flight software lifecycle.</p><br /><p><b>Responsibilities include but are not limited to:</b></p><br /><ul><li>Architect, design, develop, and integrate core flight software for a next-generation satellite platform</li><li>Define scalable, reusable, and platform-independent flight software frameworks, services, and design patterns to support multiple spacecraft configurations and future growth</li><li>Architect, develop, and evolve key flight software components including core services, command and data handling (C&DH), telemetry, health monitoring, and fault-management infrastructure</li><li>Establish software architecture standards, coding guidelines, design patterns, and review practices to ensure maintainability, reliability, and mission readiness</li><li>Partner closely with systems, avionics, GNC, communications, power, propulsion, thermal, payload, and autonomy teams to translate vehicle and subsystem-level requirements into robust software implementations</li><li>Conduct software design reviews, code reviews, and technical trade studies related to performance, fault tolerance, redundancy, scalability, and portability</li><li>Support software integration, verification, and validation in software-in-the-loop (SIL), hardware-in-the-loop (HIL), and other mission-representative test environments</li><li>Develop and improve software engineering infrastructure including build systems, CI/CD pipelines, automated test frameworks, and debugging/diagnostic tools</li><li>Contribute to technical documentation including software architecture descriptions, interface control documents, verification plans, and test procedures</li><li>Design and implement secure OTA software update capabilities for spacecraft, including validation, authenticated delivery, rollback, version control, and safe deployment in mission-critical on-orbit environments</li><li>Ensure flight software architecture and implementation incorporate cybersecurity principles such as secure communications, access control, interface hardening, and resilient software design</li></ul><br /><p><b>Minimum Qualifications:</b></p><br /><ul><li>Bachelor's degree in Computer Science, Software Engineering, Aerospace Engineering, or related technical field</li><li>8+ years of experience developing embedded software for spacecraft or other mission-critical real-time systems</li><li>Strong proficiency in C/C++ and Python</li><li>Experience with RTOS-based embedded software development with Embedded Linux, VxWorks, or QNX</li><li>Experience architecting and implementing complex flight software or mission-critical embedded software systems</li><li>Demonstrated technical depth across software design, implementation, and cross-functional integration</li><li>Experience with software lifecycle, configuration management, CI/CD, and verification/validation practices for mission-critical systems</li><li>Familiarity with communication protocols such as TCP/IP, UDP, CAN, I2C, SPI, and RS-422/485</li><li>Experience applying secure software development and cybersecurity best practices in embedded or mission-critical systems</li><li>Experience with embedded software testing methodologies</li></ul><br /><p><b>Preferred Qualifications:</b></p><ul><li>Master's degree in Computer Science, Software Engineering, Aerospace Engineering, or a related technical field</li><li>Experience with flight software frameworks such as core Flight System (cFS), F Prime, or similar</li><li>Experience developing software for satellite constellations, distributed space systems, or networked embedded platforms</li><li>Knowledge of satellite communications systems, spacecraft networking, and high-throughput data handling</li><li>Experience with software-in-the-loop (SIL), hardware-in-the-loop (HIL), and integrated spacecraft test environments</li><li>Experience with fault-tolerant computing, redundancy management, and resilient software architectures</li><li>Knowledge of radiation-hardened computing environments and software considerations for spaceflight</li><li>Experience with communication satellite systems, optical inter-satellite links, or related networking technologies</li><li>Experience designing secure over-the-air (OTA) software update mechanisms for embedded or mission-critical systems</li><li>Experience with software build systems, static analysis, code quality tooling, or automated verification frameworks for embedded systems</li></ul><br /><p><b>Why Blue Origin</b></p><br /><p>At Blue Origin, we're building the future of space-based connectivity through the TeraWave satellite communications network. As a Senior Satellite Flight Software Developer, you will help define the software architecture, engineering rigor, and technical foundation for a large-scale satellite constellation delivering high-performance, resilient global communications. Join a team solving complex, mission-critical problems at the intersection of spacecraft, software, networking, and system integration.</p><br /><p>Join our team and be part of building a space-based network designed for tomorrow, where your expertise will directly contribute to creating a system that provides connectivity anywhere on Earth.</p><br /><h3><br /></h3><p>Base Pay Range for:</p>WA applicants is $197,529.00 - $276,539.55<p></p><p><b>Other site ranges may differ</b></p><br /><p><b>Culture Statement</b></p><p>Don't meet all desired requirements? Studies have shown that some people are less likely to apply to jobs unless they meet every single desired qualification. At Blue Origin, we are dedicated to building an authentic workplace, so if you're excited about this role but your past experience doesn't align perfectly with every desired qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles.</p><br /><p><b>Export Control Regulations</b></p><p>Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent resident (i.e. current Green Card holder), or lawfully admitted into the U.S.as a refugee or granted asylum.</p><br /><p><b>Background Check</b></p><ul><li>Required for all positions: Blue's Standard Background Check</li><li>Required for Certain Job Profiles: Defense Biometric Identification System (DBIDS) background check if at any time the role requires one to be on a military installation</li><li>Required for Certain Job Profiles: Drivers who operate Commercial Motor Vehicles with a Gross Vehicle Weight (GVW), Gross Vehicle Weight Rating (GVWR) or combination of power unit and trailer that meets or exceeds 10,001 lbs. and/or transports placardable amounts of hazardous materials by ground in any vehicle on a public road while in commerce, may be subject to additional Federal Motor Carrier Safety Regulations including: Driver Qualification Files, Medical Certification (obtained before onboarding), Road Test, Hours of Service, Drug and Alcohol Testing, vehicle inspection requirements, CDL requirements (if applicable) and hazardous materials transportation/shipping training.</li><li>Required for certain Job Profiles: Ability to obtain and maintain Merchant Mariner Credential, which includes pre-employment and random drug testing as well as DOT physical</li></ul><br /><p><b>Benefits</b></p><ul><li>Benefits include: Medical, dental, vision, basic and supplemental life insurance, paid parental leave, short and long-term disability, 401(k) with a company match of up to 5%, and an Education Support Program.</li><li>Stock Options for all regular employees (working at least 20 hours/week)</li><li>Paid Time Off: Up to four (4) weeks per year based on weekly scheduled hours, and up to 14 company-paid holidays.</li><li>Dependent on role type and job level, employees may be eligible for benefits and bonuses based on the company's intent to reward individual contributions and enable them to share in the company's results, or other factors at the company's sole discretion. Bonus amounts and eligibility are not guaranteed and subject to change and cancellation. Please check with your recruiter for more details. </li></ul><br /><p><b>Equal Employment Opportunity</b></p><p>Blue Origin is proud to be an Equal Opportunity/Affirmative Action Employer and is committed to attracting, retaining, and developing a highly qualified and dedicated work force. Blue Origin hires and promotes people on the basis of their qualifications, performance, and abilities. We support the establishment and maintenance of a workplace that fosters trust, equality, and teamwork. We provide all qualified applicants for employment and employees with equal opportunities for hire, promotion, and other terms and conditions of employment, regardless of their race, color, religion, sex, sexual orientation, gender identity, national origin/ethnicity, age, physical or mental disability, genetic factors, military/veteran status, or any other status or characteristic protected by federal, state, and/or local law. Blue Origin will consider for employment qualified applicants with criminal histories in a manner consistent with applicable federal, state, and local laws, including the Washington Fair Chance Act, the California Fair Chance Act, the Los Angeles Fair Chance in Hiring Ordinance, and other applicable laws. For more information on ""Know Your Rights,"" please see here.</p><br /><p><b>Affirmative Action and Disability Accommodation</b></p><p>Applicants wishing to receive information on Blue Origin's Affirmative Action Plans, or applicants requiring a reasonable accommodation in order to participate in the application and/or interview process, please contact us . Please note this is a publicly managed inbox. Please do not include any personal medical information in your request.</p><br />",https://www.whatjobs.com/pub_api__cpl__3384226952__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,197529,276540,USD,yearly,true,false,14,published,2026-12-13,
+Senior Test Software Engineer - TeraWave,fulltime,Blue Origin,,,onsite,"Seattle, WA",,"<p>Application close date:</p>Applications will be accepted on an ongoing basis until the requisition is closed.<p></p><p>At Blue Origin, we envision millions of people living and working in space for the benefit of Earth. We're working to develop reusable, safe, and low-cost space vehicles and systems within a culture of safety, collaboration, and inclusion. Join our team of problem solvers as we add new chapters to the history of spaceflight!</p><p></p><p></p>Blue Origin is pioneering the future of space-basedconnectivitywithTeraWave, a revolutionary satellite communications network designed to deliver symmetrical data speeds of up to 6Tbpsanywhere on Earth.This network will service tens of thousands of enterprise, data center, and government users who require reliable connectivity for critical operations.<p></p><p></p><p>As part of the Spacecraft Bus Avionics team, you will be responsible for driving requirements, design, analysis, test, and critical review of avionics and assemblies which house electronic components. This senior level role requires leadership, expertise, and training for the avionics team. You will play a key role in developing the TeraWave Satellite system from concept through formal qualification and verification including integration and flight support activities.</p><p></p><p><b>Responsibilities include but are not limited to:</b></p><ul><li>Develop and maintain the avionics electrical software test strategy, test plan, andverification cross-reference matrix for a spaceflight component.</li><li>Document test configurations, results, and test scripts.</li><li>Derive electrical test requirements from system specifications, ICD's, schematics, and safety requirements.</li><li>Coordinatecross functionally to define interface test requirements</li><li>Own test procedure development, review, and approval workflows from initial draft through qualification and acceptance.</li><li>Lead bench-level, vehicle level and pre-launch electrical test campaigns including power-on, functional verification, end to end harness continuity and EMI/EMC testing</li><li>Lead anomaly investigation and resolution for electrical test discrepancies; drive root cause analysis and corrective action through closure</li><li>Partner with manufacturing and production engineering early in the design cycle to ensure test infrastructures integrate seamlessly with production flow, tooling, and vehicle build sequence.</li><li>Identify and drive test automation, instrumentation, and data acquisition infrastructure to reduce overall cycle time.</li><li>Design electrical testand support equipmentwith production scalability in mind, ensuring test architectures support repeatable, high-throughput execution across multiple vehicles.</li><li>Designelectrical test interfaces for producibility, including standardized GSE connectors, modular test racks, etc., to support rate increases without redesign.</li><li>Drive a production mindset into the electrical test program; track unit-to-unit test time, first pass yield, anomaly rate, as indicators of production readiness.</li></ul><p><b>Minimum Qualifications</b></p><ul><li>Bachelor's degree in Electrical Engineering, Aerospace Engineering, Electrical Engineering, or related technical field.</li><li>Experience developing end-to-end testing of large, complex systems.</li><li>8+ years of experienceelectrical test, avionics integration and test, or vehicle electrical systems verification</li><li>Demonstrated experience leading electrical test campaigns with flight hardware</li><li>Hands on experience with electrical test equipment including power supplies, oscilloscopes, multi-meters, signal generators, data acquisition systems, etc.</li><li>Hands on experience with RFtest equipment such as signal generators, spectrum analyzers, attenuators, etc.</li><li>Experience in specifying and building out electrical ground support equipment</li><li>Experience developing and executing test procedures from system-level specification and ICD's</li><li>Proven ability to lead technical teams and coordinate across disciplines under schedule pressure</li><li>Must be a U.S. citizen or national, U.S. permanent resident (current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum.</li></ul><p><b>Preferred Qualifications</b></p><ul><li>Master's degree in electrical engineeringor related field</li><li>Experience with launchvehicles, spacecraft, or other highly integrated electrical systems</li><li>Background in electrical test planning</li><li>Experience integrating with GPS/GNSS simulators and assessing RF link performance in a test environment</li><li>Experience with automated testframeworkand scripting for electrical test sequencing and data collection</li><li>Experience scaling an electrical test program from development to production</li><li>Backgroundin Design for Testability (DFT) principles and participated in design reviews as a test team representative</li><li>Previous lead or management experience in a test or integration organization</li></ul><h3><br /></h3><p>Base Pay Range for:</p>WA applicants is $197,529.00 - $276,539.55<p></p><p><b>Other site ranges may differ</b></p><br /><p><b>Culture Statement</b></p><p>Don't meet all desired requirements? Studies have shown that some people are less likely to apply to jobs unless they meet every single desired qualification. At Blue Origin, we are dedicated to building an authentic workplace, so if you're excited about this role but your past experience doesn't align perfectly with every desired qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles.</p><br /><p><b>Export Control Regulations</b></p><p>Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent resident (i.e. current Green Card holder), or lawfully admitted into the U.S.as a refugee or granted asylum.</p><br /><p><b>Background Check</b></p><ul><li>Required for all positions: Blue's Standard Background Check</li><li>Required for Certain Job Profiles: Defense Biometric Identification System (DBIDS) background check if at any time the role requires one to be on a military installation</li><li>Required for Certain Job Profiles: Drivers who operate Commercial Motor Vehicles with a Gross Vehicle Weight (GVW), Gross Vehicle Weight Rating (GVWR) or combination of power unit and trailer that meets or exceeds 10,001 lbs. and/or transports placardable amounts of hazardous materials by ground in any vehicle on a public road while in commerce, may be subject to additional Federal Motor Carrier Safety Regulations including: Driver Qualification Files, Medical Certification (obtained before onboarding), Road Test, Hours of Service, Drug and Alcohol Testing, vehicle inspection requirements, CDL requirements (if applicable) and hazardous materials transportation/shipping training.</li><li>Required for certain Job Profiles: Ability to obtain and maintain Merchant Mariner Credential, which includes pre-employment and random drug testing as well as DOT physical</li></ul><br /><p><b>Benefits</b></p><ul><li>Benefits include: Medical, dental, vision, basic and supplemental life insurance, paid parental leave, short and long-term disability, 401(k) with a company match of up to 5%, and an Education Support Program.</li><li>Stock Options for all regular employees (working at least 20 hours/week)</li><li>Paid Time Off: Up to four (4) weeks per year based on weekly scheduled hours, and up to 14 company-paid holidays.</li><li>Dependent on role type and job level, employees may be eligible for benefits and bonuses based on the company's intent to reward individual contributions and enable them to share in the company's results, or other factors at the company's sole discretion. Bonus amounts and eligibility are not guaranteed and subject to change and cancellation. Please check with your recruiter for more details. </li></ul><br /><p><b>Equal Employment Opportunity</b></p><p>Blue Origin is proud to be an Equal Opportunity/Affirmative Action Employer and is committed to attracting, retaining, and developing a highly qualified and dedicated work force. Blue Origin hires and promotes people on the basis of their qualifications, performance, and abilities. We support the establishment and maintenance of a workplace that fosters trust, equality, and teamwork. We provide all qualified applicants for employment and employees with equal opportunities for hire, promotion, and other terms and conditions of employment, regardless of their race, color, religion, sex, sexual orientation, gender identity, national origin/ethnicity, age, physical or mental disability, genetic factors, military/veteran status, or any other status or characteristic protected by federal, state, and/or local law. Blue Origin will consider for employment qualified applicants with criminal histories in a manner consistent with applicable federal, state, and local laws, including the Washington Fair Chance Act, the California Fair Chance Act, the Los Angeles Fair Chance in Hiring Ordinance, and other applicable laws. For more information on ""Know Your Rights,"" please see here.</p><br /><p><b>Affirmative Action and Disability Accommodation</b></p><p>Applicants wishing to receive information on Blue Origin's Affirmative Action Plans, or applicants requiring a reasonable accommodation in order to participate in the application and/or interview process, please contact us . Please note this is a publicly managed inbox. Please do not include any personal medical information in your request.</p><br />",https://www.whatjobs.com/pub_api__cpl__3384226305__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,197529,276540,USD,yearly,true,false,14,published,2026-12-13,
