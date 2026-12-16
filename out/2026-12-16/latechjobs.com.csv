@@ -1,0 +1,1013 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Software Engineer II-Senior, Core Compute Platform",fulltime,Antares,,,onsite,"Los Angeles, USA",,"<p style=""min-height:1.5em""><strong>About Us</strong></p><p style=""min-height:1.5em"">At Antares, our long-term mission is to make clean energy abundant from Earth to the Asteroid Belt. We’re fueled by the belief that advanced nuclear energy can strengthen our military, solve the climate crisis, elevate global living standards, and expand humanity's presence in outer space. To achieve our mission, we’re building mass-producible, inherently safe, deployable microreactors that can be used terrestrially, underwater, and in space.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em"">The Antares team hails from SpaceX, the White House, the Pentagon, the Department of Energy, MIT, Rigetti Computing, General Atomics, Relativity Space, Ursa Major, and National Laboratories like Idaho, Oak Ridge, Los Alamos, and Savannah River. Antares has raised over $1B in venture capital from top-tier investors and has hundreds of million-dollars on contract with the military services, NASA, and the Department of Energy.</p><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>About the Team</strong></p><p style=""min-height:1.5em"">As a member of the Software Engineering team, you will develop the computing platforms that host Antares' reactor software and hardware test systems.</p><p style=""min-height:1.5em"">This includes developing immutable Linux operating system images, system services, application hosting environments, and software deployment infrastructure. The computing platform provides a consistent software execution environment across development, testing, and operational systems.</p><p style=""min-height:1.5em"">You will work on engineering challenges involving operating systems, systems programming, software distribution, configuration management, security, and platform reliability.</p><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Roles and Responsibilities:</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Design, develop, and maintain Linux-based product computing platforms.</p></li><li><p style=""min-height:1.5em"">Develop reproducible, immutable operating system images and system configurations.</p></li><li><p style=""min-height:1.5em"">Develop system services and application hosting environments.</p></li><li><p style=""min-height:1.5em"">Develop software provisioning, deployment, update, and recovery capabilities.</p></li><li><p style=""min-height:1.5em"">Develop automated platform testing and operating system build infrastructure.</p></li><li><p style=""min-height:1.5em"">Improve platform performance, reliability, security, and observability.</p></li><li><p style=""min-height:1.5em"">Integrate software applications and services into deployable computing systems.</p></li><li><p style=""min-height:1.5em"">Develop common computing platform capabilities across reactor products and hardware test environments.</p></li></ul><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Basic Qualifications:</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Bachelor's degree in Computer Science, Computer Engineering, Software Engineering, or a related technical field, or equivalent practical experience.</p></li><li><p style=""min-height:1.5em"">Strong programming and systems software engineering fundamentals.</p></li><li><p style=""min-height:1.5em"">Experience developing software in Linux or Unix-like environments.</p></li><li><p style=""min-height:1.5em"">Understanding of operating systems, networking, or software infrastructure.</p></li><li><p style=""min-height:1.5em"">Strong system-level debugging and technical problem-solving skills.</p></li><li><p style=""min-height:1.5em"">Familiarity with software build and testing practices.</p></li></ul><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Preferred Skills &amp; Experience:</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Linux distribution development and customization.</p></li><li><p style=""min-height:1.5em"">Immutable operating systems and image-based deployment technologies.</p></li><li><p style=""min-height:1.5em"">Fedora, RHEL, OSTree, bootc, or similar technologies.</p></li><li><p style=""min-height:1.5em"">Linux internals, systemd, system services, and package management.</p></li><li><p style=""min-height:1.5em"">Container technologies and application hosting.</p></li><li><p style=""min-height:1.5em"">Systems programming using C, C++, Rust, Go, Python, or similar languages.</p></li><li><p style=""min-height:1.5em"">Reproducible builds, software packaging, and release engineering.</p></li><li><p style=""min-height:1.5em"">Operating system security, software integrity, and platform hardening.</p></li><li><p style=""min-height:1.5em"">System observability, diagnostics, and performance analysis.</p></li><li><p style=""min-height:1.5em"">Product computing platforms or industrial computing environments.</p></li></ul><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Location</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">We are located in Torrance, CA in a 322,000 square foot, brand new facility featuring large open spaces for team collaboration, R&amp;D, and production, as well as easy access to the 405, 105, and 110 freeways. Our facility is in the heart of Los Angeles' vibrant emerging tech ecosystem alongside many other high growth startups and enterprises. Employees are required to work in-office 5 days/week.</p></li></ul><p style=""min-height:1.5em""></p><p style=""min-height:1.5em""><strong>Culture</strong></p><p style=""min-height:1.5em"">At Antares, we like to specifically tie each role to our founding document’s set of values–here are the top five cultural values we think you should believe at your core to be successful:</p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em""><em>Think in Systems</em> - Energy and Defense are complex ecosystems with numerous stakeholders with competing priorities, conflicting policies, perverse incentives, and emergent and path-dependent properties. First principles thinking alone is insufficient. Think probabilistically and then take action. “If you want to be certain, then you are apt to be obsolete.” Over-optimizing the components often degrades the system</p></li><li><p style=""min-height:1.5em""><em>Obsess over the End User</em> - The customer and end user are often not the same. We will never build globally competitive commercial products if we lose sight of our end users and their entire interaction with the product life cycle</p></li><li><p style=""min-height:1.5em""><em>Be Unconstrained by Convention</em> - Our only limits are the laws of physics. Many, even experts, will say what we are working on is impossible. They said the same about SpaceX reusing rockets. Generationally impactful companies, by definition, must accomplish the seemingly impossible. If it were easy, it would have already been done. Never shy away from a solution because it has never been tried before, and never choose to do something because that's “how it's always been done”</p></li><li><p style=""min-height:1.5em""><em>Go Where the Work I</em>s - Never miss a chance to meet a customer, user, or stakeholder face to face, even if that means hopping on a plane. If you can’t make it, find a teammate who can channel your intentions and go in your place. Deep work can be done from anywhere, but we believe teams are built in person, and aim to maximize our time together</p></li><li><p style=""min-height:1.5em""><em>Operate in the Grey</em> - Embrace nuance in pursuit of truth. Question every fundamental assumption</p><p style=""min-height:1.5em""></p></li></ul><p style=""min-height:1.5em""><strong>Equal Opportunity</strong></p><p style=""min-height:1.5em"">Antares is an Equal Opportunity Employer. Employment decisions are based solely on merit, competence, and qualifications, without regard to race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability, or any other legally protected status.</p><p style=""min-height:1.5em""></p><h2><strong>ITAR Requirements</strong></h2><p style=""min-height:1.5em"">To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a target=""_blank"" rel=""noopener noreferrer nofollow"" href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987""><u>here</u></a>.</p>",https://jobs.ashbyhq.com/Antares/8ced3819-8d24-4d91-9b0f-bf1a83ebfc1c,,144000,220000,USD,yearly,false,false,30,published,2026-12-16,
+"Software Engineer II-Senior, Applications & Data Systems",fulltime,Antares,,,onsite,"Los Angeles, USA",,"<p style=""min-height:1.5em""><strong>About Us</strong></p><p style=""min-height:1.5em"">At Antares, our long-term mission is to make clean energy abundant from Earth to the Asteroid Belt. We’re fueled by the belief that advanced nuclear energy can strengthen our military, solve the climate crisis, elevate global living standards, and expand humanity's presence in outer space. To achieve our mission, we’re building mass-producible, inherently safe, deployable microreactors that can be used terrestrially, underwater, and in space.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em"">The Antares team hails from SpaceX, the White House, the Pentagon, the Department of Energy, MIT, Rigetti Computing, General Atomics, Relativity Space, Ursa Major, and National Laboratories like Idaho, Oak Ridge, Los Alamos, and Savannah River. Antares has raised over $1B in venture capital from top-tier investors and has hundreds of million-dollars on contract with the military services, NASA, and the Department of Energy.</p><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>About the Team</strong></p><p style=""min-height:1.5em"">The Software Engineering team develops the applications and data systems used to interact with, monitor, and analyze Antares' reactor products.</p><p style=""min-height:1.5em"">Our software includes human-machine interfaces, engineering applications, historian systems, operational data infrastructure, and fleet management applications. These systems support real-time interaction with physical equipment as well as historical data access and engineering analysis.</p><p style=""min-height:1.5em"">Depending on your experience and interests, you may specialize in application development, visualization, backend services, or data infrastructure.</p><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Roles and Responsibilities:</strong></p><p style=""min-height:1.5em"">Depending on your technical specialization, responsibilities may include:</p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Develop operator interfaces, engineering applications, and reusable application components.</p></li><li><p style=""min-height:1.5em"">Develop backend services, APIs, and application data models.</p></li><li><p style=""min-height:1.5em"">Develop software for collecting, storing, synchronizing, and accessing engineering and operational data.</p></li><li><p style=""min-height:1.5em"">Develop real-time and historical data visualization capabilities.</p></li><li><p style=""min-height:1.5em"">Develop historian, product monitoring, and fleet management software.</p></li><li><p style=""min-height:1.5em"">Collaborate with engineers and operators to establish application requirements and workflows.</p></li><li><p style=""min-height:1.5em"">Improve application and data system performance, reliability, and usability.</p></li><li><p style=""min-height:1.5em"">Develop common application and data capabilities across reactor products and hardware test platforms.</p></li></ul><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Basic Qualifications:</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Bachelor's degree in Computer Science, Computer Engineering, Software Engineering, or a related technical field, or equivalent practical experience.</p></li><li><p style=""min-height:1.5em"">Strong programming and software engineering fundamentals.</p></li><li><p style=""min-height:1.5em"">Experience developing software applications, backend services, or data systems.</p></li><li><p style=""min-height:1.5em"">Understanding of software architecture, data models, and testing practices.</p></li><li><p style=""min-height:1.5em"">Strong technical problem-solving skills.</p></li><li><p style=""min-height:1.5em"">Ability to translate engineering or user requirements into software.</p></li></ul><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Preferred Skills &amp; Experience:</strong></p><p style=""min-height:1.5em"">Candidates may have experience in either or both of the following areas.</p><p style=""min-height:1.5em""><strong>Application Development</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Frontend, desktop, or full-stack software development.</p></li><li><p style=""min-height:1.5em"">Modern application frameworks and reusable user interface components.</p></li><li><p style=""min-height:1.5em"">Human-machine interfaces and engineering applications.</p></li><li><p style=""min-height:1.5em"">Real-time data visualization and scientific or engineering data presentation.</p></li><li><p style=""min-height:1.5em"">User experience, human factors, and usability engineering.</p></li></ul><p style=""min-height:1.5em""><strong>Data Systems</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Backend services, API design, and database technologies.</p></li><li><p style=""min-height:1.5em"">Time-series databases, historian systems, and telemetry.</p></li><li><p style=""min-height:1.5em"">On-device data storage, synchronization, and distributed data systems.</p></li><li><p style=""min-height:1.5em"">Streaming data and event-driven software architectures.</p></li><li><p style=""min-height:1.5em"">Engineering data platforms and fleet management applications.</p></li></ul><p style=""min-height:1.5em"">We are hiring across multiple experience levels and technical specializations. Candidates are not expected to have experience in both areas. Level and technical responsibilities will be determined based on demonstrated capabilities and experience.</p><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><p style=""min-height:1.5em""><strong>Location</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">We are located in Torrance, CA in a 322,000 square foot, brand new facility featuring large open spaces for team collaboration, R&amp;D, and production, as well as easy access to the 405, 105, and 110 freeways. Our facility is in the heart of Los Angeles' vibrant emerging tech ecosystem alongside many other high growth startups and enterprises. Employees are required to work in-office 5 days/week.</p></li></ul><p style=""min-height:1.5em""></p><p style=""min-height:1.5em""><strong>Culture</strong></p><p style=""min-height:1.5em"">At Antares, we like to specifically tie each role to our founding document’s set of values–here are the top five cultural values we think you should believe at your core to be successful:</p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em""><em>Think in Systems</em> - Energy and Defense are complex ecosystems with numerous stakeholders with competing priorities, conflicting policies, perverse incentives, and emergent and path-dependent properties. First principles thinking alone is insufficient. Think probabilistically and then take action. “If you want to be certain, then you are apt to be obsolete.” Over-optimizing the components often degrades the system</p></li><li><p style=""min-height:1.5em""><em>Obsess over the End User</em> - The customer and end user are often not the same. We will never build globally competitive commercial products if we lose sight of our end users and their entire interaction with the product life cycle</p></li><li><p style=""min-height:1.5em""><em>Be Unconstrained by Convention</em> - Our only limits are the laws of physics. Many, even experts, will say what we are working on is impossible. They said the same about SpaceX reusing rockets. Generationally impactful companies, by definition, must accomplish the seemingly impossible. If it were easy, it would have already been done. Never shy away from a solution because it has never been tried before, and never choose to do something because that's “how it's always been done”</p></li><li><p style=""min-height:1.5em""><em>Go Where the Work I</em>s - Never miss a chance to meet a customer, user, or stakeholder face to face, even if that means hopping on a plane. If you can’t make it, find a teammate who can channel your intentions and go in your place. Deep work can be done from anywhere, but we believe teams are built in person, and aim to maximize our time together</p></li><li><p style=""min-height:1.5em""><em>Operate in the Grey</em> - Embrace nuance in pursuit of truth. Question every fundamental assumption</p><p style=""min-height:1.5em""></p></li></ul><p style=""min-height:1.5em""><strong>Equal Opportunity</strong></p><p style=""min-height:1.5em"">Antares is an Equal Opportunity Employer. Employment decisions are based solely on merit, competence, and qualifications, without regard to race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability, or any other legally protected status.</p><p style=""min-height:1.5em""></p><h2><strong>ITAR Requirements</strong></h2><p style=""min-height:1.5em"">To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a target=""_blank"" rel=""noopener noreferrer nofollow"" href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987""><u>here</u></a>.</p>",https://jobs.ashbyhq.com/Antares/061d9be9-1d30-4d8b-adb7-206a87f83383,,144000,220000,USD,yearly,false,false,30,published,2026-12-16,
+"Senior Game Designer, Competitive Systems - VALORANT",fulltime,Riot Games,,,onsite,"Los Angeles, USA; Mercer Island, USA",,"<p>As a Senior Game Designer, you will design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. You will collaborate with interdisciplinary teams and work with every tool at hand to innovate and iterate player-focused designs that'll delight millions around the world.</p>
+<p><strong>VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT </strong><a href=""https://playvalorant.com/en-us/""><strong>click here!</strong></a><strong>)</strong>.&nbsp;</p>
+<p>As a <strong>Senior</strong> <strong>Game Designer </strong>on the <strong>Competitive Systems</strong> team, you’ll design and deliver world-class competitive and ranked systems that celebrate mastery, fairness, and player growth. You’ll develop a deep understanding of what drives competitive players and design systems that are both strategically sound and deeply satisfying. You’ll also craft solutions that address diverse player experiences across platforms, ensuring competitive integrity and engagement for all. This role reports to the <strong>Lead Metasystems Designer</strong>.</p>
+<h2><strong>Responsibilities:</strong></h2>
+<ul>
+<li>Design and evolve <strong>competitive, ranked systems, and surrounding&nbsp; game systems</strong> that reward player skill, growth, and long-term investment in VALORANT.</li>
+<li>Contribute to the evolution of matchmaking and MMR systems that ensure fair and balanced competition.</li>
+<li>Collaborate with cross-functional teams to bring new features from concept to live deployment.</li>
+<li>Identify and explore&nbsp;<strong>new design opportunities</strong> in partnership with Product Managers and Design Leadership.</li>
+<li>Create multiple design solutions with clear articulation of trade-offs, risks, and alignment with product and player goals.</li>
+<li><strong>Playtest VALORANT regularly</strong>, providing feedback to improve existing systems and prototype new ideas.</li>
+</ul>
+<h2><strong>Required Qualifications:</strong></h2>
+<ul>
+<li>5+ years of professional <strong>Game Design experience</strong>.</li>
+<li>Shipped or contributed to at least one online competitive multiplayer title.</li>
+<li>Demonstrated ability to design and iterate on game features or systems, with a clear understanding of player impact and downstream effects.</li>
+<li>Strong communication skills with proven ability to&nbsp;<strong>articulate design rationale</strong> and decision frameworks to team members.</li>
+<li>Experienced as a VALORANT player with a deep understanding of the ranked experience and what motivates competitive players.&nbsp;</li>
+</ul>
+<h2><strong>Desired Qualifications:</strong></h2>
+<ul>
+<li>Experience developing and designing <strong>matchmaking, ranked, progression systems</strong> or other gameplay systems.</li>
+<li>Experience playing or designing for tactical shooters or other competitive FPS titles.</li>
+<li>Ability to interpret and learn from&nbsp;<strong>charged or emotional player feedback</strong> to improve the product experience.</li>
+<li>Experience balancing&nbsp;<strong>competitive integrity</strong> with engaging and rewarding gameplay systems.</li>
+<li>Experience developing across&nbsp;<strong>multiple platforms</strong> (PC, Mobile, Console).</li>
+</ul>
+<p><em>For this role, you'll find success through craft expertise and a collaborative spirit that prioritizes the delight of players. We will look at your past studies and experience, but for this role, we also look for dedicated people with a personal relationship with games. If you embody player empathy and care about players' experiences, this is the role for you!</em></p>
+<h2><strong>Our Perks:</strong></h2>
+<p>Riot focuses on work/life balance, shown by our open paid time off policy and other perks such as flexible work schedules. We offer medical, dental, and life insurance, parental leave for you, your spouse/domestic partner, and children, and a 401k with company match. Check out our <a href=""https://www.riotgames.com/en/work-with-us/overview""><strong>benefits pages</strong></a> for more information.</p>
+<p>At Riot Games, we&nbsp;<a class=""c-link"" href=""https://www.riotgames.com/en/who-we-are/values"" target=""_blank"" data-stringify-link=""https://www.riotgames.com/en/who-we-are/values"" data-sk=""tooltip_parent"">put players first</a>. That mission drives every decision in our quest to create games and experiences that make it better to be a player. Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of our mission. And just like in our games, we’re better when we work together. Our goal is to create collaborative teams where you are empowered to bring your unique perspective everyday. If that sounds like the kind of place you want to work, we’re looking forward to your application.</p>
+<p>&nbsp;</p>
+<p><em>It’s our policy to provide equal employment opportunity for all applicants and members of Riot Games, Inc. Riot Games makes reasonable accommodations for handicapped and disabled Rioters and does not unlawfully discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, handicap, veteran status, marital status, criminal history, or any other category protected by applicable federal and state law. We consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with applicable federal, state and local law, including the California Fair Chance Act, the City of Los Angeles Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, the San&nbsp;Francisco Fair Chance Ordinance, and the Washington Fair Chance Act.</em></p>
+<p><em>Per the Los Angeles County Fair Chance Ordinance, the following core duties may create a basis for disqualifying candidates with relevant criminal histories:</em></p>
+<ul>
+<li><em>Safeguarding confidential and sensitive Company data </em></li>
+<li><em>Communication with others, including Rioters and third parties such as vendors, and/or players, including minors</em></li>
+<li><em>Accessing Company assets, secure digital systems, and networks</em></li>
+<li><em>Ensuring a safe interactive environment for players and other Rioters</em></li>
+</ul>
+<p><em>These duties are directly related to essential operations, safety, trust, and compliance obligations within our organization. Please note that job duties may evolve based on business needs and additional responsibilities may be assigned as necessary to maintain operational efficiency and security.&nbsp;</em></p>",https://www.riotgames.com/en/work-with-us/job/8460955?gh_jid=8460955,,,,,,false,false,30,published,2026-12-15,
+"Senior Game Designer, Characters - VALORANT",fulltime,Riot Games,,,onsite,"Los Angeles, USA; Mercer Island, USA",,"<p>As a Game Designer, you will design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. You will collaborate with interdisciplinary teams and work with every tool at hand to innovate and iterate player-focused designs that'll delight millions around the world.</p>
+<p><strong>VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT </strong><a href=""https://beta.playvalorant.com/en-us/""><strong>click here!</strong></a><strong>)</strong>.&nbsp;</p>
+<p>As a Senior Game Designer working on the VALORANT Agents team you will design and deliver world-class agents that continue to surprise and delight players.&nbsp; You will deeply understand the tactical loop and the principles we utilize to develop approachable, yet masterful agents.&nbsp; As an experienced developer, you will leverage your unique experiences to help bring new perspectives and design philosophies to the team and help mentor junior designers.&nbsp; You will be responsible for monitoring and maintaining the live health of the game, ensuring that agents in VALORANT are creating the best possible experience for our players. You will report to the Lead Agent Designer.</p>
+<h2><strong>Responsibilities:</strong></h2>
+<ul>
+<li>Design gameplay content and systems with a focus on Agents and live balance</li>
+<li>Work with other disciplines to take content and features from conception to our players’ hands.</li>
+<li>Script prototype and shippable content and features&nbsp;</li>
+<li>Seek opportunities for new design spaces in collaboration with Product Managers and Design Leadership.&nbsp;</li>
+<li>Create and provide multiple potential designs and solutions. Articulate trade-offs and risks between different options with a clear understanding of content and product level goals.</li>
+<li>Playtest VALORANT and help push for continued improvements for existing designs and fresh prototypes.</li>
+<li>Provide mentorship and expertise to help level up your peers and improve final products across all aspects of development</li>
+</ul>
+<h2><strong>Required Qualifications:</strong></h2>
+<ul>
+<li>5+ years of experience in professional Game Design</li>
+<li>Shipped or worked on at least one AAA+ online competitive game</li>
+<li>Demonstrated proficiency in scripting in at least one engine in a shipped title</li>
+<li>Can create and improve complex systems with attention to the player impacts and downstream effects</li>
+<li>Deep familiarity with FPS games or competitive games</li>
+<li>Proven ability to articulate decision making frameworks with other designers and team members</li>
+<li>Demonstrated proficiency in identifying new design spaces based on player audience, product goals and design frameworks</li>
+</ul>
+<h2><strong>Desired Qualifications:</strong></h2>
+<ul>
+<li>Deep level of understanding, passion, and engagement with online competitive games.</li>
+<li>Familiarity with online shooters, especially VALORANT and/or tactical shooters</li>
+<li>Views potential 'charged' player feedback as an opportunity to better understand and improve the product.&nbsp;</li>
+<li>Experience balancing competitive integrity with satisfying game feel.</li>
+<li>Experience mentoring junior designers</li>
+</ul>
+<p><em>For this role, you'll find success through craft expertise and a collaborative spirit that prioritizes the delight of players. We will look at your past studies and experience, but for this role, we also look for dedicated people with a personal relationship with games. If you embody player empathy and care about players' experiences, this is the role for you!</em></p>
+<h2><strong>Our Perks:</strong></h2>
+<p>Riot focuses on work/life balance, shown by our open paid time off policy and other perks such as flexible work schedules. We offer medical, dental, and life insurance, parental leave for you, your spouse/domestic partner, and children, and a 401k with company match. Check out our <a href=""https://www.riotgames.com/en/work-with-us/overview""><strong>benefits pages</strong></a> for more information.</p>
+<p>At Riot Games, we&nbsp;<a class=""c-link"" href=""https://www.riotgames.com/en/who-we-are/values"" target=""_blank"" data-stringify-link=""https://www.riotgames.com/en/who-we-are/values"" data-sk=""tooltip_parent"">put players first</a>. That mission drives every decision in our quest to create games and experiences that make it better to be a player. Whether you’re working directly on a new player-facing experience or you’re supporting the company as a whole, everyone at Riot is part of our mission. And just like in our games, we’re better when we work together. Our goal is to create collaborative teams where you are empowered to bring your unique perspective everyday. If that sounds like the kind of place you want to work, we’re looking forward to your application.</p>
+<p>&nbsp;</p>
+<p><em>It’s our policy to provide equal employment opportunity for all applicants and members of Riot Games, Inc. Riot Games makes reasonable accommodations for handicapped and disabled Rioters and does not unlawfully discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, handicap, veteran status, marital status, criminal history, or any other category protected by applicable federal and state law. We consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with applicable federal, state and local law, including the California Fair Chance Act, the City of Los Angeles Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, the San&nbsp;Francisco Fair Chance Ordinance, and the Washington Fair Chance Act.</em></p>
+<p><em>Per the Los Angeles County Fair Chance Ordinance, the following core duties may create a basis for disqualifying candidates with relevant criminal histories:</em></p>
+<ul>
+<li><em>Safeguarding confidential and sensitive Company data </em></li>
+<li><em>Communication with others, including Rioters and third parties such as vendors, and/or players, including minors</em></li>
+<li><em>Accessing Company assets, secure digital systems, and networks</em></li>
+<li><em>Ensuring a safe interactive environment for players and other Rioters</em></li>
+</ul>
+<p><em>These duties are directly related to essential operations, safety, trust, and compliance obligations within our organization. Please note that job duties may evolve based on business needs and additional responsibilities may be assigned as necessary to maintain operational efficiency and security.&nbsp;</em></p>",https://www.riotgames.com/en/work-with-us/job/8304778?gh_jid=8304778,,,,,,false,false,30,published,2026-12-15,
+Director of Security Engineering,fulltime,General Matter,,,onsite,"Los Angeles, CA",,"<p><strong>About the Company</strong></p>
+<p>General Matter is enriching uranium in America.</p>
+<p>Our mission is to restore our country’s ability to make nuclear fuel. Our fuel will help power AI, manufacturing, and other critical industries. It will power our next generation of reactors. Ultimately, it will power our national ambitions.</p>
+<p>We were incubated by Founders Fund, like Anduril and Palantir before us, and we are backed by top tier investors.&nbsp;</p>
+<p>Our lean, world-class team of engineers and operators is applying a first-principles approach to solving the problem of nuclear fuel production.</p>
+<p>We are a mission-driven company with a culture of urgency, accountability and transparency.</p>
+<p><strong>About this role:</strong></p>
+<p>General Matter is seeking an exceptional Director of Security Engineering to build and lead the security organization responsible for protecting one of America’s most strategically important industrial companies. Director of Security Engineering will define the company’s enterprise security strategy and establish the systems, standards, and operating model required to protect our people, intellectual property, facilities, technology, and nuclear fuel production mission.</p>
+<p>This is a builder role for a deeply technical, mission-driven security leader. You will create a modern security program from first principles across corporate IT, cloud infrastructure, engineering environments, manufacturing systems, operational technology, classified programs, and future nuclear operations.</p>
+<p><strong>Responsibilities:</strong></p>
+<ul>
+<li>Define and execute General Matter’s enterprise security strategy in alignment with the company’s mission, growth plans, and risk appetite.</li>
+<li>Build, lead, and scale a high-performing security organization spanning security engineering, security operations, product security, governance, risk and compliance, insider risk, and incident response.</li>
+<li>Establish the security architecture and technical standards for corporate systems, cloud infrastructure, engineering networks, manufacturing environments, operational technology, and classified or highly restricted systems.</li>
+<li>Embed security by design across hardware, firmware, software, AI, infrastructure, and facility development programs without compromising engineering velocity.</li>
+<li>Own enterprise identity, privileged access, data protection, vulnerability management, detection engineering, threat intelligence, and third-party security programs.</li>
+<li>Build and direct incident response, crisis management, cyber resilience, and business continuity capabilities for high-consequence operational environments.</li>
+<li>Develop the company’s governance, risk, and compliance strategy in support of NRC licensing, federal requirements, classified program readiness, and future operational authorizations.</li>
+<li>Partner with Nuclear, Engineering, Manufacturing, IT, Legal, People, Finance, and Operations leaders to integrate security into company-wide decisions and operating rhythms.</li>
+<li>Establish meaningful security metrics and executive reporting that translate complex technical issues into clear decisions for senior leadership.</li>
+<li>Develop trusted relationships with U.S. government agencies, regulators, law enforcement, intelligence partners, and critical infrastructure security organizations.</li>
+<li>Lead security assessments of strategic partners, suppliers, acquisitions, and new facilities while ensuring risks are understood and actively managed.</li>
+<li>Recruit, mentor, and retain exceptional security talent and create a culture of technical excellence, accountability, discretion, and urgency.</li>
+<li>Act as a visible security leader who strengthens security awareness and reinforces the responsibility every employee has in protecting General Matter’s mission.</li>
+</ul>
+<p><strong>Basic Qualifications:</strong></p>
+<ul>
+<li>12+ years of progressive cybersecurity experience, including significant senior leadership responsibility for complex security organizations.</li>
+<li>Demonstrated success developing and executing enterprise security strategy in a rapidly scaling technology, industrial, defense, energy, or critical infrastructure organization.</li>
+<li>Proven ability to build security teams, operating models, and technical programs from an early stage through sustained organizational growth.</li>
+<li>Deep technical expertise across cloud security, enterprise infrastructure, identity and access management, application and product security, security operations, and incident response.</li>
+<li>Strong understanding of operational technology, industrial control systems, cyber-physical systems, and the unique risks associated with manufacturing or critical infrastructure environments.</li>
+<li>Experience evaluating and communicating material cyber risk to senior executives and other key stakeholders.</li>
+<li>Track record of partnering effectively with engineering and operational leaders to implement pragmatic security controls in high-velocity environments.</li>
+<li>Exceptional judgment, discretion, and decision-making ability in high-consequence and time-sensitive situations.</li>
+<li>Outstanding written, verbal, and senior-level communication skills, with the ability to influence technical and non-technical stakeholders.</li>
+<li>Bachelor’s degree in Computer Science, Engineering, Cybersecurity, or a related field, or equivalent practical experience.</li>
+</ul>
+<p><strong>Preferred Skills and Experience:</strong></p>
+<ul>
+<li>Experience building and operating security programs in regulated and/or classified environments, including nuclear, defense, aerospace, intelligence, energy, or other critical infrastructure sectors.</li>
+<li>Experience supporting NRC, DOE, DOD, NNSA, Intelligence Community, or other federal regulatory and national security requirements.</li>
+<li>Working knowledge of NIST 800-53, NIST 800-171, RMF, CMMC, STIGs, CNSSI, or comparable federal security frameworks.</li>
+<li>Experience securing air-gapped networks, classified systems, industrial control systems, and operational technology environments.</li>
+<li>Experience leading security for hardware, embedded systems, advanced manufacturing, or large-scale engineering organizations.</li>
+<li>Established relationships across government, national security, law enforcement, or critical infrastructure security communities.</li>
+<li>Experience supporting facility accreditation, classified program execution, or secure facility buildouts.</li>
+<li>Active U.S. security clearance or demonstrated ability to obtain and maintain one.</li>
+</ul>
+<p><strong>Additional Requirements:</strong></p>
+<ul>
+<li>Willing to work extended hours, travel, and respond outside normal business hours as required by the mission.</li>
+<li>This position is based in Los Angeles, CA and requires being onsite full-time - hybrid and remote work will not be considered.</li>
+</ul>
+<p><strong>Equal Opportunity Employer</strong></p>
+<p>General Matter is an Equal Opportunity Employer; employment with General Matter is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p><strong>Compensation and Benefits</strong></p>
+<p>The base salary range for this role is <strong>$200,000-$270,000 </strong>annually.&nbsp;</p>
+<p>Compensation bands are determined by role, level, location, and alignment with market data. Individual level and base pay is determined on a case-by-case basis and may vary based on job-related skills, education, experience, technical capabilities and internal equity.&nbsp;Please note that the stated salary range is an estimate and may be adjusted based on market conditions, business needs, or other factors.&nbsp;In addition to base salary, for full-time hires, you may also be eligible for long-term incentives, in the form of stock options, and access to medical, vision &amp; dental coverage as well as access to a 401(k) retirement plan.</p>
+<p>&nbsp;</p>",https://job-boards.greenhouse.io/generalmatter/jobs/5131344008,,200000,270000,USD,yearly,false,false,30,published,2026-12-15,
+"Director, Platform Relations - Mattel Digital Studio",fulltime,Mattel,,,onsite,"333 Continental Blvd, El Segundo, CALIFORNIA 90245",,"<h3>Company Description</h3><p><strong>CREATIVITY IS OUR SUPERPOWER.</strong>&#xa0;It’s our heritage and it’s also our future. Because we don’t just make toys. We create innovative products and experiences that inspire fans, entertain audiences and develop children through play. Mattel is at its best when every member of our team feels respected, included, and heard—when everyone can show up as themselves and do their best work every day. We value and share an infinite range of ideas and voices that evolve and broaden our perspectives with a reach that extends into all our brands, partners, and suppliers.</p><p><strong>The Team:</strong></p><p>Mattel Digital Studios (MDS) brings Mattel’s iconic brands to life through digital games, interactive experiences, and emerging technologies. Our portfolio spans Mattel Game Studios Los Angeles (MGS-LA), Mattel Game Studios APAC (MGS-APAC, formerly Mattel163), non-gaming Digital Experiences, and licensed games developed and operated with external partners.</p><p>Our Platform Relations capability connects the priorities of this portfolio with opportunities offered by first-party platforms. We are strengthening coordinated engagement with Apple, Google, and other major first-party platforms to improve support for our games and digital experiences, expand their reach, and create measurable value across studios, titles, and markets.</p><h3>Job Description</h3><p><strong>The Opportunity:&#xa0;</strong></p><p>As Director, MDS Platform Relations, you will lead first-party platform relationships across MGS-APAC, MGS-LA, and the MDS licensing slate, with support for other MDS digital experiences relevant to those platforms. Your primary focus will be Apple and Google and the opportunities their platforms offer our mobile free-to-play games and digital experiences.</p><p>Proven, hands-on first-party Platform Relations experience in mobile free-to-play gaming is essential. You will bring the credibility, practical knowledge, and relationships needed to engage Apple and Google, to represent a broad product slate, secure meaningful platform support, and deliver results through product development, launch, and ongoing live operations. Our primary focus is on mobile F2P, but in addition to leading the relationships with Apple and Google, you will be expected to develop and manage the relationships with other key platforms as Mattel’s Digital Gaming business grows, including Epic Games, Roblox, Nintendo, Steam, PlayStation, and Xbox.</p><p>You will personally develop account plans, prepare and deliver product pitches, pursue promotional and commercial opportunities, lead relevant platform negotiations, and resolve partner escalations. You will connect MDS-wide priorities with the needs of individual games and work closely with studio teams to turn platform opportunities into well-executed programs.</p><p>This is a focused Platform Relations role. Developer Relations, general Business Development, and technology vendor partnerships and negotiations are owned by a separate function. You will coordinate with that function when relationships overlap, with clear ownership of the platform-specific work.</p><p>You will partner with studio leaders and teams across the US and China, Product, Growth and Marketing, Technology, Licensing, Strategy, Business Operations, Finance, Legal, and Data &amp; Analytics. For licensed games, you will work through MDS Licensing and external licensees to coordinate platform engagement and support, consistent with their agreements and existing account ownership.</p><p><strong>What Your Impact Will Be:&#xa0;</strong></p><p><strong>First-Party Platform Strategy and Relationship Leadership</strong></p><ul><li>Own MDS’s first-party platform relationship strategy, with primary responsibility for Apple and Google and other first party platforms relevant to the slate.</li><li>Build and maintain trusted relationships with senior platform decision-makers and the account, editorial, games, marketing, and other partner teams needed to support our products.</li><li>Develop coordinated platform account plans that connect MDS portfolio priorities with individual title opportunities, regional needs, partner objectives, and a clear executive engagement plan.</li><li>Represent MDS credibly in platform discussions, advocate for our games, and align internal teams on priorities, commitments, and tradeoffs across the slate.</li><li>Expand Platform Relations to additional platforms as Mattel’s Digital Gaming business grows, including Epic Games, Roblox, Nintendo, Steam, PlayStation and Xbox.</li></ul><p><strong>Product Pitches and Platform Suppor</strong>t</p><ul><li>Maintain a forward view of product roadmaps, launch milestones, major updates, and live-operations events across MGS-LA and MGS-APAC, incorporating relevant licensed-title plans with MDS Licensing and licensees.</li><li>Lead platform pitches and submissions for featuring, merchandising, launch support, co-marketing, and other relevant programs. Build persuasive proposals grounded in product quality, player appeal, business performance, and platform priorities.</li><li>Work with Product, studio teams, Growth and Marketing, and Technology to align opportunities with product readiness, required assets, technical dependencies, promotional plans, and realistic delivery timelines.</li><li>Pursue platform support throughout the product lifecycle, including new launches, significant content releases, seasonal events, and opportunities to strengthen established live games.</li></ul><p><strong>Platform Commercial Opportunities and Escalations</strong></p><ul><li>Identify, evaluate, and negotiate platform-specific opportunities, including distribution arrangements, co-marketing, funding or incentives, early access programs, and other relevant commercial agreements where available.</li><li>Develop business cases with Finance and product owners, assessing economics, expected reach, delivery commitments, resource requirements, and potential restrictions or tradeoffs.</li><li>Lead the platform commercial process through internal approvals, contracting, and execution planning with Legal, Finance, and the relevant business owners. Track obligations, renewals, and delivery of negotiated value.</li><li>Serve as the relationship escalation lead for material platform issues. Coordinate the appropriate studio, technical, Legal, or other functional owners to pursue timely resolution of launch, account, policy, or commercial issues.</li></ul><p><strong>Studio and Licensed Portfolio Coordination</strong></p><ul><li>Establish effective working relationships with MGS-APAC and MGS-LA, ensuring both studios have clear access to platform opportunities and that partner engagement reflects regional market needs.</li><li>Coordinate with MDS Licensing and licensees to identify licensed games that can benefit from shared platform engagement, portfolio presentations, promotional support, or platform programs. Agree title-specific participation, communications, and follow-through with the relevant owners.</li><li>Maintain clear responsibilities across Platform Relations, Business Development, Licensing, and studio teams, including where the same company is also a technology vendor or other business partner. Coordinate work without assuming ownership of unrelated agreements or relationships.</li></ul><p><strong>Platform Intelligence and Performance</strong></p><ul><li>Keep MDS teams informed of relevant platform priorities, product roadmaps, partner programs, and changes to store requirements, policies, and commercial models. Translate these into practical opportunities and actions for the appropriate owners.</li><li>Maintain a consolidated view of platform opportunities, pitches, commitments, deadlines, and escalations, with clear accountability and regular communication to studio and MDS leadership.</li><li>Work with Growth, Data &amp; Analytics, Finance, and product owners to assess the reach, player acquisition, engagement, revenue, and commercial value associated with platform programs, distinguishing measured results from estimates where appropriate.</li><li>Use partner reviews and program results to improve future pitches, prioritize opportunities, and deepen platform support across the portfolio. Establish repeatable ways of working that can support multiple teams and time zones.</li></ul><p><strong>Measures of Success</strong></p><ul><li>Stronger senior and working relationships with Apple, Google, and other relevant first-party platforms.</li><li>Coordinated account plans and timely platform engagement across MGS-APAC, MGS-LA, and participating licensed titles.</li><li>Tangible platform support for launches and live games, with clear delivery of promotional and commercial commitments.</li><li>Measurable business value from platform opportunities and effective resolution of material partner issues.</li><li>Clear ownership and productive coordination across Platform Relations, Business Development, Licensing, and studio teams.</li></ul><h3>Qualifications</h3><p><strong>What We’re Looking For:&#xa0;</strong></p><ul><li>Proven, direct experience managing first-party platform relationships for mobile free-to-play games with major platforms such as Apple App Store and Google Play, including personal ownership of partner engagement and demonstrable results across multiple titles. This is a central requirement for the role.</li><li>Substantial progressive experience in gaming platform relations or closely related platform partnerships, with the judgment and credibility to represent a multi-title portfolio at a senior level.</li><li>A record of personally developing platform pitches and securing meaningful support through featuring, merchandising, co-marketing, launch programs, commercial arrangements, or other relevant opportunities. Experience must span both new launches and ongoing live operations.</li><li>Deep understanding of mobile free-to-play games, including product development, live operations, player acquisition, retention, monetization, and the economics used to assess platform opportunities.</li><li>Strong working knowledge of Apple and Google partner organizations, engagement processes, promotional programs, and platform requirements, supported by established industry relationships.</li><li>Experience leading platform negotiations, navigating internal approvals, and working with Legal and Finance to structure executable agreements and manage commercial commitments.</li><li>Strong cross-functional operating skills, with the ability to align Product, studio leadership, Growth and Marketing, Technology, and other stakeholders around platform opportunities and delivery requirements.</li><li>Experience supporting multiple games or studios and working effectively with distributed teams across regions, cultures, and time zones.</li><li>Excellent communication, presentation, and relationship-management skills. Ability to translate product detail and performance data into compelling pitches and concise recommendations for senior stakeholders.</li><li>A hands-on approach to execution, with strong organization, attention to detail, sound prioritization, and accountability for moving opportunities and issues through to resolution.</li><li>Ability to travel and work effectively with teams and platform partners across the US, APAC, and other relevant markets.</li><li>Bachelor’s degree in business or a related discipline, or equivalent relevant professional experience.</li></ul><p><strong>Preferred Qualifications</strong></p><ul><li>Experience managing first-party platform relationships from within a mobile game developer or publisher.</li><li>Experience working with China-based studios and understanding regional platform ecosystems. Mandarin language capability is a plus.</li><li>Experience coordinating platform engagement for licensed games or external publishing partners, including navigating separate account ownership and contractual responsibilities.</li><li>Experience with additional first-party distribution platforms or subscription services relevant to a broader games portfolio.</li><li>Experience with branded intellectual property or games serving children and family audiences.</li></ul><h3>Additional Information</h3><p>Don’t meet every single requirement?&#xa0;At Mattel, we are dedicated to an inclusive workplace and a culture of belonging. If you’re excited about this role but your past experience doesn’t align perfectly with every qualification in the job description, we still encourage you to apply. You may be just the right candidate for this or other roles.&#xa0;Join <a href=""https://join.smartrecruiters.com/MattelInc/7ba8af16-f677-49d8-8d6c-5790da28d7d9-mattelconnect"" rel=""noopener noreferrer"">Mattel's Talent Community</a> and start receiving&#xa0;exciting updates about our company, our employees, and our culture. Also, interested in signing up for job alerts? Do so <a href=""https://jobs.mattel.com/talent-community"" rel=""noopener noreferrer"">here!</a><br>
+<br>
+<strong>How We Work:</strong><br>
+We are a purpose driven company aiming to empower generations to explore the wonder of childhood and reach their full potential. We live up to our purpose employing the following behaviors:</p><ul><li><strong>We collaborate:</strong>&#xa0;Being a part of Mattel means being part of one team with shared values and common goals. Every person counts and working closely together always brings better results. Partnership is our process and our collective capabilities is our superpower.</li><li><strong>We innovate:</strong>&#xa0;At Mattel we always aim to find new and better ways to create innovative products and experiences. No matter where you work in the organization, you can always make a difference and have real impact. We welcome new ideas and value new initiatives that challenge conventional thinking.</li><li><strong>We execute:</strong>&#xa0;We are a performance-driven company. We strive for excellence and are focused on pursuing best-in-class outcomes. We believe in accountability and ownership and know that our people are at their best when they are empowered to create and deliver results.</li></ul><p><strong>Our Approach to Flexible Work:</strong><br>
+This role is an in-office role Monday-Thursday, and work from home on Fridays.&#xa0;We embrace a flexible work model designed to empower a culture of growth, optimism, and wellbeing, where every employee can reach their full potential. Combining purposeful in-person collaboration with flexibility, our focus is to optimize performance and drive connection for moments that matter.</p><p><strong>Who We Are:</strong><br>
+Mattel is a leading global toy and family entertainment company and owner of one of the most iconic brand portfolios in the world. We engage consumers and fans through our franchise brands, including Barbie, Hot Wheels, Fisher-Price, American Girl, Thomas &amp; Friends, UNO, Masters of the Universe, Matchbox, Monster High, MEGA and Polly Pocket, as well as other popular properties that we own or license in partnership with global entertainment companies. Our offerings include toys, content, consumer products, digital and live experiences.&#xa0;Our products are sold in collaboration with the world’s leading retail and ecommerce companies. Since its founding in 1945, Mattel is proud to be a trusted partner in empowering generations to explore the wonder of childhood and reach their full potential.</p><p>Mattel’s award-winning workplace culture has been recognized by Forbes, Fast Company, Newsweek, Great Place to Work, TIME, and more.</p><p>Visit us at&#xa0;<a href=""https://jobs.mattel.com/"" rel=""noopener noreferrer"">https://jobs.mattel.com/</a>&#xa0;and&#xa0;<a href=""http://www.instagram.com/MattelCareers/"" rel=""noopener noreferrer"">www.instagram.com/MattelCareers</a>.<br>
+<em>Beware of recruiting scams: Mattel will only contact you through official </em><em>@mattel.com or @smartrecruiters.com email addresses</em> <em>and will never ask for payment or sensitive personal information during the hiring process.</em><br>
+<br>
+Mattel is an Equal Opportunity Employer where we want you to bring your authentic self to work every day. We welcome all job seekers, and all applicants will receive consideration for employment without regard to race, ethnicity, color, national origin, religion, sex, gender, gender identity or expression, sexual orientation, veteran and protected veteran status, disability status, and or any other basis protected by applicable federal, state or local law.</p><p>Pursuant to the Los Angeles Fair Chance Ordinance and the California Fair Chance Act, qualified applicants with arrest or conviction records will be considered for employment.<br>
+<br>
+The pay range for this position is between $195,000 and $230,000 annual. The pay range is indicative of projected hiring range, however base pay will be determined based on a candidate’s work location, skills and experience.&#xa0;Mattel offers competitive total pay programs, comprehensive benefits, and resources to help empower a culture where every employee can reach their full potential.&#xa0;<br>
+&#xa0;</p><p>Videos to watch:<br>
+<a href=""https://youtu.be/gWyvtJNrMno"" rel=""noopener noreferrer"">The Culture at Mattel</a><br>
+<a href=""https://corporate.mattel.com/philanthropy"" rel=""noopener noreferrer"">Corporate Philanthropy</a></p>",https://jobs.smartrecruiters.com/MattelInc/744000167315850-director-platform-relations-mattel-digital-studio,,195000,230000,USD,yearly,false,false,30,published,2026-12-15,
+Full Stack Software Engineer (CI/CD),fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>FULL STACK SOFTWARE ENGINEER (CI/CD)</strong></p>
+<p>As a Full Stack Software Engineer on the Gauntlet team, you will design, develop, and maintain Gauntlet, SpaceX's in-house CI system. Gauntlet is the rigorous obstacle course of builds, tests, and releases that flight-critical software has to clear before it makes it to real vehicle hardware, from hardware-out-of-the-loop (HOOTL) simulations to hardware-in-the-loop (HITL) testing on real flight computers and avionics.</p>
+<p>This is a high-impact role where you will work across engineering groups to create reliable, scalable, and performant CI/CD tools that accelerate vehicle production and flight software. Gauntlet is critical to mission success for all vehicle programs at SpaceX. SpaceX is looking for smart, motivated software engineers who enjoy taking on complex challenges, work well in dynamic environments, and care about software best practices.</p>
+<p>Help us build world-class software that is critical to SpaceX's mission to Mars.</p>
+<p><strong>RESPONSIBILITIES: </strong></p>
+<ul>
+<li>Develop and maintain Gauntlet's core CI/CD services, pipelines, and web applications used by software teams across SpaceX</li>
+<li>Improve the reliability, performance, and safety of builds, tests, and releases running through Gauntlet</li>
+<li>Work closely with flight software engineers and users across the company to develop new features and improve user experiences</li>
+<li>Own all aspects of software engineering and product development for Gauntlet, from back-end services to user-facing front end</li>
+<li>Deep dive into users' problems to find and create efficient solutions</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science, engineering, math, or scientific discipline, OR 2+ years of professional experience building software in lieu of a degree</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>1+ years of experience with Python</li>
+<li>Expertise in designing software systems</li>
+<li>Front-end experience in React, Angular, or similar TypeScript/JavaScript framework</li>
+<li>Deep understanding of testing, continuous integration, build, deployment &amp; monitoring</li>
+<li>Understanding of agentic workflows and utilizing AI to improve developer experience</li>
+<li>Expertise in profiling and improving application performance</li>
+<li>Experience with build systems (Make and Bazel preferred) and package management tools (pip, npm)</li>
+<li>Experience with UNIX-like operating systems and tools like Ansible and Puppet for managing them</li>
+<li>Production experience with Docker, Containerd, LXC, and/or Kubernetes</li>
+<li>Familiarity with HTCondor or similar distributed job scheduling and workload management systems</li>
+<li>Database experience with PostgreSQL, SQL Server, or similar database technologies</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS</strong>:</p>
+<ul>
+<li>You may be asked to work extended hours/weekends dependent on launch cadence</li>
+<li>This role requires you to be onsite. Remote and/or hybrid work will not be considered</li>
+</ul>
+
+<strong>COMPENSATION AND BENEFITS:</strong><br><br>
+Pay Range:<br>
+Level 1: $135,000.00 - $160,000.00<br>Level 2: $155,000.00 - $195,000.00<br><br>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8987261002?gh_jid=8987261002,,135000,195000,USD,yearly,false,false,30,published,2026-12-15,
+Embedded Controls Engineer,fulltime,Observable Space,,,onsite,"Los Angeles, CA",,"<h2>About Observable Space</h2><p style=""min-height:1.5em"">At Observable Space, we're redefining how humanity observes and connects with the universe. We're a vertically integrated, high-growth, space technology company building industry-leading precision optics platforms for Earth and in space. Our systems are trusted by thousands of customers, including NASA, JPL, SpaceX, Boeing, RTX, the US Space Force and the U.S. Department of War, leading research institutions and international partners.</p><p style=""min-height:1.5em"">We combine precision opto-mechanical hardware, embedded compute, cloud orchestration, and developer-friendly APIs into world class products at scale with in-house manufacturing. From advanced ground stations, on-orbit sensor suites, free space optical lasercom, to distributed compute platforms, we deliver the foundational systems enabling continuous, real-time navigation, observation, and communication in space.</p><p style=""min-height:1.5em"">Observable Space is backed by top-tier institutional investors including Lux Capital, Upfront Ventures, RTX Ventures, Detroit Venture Partners and Embedded Ventures. To learn more, visit <a target=""_blank"" rel=""noopener noreferrer nofollow"" href=""http://observable.space"">observable.space</a>.</p><p style=""min-height:1.5em""></p><h2>About the Role</h2><p style=""min-height:1.5em"">You’ll design and implement real-time controls for our space laser communications terminals and other precision hardware. Your impact is immediate. We go from a sketch to a bench prototype in weeks, then build, test, and ship flight hardware on a timeline measured in months. You’ll work alongside electrical, mechanical, optical, and embedded software engineers to get control loops running on real hardware and take them from initial bring-up through qualification.</p><p style=""min-height:1.5em""></p><h2>Responsibilities</h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Design, implement, and tune feedback controls for precision motion, beam steering, and other electro-optical systems.</p></li><li><p style=""min-height:1.5em"">Define embedded control architectures, including loop rates, timing budgets, sensor and actuator interfaces, operating modes, and fault handling.</p></li><li><p style=""min-height:1.5em"">Model and measure system dynamics, then use the results to improve tracking, disturbance rejection, and stability.</p></li><li><p style=""min-height:1.5em"">Work with hardware and firmware engineers to bring up drives and sensors, integrate control algorithms, and troubleshoot performance on the bench.</p></li><li><p style=""min-height:1.5em"">Develop repeatable tests and analysis tools to verify performance, correlate models with measurements, and support hardware qualification.</p></li></ul><p style=""min-height:1.5em""></p><h2>Basic Qualifications</h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">BS in Electrical Engineering, Mechanical Engineering, Robotics, or a related field.</p></li><li><p style=""min-height:1.5em"">3+ years of experience designing, implementing, and tuning feedback controls on real-time embedded hardware.</p></li><li><p style=""min-height:1.5em"">Strong fundamentals in system dynamics, stability analysis, and digital control, including sampling, latency, and noise.</p></li><li><p style=""min-height:1.5em"">Hands-on debugging using oscilloscopes, logic analyzers, and electrical schematics.</p></li><li><p style=""min-height:1.5em"">Experience using MATLAB/Simulink, Python, or similar tools for modeling, analysis, and test.</p></li></ul><p style=""min-height:1.5em""></p><h2>Preferred Qualifications</h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">MS in controls, electrical or mechanical engineering, robotics, or a related field.</p></li><li><p style=""min-height:1.5em"">5+ years of experience with brushless DC motor control, including field-oriented control and cascaded current, velocity, and position loops.</p></li><li><p style=""min-height:1.5em"">Embedded C/C++ development using Git, code reviews, and automated testing.</p></li><li><p style=""min-height:1.5em"">Experience with robotics, mechatronics, or precision pointing systems, including fast steering mirrors and precision actuators.</p></li><li><p style=""min-height:1.5em"">Experience with optical sensing and metrology equipment, such as focal plane arrays, quad cells, other position-sensitive detectors, autocollimators, or theodolites.</p></li></ul><div style=""min-height:1.2em;margin-top:0px;margin-bottom:0px""> </div><h2>What We Offer</h2><p style=""min-height:1.5em""><strong>Competitive Compensation</strong> – A salary package aligned with industry standards and your experience.</p><p style=""min-height:1.5em""><strong>Equity Opportunities</strong> – Take part in our success with stock options.</p><p style=""min-height:1.5em""><strong>Flexible Work Environment </strong>– Enjoy working from our office or in a hybrid work setup with the flexibility to work remotely part of the week. We require a minimum of 3 days per week in our office to support collaboration and team culture. (LA Office only)</p><p style=""min-height:1.5em""><strong>Unlimited PTO</strong> (<u>Salaried positions only</u>) – Take the time you need with our flexible, trust-based vacation policy, including paid holidays. We encourage everyone to rest, recharge, and take care of themselves.</p><p style=""min-height:1.5em""><strong>Health &amp; Wellness</strong> – Comprehensive medical, dental, and vision coverage with 100% of the premium paid by the employer for employees.</p><p style=""min-height:1.5em""><strong>Cutting-Edge Tools</strong> – Get access to the latest hardware and software you need to do your best work.</p><p style=""min-height:1.5em""><strong>Mission-Driven Culture </strong>– Be part of a team working on meaningful challenges with real-world impact.</p><p style=""min-height:1.5em""><strong>Inclusive Team </strong>– We foster a supportive and diverse workplace where all voices are valued.</p><p style=""min-height:1.5em""></p><p style=""min-height:1.5em""><em>Observable Space is an equal opportunity employer. We consider all qualified applicants for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, gender identity or expression, national origin, ancestry, age, disability, genetic information, marital status, veteran or military status, or any other characteristic protected by applicable federal, state, or local law.</em></p><p style=""min-height:1.5em""></p>",https://jobs.ashbyhq.com/observable-space/7b5d25aa-0603-4792-8b24-17783aadfee2,,120000,160000,USD,yearly,false,false,30,published,2026-12-15,
+"Director, Software Engineering - Resale, Upgrades & Marketplace",fulltime,AEG Worldwide,,,onsite,"Los Angeles, CA",,"<p>AXS connects fans with the artists and teams they love. Each year we sell millions of tickets to thousands of events, from concerts and festivals to sports and theater, at some of the most iconic venues in the world. Since our founding in 2011, we have pushed the industry forward and made it easier for fans to discover events, find the right seats and enjoy live entertainment. We are proud to power ticket sales for the LA28 Olympic Games.</p>
+<p>We are passionate about the fan experience and about building game-changing solutions for our clients. Bring your enthusiasm, your big ideas and your desire to team up with some of the best people in technology and entertainment.</p>
+<h2><strong>The Role</strong></h2>
+<p>AXS is hiring a Director, Software Engineering to own engineering for Resale, Upgrades and the AXS Marketplace: our third-party resale integration that lets fans buy inventory for any event they care about, and the upgrade programme that lets fans improve their own ticket.</p>
+<p>These products sit at the center of how fans find and secure seats, so their reach, reliability and performance directly shape one of the most important moments in the fan journey. You will partner closely with your Product counterpart to shape both the product direction and the technology behind it: sequencing the work, derisking the hard problems and making the architectural calls that serve fans and clients at scale. Demand on these platforms is growing quickly, and your job is to build the team and the systems to stay ahead of it.</p>
+<p><strong>This is a strictly hands-on role.</strong> We expect at least 50% of your time to go to hands-on engineering: writing code, authoring technical designs, debugging and reviewing alongside the team. You will lead as a player-coach, not from the sidelines.</p>
+<h2><strong>What You'll Be Doing</strong></h2>
+<p><strong>Hands-on engineering (at least 50% of your time)</strong></p>
+<ul>
+<li>Write production code across front end and back end for resale, marketplace and upgrade systems.</li>
+<li>Author and own technical designs and architecture documents for the Marketplace integration and the upgrades programme.</li>
+<li>Debug production issues, tune performance, run deep code and design reviews, and prototype solutions.</li>
+<li>Set the engineering bar by example: testing, CI/CD, observability, performance and security.</li>
+</ul>
+<p><strong>Strategy and roadmap</strong></p>
+<ul>
+<li>Own the technology roadmap for resale, upgrades and the Marketplace, tied to inventory reach, conversion, upgrade reach and revenue.</li>
+<li>Partner with Product to sequence a few flagship bets and the technical unlocks that make them faster, and be explicit about what we will not build.</li>
+<li>Decide where to build, buy or integrate with partners, and size new opportunities with Product, Commercial and Finance.</li>
+</ul>
+<p><strong>Technical leadership</strong></p>
+<ul>
+<li>Scale the Marketplace integration to meet rapidly growing demand while holding a high bar on reliability, performance and quality.</li>
+<li>Architect integrations with third-party resale inventory sources, including real-time inventory and pricing.</li>
+<li>Evolve upgrades into a built-in programme in the next-generation event platform, so every event's offers can become upgrade offers without manual setup, and bring upgrade purchases into single page checkout.</li>
+<li>Extend upgrades to support dynamic pricing, and simplify the upgrade purchase flow.</li>
+<li>Own the quality bar for high-risk systems: payments, inventory, order management and sensitive fan data.</li>
+</ul>
+<p><strong>People leadership</strong></p>
+<ul>
+<li>Lead, coach and grow a team of high-caliber engineers as a player-coach, working alongside them in the code.</li>
+<li>Own hiring and development, and grow the next layer of engineering leadership by developing senior engineers and emerging leads.</li>
+<li>Build a culture where strong engineers do their best work and stay.</li>
+</ul>
+<p><strong>Delivery and operations</strong></p>
+<ul>
+<li>Translate product goals into plans, schedules and measurable outcomes, and keep the team aligned as priorities shift.</li>
+<li>Own production health for resale and upgrade systems, including incident response and peak on-sale readiness.</li>
+<li>Define and report metrics on conversion, reliability, defects and delivery predictability.</li>
+</ul>
+<p><strong>Cross-functional partnership</strong></p>
+<ul>
+<li>Act as the technical point person for these programs with executives, Product, Commercial, Finance, Legal, Customer Support and client-facing teams.</li>
+<li>Communicate risks, tradeoffs and progress clearly to technical and non-technical audiences.</li>
+</ul>
+<h2><strong>Scope of Ownership</strong></h2>
+<p>Resale and upgrade products and the platforms behind them.</p>
+<ul>
+<li><strong>Marketplace:</strong> the third-party resale integration through which fans purchase inventory for any event.</li>
+<li><strong>Resale:</strong> fan-to-fan resale and transfer flows tied to the AXS ticketing platform.</li>
+<li><strong>Upgrades:</strong> the upgrade programme, including offer setup, purchase flow, client adoption and dynamic pricing support.</li>
+<li><strong>Platform foundations:</strong> inventory, pricing, order and payment flows shared across these products.</li>
+</ul>
+<h2><strong>What Success Looks Like</strong></h2>
+<table>
+<thead>
+<tr>
+<th>
+<p>Horizon</p>
+</th>
+<th>
+<p>Outcomes</p>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>First 90 days</p>
+</td>
+<td>
+<p>Understand the current Marketplace, resale and upgrade systems and team. Build trusted relationships with Product, Commercial and client teams. Deliver an assessment of gaps, risks and quick wins, and ship your first production changes.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>6 months</p>
+</td>
+<td>
+<p>Publish an agreed roadmap with targets and an investment case. Stabilize delivery cadence and production health. Ship the first high-impact improvements to Marketplace reach and upgrade reach.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>12 months</p>
+</td>
+<td>
+<p>Measurably grow Marketplace inventory reach, resale conversion and upgrade reach. Have a deeper bench of engineering leaders and platforms that scale ahead of demand.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Metrics this role will own or influence</strong> (targets to be set from the supporting data):</p>
+<ul>
+<li>Marketplace and resale revenue and conversion</li>
+<li>Upgrade reach (client adoption × fan eligibility) and upgrade revenue</li>
+<li>Inventory and event coverage on the Marketplace</li>
+<li>Time to onboard a new client, market or inventory partner</li>
+<li>Production reliability, latency and defect rates on purchase flows</li>
+<li>Delivery predictability and team engagement and retention</li>
+</ul>
+<h2><strong>What to Bring</strong></h2>
+<p><strong>Required</strong></p>
+<ul>
+<li>Bachelor's degree in Computer Science, Engineering or a related field, or equivalent practical experience.</li>
+<li>12+ years of hands-on experience designing and building software platforms, including 7+ years of technical and team leadership while still writing production code.</li>
+<li>Track record of owning revenue-generating, consumer-facing commerce products at scale (e-commerce, travel, ticketing, marketplace or similar), and of designing and leading enterprise-scale solutions that span several mission-critical systems.</li>
+<li>Deep experience with high-risk systems: payments, inventory, order management and sensitive data.</li>
+<li>Strong, current hands-on engineering skills: you will spend at least half your time coding and writing technical designs. Experience building APIs, services and business logic in .NET/C#, Java, React.js and/or Node.js.</li>
+<li>Experience designing and leading complex third-party and partner integrations, including external inventory and resale partners.</li>
+<li>Experience working in CI/CD environments, deploying to the cloud, and applying logging, monitoring and alerting best practices.</li>
+<li>Proven ability to set technical strategy, translate it into multi-year roadmaps and resource plans, and deliver against revenue goals.</li>
+<li>Recognized as a technical leader across multiple teams and systems; sets technical direction for an entire area of engineering and influences a large group of engineers.</li>
+<li>Strong people leadership: hiring, coaching, performance management and developing engineers, emerging leaders and managers.</li>
+<li>Excellent written and verbal communication; builds trust with executives and cross-functional partners and keeps stakeholders aligned through ambiguity.</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Background in resale, marketplace or ticketing platforms, or in non-ticket revenue such as travel or hospitality add-ons.</li>
+<li>Experience with marketplace, payments or third-party integration systems.</li>
+<li>High-throughput, high-availability consumer-facing platforms; familiarity with spiky on-sale traffic.</li>
+<li>AWS or comparable cloud-native architecture at scale; containers and orchestration (Docker, Kubernetes, Terraform).</li>
+<li>Experience with experimentation, personalization and pricing or merchandising optimization.</li>
+<li>Experience owning a revenue-accountable technology area.</li>
+</ul>
+<h2><strong>Compensation and Benefits</strong></h2>
+<p><strong>Pay scale:</strong> $225,000 - $260,000</p>
+<p><strong>Bonus:</strong> This position is eligible for a bonus under the current bonus plan requirements.</p>
+<p><strong>Benefits:</strong> Full-time employees are eligible from day one for medical, dental and vision insurance, paid holidays, vacation and sick time, company-paid basic life insurance, voluntary life insurance, parental leave, a 401(k) plan with a 3% employer match, flexible spending and health savings accounts, and wellness offerings.</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">*Employer does not offer work visa sponsorship for this position.</span></strong></p>
+<p>*There will be an in-person interview as part of our process.</p>
+<h2>&nbsp;</h2>
+<h2><strong>What's in It for You</strong></h2>
+<ul>
+<li><strong>Extraordinary people:</strong> work alongside some of the best and brightest in technology and entertainment.</li>
+<li><strong>Meaningful mission:</strong> help revolutionize an industry and deliver better experiences for fans and clients around the world.</li>
+<li><strong>Development and learning:</strong> training and education reimbursement.</li>
+<li><strong>Community and belonging:</strong> Employee Resource Groups and volunteer and community programs.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>&nbsp;</strong></p>
+<p>&nbsp;</p>
+<h2><strong>More About AXS and AEG</strong></h2>
+<p>&nbsp;</p>
+<p><u><a id=""OWAf64366e4-af05-0b21-ad7a-bde3f3ffa339"" class=""OWAAutoLink"" href=""https://solutions.axs.com/"" data-olk-copy-source=""MailCompose"">AXS</a></u>,&nbsp;a subsidiary of <u><a id=""OWAcddfd1b0-99b0-13fb-97ee-6e3381533974"" class=""OWAAutoLink"" href=""https://www.aegworldwide.com/"">AEG</a></u>, sells millions of tickets each year for 1600+ premier venues, sports teams, and event organizers across North America, Europe, Asia, Australia and New Zealand. Headquartered in Downtown Los Angeles, California,&nbsp;AXS employs more than 900 professionals in multiple locations worldwide. In each location you’ll find a team of dedicated, diverse employees (we’ve dubbed ourselves “Fanatix”) who create groundbreaking products and services in a fun, fast-paced environment.&nbsp;</p>
+<div>To learn more about our culture and values, visit: <u><a id=""OWA8feefa20-0284-d217-ba58-2946e9e1346e"" class=""OWAAutoLink"" href=""https://solutions.axs.com/careers/"">https://solutions.axs.com/careers/</a></u></div>
+<p>&nbsp;</p>
+<p>For more than 20 years, AEG has played a pivotal role in transforming sports and live entertainment. Annually, we host more than 160 million guests, promote more than 10,000 shows and present more than 22,000 events around the world. We are committed to innovation, artistry, and community, and leverage the power of our 300+ venues, leading sports franchises, marquee music brands, integrated entertainment districts, premier ticketing platform and global sponsorship activations, to create memorable moments that give the world reason to cheer.<br><br>Our business is interwoven with the human mind and heart, and we strive to build a diverse and inclusive company that reflects the artists, athletes, and fans that we host; reach beyond traditional boundaries to support the communities in which we operate; and minimize our impact on the environment by adopting sustainable practices throughout our business operations.</p>
+<p>We are dedicated to a diverse, inclusive and authentic workplace, so if you’re excited about this role but can't ""check every box"" in the job description, we encourage you to apply anyway. You may be the right candidate for this or other roles.</p>
+<p>AEG reserves the right to change or modify the employee’s job description whether orally or in writing, at any time during the employment relationship.&nbsp; AEG may require an employee to perform duties outside their normal description.</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">AEG's policy is to hire the most qualified applicants, and we comply with all applicable federal, state and local employment laws in making hiring and employee decisions. &nbsp;We are an equal opportunity employer and do not discriminate against applicants or employees on the basis of&nbsp;race, color, marital status, disability, religion, age, sex, sexual orientation, national origin, genetic information, veteran status, or any other legally protected status recognized by applicable federal, state or local law.</span></strong></p>
+<p>#LI-Hybrid</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>",https://job-boards.greenhouse.io/aegworldwide/jobs/8981974002,,,,,,false,false,30,published,2026-12-15,
+"Director, Software Engineering - Resale, Upgrades & Marketplace",fulltime,AXS,,,onsite,"Los Angeles, CA",,"<p>AXS connects fans with the artists and teams they love. Each year we sell millions of tickets to thousands of events, from concerts and festivals to sports and theater, at some of the most iconic venues in the world. Since our founding in 2011, we have pushed the industry forward and made it easier for fans to discover events, find the right seats and enjoy live entertainment. We are proud to power ticket sales for the LA28 Olympic Games.</p>
+<p>We are passionate about the fan experience and about building game-changing solutions for our clients. Bring your enthusiasm, your big ideas and your desire to team up with some of the best people in technology and entertainment.</p>
+<h2><strong>The Role</strong></h2>
+<p>AXS is hiring a Director, Software Engineering to own engineering for Resale, Upgrades and the AXS Marketplace: our third-party resale integration that lets fans buy inventory for any event they care about, and the upgrade programme that lets fans improve their own ticket.</p>
+<p>These products sit at the center of how fans find and secure seats, so their reach, reliability and performance directly shape one of the most important moments in the fan journey. You will partner closely with your Product counterpart to shape both the product direction and the technology behind it: sequencing the work, derisking the hard problems and making the architectural calls that serve fans and clients at scale. Demand on these platforms is growing quickly, and your job is to build the team and the systems to stay ahead of it.</p>
+<p><strong>This is a strictly hands-on role.</strong> We expect at least 50% of your time to go to hands-on engineering: writing code, authoring technical designs, debugging and reviewing alongside the team. You will lead as a player-coach, not from the sidelines.</p>
+<h2><strong>What You'll Be Doing</strong></h2>
+<p><strong>Hands-on engineering (at least 50% of your time)</strong></p>
+<ul>
+<li>Write production code across front end and back end for resale, marketplace and upgrade systems.</li>
+<li>Author and own technical designs and architecture documents for the Marketplace integration and the upgrades programme.</li>
+<li>Debug production issues, tune performance, run deep code and design reviews, and prototype solutions.</li>
+<li>Set the engineering bar by example: testing, CI/CD, observability, performance and security.</li>
+</ul>
+<p><strong>Strategy and roadmap</strong></p>
+<ul>
+<li>Own the technology roadmap for resale, upgrades and the Marketplace, tied to inventory reach, conversion, upgrade reach and revenue.</li>
+<li>Partner with Product to sequence a few flagship bets and the technical unlocks that make them faster, and be explicit about what we will not build.</li>
+<li>Decide where to build, buy or integrate with partners, and size new opportunities with Product, Commercial and Finance.</li>
+</ul>
+<p><strong>Technical leadership</strong></p>
+<ul>
+<li>Scale the Marketplace integration to meet rapidly growing demand while holding a high bar on reliability, performance and quality.</li>
+<li>Architect integrations with third-party resale inventory sources, including real-time inventory and pricing.</li>
+<li>Evolve upgrades into a built-in programme in the next-generation event platform, so every event's offers can become upgrade offers without manual setup, and bring upgrade purchases into single page checkout.</li>
+<li>Extend upgrades to support dynamic pricing, and simplify the upgrade purchase flow.</li>
+<li>Own the quality bar for high-risk systems: payments, inventory, order management and sensitive fan data.</li>
+</ul>
+<p><strong>People leadership</strong></p>
+<ul>
+<li>Lead, coach and grow a team of high-caliber engineers as a player-coach, working alongside them in the code.</li>
+<li>Own hiring and development, and grow the next layer of engineering leadership by developing senior engineers and emerging leads.</li>
+<li>Build a culture where strong engineers do their best work and stay.</li>
+</ul>
+<p><strong>Delivery and operations</strong></p>
+<ul>
+<li>Translate product goals into plans, schedules and measurable outcomes, and keep the team aligned as priorities shift.</li>
+<li>Own production health for resale and upgrade systems, including incident response and peak on-sale readiness.</li>
+<li>Define and report metrics on conversion, reliability, defects and delivery predictability.</li>
+</ul>
+<p><strong>Cross-functional partnership</strong></p>
+<ul>
+<li>Act as the technical point person for these programs with executives, Product, Commercial, Finance, Legal, Customer Support and client-facing teams.</li>
+<li>Communicate risks, tradeoffs and progress clearly to technical and non-technical audiences.</li>
+</ul>
+<h2><strong>Scope of Ownership</strong></h2>
+<p>Resale and upgrade products and the platforms behind them.</p>
+<ul>
+<li><strong>Marketplace:</strong> the third-party resale integration through which fans purchase inventory for any event.</li>
+<li><strong>Resale:</strong> fan-to-fan resale and transfer flows tied to the AXS ticketing platform.</li>
+<li><strong>Upgrades:</strong> the upgrade programme, including offer setup, purchase flow, client adoption and dynamic pricing support.</li>
+<li><strong>Platform foundations:</strong> inventory, pricing, order and payment flows shared across these products.</li>
+</ul>
+<h2><strong>What Success Looks Like</strong></h2>
+<table>
+<thead>
+<tr>
+<th>
+<p>Horizon</p>
+</th>
+<th>
+<p>Outcomes</p>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>First 90 days</p>
+</td>
+<td>
+<p>Understand the current Marketplace, resale and upgrade systems and team. Build trusted relationships with Product, Commercial and client teams. Deliver an assessment of gaps, risks and quick wins, and ship your first production changes.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>6 months</p>
+</td>
+<td>
+<p>Publish an agreed roadmap with targets and an investment case. Stabilize delivery cadence and production health. Ship the first high-impact improvements to Marketplace reach and upgrade reach.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>12 months</p>
+</td>
+<td>
+<p>Measurably grow Marketplace inventory reach, resale conversion and upgrade reach. Have a deeper bench of engineering leaders and platforms that scale ahead of demand.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Metrics this role will own or influence</strong> (targets to be set from the supporting data):</p>
+<ul>
+<li>Marketplace and resale revenue and conversion</li>
+<li>Upgrade reach (client adoption × fan eligibility) and upgrade revenue</li>
+<li>Inventory and event coverage on the Marketplace</li>
+<li>Time to onboard a new client, market or inventory partner</li>
+<li>Production reliability, latency and defect rates on purchase flows</li>
+<li>Delivery predictability and team engagement and retention</li>
+</ul>
+<h2><strong>What to Bring</strong></h2>
+<p><strong>Required</strong></p>
+<ul>
+<li>Bachelor's degree in Computer Science, Engineering or a related field, or equivalent practical experience.</li>
+<li>12+ years of hands-on experience designing and building software platforms, including 7+ years of technical and team leadership while still writing production code.</li>
+<li>Track record of owning revenue-generating, consumer-facing commerce products at scale (e-commerce, travel, ticketing, marketplace or similar), and of designing and leading enterprise-scale solutions that span several mission-critical systems.</li>
+<li>Deep experience with high-risk systems: payments, inventory, order management and sensitive data.</li>
+<li>Strong, current hands-on engineering skills: you will spend at least half your time coding and writing technical designs. Experience building APIs, services and business logic in .NET/C#, Java, React.js and/or Node.js.</li>
+<li>Experience designing and leading complex third-party and partner integrations, including external inventory and resale partners.</li>
+<li>Experience working in CI/CD environments, deploying to the cloud, and applying logging, monitoring and alerting best practices.</li>
+<li>Proven ability to set technical strategy, translate it into multi-year roadmaps and resource plans, and deliver against revenue goals.</li>
+<li>Recognized as a technical leader across multiple teams and systems; sets technical direction for an entire area of engineering and influences a large group of engineers.</li>
+<li>Strong people leadership: hiring, coaching, performance management and developing engineers, emerging leaders and managers.</li>
+<li>Excellent written and verbal communication; builds trust with executives and cross-functional partners and keeps stakeholders aligned through ambiguity.</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Background in resale, marketplace or ticketing platforms, or in non-ticket revenue such as travel or hospitality add-ons.</li>
+<li>Experience with marketplace, payments or third-party integration systems.</li>
+<li>High-throughput, high-availability consumer-facing platforms; familiarity with spiky on-sale traffic.</li>
+<li>AWS or comparable cloud-native architecture at scale; containers and orchestration (Docker, Kubernetes, Terraform).</li>
+<li>Experience with experimentation, personalization and pricing or merchandising optimization.</li>
+<li>Experience owning a revenue-accountable technology area.</li>
+</ul>
+<h2><strong>Compensation and Benefits</strong></h2>
+<p><strong>Pay scale:</strong> $225,000 - $260,000</p>
+<p><strong>Bonus:</strong> This position is eligible for a bonus under the current bonus plan requirements.</p>
+<p><strong>Benefits:</strong> Full-time employees are eligible from day one for medical, dental and vision insurance, paid holidays, vacation and sick time, company-paid basic life insurance, voluntary life insurance, parental leave, a 401(k) plan with a 3% employer match, flexible spending and health savings accounts, and wellness offerings.</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">*Employer does not offer work visa sponsorship for this position.</span></strong></p>
+<p>*There will be an in-person interview as part of our process.</p>
+<h2>&nbsp;</h2>
+<h2><strong>What's in It for You</strong></h2>
+<ul>
+<li><strong>Extraordinary people:</strong> work alongside some of the best and brightest in technology and entertainment.</li>
+<li><strong>Meaningful mission:</strong> help revolutionize an industry and deliver better experiences for fans and clients around the world.</li>
+<li><strong>Development and learning:</strong> training and education reimbursement.</li>
+<li><strong>Community and belonging:</strong> Employee Resource Groups and volunteer and community programs.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong>&nbsp;</strong></p>
+<p>&nbsp;</p>
+<h2><strong>More About AXS and AEG</strong></h2>
+<p>&nbsp;</p>
+<p><u><a id=""OWAf64366e4-af05-0b21-ad7a-bde3f3ffa339"" class=""OWAAutoLink"" href=""https://solutions.axs.com/"" data-olk-copy-source=""MailCompose"">AXS</a></u>,&nbsp;a subsidiary of <u><a id=""OWAcddfd1b0-99b0-13fb-97ee-6e3381533974"" class=""OWAAutoLink"" href=""https://www.aegworldwide.com/"">AEG</a></u>, sells millions of tickets each year for 1600+ premier venues, sports teams, and event organizers across North America, Europe, Asia, Australia and New Zealand. Headquartered in Downtown Los Angeles, California,&nbsp;AXS employs more than 900 professionals in multiple locations worldwide. In each location you’ll find a team of dedicated, diverse employees (we’ve dubbed ourselves “Fanatix”) who create groundbreaking products and services in a fun, fast-paced environment.&nbsp;</p>
+<div>To learn more about our culture and values, visit: <u><a id=""OWA8feefa20-0284-d217-ba58-2946e9e1346e"" class=""OWAAutoLink"" href=""https://solutions.axs.com/careers/"">https://solutions.axs.com/careers/</a></u></div>
+<p>&nbsp;</p>
+<p>For more than 20 years, AEG has played a pivotal role in transforming sports and live entertainment. Annually, we host more than 160 million guests, promote more than 10,000 shows and present more than 22,000 events around the world. We are committed to innovation, artistry, and community, and leverage the power of our 300+ venues, leading sports franchises, marquee music brands, integrated entertainment districts, premier ticketing platform and global sponsorship activations, to create memorable moments that give the world reason to cheer.<br><br>Our business is interwoven with the human mind and heart, and we strive to build a diverse and inclusive company that reflects the artists, athletes, and fans that we host; reach beyond traditional boundaries to support the communities in which we operate; and minimize our impact on the environment by adopting sustainable practices throughout our business operations.</p>
+<p>We are dedicated to a diverse, inclusive and authentic workplace, so if you’re excited about this role but can't ""check every box"" in the job description, we encourage you to apply anyway. You may be the right candidate for this or other roles.</p>
+<p>AEG reserves the right to change or modify the employee’s job description whether orally or in writing, at any time during the employment relationship.&nbsp; AEG may require an employee to perform duties outside their normal description.</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">AEG's policy is to hire the most qualified applicants, and we comply with all applicable federal, state and local employment laws in making hiring and employee decisions. &nbsp;We are an equal opportunity employer and do not discriminate against applicants or employees on the basis of&nbsp;race, color, marital status, disability, religion, age, sex, sexual orientation, national origin, genetic information, veteran status, or any other legally protected status recognized by applicable federal, state or local law.</span></strong></p>
+<p>#LI-Hybrid</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>",https://job-boards.greenhouse.io/axs/jobs/8981348002,,,,,,false,false,30,published,2026-12-15,
+"Sr. Manager, Software Engineering - Add-Ons & Ancillary Revenue",fulltime,AEG Worldwide,,,onsite,"Los Angeles, CA",,"<p>AXS connects fans with the artists and teams they love. Each year we sell millions of tickets to thousands of events, from concerts and festivals to sports and theater, at some of the most iconic venues in the world. Since our founding in 2011, we have pushed the industry forward and made it easier for fans to discover events, find the right seats and enjoy live entertainment. We are proud to power ticket sales for the LA28 Olympic Games.</p>
+<p>We are passionate about the fan experience and about building game-changing solutions for our clients. Bring your enthusiasm, your big ideas and your desire to team up with some of the best people in technology and entertainment.</p>
+<h2><strong>The Role</strong></h2>
+<p>AXS is hiring a Sr. Manager, Software Engineering to lead engineering for Add-Ons and Ancillary revenue: insurance, add-ons and upsells, and every other dollar earned beyond the ticket itself.</p>
+<p>You will set technical direction for how fans discover, buy and use extras across the whole live-event journey, with a focus on the months between purchase and event day, when most add-on revenue is still untapped. Working side by side with your Product counterparts, you will turn that strategy into shipped software: one add-ons service layer that every surface can call, insurance offered consistently worldwide and after purchase, and add-ons surfaced in the mobile app.</p>
+<p>This is a high-visibility role: ancillary revenue is one of the clearest levers for growing per-fan value, and it touches payments, inventory and third-party integrations.</p>
+<p><strong>This is a strictly hands-on role.</strong> We expect at least 50% of your time to go to hands-on engineering: writing code, authoring technical designs, debugging and reviewing alongside the team. You will lead as a player-coach, not from the sidelines.</p>
+<h2><strong>What You'll Be Doing</strong></h2>
+<p><strong>Hands-on engineering (at least 50% of your time)</strong></p>
+<ul>
+<li>Write production code across front end and back end for the add-ons, and insurance systems.</li>
+<li>Author and own technical designs and architecture documents for the add-ons service layer and related flows.</li>
+<li>Debug production issues, run deep code and design reviews, and prototype solutions.</li>
+<li>Set the engineering bar by example: testing, CI/CD, observability, performance and security.</li>
+</ul>
+<p><strong>Strategy and roadmap</strong></p>
+<ul>
+<li>Own the multi-year technology roadmap for add-ons, and insurance, tied to revenue per fan, average order value and the share of add-on revenue earned after purchase.</li>
+<li>Partner with Product to sequence a few flagship bets and the technical unlocks that make them faster, and be explicit about what we will not build.</li>
+<li>Decide where to build, buy or integrate with partners, and size new non-ticket revenue opportunities with Product, Commercial and Finance.</li>
+</ul>
+<p><strong>Technical leadership</strong></p>
+<ul>
+<li>Architect a single add-ons service layer that serves any client- or partner-provided add-on across web, mobile and native surfaces, replacing add-on logic coded surface by surface.</li>
+<li>Drive structured add-on in the next-generation event platform, so offers need little or no manual configuration per event.</li>
+<li>Own the quality bar for high-risk systems: payments, inventory, order management and sensitive fan data.</li>
+<li>Lead integrations with insurance, sponsor, travel and other partners across markets.</li>
+<li>Review designs and code across the team and resolve hard technical problems directly.</li>
+</ul>
+<p><strong>People leadership</strong></p>
+<ul>
+<li>Lead, coach and grow a team of engineers as a player-coach, working alongside them in the code.</li>
+<li>Hire, develop and retain strong talent; mentor senior engineers and emerging technical leads.</li>
+<li>Build a culture of accountability, experimentation and operational excellence.</li>
+</ul>
+<p><strong>Delivery and operations</strong></p>
+<ul>
+<li>Translate product goals into resource plans, schedules and measurable outcomes; remove blockers across groups.</li>
+<li>Own production health for add-on systems, including incident response, reliability and peak on-sale readiness.</li>
+<li>Define and report metrics on revenue, conversion, defects and delivery predictability.</li>
+</ul>
+<p><strong>Cross-functional partnership</strong></p>
+<ul>
+<li>Act as the technical point person for ancillary programs with executives, Product, Commercial, Finance, Legal, Customer Support and client-facing teams.</li>
+<li>Communicate risks, tradeoffs and progress clearly to technical and non-technical audiences.</li>
+</ul>
+<h2><strong>Scope of Ownership</strong></h2>
+<p>All non-ticketing revenue products and the platforms behind them.</p>
+<ul>
+<li><strong>Add-ons:</strong> client-owned add-ons (such as parking and quick passes), partner add-ons (sponsor benefits, travel offers) and the service layer behind them.</li>
+<li><strong>Insurance:</strong> a consistent global insurance integration, including offers after purchase.</li>
+<li><strong>Where fans see offers:</strong> checkout, order confirmation, the mobile ticket, lifecycle messaging and live activities.</li>
+<li><strong>Platform foundations:</strong> catalog, pricing, inventory, order and payment flows shared across add-on products.</li>
+</ul>
+<h2><strong>What Success Looks Like</strong></h2>
+<table>
+<thead>
+<tr>
+<th>
+<p>Horizon</p>
+</th>
+<th>
+<p>Outcomes</p>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>First 90 days</p>
+</td>
+<td>
+<p>Understand the current add-on and ancillary landscape, systems and team. Build trusted relationships with Product, Commercial and Finance. Deliver an assessment of gaps, risks and quick wins, and ship your first production changes.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>6 months</p>
+</td>
+<td>
+<p>Publish an agreed roadmap with revenue targets and an investment case. Stabilize delivery cadence and production health. Ship the first high-impact improvements.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>12 months</p>
+</td>
+<td>
+<p>Measurably grow ancillary revenue, attach rate and revenue per order. Have a stronger, better-staffed team and a scalable platform for launching new add-ons faster.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Metrics this role will own or influence</strong> (targets to be set from the supporting data):</p>
+<ul>
+<li>Total ancillary revenue across insurance, add-ons and upsells</li>
+<li>Average order value and insurance revenue per order</li>
+<li>Share of add-on revenue earned after purchase</li>
+<li>Time to launch a new add-on or partner integration</li>
+<li>Production reliability and defect rates on payment and order flows</li>
+<li>Delivery predictability and team engagement and retention</li>
+</ul>
+<h2><strong>What to Bring</strong></h2>
+<p><strong>Required</strong></p>
+<ul>
+<li>Bachelor's degree in Computer Science, Engineering or a related field, or equivalent practical experience.</li>
+<li>10+ years of hands-on experience designing and building software platforms, including 5+ years of technical and team leadership while still writing production code.</li>
+<li>Track record of owning revenue-generating, consumer-facing commerce products at scale (e-commerce, travel, ticketing, marketplace or similar).</li>
+<li>Deep experience with high-risk systems: payments, inventory, order management and sensitive data.</li>
+<li>Strong, current hands-on engineering skills: you will spend at least half your time coding and writing technical designs. Experience building APIs, services and business logic in .NET/C#, Java <a href=""http://react.js"">React.js</a>, and/or Node.js.</li>
+<li>Experience designing and leading complex third-party and partner integrations.</li>
+<li>Experience working in CI/CD environments, deploying to the cloud, and applying logging, monitoring and alerting best practices.</li>
+<li>Proven ability to set technical strategy, translate it into roadmaps and resource plans, and deliver against revenue goals.</li>
+<li>Strong people leadership: hiring, coaching, performance management and developing engineers and emerging leaders.</li>
+<li>Excellent written and verbal communication; builds trust with executives and cross-functional partners and keeps stakeholders aligned through ambiguity.</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Background in ancillary or non-ticket revenue, such as airline, travel, live entertainment or hospitality add-ons.</li>
+<li>Experience with marketplace, payments or third-party integration systems.</li>
+<li>High-throughput, high-availability consumer-facing platforms; familiarity with spiky on-sale traffic.</li>
+<li>AWS or comparable cloud-native architecture at scale; containers and orchestration (Docker, Kubernetes, Terraform).</li>
+<li>Experience with experimentation, personalization and pricing or merchandising optimization.</li>
+<li>Experience owning a revenue-accountable technology area.</li>
+</ul>
+<h2><strong>Compensation and Benefits</strong></h2>
+<p><strong>Pay scale:</strong> $195,000 - $210,000</p>
+<p><strong>Bonus:</strong> This position is eligible for a bonus under the current bonus plan requirements.</p>
+<p><strong>Benefits:</strong> Full-time employees are eligible from day one for medical, dental and vision insurance, paid holidays, vacation and sick time, company-paid basic life insurance, voluntary life insurance, parental leave, a 401(k) plan with a 3% employer match, flexible spending and health savings accounts, and wellness offerings. (Confirm against the current benefits language before posting.)</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">*Employer does not offer work visa sponsorship for this position.</span></strong></p>
+<p>*There will be an in-person interview as part of our process.</p>
+<p>&nbsp;</p>
+<h2><strong>What's in It for You</strong></h2>
+<ul>
+<li><strong>Extraordinary people:</strong> work alongside some of the best and brightest in technology and entertainment.</li>
+<li><strong>Meaningful mission:</strong> help revolutionize an industry and deliver better experiences for fans and clients around the world.</li>
+<li><strong>Development and learning:</strong> training and education reimbursement.</li>
+<li><strong>Community and belonging:</strong> Employee Resource Groups and volunteer and community programs.</li>
+</ul>
+<h2><strong>More About AXS and AEG</strong></h2>
+<p>AXS, a subsidiary of AEG, sells millions of tickets each year for 1,600+ venues, sports teams and event organizers across North America, Europe, Asia, Australia and New Zealand. Headquartered in Downtown Los Angeles, AXS employs more than 900 people in multiple locations worldwide. Learn more at <a href=""https://solutions.axs.com/careers/"">solutions.axs.com/careers</a>.</p>
+<p>AEG has helped transform sports and live entertainment for more than 20 years, hosting over 160 million guests annually across 300+ venues, leading sports franchises, music brands, entertainment districts, its ticketing platform and sponsorship activations.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">AEG's policy is to hire the most qualified applicants, and we comply with all applicable federal, state and local employment laws in making hiring and employee decisions. &nbsp;We are an equal opportunity employer and do not discriminate against applicants or employees on the basis of&nbsp;race, color, marital status, disability, religion, age, sex, sexual orientation, national origin, genetic information, veteran status, or any other legally protected status recognized by applicable federal, state or local law.</span></strong></p>
+<p>#LI-Hybrid</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>",https://job-boards.greenhouse.io/aegworldwide/jobs/8987278002,,,,,,false,false,30,published,2026-12-15,
+"Sr. Manager, Software Engineering - Add-Ons & Ancillary Revenue",fulltime,AXS,,,onsite,"Los Angeles, CA",,"<p>AXS connects fans with the artists and teams they love. Each year we sell millions of tickets to thousands of events, from concerts and festivals to sports and theater, at some of the most iconic venues in the world. Since our founding in 2011, we have pushed the industry forward and made it easier for fans to discover events, find the right seats and enjoy live entertainment. We are proud to power ticket sales for the LA28 Olympic Games.</p>
+<p>We are passionate about the fan experience and about building game-changing solutions for our clients. Bring your enthusiasm, your big ideas and your desire to team up with some of the best people in technology and entertainment.</p>
+<h2><strong>The Role</strong></h2>
+<p>AXS is hiring a Sr. Manager, Software Engineering to lead engineering for Add-Ons and Ancillary revenue: insurance, add-ons and upsells, and every other dollar earned beyond the ticket itself.</p>
+<p>You will set technical direction for how fans discover, buy and use extras across the whole live-event journey, with a focus on the months between purchase and event day, when most add-on revenue is still untapped. Working side by side with your Product counterparts, you will turn that strategy into shipped software: one add-ons service layer that every surface can call, insurance offered consistently worldwide and after purchase, and add-ons surfaced in the mobile app.</p>
+<p>This is a high-visibility role: ancillary revenue is one of the clearest levers for growing per-fan value, and it touches payments, inventory and third-party integrations.</p>
+<p><strong>This is a strictly hands-on role.</strong> We expect at least 50% of your time to go to hands-on engineering: writing code, authoring technical designs, debugging and reviewing alongside the team. You will lead as a player-coach, not from the sidelines.</p>
+<h2><strong>What You'll Be Doing</strong></h2>
+<p><strong>Hands-on engineering (at least 50% of your time)</strong></p>
+<ul>
+<li>Write production code across front end and back end for the add-ons, and insurance systems.</li>
+<li>Author and own technical designs and architecture documents for the add-ons service layer and related flows.</li>
+<li>Debug production issues, run deep code and design reviews, and prototype solutions.</li>
+<li>Set the engineering bar by example: testing, CI/CD, observability, performance and security.</li>
+</ul>
+<p><strong>Strategy and roadmap</strong></p>
+<ul>
+<li>Own the multi-year technology roadmap for add-ons, and insurance, tied to revenue per fan, average order value and the share of add-on revenue earned after purchase.</li>
+<li>Partner with Product to sequence a few flagship bets and the technical unlocks that make them faster, and be explicit about what we will not build.</li>
+<li>Decide where to build, buy or integrate with partners, and size new non-ticket revenue opportunities with Product, Commercial and Finance.</li>
+</ul>
+<p><strong>Technical leadership</strong></p>
+<ul>
+<li>Architect a single add-ons service layer that serves any client- or partner-provided add-on across web, mobile and native surfaces, replacing add-on logic coded surface by surface.</li>
+<li>Drive structured add-on in the next-generation event platform, so offers need little or no manual configuration per event.</li>
+<li>Own the quality bar for high-risk systems: payments, inventory, order management and sensitive fan data.</li>
+<li>Lead integrations with insurance, sponsor, travel and other partners across markets.</li>
+<li>Review designs and code across the team and resolve hard technical problems directly.</li>
+</ul>
+<p><strong>People leadership</strong></p>
+<ul>
+<li>Lead, coach and grow a team of engineers as a player-coach, working alongside them in the code.</li>
+<li>Hire, develop and retain strong talent; mentor senior engineers and emerging technical leads.</li>
+<li>Build a culture of accountability, experimentation and operational excellence.</li>
+</ul>
+<p><strong>Delivery and operations</strong></p>
+<ul>
+<li>Translate product goals into resource plans, schedules and measurable outcomes; remove blockers across groups.</li>
+<li>Own production health for add-on systems, including incident response, reliability and peak on-sale readiness.</li>
+<li>Define and report metrics on revenue, conversion, defects and delivery predictability.</li>
+</ul>
+<p><strong>Cross-functional partnership</strong></p>
+<ul>
+<li>Act as the technical point person for ancillary programs with executives, Product, Commercial, Finance, Legal, Customer Support and client-facing teams.</li>
+<li>Communicate risks, tradeoffs and progress clearly to technical and non-technical audiences.</li>
+</ul>
+<h2><strong>Scope of Ownership</strong></h2>
+<p>All non-ticketing revenue products and the platforms behind them.</p>
+<ul>
+<li><strong>Add-ons:</strong> client-owned add-ons (such as parking and quick passes), partner add-ons (sponsor benefits, travel offers) and the service layer behind them.</li>
+<li><strong>Insurance:</strong> a consistent global insurance integration, including offers after purchase.</li>
+<li><strong>Where fans see offers:</strong> checkout, order confirmation, the mobile ticket, lifecycle messaging and live activities.</li>
+<li><strong>Platform foundations:</strong> catalog, pricing, inventory, order and payment flows shared across add-on products.</li>
+</ul>
+<h2><strong>What Success Looks Like</strong></h2>
+<table>
+<thead>
+<tr>
+<th>
+<p>Horizon</p>
+</th>
+<th>
+<p>Outcomes</p>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>First 90 days</p>
+</td>
+<td>
+<p>Understand the current add-on and ancillary landscape, systems and team. Build trusted relationships with Product, Commercial and Finance. Deliver an assessment of gaps, risks and quick wins, and ship your first production changes.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>6 months</p>
+</td>
+<td>
+<p>Publish an agreed roadmap with revenue targets and an investment case. Stabilize delivery cadence and production health. Ship the first high-impact improvements.</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>12 months</p>
+</td>
+<td>
+<p>Measurably grow ancillary revenue, attach rate and revenue per order. Have a stronger, better-staffed team and a scalable platform for launching new add-ons faster.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Metrics this role will own or influence</strong> (targets to be set from the supporting data):</p>
+<ul>
+<li>Total ancillary revenue across insurance, add-ons and upsells</li>
+<li>Average order value and insurance revenue per order</li>
+<li>Share of add-on revenue earned after purchase</li>
+<li>Time to launch a new add-on or partner integration</li>
+<li>Production reliability and defect rates on payment and order flows</li>
+<li>Delivery predictability and team engagement and retention</li>
+</ul>
+<h2><strong>What to Bring</strong></h2>
+<p><strong>Required</strong></p>
+<ul>
+<li>Bachelor's degree in Computer Science, Engineering or a related field, or equivalent practical experience.</li>
+<li>10+ years of hands-on experience designing and building software platforms, including 5+ years of technical and team leadership while still writing production code.</li>
+<li>Track record of owning revenue-generating, consumer-facing commerce products at scale (e-commerce, travel, ticketing, marketplace or similar).</li>
+<li>Deep experience with high-risk systems: payments, inventory, order management and sensitive data.</li>
+<li>Strong, current hands-on engineering skills: you will spend at least half your time coding and writing technical designs. Experience building APIs, services and business logic in .NET/C#, Java <a href=""http://react.js"">React.js</a>, and/or Node.js.</li>
+<li>Experience designing and leading complex third-party and partner integrations.</li>
+<li>Experience working in CI/CD environments, deploying to the cloud, and applying logging, monitoring and alerting best practices.</li>
+<li>Proven ability to set technical strategy, translate it into roadmaps and resource plans, and deliver against revenue goals.</li>
+<li>Strong people leadership: hiring, coaching, performance management and developing engineers and emerging leaders.</li>
+<li>Excellent written and verbal communication; builds trust with executives and cross-functional partners and keeps stakeholders aligned through ambiguity.</li>
+</ul>
+<p><strong>Nice to Have</strong></p>
+<ul>
+<li>Background in ancillary or non-ticket revenue, such as airline, travel, live entertainment or hospitality add-ons.</li>
+<li>Experience with marketplace, payments or third-party integration systems.</li>
+<li>High-throughput, high-availability consumer-facing platforms; familiarity with spiky on-sale traffic.</li>
+<li>AWS or comparable cloud-native architecture at scale; containers and orchestration (Docker, Kubernetes, Terraform).</li>
+<li>Experience with experimentation, personalization and pricing or merchandising optimization.</li>
+<li>Experience owning a revenue-accountable technology area.</li>
+</ul>
+<h2><strong>Compensation and Benefits</strong></h2>
+<p><strong>Pay scale:</strong> $195,000 - $210,000</p>
+<p><strong>Bonus:</strong> This position is eligible for a bonus under the current bonus plan requirements.</p>
+<p><strong>Benefits:</strong> Full-time employees are eligible from day one for medical, dental and vision insurance, paid holidays, vacation and sick time, company-paid basic life insurance, voluntary life insurance, parental leave, a 401(k) plan with a 3% employer match, flexible spending and health savings accounts, and wellness offerings. (Confirm against the current benefits language before posting.)</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">*Employer does not offer work visa sponsorship for this position.</span></strong></p>
+<p>*There will be an in-person interview as part of our process.</p>
+<p>&nbsp;</p>
+<h2><strong>What's in It for You</strong></h2>
+<ul>
+<li><strong>Extraordinary people:</strong> work alongside some of the best and brightest in technology and entertainment.</li>
+<li><strong>Meaningful mission:</strong> help revolutionize an industry and deliver better experiences for fans and clients around the world.</li>
+<li><strong>Development and learning:</strong> training and education reimbursement.</li>
+<li><strong>Community and belonging:</strong> Employee Resource Groups and volunteer and community programs.</li>
+</ul>
+<h2><strong>More About AXS and AEG</strong></h2>
+<p>AXS, a subsidiary of AEG, sells millions of tickets each year for 1,600+ venues, sports teams and event organizers across North America, Europe, Asia, Australia and New Zealand. Headquartered in Downtown Los Angeles, AXS employs more than 900 people in multiple locations worldwide. Learn more at <a href=""https://solutions.axs.com/careers/"">solutions.axs.com/careers</a>.</p>
+<p>AEG has helped transform sports and live entertainment for more than 20 years, hosting over 160 million guests annually across 300+ venues, leading sports franchises, music brands, entertainment districts, its ticketing platform and sponsorship activations.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><strong><span data-olk-copy-source=""MessageBody"">AEG's policy is to hire the most qualified applicants, and we comply with all applicable federal, state and local employment laws in making hiring and employee decisions. &nbsp;We are an equal opportunity employer and do not discriminate against applicants or employees on the basis of&nbsp;race, color, marital status, disability, religion, age, sex, sexual orientation, national origin, genetic information, veteran status, or any other legally protected status recognized by applicable federal, state or local law.</span></strong></p>
+<p>#LI-Hybrid</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>",https://job-boards.greenhouse.io/axs/jobs/8981380002,,,,,,false,false,30,published,2026-12-15,
+"Senior Technical Product Manager, Platform Engineering",fulltime,True Anomaly,,,onsite,"Denver, CO; Long Beach, CA",,"<div class=""content-intro""><p class=""ms-outlook-mobile-reference-message"">Space is a warfighting domain. True Anomaly seeks those with the talent and ambition to build the technology that secures it.</p>
+<p class=""ms-outlook-mobile-reference-message""><u>OUR MISSION</u></p>
+<p class=""ms-outlook-mobile-reference-message"">True Anomaly delivers decisive capabilities for space superiority. We build autonomous spacecraft, advanced payloads, mission software, and space-based interceptors — enabling the U.S. and its Allies to secure the space environment and counter threats from the ultimate high ground.</p>
+<p class=""ms-outlook-mobile-reference-message""><u>OUR VALUES</u></p>
+<ul>
+<li class=""ms-outlook-mobile-reference-message""><strong>Be the offset.</strong><span class=""Apple-converted-space"">&nbsp;</span>We create asymmetric advantages with creativity and ingenuity.</li>
+<li class=""ms-outlook-mobile-reference-message""><strong>What would it take?</strong>&nbsp;We challenge assumptions to deliver ambitious results.</li>
+<li class=""ms-outlook-mobile-reference-message""><strong>It’s the people.</strong> Our team is our competitive advantage and we are better together.</li>
+</ul>
+<p><span style=""text-decoration: underline;"">BENEFITS &amp; PERKS</span>*</p>
+<ul>
+<li><strong>Best-in-class healthcare: </strong>100% company-paid medical, dental, and vision coverage for you and your dependents, with HSA/HRA options</li>
+<li><strong>Generous time off: </strong>Flexible Time Off (FTO) for exempt employees, accrued PTO of up to 25 days for non-exempt employees, plus 12 paid holidays; Parental Leave; Sick Leave</li>
+<li><strong>Fuel for your day: </strong>Daily catered lunch and unlimited snacks for in-office employees</li>
+<li><strong>And more: </strong>401(k) retirement plan, fitness reimbursement, and Dog Fridays</li>
+<li><strong>Equity participation: </strong>Equity is included as part of our total compensation package, giving you an opportunity to share in the company’s success.</li>
+</ul>
+<p>*Do not apply to fixed term and temporary roles</p></div><p><strong><u>YOUR MISSION</u></strong></p>
+<div data-olk-copy-source=""MessageBody"">We are looking for a Senior Technical Product Manager to own the roadmap for True Anomaly’s internal Platform Engineering organization, the “base plate” of shared building blocks (cloud enclave, core platform/IaaS/PaaS, engineering apps, mission cloud/infra, data and AI platform services) that every product and engineering team at True Anomaly builds on.</div>
+<div>&nbsp;</div>
+<div>Platform Engineering has strong engineers, but no one dedicated to owning the longer-term roadmap that ties their work together. Today, requests for new connectors, services, and capabilities arrive constantly and ad hoc, with no shared view of what’s prioritized or when it’s coming. You will fix that: build and own a real roadmap, communicate it credibly to the rest of the company, and push the team’s focus from “what’s the next ticket” to “what does the platform need to become.”</div>
+<div>&nbsp;</div>
+<div>You need enough technical depth to work through Jira and Confluence, understand what’s being built and why, and hold your own with engineers and architects on trade-offs, but you don’t need to be the architect or write code. Your core job is to represent the customer, the engineering teams who consume the platform, and make sure what gets built reflects what they actually need, not just what they ask for.</div>
+<div>&nbsp;</div>
+<div>This role reports into the Security &amp; Infrastructure TPMO and sits embedded day to day within the Platform Engineering team.</div>
+<div>&nbsp;</div>
+<div>RESPONSIBILITIES</div>
+<div>
+<ul>
+<li>Own and maintain the platform roadmap across its building blocks, translating a constant stream of ad hoc requests into a prioritized, communicated plan (“it’s on the roadmap for Q3"") instead of silence or surprise</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Act as the voice of the customer: engineering teams are your primary users; dig into what they actually need, not just the ticket they filed, and push the platform toward self-service, paved-road outcomes</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Partner closely with engineering leads and architects on each building block, the way a product manager partners with an architect: they own how it gets built, you own what ships, for whom, and when</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Run intake triage so the team isn’t doing your job for you, converting the firehose of feature and connector requests into a prioritized backlog with clear expectations on timing, and protecting the team from managing its own roadmap</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Build and maintain a product-catalog view of the platform’s building blocks: owners, interfaces, and dependencies, starting with the blocks other products depend on most</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Participate in platform design sessions, capturing requirements, interfaces, and ownership for each building block from v0 to end state</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Represent platform priorities in cross-team intake and steering processes (e.g., the systems steering committee) as they stand up</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Produce roadmap and status updates that let engineering leadership answer “when will X be ready” without a fire drill</li>
+</ul>
+</div>
+<div>&nbsp;</div>
+<div>QUALIFICATIONS</div>
+<div>
+<ul>
+<li>10+ years of product management experience, including ownership of a technical platform, internal tooling, or API/services portfolio, comfortable partnering with engineers and architects without needing to write code yourself</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Working fluency in Jira and Confluence; able to read a technical backlog and turn it into a roadmap a non-technical stakeholder can act on</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Track record of building a roadmap out of ambiguous, ad hoc demand, and holding the line on prioritization once it exists</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Customer-first mindset: demonstrated experience uncovering what users actually need versus what they ask for</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Clear, direct communicator who can represent engineering priorities to the business and vice versa</li>
+</ul>
+</div>
+<div>&nbsp;</div>
+<div>PREFERRED SKILLS AND EXPERIENCE</div>
+<div>&nbsp;</div>
+<div>
+<ul>
+<li>Experience product managing a developer platform, internal cloud/compute platform, or similar infrastructure-as-a-product environment</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Experience in a scaling engineering organization moving from ad hoc requests to a formal product/roadmap practice</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>Familiarity with the shift from DevOps tickets to platform engineering and self-service, paved-road models</li>
+</ul>
+</div>
+<p>&nbsp;</p>
+<p><strong>COMPENSATION</strong></p>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""2"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""1"" data-aria-level=""1""><strong><span data-contrast=""none"">Base Salary:&nbsp;</span></strong><span data-ccp-props=""{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}""> $155,000-$230,000</span></li>
+</ul>
+<ul>
+<li data-leveltext="""" data-font=""Symbol"" data-listid=""2"" data-list-defn-props=""{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}"" data-aria-posinset=""2"" data-aria-level=""1""><strong><span data-contrast=""none"">Equity + Benefits</span></strong><span data-contrast=""none""> including Health, Dental, Vision, HRA/HSA options, PTO and paid holidays, 401K, Parental Leave</span><span data-ccp-props=""{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"">&nbsp;</span></li>
+</ul>
+<p><span data-ccp-props=""{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}""><em><span class=""TextRun SCXW83253800 BCX0"" lang=""EN-US"" data-contrast=""none""><span class=""NormalTextRun SCXW83253800 BCX0"">Your actual level and base salary will be&nbsp;</span><span class=""NormalTextRun SCXW83253800 BCX0"">determined</span><span class=""NormalTextRun SCXW83253800 BCX0""> on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, location, and experience.</span></span></em><span class=""EOP SCXW83253800 BCX0"" data-ccp-props=""{&quot;335559739&quot;:0}"">&nbsp;</span></span></p>
+<p><strong>ADDITIONAL REQUIREMENTS</strong></p>
+<ul>
+<li><strong>Work Location</strong>—Successful candidates will be located near Denver or Colorado Springs. While we observe a hybrid work environment, some work must be done on site.</li>
+<li><strong>Work environment</strong>—the work environment; temperature, noise level, inside or outside, or other factors that will affect the person's working conditions while performing the job.</li>
+<li><strong>Physical demands</strong>—the physical demands of the job, including bending, sitting, lifting and driving.</li>
+</ul>
+<p><span class=""TextRun SCXW267002851 BCX0"" lang=""EN-US"" data-contrast=""auto""><span class=""NormalTextRun SCXW267002851 BCX0"">This position will be open until it is successfully filled. To </span><span class=""NormalTextRun SCXW267002851 BCX0"">submit</span><span class=""NormalTextRun SCXW267002851 BCX0""> your application, please follow the directions below.</span></span><span class=""TextRun MacChromeBold SCXW267002851 BCX0"" lang=""EN-US"" data-contrast=""none""> <span style=""color: rgb(224, 62, 45);""><strong><span class=""NormalTextRun SCXW267002851 BCX0"">[</span><span class=""NormalTextRun SCXW267002851 BCX0"">#LI-Onsite #LI-Remote #LI-Hybrid</span><span class=""NormalTextRun SCXW267002851 BCX0"">] must select have one of these hashtags on the JD and change font color to BLACK in greenhouse.</span></strong></span></span><span style=""color: rgb(224, 62, 45);""><strong><span class=""EOP SCXW267002851 BCX0"" data-ccp-props=""{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:240}"">&nbsp;</span></strong></span></p><div class=""content-conclusion""><p>To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR) you must be a U.S. citizen, lawful permanent resident of the U.S., protected individual as defined by 8 U.S.C. 1324b(a)(3), or eligible to obtain the required authorizations from the U.S. Department of State.</p>
+<p>True Anomaly is committed to equal employment opportunity on any basis protected by applicable state and federal laws. If you have a disability or additional need that requires accommodation, please do not hesitate to let us know.</p>
+<p>To protect candidates and our company from application fraud and impersonation, we use third-party tools to verify applicant identity and detect fraudulent applications. Learn more in our <a href=""https://www.trueanomaly.space/legal/privacy-policy"" target=""_blank"">Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/trueanomalyinc/jobs/5327597007,,155000,230000,USD,yearly,false,false,30,published,2026-12-15,
+Principal Security Software Engineer (Starshield),fulltime,SpaceX,,,onsite,"Hawthorne, CA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>PRINCIPAL SECURITY SOFTWARE ENGINEER (STARSHIELD)</strong></p>
+<p>Starshield leverages SpaceX’s Starlink technology and launch capability to support national security efforts. While Starlink is designed for consumer and commercial use, Starshield is designed for government use, with an initial focus on earth observation, communications, and hosted payloads. The Starshield team is building highly reliable in-space mesh networks, designing secure systems to guarantee access to space, designing next-gen communication and sensing software, and more.</p>
+<p>As a Principal Security Software Engineer you will influence the security of software across our product lines. We are looking for people with a track record of shipping reliable software and who have a broad understanding of the security design of today’s Internet, including the cryptographic primitives involved. You see the big picture, prioritize accordingly, and are comfortable with working at different levels of abstraction. Ideally, you have notable skills in one or more of the following:</p>
+<ul>
+<li>Software engineering</li>
+<li>Applied cryptography</li>
+<li>Network security</li>
+<li>Operating system security</li>
+<li>Secure/authenticated boot</li>
+<li>Incident response and adversary detection</li>
+<li>Vulnerability research</li>
+</ul>
+<p>Being flexible, communicating clearly, and establishing and maintaining productive working relationships with other engineering teams are paramount to success. If you are passionate about building quality products, love the challenges of outsmarting adversaries, and want to make an impact on an inter-planetary scale, then you will fit right in.</p>
+<p><strong>RESPONSIBILITIES:</strong></p>
+<ul>
+<li>Design and build security infrastructure for Starshield, including cryptographic services and other security-critical services</li>
+<li>Develop security features for Starshield systems, including our router, dish, gateways, and satellites</li>
+<li>Design security into factory processes and provide network services in support of this</li>
+<li>Maintain existing production systems and improve security posture via both direct implementation and recommendations to other teams</li>
+<li>Build prototypes and help identify, design, and test security improvements</li>
+</ul>
+<p><strong>BASIC QUALIFICATIONS:</strong></p>
+<ul>
+<li>Bachelor's degree in computer science or another STEM discipline and 8+ years of professional experience in security software development; OR 10+ years of professional experience in security software development in lieu of a degree</li>
+<li>Experience with one or more software development languages (i.e. Python, C++, Golang)</li>
+<li>Experience designing and implementing security solutions for operating systems, distributed systems, or other enterprise/large-scale infrastructure</li>
+</ul>
+<p><strong>PREFERRED SKILLS AND EXPERIENCE:</strong></p>
+<ul>
+<li>Experience contributing security improvements to complex systems</li>
+<li>Experience working with special purpose security hardware such as trusted platform modules (TPMs) and hardware security modules (HSMs)</li>
+<li>Fundamental understanding of network protocols; including the TCP/IP stack as well as UDP based protocols</li>
+<li>Experienced in navigating large, complex, interactive systems</li>
+<li>Flexibility, communicating clearly, and establishing and maintaining productive working relationships with other engineering teams</li>
+<li>Excellent communication skills, both written and verbal</li>
+<li>Ability to work both independently and in a team</li>
+<li>Demonstrated ability to deal with ambiguity and to learn new technologies quickly</li>
+<li>Advanced degree in a technical or engineering discipline</li>
+<li>Active Top Secret, Top Secret SCI, or DOE Level Q clearance</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong></p>
+<ul>
+<li>Must be willing to work extended hours and weekends as needed</li>
+<li>This position requires successfully obtaining and maintaining a Top Secret Security Clearance as a condition of employment. While the clearance may not be immediately necessary upon hire, we encourage you to initiate the application process promptly upon accepting this offer. Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role. Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs.</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $255,000.00 - $340,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.</p>
+<p>Those with an active clearance will receive a 10% differential, up to an additional $20,000 annually, once officially briefed into a classified program.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8986165002?gh_jid=8986165002,,255000,340000,USD,yearly,false,false,30,published,2026-12-15,
