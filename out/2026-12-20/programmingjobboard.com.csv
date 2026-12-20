@@ -1,0 +1,326 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Senior Backend Engineer, Real-time Data",fulltime,Clera,,,remote,remote,United States,"<h3>About the Role</h3><p style=""min-height:1.5em"">Join an early-stage fintech team building trading technology designed to make sophisticated trading more accessible. You will develop the real-time data infrastructure that supports users and connections to trading venues.</p><h3>What You'll Do</h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Build and maintain high-throughput, event-driven backend systems for streaming market data to concurrent users.</p></li><li><p style=""min-height:1.5em"">Develop reliable connections to trading venues and support real-time data flows.</p></li><li><p style=""min-height:1.5em"">Contribute to distributed systems and help shape the platform's technology as the company grows.</p></li></ul><h3>What We're Looking For</h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">At least 8 years of backend engineering experience, with strong software engineering fundamentals.</p></li><li><p style=""min-height:1.5em"">Proficiency in Java or Kotlin and experience with distributed systems.</p></li><li><p style=""min-height:1.5em"">Experience building real-time streaming backends and high-throughput, event-driven systems.</p></li><li><p style=""min-height:1.5em"">Python experience is helpful; TypeScript and React experience is relevant for full-stack work.</p></li><li><p style=""min-height:1.5em"">Background in market data, trading venues, financial markets, crypto, stocks, or fintech is a plus.</p></li><li><p style=""min-height:1.5em"">Experience in a venture-backed fintech startup environment is helpful.</p></li></ul><h3>Compensation &amp; Benefits</h3><p style=""min-height:1.5em"">Salary up to $120,000 annually, plus meaningful equity.</p><h3>Location</h3><p style=""min-height:1.5em"">Fully remote.</p>",https://jobs.ashbyhq.com/Clera/1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89,,120000,120000,USD,yearly,false,false,30,published,2026-12-19,
+Senior Production Software Engineer,fulltime,Anduril Industries,,,onsite,"Waltham, Massachusetts, United States",,"<div class=""content-intro""><p>Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.</p></div><h3 id=""ProductionSoftwareEngineerIC4-ABOUTTHETEAM"">ABOUT THE TEAM</h3>
+<p>The Anduril Imaging team develops state-of-the-art imaging systems across both hardware and software, deployed to tackle the most significant security challenges of America and its allies. The team is heavily involved in utilizing computer vision, perception, electro-optical, infrared, and sensor data to give our war fighters and allies an advantage.</p>
+<h3>ABOUT THE JOB</h3>
+<p>As a Production Software Engineer, you'll be responsible for developing product-agnostic software solutions for our production teams. You'll work cross-functionally with production and software teams to enhance automation and build efficiencies. <span style=""color: var(--ds-text, #333333);"">Your role will involve hands-on software development and collaboration with cross-functional teams to ensure optimal performance and integration of cutting-edge technologies.</span></p>
+<p><strong>WHAT YOU’LL DO<u><br></u></strong></p>
+<ul>
+<li data-uuid=""d3bf0aa9-e357-4645-a74a-8b782a6e5083"">Develop product-agnostic software solutions to optimize production efficiency and product quality</li>
+<li data-uuid=""110988ff-c2a7-464f-ab55-5145ec2b3502"">Design and implement hardware testing strategies and tools</li>
+<li data-uuid=""a83368f8-8ae5-47a8-9729-de5c48663326"">Collaborate&nbsp;across multiple teams, especially&nbsp;software and production, to enhance automation</li>
+<li data-uuid=""922ea184-9af7-48a2-91aa-986c80293ad2"">Create and maintain documentation for testing procedures and tools</li>
+<li data-uuid=""ac9b9b98-e83e-49d5-80f4-b3dff63f98cc"">Analyze data to identify trends and areas for improvement</li>
+<li data-uuid=""119fcbc8-c59e-4ed0-b1ad-b0f33d63b519"">Provide feedback to design teams for product enhancements</li>
+<li data-uuid=""52729669-8c9a-4726-9381-0799184ca82f"">Conduct root cause analysis to triage production, product, and process issues</li>
+<li data-uuid=""cafa89d1-349a-4ba2-b50b-343312a96832"">Contribute to system architecture designs of technical initiatives</li>
+</ul>
+<p><strong>REQUIRED QUALIFICATIONS<u><br></u></strong></p>
+<ul>
+<li data-uuid=""9ac7c1f0-1d45-4e9e-8b7f-fe1755cfbd29"">Bachelor’s degree in Computer Science, Software Engineering, Electrical Engineering, Computer Engineering, or related field</li>
+<li data-uuid=""92b0974b-73ce-4419-a6b1-498cea55e5f5"">8+ years of professional software development experience</li>
+<li data-uuid=""9f35e615-da7f-414e-87d6-f19c1b1a54a0"">Proficiency in Python&nbsp;</li>
+<li data-uuid=""34efc315-49e6-4e40-83ab-4e955242ba87"">Excellent problem-solving/critical thinking skills and attention to detail</li>
+<li data-uuid=""a5efb38d-197c-48da-a160-213a76d851b1"">Ability to work and communicate collaboratively in a cross-functional team environment</li>
+<li data-uuid=""b12a89a5-f92d-4f3a-af44-30c3d9b9a6e1"">Demonstrated accountability and ownership, team-player, self-motivated</li>
+<li data-uuid=""f2cb728f-7c06-4aa4-9e6d-03124f0f25b1"">Experience designing scalable system architecture</li>
+<li data-uuid=""74c8a4bc-5445-40ba-9183-4e2a731a6e7a"">Familiarity with Linux, Git, and networking</li>
+<li data-uuid=""bf23d2ca-2526-41af-bfc5-63fcdf984826"">Eligible to obtain and maintain an active U.S. Secret security clearance</li>
+</ul>
+<p><strong>PREFERRED QUALIFICATIONS<u><br></u></strong></p>
+<ul>
+<li data-uuid=""137cc2ec-df3c-4b2d-902b-6dafd5480d0a"">Master’s degree in a relevant engineering field</li>
+<li data-uuid=""ca0d3f77-e12c-49a6-9cc4-6887615e39ff"">Experience in hardware testing and automated test systems</li>
+<li data-uuid=""ab427c83-5b4f-4d2c-972d-f668fa7affbd"">Strong understanding of hardware-software integration</li>
+<li data-uuid=""f2c5f79c-0fb9-4841-b2c2-a0ba9b313e68"">Experience with data analysis and performance monitoring</li>
+<li data-uuid=""19e5f19b-bbed-43de-ad7d-45a18e0e4fc9"">Prior work in a high-volume manufacturing environment</li>
+<li data-uuid=""6d13f005-c809-4762-9f60-9b4800066d22"">Experience with: SQL/databases, C/C++, javascript, nix</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">US Salary Range</div><div class=""pay-range""><span>$191,000</span><span class=""divider"">&mdash;</span><span>$254,000 USD</span></div></div></div><div class=""content-conclusion""><p><span data-contrast=""auto"">The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including:</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">&nbsp;</span></p>
+<p>&nbsp;</p>
+<h3 class=""detailElios""><strong>Benefits</strong></h3>
+<p><span data-contrast=""auto"">At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you’re supported in health, recovery, and whatever comes next.&nbsp;</span><em><span data-contrast=""auto"">For more information, <a href=""https://www.anduril.com/careers"">Explore Our Benefits</a>.</span></em></p>
+<p>&nbsp;</p>
+<div class=""RichText column1"">
+<h3 class=""detailElios""><strong>Protecting Yourself from Recruitment Scams</strong></h3>
+<p class=""detailElios"">Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information.</p>
+</div>
+<div class=""RichText column2"">
+<p class=""detailElios"">To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind:</p>
+<ul>
+<li>
+<p class=""detailElios""><strong>No Financial Requests:&nbsp;</strong>Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates.</p>
+</li>
+<li><strong>Please always verify communications:</strong>
+<ul>
+<li>Direct from Anduril: If you receive an email from one of our recruiters, it will <em>only</em> come from an <code>@anduril.com</code> address.
+<ul>
+<li>Some candidates may be contacted by our virtual recruiter <a href=""mailto:andi@recruiting.anduril.com"">andi@recruiting.anduril.com</a>.&nbsp;</li>
+</ul>
+</li>
+<li>Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to <a href=""mailto:contact@anduril.com"">contact@anduril.com</a>.&nbsp;</li>
+</ul>
+</li>
+<li>
+<p class=""detailElios""><strong>Exercise Caution with Unsolicited Outreach:</strong>&nbsp;If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links.</p>
+</li>
+<li>
+<p class=""detailElios""><strong>What to Do If You Suspect Fraud:</strong>&nbsp;Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to&nbsp;<a href=""mailto:contact@anduril.com"">contact@anduril.com</a>. Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts.</p>
+</li>
+</ul>
+</div>
+<h3>&nbsp;</h3>
+<h3><strong>Data Privacy</strong></h3>
+<p><span data-contrast=""auto"">To view Anduril's candidate data privacy policy, please visit </span><span data-contrast=""none""><span data-ccp-charstyle=""Hyperlink""><a href=""https://anduril.com/applicant-privacy-notice/"">https://anduril.com/applicant-privacy-notice/</a></span></span><span data-contrast=""auto"">.</span><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">&nbsp;</span></p>
+<p>&nbsp;</p>
+<p><span data-ccp-props=""{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:240,&quot;335559739&quot;:240}"">By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security.</span></p></div>",https://boards.greenhouse.io/andurilindustries/jobs/5329876007?gh_jid=5329876007,,191000,254000,USD,yearly,false,false,30,published,2026-12-17,
+Senior Java Developer,fulltime,Leidos Inc,,,onsite,"Fort Meade, United States",,"<p><b>Leidos</b> has a new and exciting opportunity for a Senior Java Developer in our <b>Intel Sector</b>. Our talented team is at the forefront in Security Engineering, Computer Network Operations (CNO), Mission Software, Analytical Methods and Modeling, Signals Intelligence (SIGINT), and Cryptographic Key Management. At <b>Leidos</b>, we offer <b>competitive benefits</b>, including Paid Time Off, 11 paid Holidays, 401K with a 6% company match and immediate vesting, Flexible Schedules, Discounted Stock Purchase Plans, Technical Upskilling, Education and Training Support, Parental Paid Leave, and much more. <b>Join us and make a difference in National Security!</b></p><br /><p><b><u>Job Summary:</u></b></p><p>Our program provides our customer's Operations organization with the best possible solutions for their mission needs. We achieve this through rapid prototyping, new development, and advanced technology research. From leading-edge visualizations to analytic development, we're always pushing the boundaries to find new and better data sources and tradecraft to answer intelligence questions. With a focus on collaboration and a fast-paced environment, our prototype development program is the ideal place to grow your skills and make a real impact. Click<u>here</u>to learn more about how this program ""Delivers Mission Success!""</p><br /><p><b>Seeking a motivated Senior Java Developer to support the exciting Analytic Solutions mission. The developer will partner with analysts, mission stakeholders, and fellow developers to create and evolve analytic capabilities that help identify targets, behaviors, and emerging discovery opportunities. This role combines hands-on software development with rapid prototyping, analytic tradecraft, cloud integration, and close collaboration with mission users. The developer will evaluate existing analytics, develop new approaches, and integrate complementary techniques to deliver capabilities greater than any individual analytic alone.</b></p><br /><p><i><b>Qualified candidates are eligible for enhanced incentives including up to a $25K cash sign on bonus or a paid time off bonus.</b></i></p><br /><p><b><u>Job Responsibilities/Qualifications:</u></b></p><ul><li><b>Mission Focus</b>: Develop, enhance, and deploy software supporting target discovery and mission analytics. Work directly with analysts and customer stakeholders to understand analytic needs, capture tradecraft, and transform manual techniques into automated analytics and repeatable workflows. Build prototypes, evaluate existing analytic capabilities for applicability and performance, and integrate complementary techniques to improve discovery outcomes. Respond to evolving mission priorities and world events by rapidly adapting and delivering analytic solutions.</li><li><b>Technical Proficiency</b>: Design, develop, test, integrate, document, and deploy analytic software using sound software engineering practices. Develop reusable solutions, manage code configurations, perform comprehensive unit and integration testing, and participate in peer design and code reviews. Incorporate analytics into approved cloud architectures and work with enterprise hosting, storage, and development environments. Evaluate analytic code for compatibility, performance, strengths, and limitations prior to integration. Support the complete lifecycle of analytic capabilities from prototype through operational deployment, sustainment, and continued evolution. Develop supporting technical documentation and work with analysts to capture and communicate analytic tradecraft.</li><li><b>Qualifications</b>: Bachelor's degree in computer science, plus 8-years of relevant experience or equivalent. Demonstrated expertise developing production software in Java, with experience designing, testing, debugging, integrating, and maintaining complex software applications. Experience translating mission or user needs into technical solutions and collaborating with analysts, developers, and technical stakeholders.</li><li><b>Security Clearance</b>: Active TS/SCI with Polygraph required to be considered for this role.</li><li><b>Desirable Skills</b>: Knowledge of customer corporate tools and data repositories. Experience with Query Time Analytics, and JavaScript. Knowledge of DataXplorer and experience working with geolocation data.</li></ul><p><br /><br /></p><p><b>At Leidos, the opportunities are boundless. We challenge our staff with interesting assignments that allow them to thrive professionally and personally. For us, helping you grow your career is good business. We look forward to learning more about you - apply today!</b></p><p><b></b></p><p><b>Careers.leidos.com</b></p><p><b>CONMD</b></p><p>If you're looking for comfort, keep scrolling. At Leidos, we outthink, outbuild, and outpace the status quo - because the mission demands it. We're not hiring followers. We're recruiting the ones who disrupt, provoke, and refuse to fail. Step 10 is ancient history. We're already at step 30 - and moving faster than anyone else dares.</p><h2></h2><h2></h2><h2><u><b>Original Posting:</b></u></h2>December 18, 2026<p><p><p><p><p><p><p><p></p><p>For U.S. Positions: While subject to change based on business needs, Leidos reasonably anticipates that this job requisition will remain open for at least 3 days with an anticipated close date of no earlier than 3 days after the original posting date as listed above.</p></p></p></p></p></p></p></p><p></p><p></p><h2><b><u>Pay Range:</u></b></h2>Pay Range $111,150.00 - $200,925.00<p></p><p>The Leidos pay range for this job level is a general guideline onlyand not a guarantee of compensation or salary. Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well as internal equity, alignment with market data, applicable bargaining agreement (if any), or other law.</p>",https://www.whatjobs.com/pub_api__cpl__3410238534__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=33373,,111150,200925,USD,yearly,true,false,14,published,2026-12-20,
+Senior Software Engineer (Python) - Remote,fulltime,"Mitratech Holdings, Inc.",,,remote,Austin,United States,"<p>At Mitratech, we are a team of innovators focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diverse and inclusive work culture centered around great people practices, learning opportunities, and having fun! Our culture is the ideal blend of entrepreneurial spirit and enterprise investment, enabling the chance to move at a rapid pace with some of the most complex, leading-edge technologies available.</p>
+<p>For over 35 years, the experts at Mitratech have been focused on solving the complex needs. Today, we serve 20,000 client companies of all sizes globally, representing 30% of the Fortune 500 and over 500,000 users in over 160 countries.</p>
+<p>As we continue to grow, we're always looking for resourceful, enthusiastic, and fresh perspectives. Join our global team and see what makes Mitratech a truly exceptional place to work!</p>
+<p><strong>Job Overview:</strong></p>
+<p>You'll be joining our Mitratech Workforce Compliance Engineering team, building AI-first SaaS products. This role sits at the intersection of two disciplines. First, you'll build the AI features our customers use every day: LLM-powered workflows, retrieval over compliance content, and agents that take action inside our products. Second, you'll help lead how we build software, using agentic, pipeline-driven development in which AI coding agents plan, write, test, and review code under strong engineering oversight.</p>
+<p>We hold both to the same bar: high quality (low escaped defects), well tested (Cypress automation framework with focus on unit test coverage), secure (scanned and verified), scalable (AWS, but hardware isn't the answer), and measurably accurate when AI is involved. This is a great opportunity to join a growing company, be part of an excellent team, architect solutions to complex problems, and deliver valuable features where clean code, and trustworthy AI, matter.</p>
+<p><strong>Essential Duties & Responsibilities:</strong></p>
+<p><strong><em>Agentic, Pipeline-Driven Development</em></strong></p>
+<ul>
+<li><strong>System Design & Task Decomposition:</strong> Break down high-level product goals into well-defined, modular engineering tasks with clear specifications and acceptance criteria that can be executed by both engineers and AI coding agents.</li>
+<li><strong>Agentic Development Pipelines:</strong> Develop and optimize CI/CD pipelines that incorporate AI agents for code generation, automated testing, and intelligent code review, with guardrails, quality gates, and clear human approval points.</li>
+<li><strong>Specification & Context Engineering:</strong> Design and test structured instructions, prompts, specifications, and repository context (e.g., agent instruction files, reusable skills, MCP tools) that drive accurate, context-aligned output from AI agents, and measure and improve agent output over time.</li>
+<li><strong>Code Review & Validation:</strong> Conduct in-depth reviews of both human and AI-generated code, ensuring quality, security, scalability, and alignment with domain requirements.</li>
+<li><strong>Architectural Oversight:</strong> Ensure design plans created by both human engineers and AI tools adhere to architectural best practices with a focus on modularity, bounded contexts, etc.</li>
+<li><strong>Documentation and Domain Clarity:</strong> Contribute to the development of domain models, technical documentation, and internal knowledge bases that support AI agent performance and team activity.</li>
+</ul>
+<p><strong><em>Engineering Excellence & Teamwork</em></strong></p>
+<ul>
+<li><strong>Write secure code.</strong> Avoid introducing an OWASP vulnerability, including those in the OWASP Top 10 for LLM Applications. Know how APIs are secured, sessions are handled, and data is validated properly.</li>
+<li><strong>Serve in an on-call rotation</strong> (DevOps philosophy where you will participate in ops) and respond promptly to any production issues, including AI feature degradations, to remediate rapidly.</li>
+<li><strong>Be a teammate,</strong> help other teammates resolve complex problems or think through design/architecture challenges. Be available and responsive.</li>
+<li><strong>Mentor others</strong> and foster an excellent engineering culture based in trust, accountability, character, and honesty, including coaching teammates on using AI agents effectively and responsibly.</li>
+<li><strong>Seek feedback</strong> and deliver constructive criticism (e.g., code reviews) in a tactful and empathetic manner; build others up and mentor without ego.</li>
+</ul>
+<p><strong>Your Qualifications:</strong></p>
+<p><strong><em>Required</em></strong></p>
+<ul>
+<li>Possess a bachelor's degree, or equivalent experience. Emphasis in engineering, data science, computer science or information systems is preferred.</li>
+<li>Have a minimum of 5 years of software engineering experience developing SaaS applications, with strong hands-on experience in our stack: Python, React, AWS (Lambda, DynamoDB).</li>
+<li>Hands-on experience with LLM application patterns: prompt design, embeddings and vector search/RAG, tool/function calling, structured outputs, and agent orchestration.</li>
+<li>Demonstrated experience delivering software with AI coding agents such as Claude Code, Devin, or Codex as a core part of your workflow, including integrating agents into CI/CD pipelines with automated quality gates.</li>
+<li>Experience designing evaluation and testing strategies for non-deterministic systems, and the judgment to decide when AI is, and is not, the right solution.</li>
+<li>Strong fundamentals in system design, API security, automated testing, and multi-tenant SaaS architecture.</li>
+<li>Clear, precise written communication: specs and documentation that both people and AI agents can act on.</li>
+</ul>
+<p><strong><em>Preferred</em></strong></p>
+<ul>
+<li>Experience with managed model platforms and provider APIs (e.g., Amazon Bedrock, Anthropic, OpenAI) and agent frameworks or SDKs.</li>
+<li>Have shipped at least one AI/LLM-powered feature to production in a SaaS product and supported it after launch (monitoring, evaluation, and iteration based on real usage).</li>
+<li>Experience building MCP servers or other tool integrations for AI agents.</li>
+<li>Background in regulated domains (HR, legal, risk, or compliance) and with data privacy and security standards (e.g., SOC 2, GDPR, CCPA).</li>
+<li>Familiarity with AI risk and governance practices (e.g., NIST AI RMF, OWASP Top 10 for LLM Applications).</li>
+<li>Experience with spec-driven development.</li>
+</ul>
+<p><strong>Our Technology Stack:</strong></p>
+<ul>
+<li>Python, React</li>
+<li>AWS (Lambda, DynamoDB, SQS, S3, CloudFront, API Gateway)</li>
+<li>Containerized environments with CICD pipelines, RESTful APIs, etc.</li>
+<li>LLM, RAG, and MCP components powering in-product AI features</li>
+<li>AI coding agents integrated into the development lifecycle with automated quality gates</li>
+</ul>
+<p><strong>Benefits we offer:</strong></p>
+<ul>
+<li>Health, Dental & Vision Insurance *</li>
+<li>401 (k) + Employer Match *</li>
+<li>Open PTO + 11 Paid Holidays + 4 Annual Paid Global Wellness Days Off</li>
+<li>STD, LTD & Group Life Insurance</li>
+<li>Paid Parental Leave</li>
+<li>Pet Insurance</li>
+<li>FSA & HSA Options</li>
+<li>Employee Assistance Program</li>
+</ul>
+<p><strong>Perks we offer:</strong></p>
+<ul>
+<li>Remote Work</li>
+<li>Career Advancement & Professional Development Opportunities</li>
+<li>Employee Recognition</li>
+<li>LinkedIn Learning Platform</li>
+</ul>
+<p><em><strong>Mitratech is proud to be an EEOE, M/F/D/V, and we are committed to diversity both in practice and spirit at the corporate level.Mitratech participates in the Electronic Employment Verification Program. E-Verify is an Internet-based system that compares information from an employee's I-9 to data from the U.S. Department of Homeland Security and Social Security Administration Records. To learn more, visit:everify.com</strong></em></p>
+<p><em><strong> <strong><em>We are an equal-opportunity employer that values diversity at all levels. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, national origin, age, sexual orientation, gender identity, disability, or veteran status.</em></strong> </strong></em></p>",https://www.whatjobs.com/pub_api__cpl__3411572967__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23397,,,,,,true,false,14,published,2026-12-20,
+Full Stack Programmer IV,fulltime,Spectraforce Technologies,,,onsite,"Menlo Park, United States",,"<strong>Job Title: </strong>Full Stack Programmer IV<br />
+<strong>Duration: </strong>06 months<br />
+<strong>Location: </strong>Onsite in Fremont or Menlo Park, CA<br />
+<strong>Summary:</strong>
+
+<ul>
+	<li>The main function of a full stack developer is to code for both front and back-end programming. The typical full stack developer will be able to design user interactions, and develop servers and databases for website functionality.</li>
+</ul>
+<strong>Top 3 must-have HARD skills:</strong>
+
+<ul>
+	<li>ReactJS</li>
+	<li>PHP/Hack</li>
+	<li>Python</li>
+</ul>
+<strong>Good to have skills:      </strong>
+
+<ul>
+	<li>Verbal and written communication skills, problem solving skills, customer service and interpersonal skills.</li>
+	<li>Ability to work independently and manage one's time.</li>
+	<li>Ability to troubleshoot issues and make system changes as needed to resolve issue.</li>
+	<li>Knowledge of computer hardware and software.</li>
+	<li>Knowledge of end-to-end systems development life cycles.</li>
+	<li>Knowledge of computer development software as it relates to systems, such as SQL, VisualBasic, etc.</li>
+</ul>
+<strong>Job Responsibilities:</strong>
+
+<ul>
+	<li>Design, code, test, document, implement, and maintain application programs and interfaces.</li>
+	<li>Devise or modify procedures to solve complex problems considering computer equipment capacity and limitations, operating time, and form of desired results.</li>
+	<li>Modify, install, and prepare technical documentation for system software applications.</li>
+	<li>Monitor systems capacity and performance, plan and execute disaster recovery procedures, and provide technical support.</li>
+	<li>Identify, escalate and document production impact issues.</li>
+	<li>Evaluate user requests for new or modified computer programs to determine feasibility, cost, time required and compatibility with current systems and capabilities.</li>
+	<li>Create full stack applications from scratch utilizing ReactJs, PHP/Hack</li>
+	<li>Create Python Applications eg Data swarm pipelines, automation libraries etc</li>
+</ul>
+<strong>Skills:</strong>
+
+<ul>
+	<li>Expertise with Reactjs, PHP, Hack</li>
+	<li>Expertise with Python and Web Applications</li>
+</ul>
+<strong>Education/Experience:</strong>
+
+<ul>
+	<li>Masters degree in computer science preferred.</li>
+	<li>7 - 10 years of experience</li>
+</ul>
+<strong>Story Behind the Need - Business Group & Key Projects: </strong>
+
+<ul>
+	<li>These are some of the P0 projects where we'll be making use of them to help our customers (shared in comments as well) PSAT Operates across multiple functions and we have roadmap planned out for multiple full stack applications, python applications etc (examples listed below)</li>
+	<li>FDM Ownership: Create end to end full stack web pages in FDM for Ports, switches which support facilities, data center networks etc Impact - Time savings of more than 2k manual hours to search, query data</li>
+	<li>We plan to add Factop Management Modules to support crucial privacy and security related applications. Impact - Advanced Data Center security, Savings in s by reducing use of ports and optimizing unwanted switches plugged into ports which can free up more than 10k-50k existing configurations</li>
+	<li>BAM - We plan to add advanced alerting Systems for network and data center alarm notifications, provide auto remediation capability. Impact - Helps reduce oncall load for more than 5 teams thus saving atleast 40 Hours/week (*52 = 2080Hours). This also helps in advanced alerting systems to mitigate issues and catch them before a SEV</li>
+	<li>Workflow Reliability and Process automation across Facops, ENS etc. This tool helps the engineers to create their own tool to create workflows and support the existing ones. We support more than 200 Workflows and 250 Building blocks at the moment and save more than 20k hours each year using these workflows</li>
+</ul>
+<strong>Typical Day in the Role: </strong>
+
+<ul>
+	<li>Completion of tasks for full stack development</li>
+	<li>More than 80% time would require coding skills, 20% meetings and discussion</li>
+	<li>Code review of peers</li>
+	<li>Mentoring juniors</li>
+</ul>
+<strong>How will performance be measured:      </strong>
+
+<ul>
+	<li>Quarterly depending on GSD projects for projects</li>
+	<li>Deliverables and tasks completed</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3411567894__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=28525,,,,,,true,false,14,published,2026-12-20,
+Blossom Aerospace LLC Programmer,fulltime,Blossom Aerospace,,,onsite,"Blossom 75416, United States",,"<h3>Job Description</h3><p>Job Description<p><p> <strong>Position Summary:</strong> </p> <p> We are seeking a skilled <strong>CNC Aerospace Programmer</strong> to join our precision aerospace manufacturing team. This role is responsible for developing, verifying, and optimizing CNC programs to machine high-tolerance aerospace components on multi-axis milling centers. The ideal candidate will have hands-on experience with CAD/CAM software, a deep understanding of aerospace machining processes, and a commitment to quality and continuous improvement. </p> <hr/> <p> <strong>Key Responsibilities:</strong> </p> <ul> <li> <p> Create and optimize CNC programs for complex aerospace parts using CAM software (e.g., Mastercam, NX, CATIA, or similar) </p></li> <li> <p> Select appropriate tooling, cutting strategies, and fixtures for aluminum, titanium, and stainless-steel components </p></li> <li> <p> Interpret aerospace engineering drawings, GD&T, and 3D models </p></li> <li> <p> Collaborate with engineering, quality, and shop floor teams to ensure successful first-article production </p></li> <li> <p> Troubleshoot machining issues and provide real-time support to machine operators </p></li> <li> <p> Drive process improvements to reduce cycle time, improve tool life, and increase first-pass yield </p></li> <li> <p> Maintain program documentation and revision control per AS9100 standards </p></li> </ul> <hr/> <p> <strong>Qualifications:</strong> </p> <ul> <li> <p> 3+ years of experience programming CNC machines in an aerospace environment </p></li> <li> <p> Proficiency with CAM software (Mastercam, NX, CATIA, or equivalent) </p></li> <li> <p> Strong knowledge of GD&T, blueprint reading, and machining best practices </p></li> <li> <p> Experience with 3-, 4-, and 5-axis CNC mills </p></li> <li> <p> Familiarity with HAAS, Makino, Doosan, and other aerospace-grade CNC equipment is a plus </p></li> <li> <p> Working knowledge of AS9100 and aerospace quality standards </p></li> <li> <p> Ability to work in a fast-paced, team-oriented environment </p></li> </ul> <hr/> <p> <strong>Benefits:</strong> </p> <ul> <li> <p> Competitive pay based on experience </p></li> <li> <p> Health, dental, and vision insurance </p></li> <li> <p> 401(k) with employer match </p></li> <li> <p> Paid time off and holidays </p></li> <li> <p> Ongoing training and development opportunities </p></li> </ul></p></p>",https://www.whatjobs.com/pub_api__cpl__3410520343__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=23479,,,,,,true,false,14,published,2026-12-20,
+Early Careers: Software Developer Engineer,fulltime,Fortinet,,,onsite,"Sunnyvale, United States",,"<h1>Job Responsibilities</h1><ul><li>Develop and maintain software components for FortiSwitch products.</li><li>Participate in the development of networking-related features for FortiSwitch hardware and virtual machine (FSW-VM) platforms.</li><li>Troubleshoot, debug, and resolve software defects in shipping FortiSwitch products.</li><li>Hands-on bug fixing and issue resolution for current FortiSwitch products.</li><li>Design, implement, test, and deliver software features with high quality and on schedule.</li><li>Write clean, maintainable, and high-quality C/C++ code.</li><li>Support integration and validation of networking features in Linux environments.</li><li>Work with senior engineers to troubleshoot software, system, and networking issues.</li><li>Collaborate with software, QA, and hardware teams throughout the development lifecycle.</li><li>Communicate technical issues and project status effectively in both verbal and written formats.</li></ul><h1>Job Requirements</h1><ul><li>Bachelor's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.</li><li><strong>Must be authorized to work in the U.S. without sponsorship.</strong></li><li>0-3 years of experience in software engineering, including internships, co-op programs, academic research, or relevant project experience.</li><li>Strong programming skills in C/C++.</li><li>Experience developing software in Linux or Unix environments.</li><li>Understanding of software engineering fundamentals, including debugging, testing, and version control.</li><li>Basic understanding of networking concepts including TCP/IP, Ethernet Switching, VLANs, Routing, and Layer 2/Layer 3 networking.</li><li>Familiarity with socket programming.</li><li>Exposure to scripting languages such as Python or Shell scripting.</li><li>Strong problem-solving and analytical skills.</li><li>Excellent verbal and written communication skills.</li></ul><h1>Preferred Qualifications</h1><ul><li>Academic or internship experience with networking products or embedded systems.</li><li>Familiarity with virtualization technologies such as KVM or VMware.</li><li>Exposure to Linux kernel internals or device drivers.</li><li>Understanding of networking protocols such as STP/RSTP, LACP, LLDP, OSPF, or BGP.</li><li>Experience using Git and collaborative software development tools.</li><li>Experience with automated testing or CI/CD environments.</li><li><p>Knowledge of AI-assisted software development tools.</p><p> </p></li></ul><p>The US base salary range for this full-time position is $92,300 - $140,000. Fortinet offers employees a variety of benefits, including medical, dental, vision, life and disability insurance, 401(k), 11 paid holidays, vacation time, and sick time as well as a comprehensive leave program.</p><p>Wage ranges are based on various factors including the labor market, job type, and job level. Exact salary offers will be determined by factors such as the candidate's subject knowledge, skill level, qualifications, experience, and geographic location.</p><p>All roles are eligible to participate in the Fortinet equity program, Bonus eligibility is reviewed at time of hire and annually at the Company's discretion.</p><p><strong>Why Join Us:</strong><br>We encourage candidates from all backgrounds and identities to apply. We offer a supportive work environment and a competitive Total Rewards package to support you with your overall health and financial well-being. Embark on a challenging, enjoyable, and rewarding career journey with Fortinet. Join us in bringing solutions that make a meaningful and lasting impact to our 660,000+ customers around the globe</p>",https://www.whatjobs.com/pub_api__cpl__3411575429__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1732,,92300,140000,USD,yearly,true,false,14,published,2026-12-20,
+"Full Stack Software Developer, Python",fulltime,Spectraforce Technologies,,,onsite,"Sunnyvale, United States",,"<strong>Job Title: Full Stack Software Developer, Python<br />
+Location: Sunnyvale, CA (Hybrid - 1 day onsite every 2 week)<br />
+Duration: 12 Months</strong><br />
+<br />
+<strong>Key Qualifications</strong>
+
+<ul>
+	<li>3+ years of hands-on software development experience</li>
+	<li>Experience designing technical solutions for complex systems</li>
+	<li>Must have strong proficiency in Python and Object Oriented Programming skills</li>
+	<li>High level of expertise developing applications using in Django and Django Rest Framework</li>
+	<li>Skilled in designing and building web user interfaces in React, strong understanding of UX design principles</li>
+	<li>Experience with relational and NoSQL databases</li>
+	<li>Excellent communication and collaboration skills</li>
+	<li>Excellent problem solving and analytical thinking skills</li>
+</ul>
+<strong>Description</strong>
+
+<ul>
+	<li>You'll be working in a team of data engineers to design and develop solutions that enable world class algorithms that push the state of the art.</li>
+	<li>You will be working on solutions to data collection and management problems of volume, variety and velocity.</li>
+	<li>Your goal is to raise the quality and productivity of the team as a whole by building services and solutions that allow everyone to work faster.</li>
+</ul>
+<strong>Your job responsibilities will include: </strong>
+
+<ul>
+	<li>Develop and maintain software services required for efficient and scalable data collection processes</li>
+	<li>Design solutions and features that balance multiple data consumers' needs</li>
+	<li>Participate in design reviews with peers and stakeholders to ensure correct solution is picked</li>
+	<li>Review code with peers to provide and get feedback on implemented solution</li>
+	<li>Coordinate and work closely with team members and other engineering teams</li>
+</ul>
+<strong>Education/Experience</strong>
+
+<ul>
+	<li>B.S., or M.S., or 5+ years of industry experience in software development field</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3411574538__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=1732,,,,,,true,false,14,published,2026-12-20,
+Software Developer - Senior / AI Software Engineer,fulltime,Skill,,,onsite,"Ann Arbor, United States",,"<h2>Overview</h2>
+            
+
+
+<p>
+    <p>
+        <p>Placement Type:</p>
+        <p>Temporary</p>
+    </p>
+
+            <p>
+            <p>Salary:</p>
+            <p>$54-60 Hourly</p>
+            <p></p>
+        </p>
+    
+            <p>
+            <p>Start Date:</p>
+            <p>Jan 4, 2027</p>
+        </p>
+    
+    </p>
+
+            <p>Partnering with Aquent opens doors to working with some of the world's leading organizations, and this opportunity places you at the center of technological innovation. In this dynamic role, you will have a direct and lasting impact on how users interact with cutting-edge digital platforms, designing and deploying sophisticated AI-powered applications that revolutionize user experiences and optimize operational efficiency for a premier enterprise organization.</p>
+
+<p>The Opportunity and Your Impact</p>
+
+<p>As a key member of the engineering team, you will bridge the gap between advanced AI research and production-ready software. Collaborating closely with cross-functional teams of software engineers, product managers, and architects, you will design, build, and scale next-generation Generative AI solutions. This is your chance to work at the forefront of technological innovation, building intelligent agents, multi-agent workflows, and advanced retrieval-augmented generation (RAG) systems that solve complex, real-world challenges on a massive scale.</p>
+
+<p>What You Will Do</p>
+
+<ul>
+	<li>Design, develop, test, and deploy robust, AI-enabled applications and services.</li>
+	<li>Build and integrate Generative AI solutions utilizing state-of-the-art large language models (LLMs).</li>
+	<li>Develop intelligent AI agents, workflows, prompts, tools, and orchestration frameworks.</li>
+	<li>Implement advanced retrieval-augmented generation (RAG), semantic search, and knowledge retrieval systems.</li>
+	<li>Build scalable APIs, microservices, and backend services optimized for AI workloads.</li>
+	<li>Evaluate, benchmark, and optimize AI model performance, focusing on quality, cost, and latency.</li>
+	<li>Establish automated testing, monitoring, and observability pipelines for AI applications.</li>
+	<li>Collaborate with product owners and stakeholders to translate complex requirements into elegant technical solutions.</li>
+	<li>Embed responsible AI practices, security, privacy, and governance controls into all developed solutions.</li>
+	<li>Contribute to architectural decisions, coding standards, and engineering best practices.</li>
+</ul>
+
+<p>What You Bring</p>
+
+<ul>
+	<li>Bachelor's degree in Computer Science, Software Engineering, Data Science, or a related technical field.</li>
+	<li>3 to 6 years of professional software development experience.</li>
+	<li>2+ years of hands-on experience building AI/ML or Generative AI applications.</li>
+	<li>Strong programming proficiency in at least one of the following: Python, Java, C#, or TypeScript/JavaScript.</li>
+	<li>Proven experience developing REST APIs and distributed backend services.</li>
+	<li>Experience working with major cloud platforms such as Azure, AWS, or GCP.</li>
+	<li>Solid understanding of core software engineering fundamentals, including design patterns, testing, CI/CD, security, and observability.</li>
+</ul>
+
+<p>What Will Set You Apart</p>
+
+<ul>
+	<li>Experience working with leading LLM platforms like OpenAI, Anthropic Claude, Azure OpenAI, or Gemini.</li>
+	<li>Hands-on experience building AI agents, MCP-based integrations, tool-calling frameworks, and multi-agent workflows.</li>
+	<li>Familiarity with RAG architectures and vector databases.</li>
+	<li>Knowledge of prompt engineering and model evaluation frameworks.</li>
+	<li>Experience with containerization and orchestration technologies like Docker, Kubernetes, or Cloud Run.</li>
+	<li>Experience thriving in an Agile development environment.</li>
+</ul>",https://www.whatjobs.com/pub_api__cpl__3411565599__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=11729,,,,,,true,false,14,published,2026-12-20,
+Junior Software Developer,fulltime,Leidos Inc,,,onsite,Washington,,"<h1>Job Description</h1><br /><p>This position is to develop, test, maintain, implement, and support CAPS systems under the direction of Leidos management and IRS Subject Matter Experts, following IRS processes, using IRS specified COTS products.</p><p></p><p>We are seeking a motivated and technically strong Junior Software Developer with experience in full-stack application development and artificial intelligence. The successful candidate will contribute to enterprise application development, modernization, and the research and implementation of innovative solutions.</p><br /><h1>Primary Responsibilities</h1><p>* Design, develop, test, deploy, and maintain enterprise Java applications.</p><p>* Develop responsive, intuitive, and accessible user interfaces, backend services, and database solutions.</p><p>* Support document management, digital publishing, and workflow automation capabilities.</p><p>* Collaborate with architects and engineering teams to deliver secure, scalable, and maintainable solutions.</p><p>* Strong analytical, critical thinking, and problem-solving skills.</p><p>* Ability to independently research, learn, prototype, and implement AI solutions.</p><p>* Effective communication, collaboration, and technical documentation skills.</p><p>* Must be able to work at a customer site.</p><br /><h1>Required Qualifications and Technical Skills</h1><p>* <b>Education: </b>Bachelor's degree in computer science, software engineering, or prior relevant experience.</p><p>* <b>Experience: </b>Minimum of one year of software development and AI experience of professional employment or internships.</p><p>* <b>Programming: </b>Proficiency in Java, Python, JavaScript, HTML, and CSS, with application development experience.</p><p>* <b>Frontend: </b>Experience with PrimeFaces/Jakarta Faces (JSF), PrimeReact, and React, including strong UX/UI design principles.</p><p>* <b>Middle Tier: </b>Experience with Spring Boot, Node.js, RESTful APIs, JPA/Hibernate, and application integration.</p><p>* <b>Application Servers: </b>Experience developing, configuring, and deploying applications on enterprise application servers such as JBoss EAP.</p><p>* <b>Operating System:</b> Linux, RedHat 8 or higher.</p><p>* <b>Database: </b>Experience with Oracle, PostgreSQL, and MySQL, as well as NoSQL databases, preferably MongoDB. Proficiency in SQL, data modeling, and database integration.</p><p>* <b>Software Engineering: </b>Knowledge of Git, automated testing, CI/CD, application security, and software design principles.</p><p>* <b>Clearance: </b>Must have an active Minimum Background Investigation (MBI) Public Trust.</p><br /><h1>Preferred Artificial Intelligence and Machine Learning</h1><p>* Demonstrate ability to independently research emerging AI technologies, develop proofs of concept, evaluate alternative solutions, and implement practical AI-enabled applications.</p><p>* Demonstrate experience in AI-enabled application development:</p><p>*     <b>Python Development and AI Integration: </b>Developing Python applications and integrating AI/ML models and using relevant libraries, frameworks, and SDKs.</p><p>* <b>AI-Assisted Software Engineering: </b>Practical application development using Claude Code, OpenAI Codex, or similar tools.</p><p>If you're looking for comfort, keep scrolling. At Leidos, we outthink, outbuild, and outpace the status quo - because the mission demands it. We're not hiring followers. We're recruiting the ones who disrupt, provoke, and refuse to fail. Step 10 is ancient history. We're already at step 30 - and moving faster than anyone else dares.</p><h2></h2><h2></h2><h2><u><b>Original Posting:</b></u></h2>December 18, 2026<p><p><p><p><p><p><p><p></p><p>For U.S. Positions: While subject to change based on business needs, Leidos reasonably anticipates that this job requisition will remain open for at least 3 days with an anticipated close date of no earlier than 3 days after the original posting date as listed above.</p></p></p></p></p></p></p></p><p></p><p></p><h2><b><u>Pay Range:</u></b></h2>Pay Range $59,600.00 - $108,100.00<p></p><p>The Leidos pay range for this job level is a general guideline onlyand not a guarantee of compensation or salary. Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well as internal equity, alignment with market data, applicable bargaining agreement (if any), or other law.</p>",https://www.whatjobs.com/pub_api__cpl__3410239755__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=3336,,59600,108100,USD,yearly,true,false,14,published,2026-12-20,
