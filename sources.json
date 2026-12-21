@@ -477,13 +477,6 @@
  },
  {
   "ats": "gh",
-  "token": "theoriamedical",
-  "name": "theoriamedical",
-  "url": "",
-  "niche": "medical"
- },
- {
-  "ats": "gh",
   "token": "theperiscopegroup",
   "name": "theperiscopegroup",
   "url": "",
@@ -899,13 +892,6 @@
   "ats": "wk",
   "token": "advisacare-2",
   "name": "AdvisaCare",
-  "url": "",
-  "niche": "medical"
- },
- {
-  "ats": "wk",
-  "token": "all-about-therapy",
-  "name": "All About Therapy",
   "url": "",
   "niche": "medical"
  },
@@ -1940,13 +1926,6 @@
  },
  {
   "ats": "ab",
-  "token": "cursor",
-  "name": "cursor",
-  "url": "",
-  "niche": "nyc"
- },
- {
-  "ats": "ab",
   "token": "eliseai",
   "name": "EliseAI",
   "url": "",
@@ -2780,13 +2759,6 @@
  },
  {
   "ats": "gh",
-  "token": "xai",
-  "name": "xAI",
-  "url": "",
-  "niche": "sf"
- },
- {
-  "ats": "gh",
   "token": "zscaler",
   "name": "Zscaler",
   "url": "",
@@ -3027,13 +2999,6 @@
   "ats": "gh",
   "token": "coinbase",
   "name": "Coinbase",
-  "url": "",
-  "niche": "remote"
- },
- {
-  "ats": "gh",
-  "token": "cribl",
-  "name": "Cribl",
   "url": "",
   "niche": "remote"
  },
@@ -3944,13 +3909,6 @@
   "ats": "lv",
   "token": "palantir",
   "name": "Palantir",
-  "url": "",
-  "niche": ""
- },
- {
-  "ats": "lv",
-  "token": "spotify",
-  "name": "Spotify",
   "url": "",
   "niche": ""
  },
