@@ -1,0 +1,46 @@
+{
+ "seattletechjobs.com": {
+  "paid": 9,
+  "free": 10
+ },
+ "newyorktechjobs.com": {
+  "paid": 0,
+  "free": 15
+ },
+ "latechjobs.com": {
+  "paid": 11,
+  "free": 1
+ },
+ "houstonjobboard.com": {
+  "paid": 15,
+  "free": 16
+ },
+ "sanfranciscojobboard.com": {
+  "paid": 15,
+  "free": 25
+ },
+ "medicaljobboard.com": {
+  "paid": 15,
+  "free": 25
+ },
+ "remote.biz": {
+  "paid": 6,
+  "free": 34
+ },
+ "softwareengineeringjobs.com": {
+  "paid": 3,
+  "free": 32
+ },
+ "programmingjobboard.com": {
+  "paid": 15,
+  "free": 6
+ },
+ "businessjobboard.com": {
+  "paid": 15,
+  "free": 25
+ },
+ "find.work": {
+  "paid": 15,
+  "free": 25
+ }
+}
