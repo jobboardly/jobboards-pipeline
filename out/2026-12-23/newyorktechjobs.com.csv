@@ -1,0 +1,582 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Member of Technical Staff, Infrastructure Security",fulltime,Profound,,,onsite,"New York, New York, United States",,"<p style=""min-height:1.5em"">Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agents that carry the load with them.  </p><p style=""min-height:1.5em"">Built on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back. Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts agents to work: automating reporting, drafting content, auditing pages for readability, running competitive research. It measures what works and gets better every day.</p><p style=""min-height:1.5em"">As enterprises put AI into critical workflows, they need to trust the platforms they rely on. </p><p style=""min-height:1.5em"">We're hiring a Infrastructure Security Engineer to join our Security Engineering team. You'll own technical security controls across our platform, and cloud infrastructure. This role fits someone who treats security as a business accelerator and prefers building and improving systems over auditing them.</p><p style=""min-height:1.5em""></p><h3><strong>What you’ll do</strong></h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Own end-to-end security outcomes for critical infrastructure areas, including strategy, roadmap, and delivery, and lead initiatives from threat modeling and architecture through rollout and long-term production reliability</p></li><li><p style=""min-height:1.5em"">Design and build security controls across layers of the stack (OS, containers, Kubernetes, networks, and CI/CD) that defend against sophisticated adversaries and insider threats</p></li><li><p style=""min-height:1.5em"">Secure Kubernetes and multi-cloud infrastructure through RBAC, network policies, admission controls, network isolation, and runtime threat detection</p></li><li><p style=""min-height:1.5em"">Build and manage automated services for cloud security posture management, workload and machine identity, and access controls across our cloud environments</p></li><li><p style=""min-height:1.5em"">Write production-quality code and use infrastructure-as-code (Terraform) to version, test, and deploy security controls as code, favoring automated guardrails over manual approval gates</p></li><li><p style=""min-height:1.5em"">Build and operate foundational security services such as authentication, secure proxies, access brokers, and key and secrets management that stay reliable at scale</p></li><li><p style=""min-height:1.5em"">Build real-time security monitoring, logging, and alerting to detect anomalies and track security posture, and use frontier models and agents to speed up detection and triage</p></li><li><p style=""min-height:1.5em"">Work with Infrastructure to improve detection and monitoring using log aggregation and SIEM tooling</p></li></ul><h3><strong>Who you are</strong></h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">A clear communicator who can explain security risk in business terms to engineers, leadership, and customer-facing teams</p></li><li><p style=""min-height:1.5em"">A systems thinker who reasons about root causes, blast radius, and scalable control design</p></li><li><p style=""min-height:1.5em"">Self-directed, with sound judgment, and effective as part of a team that shares ownership of the program</p></li><li><p style=""min-height:1.5em"">Motivated to strengthen the security program of a category-defining AI company</p></li></ul><p style=""min-height:1.5em""><strong>Must have</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">5+ years in security engineering, including time in high-growth SaaS or infrastructure-heavy environments</p></li><li><p style=""min-height:1.5em"">Strong knowledge of AWS security services and cloud security architecture (IAM, VPC, CloudTrail, GuardDuty, Security Hub)</p></li><li><p style=""min-height:1.5em"">Solid understanding of identity and authentication protocols (OAuth, SAML, OIDC)</p></li></ul><h3><strong>Nice to have</strong></h3><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Experience running vulnerability management and security scanning (SAST, DAST, SCA, container scanning) in CI/CD workflows</p></li><li><p style=""min-height:1.5em"">Infrastructure-as-code security experience (Terraform, CloudFormation, Ansible)</p></li><li><p style=""min-height:1.5em"">Hands-on experience securing Kubernetes and service meshes, including admission controls (such as Gatekeeper) and modern authentication standards (OIDC, mTLS, SPIFFE/SPIRE)</p></li><li><p style=""min-height:1.5em"">Direct ownership of cloud security posture management and workload identity platforms</p></li><li><p style=""min-height:1.5em"">Experience using frontier models and agents to solve security problems</p></li><li><p style=""min-height:1.5em"">Familiarity with data infrastructure security for systems like ClickHouse or PostgreSQL</p></li><li><p style=""min-height:1.5em"">Programming proficiency in Python and Rust, or willingness to learn Rust quickly</p></li></ul><h3><strong>Location</strong></h3><p style=""min-height:1.5em"">This is an on-site role based in our New York office, designed for builders who thrive on speed, iteration, and meaningful impact.</p><p style=""min-height:1.5em"">For this role, the expected base salary range is $200,000 to $250,00 (NYC).Total compensation includes base salary, equity, and a full range of benefits and perks. Final compensation depends on skills, experience, qualifications, and location, and is set during the interview process. Our recruiting team will share the full package as you move through hiring.</p><p style=""min-height:1.5em"">Note: All official communication from Profound will come from a <strong>@tryprofound.com</strong> email address. If you're contacted by anyone using a different domain, please disregard and report it as spam.</p>",https://jobs.ashbyhq.com/Profound/a298fe05-64c8-426e-8094-89ce32f0e9e7,,,,,,false,false,30,published,2026-12-23,
+"Principal Software Engineer, Benefits",fulltime,"Gusto, Inc.",,,hybrid,"Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><p><strong>About the Role:</strong></p>
+<p>As the Principal Engineer for the Benefits team, you will play a pivotal role in shaping the future of Gusto’s flagship Health Insurance product - one of the core pillars of our platform. You will design, build, and scale the capabilities that power essential experiences for our customers. Working collaboratively with product managers, designers, and other engineers, you will deliver impactful features that meet customer needs and elevate user experiences.</p>
+<p>As a Gusto Engineer at this level, you’ll guide projects end-to-end—shaping initial feature specifications, driving architectural decisions to bring systems closer to their desired end states, execute on complex initiatives and help us effectively leverage AI. Beyond technical contributions, you’ll help define and contribute to the broader strategy of how Gusto continues to build and scale our Benefits product.</p>
+<p>If you’re excited about solving complex, high-impact problems and want to contribute to a product that touches the lives of millions, we’d love to have you on board!</p>
+<p><strong>About the Team:</strong></p>
+<p>Benefits serves as a core pillar of Gusto's platform, helping thousands of small businesses&nbsp; provide health &amp; ancillary insurance and flexible benefit administration to their teams. Our offerings empower employers to attract and retain top talent while making complex benefits accessible and manageable for everyone.</p>
+<p>The Benefits team builds and scales the core infrastructure, carrier integrations, open enrollment workflows, and compliance engines that support health and ancillary benefits nationwide. As a key member of this team, you’ll have the opportunity to shape the architectural vision and make a profound impact on both our product ecosystem and the hundreds of thousands of employees who rely on it daily.</p>
+<p><strong>Here’s what you’ll do day-to-day:</strong></p>
+<ul>
+<li>Architect, build, and maintain scalable, secure, and resilient backend systems to support Gusto’s Insurance and BenAdmin products.</li>
+<li>Identify opportunities that help us leverage AI to improve outcomes for our customer and the delivery of our product.</li>
+<li>Function as a Technical Lead across multiple teams in Benefits, helping keep engineers unblocked and driving execution toward our long-term architectural goals.</li>
+<li>Help scale one of the largest Ruby/Rails and TypeScript/React applications in the world</li>
+<li>Collaborate on complex and ambiguous problems with partnerships from Engineering, Product Management, Design, Data Science, Compliance, Operations, and other cross-functional teams</li>
+<li>Mentor and grow fellow engineers working to create holistic and scalable solutions</li>
+<li>Drive the product development process from concept to launch, delivering delightful products that make benefits enrollment, administration, and compliance simple and seamless.</li>
+<li>Engage in a highly supportive environment working with others to drive productivity and innovation</li>
+</ul>
+<p><strong>Here’s what we're looking for:</strong></p>
+<ul>
+<li>12+ years of professional software development experience</li>
+<li>Ruby/Rails experience, especially in large scale applications</li>
+<li>Experience as a tech lead or hands on architect, overseeing and successfully delivering projects that span multiple teams.</li>
+<li>Experience using AI tools to build, test, and iterate on products quickly.</li>
+<li>Understanding of how to evaluate AI-driven outputs using clear success criteria.</li>
+<li>A commitment to staying current on emerging backend technologies and AI frameworks and patterns, regularly experimenting with new approaches.</li>
+<li>Willingness to contribute to shared tools or templates that enhance the speed and safety of AI experimentation.</li>
+<li>Enthusiasm for a collaborative, test-driven development environment.</li>
+<li>Proven experience building and maintaining resilient backend systems that support complex, high-consequence domains such as health insurance, retirement, or financial platforms, including optimizing existing systems for performance and reliability.</li>
+<li>Ability to produce maintainable, structured, and well-documented code.</li>
+<li>Expertise in developing and maintaining GraphQL endpoints and backend services, ensuring seamless integration with frontend systems and third-party services.</li>
+<li>Demonstrated ability in scaling engineering organizations, with a strong focus on individual and team development and mentorship.</li>
+<li>Experience in highly cross-functional environments working on highly complex products.</li>
+<li>Ability to clearly communicate technical complexity and facilitate informed trade-offs among stakeholders.</li>
+</ul>
+<p>Our cash compensation amount for this role is targeted at $263,000-$306,000 in Denver, $286,000-$333,000 for Los Angeles and most remote locations, $309,000-$360,000 for San Francisco, New York, and Seattle. Final offer amounts are determined by multiple factors including candidate experience, level, and expertise and may vary from the amounts listed above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8485433,,263000,333000,USD,yearly,false,false,30,published,2026-12-22,
+"Applied AI Architect, Financial Institutions (FSI)",fulltime,Anthropic,,,onsite,"Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",,"<div class=""content-intro""><h2><strong>About Anthropic</strong></h2>
+<p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 data-line-spacing=""1101010111111111111111111111111""><strong>About the role</strong></h2>
+<p data-line-spacing=""1101010111111111111111111111111"">As an Applied AI Architect, you’ll be a trusted technical advisor to some of the largest financial services organizations as they work out where Claude can help and how to put it to use safely. You’ll spend your time with their executives, their technical teams, and the people who will use Claude every day. You’ll learn what they’re trying to change, and design solutions that fit their systems, their data, and the regulations they work under.</p>
+<p><br>This is a pre-sales role. You’ll work closely with our GTM (sales), customer success, product, and engineering teams, and guide customers from the first technical conversation through successful deployment.</p>
+<p><br>We’re looking for people who are deeply curious, get energy from being in front of customers, and lead with integrity. This team is for you if you love doing discovery, know what you know (and what you don’t), and care about what safe and beneficial AI will do for financial services and the people who rely on them.</p>
+<h2><br>Key responsibilities</h2>
+<ul>
+<li>Partner with account executives to understand what a customer needs, and turn it into a technical solution that serves their business goals</li>
+<li>Be the primary technical advisor to your customers throughout their Claude adoption, from discovery and evaluation through deployment, and bring in the right people across Anthropic along the way</li>
+<li>Present to very different audiences, from technical deep dives with engineering teams to conversations about business value with executives</li>
+<li>Run hands-on workshops and demos built around the customer’s own work</li>
+<li>Guide architecture decisions, and help customers integrate Claude into their existing systems</li>
+<li>Help customers work through security, privacy, and compliance questions, such as model risk management, data protection, and auditability, together with our security architects</li>
+<li>Help customers build evaluations that measure how well Claude performs for their use cases</li>
+<li>Spot patterns across customers and share them with our Product and Engineering teams</li>
+<li>Keep up with the latest in LLM capabilities and how people are building with them</li>
+<li>Travel to customer sites for workshops, technical deep dives, and relationship building</li>
+</ul>
+<h2>Minimum qualifications</h2>
+<ul>
+<li>Experience in a technical customer-facing role, such as Solutions Architect, Sales Engineer, or Technical Account Manager</li>
+<li>Experience with enterprise customers and complex buying cycles with many stakeholders</li>
+<li>Experience leading technical discovery, demos, or workshops with customers</li>
+<li>Experience designing solutions that integrate with enterprise systems</li>
+<li>Working knowledge of how AI agents are built and evaluated</li>
+</ul>
+<h2>Preferred qualifications</h2>
+<ul>
+<li>Experience with financial services customers, such as banks, insurers, asset and wealth managers, or payments companies</li>
+<li>5+ years in technical customer-facing roles</li>
+<li>Hands-on experience building agents or other LLM applications</li>
+<li>Comfort with Python</li>
+<li>Experience helping customers navigate and adopt solutions that meet financial services requirements, such as model risk management, data protection, and audit</li>
+<li>A track record of learning and adopting new technology quickly</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>The annual compensation range for this role is listed below.&nbsp;</p>
+<p>For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.</p></div><div class=""title"">Annual Salary:</div><div class=""pay-range""><span>$240,000</span><span class=""divider"">&mdash;</span><span>$315,000 USD</span></div></div></div><div class=""content-conclusion""><h2><strong>Logistics</strong></h2>
+<p><strong>Minimum education: </strong>Bachelor’s degree or an equivalent combination of education, training, and/or experience</p>
+<p><strong>Required field of study:&nbsp;</strong>A field relevant to the role as demonstrated through coursework, training, or professional experience</p>
+<p><strong>Minimum years of experience: </strong>Years of experience required will correlate with the internal job level requirements for the position</p>
+<p><strong>Location-based hybrid policy:</strong> Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.</p>
+<p><strong data-stringify-type=""bold"">Visa sponsorship:</strong>&nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.</p>
+<p><strong>For roles performing work in California: </strong>We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.</p>
+<p><strong>We encourage you to apply even if you do not believe you meet every single qualification.</strong> Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.<br><br><strong data-stringify-type=""bold"">Your safety matters to us.</strong> To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp;<u data-stringify-type=""underline""><a class=""c-link c-link--underline"" href=""http://anthropic.com/careers"" target=""_blank"" data-stringify-link=""http://anthropic.com/careers"" data-sk=""tooltip_parent"" data-remove-tab-index=""true"">anthropic.com/careers</a></u>&nbsp;directly for confirmed position openings.</p>
+<h2><strong>How we're different</strong></h2>
+<p>We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.</p>
+<p>The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.</p>
+<h2><strong>Come work with us!</strong></h2>
+<p>Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. <strong data-stringify-type=""bold"">Guidance on Candidates' AI Usage:</strong>&nbsp;Learn about&nbsp;<a class=""c-link"" href=""https://www.anthropic.com/candidate-ai-guidance"" target=""_blank"" data-stringify-link=""https://www.anthropic.com/candidate-ai-guidance"" data-sk=""tooltip_parent"">our policy</a> for using AI in our application process.</p></div>",https://job-boards.greenhouse.io/anthropic/jobs/5472099008,,240000,315000,USD,yearly,false,false,30,published,2026-12-22,
+AI Quality and Evals Analyst,fulltime,"Gusto, Inc.",,,hybrid,"Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",,"<div class=""content-intro""><p style=""line-height: 1.2;"">&nbsp;</p>
+<hr>
+<p><strong>About Gusto</strong></p>
+<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>
+<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=""https://gusto.com/about/careers/total-rewards"" target=""_blank""> <u>Total Rewards philosophy</u></a>.</p>
+<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></div><p><strong>About the Role:</strong></p>
+<div>In this role, you’ll be that human standard. You’ll read real conversations closely to find exactly what went wrong and why, whether an agent gave a wrong answer or took a wrong action. You’ll help build the human-verified answer key that automated checks are tested against, and you’ll surface failure patterns with clear evidence. You’ll work alongside product, engineering, and customer-facing teams, giving them well-supported findings so they can decide what to build and fix. We hire for judgment and comfort with ambiguity, and we teach the technical skills.</div>
+<p><strong>About the Team:</strong></p>
+<p>Gusto’s AI agents answer questions and take actions on behalf of our customers and our own teams, on matters of pay, tax, and benefits, where a mistake costs a small business real money and trust. The Human Evaluation team is the human standard those agents are held to. We make it knowable whether our agents are getting it right, and we turn expert human judgment into the measurement and training data that product and engineering use to improve them. As Gusto automates more of its service, this work grows rather than disappears. Every new agent and every automated check needs a human standard to answer to.</p>
+<p><strong>Here’s what you’ll do day-to-day:</strong></p>
+<p><strong>Shape the agent from the start</strong></p>
+<ul>
+<li>Bring Gusto's service principles into the agent spec from day one: accuracy, honesty about limits, warm handoffs, and respect for the customer's time. Combine them with what the agent team cares most about, and write the result into expected behavior, voice and tone, persona differences, escalation rules, and guardrails</li>
+<li>Turn how experts actually do the work (sales playbooks, care decision trees, compliance rules) into spec language, and build checks for it in stages as the agent gains capability</li>
+<li>Define the ideal experience for your agent's key intents, whether that's resolving a payroll problem or running a strong discovery conversation, and use it to show the gap between today's behavior and great, including gaps the team hasn't named yet</li>
+</ul>
+<p><strong>Find what's going wrong and why</strong></p>
+<ul>
+<li>Go deep on real conversations and traces, and on the anomalies Human Evaluation Analysts flag</li>
+<li>Connect what you see to how the agent is built: say whether a failure comes from the prompt, a tool, a knowledge source, or a missing capability, and work it through with Eng</li>
+<li>As agents take actions on a customer's behalf, define what a correct, permitted action looks like and how to grade it</li>
+</ul>
+<p><strong>Own the point of view</strong></p>
+<ul>
+<li>Form your own view of what a great experience looks like for this agent and bring it to the team. Their priorities shape where you focus; they don't replace your standard</li>
+<li>Rank failure modes by customer impact, compliance risk, and frequency, recommend what to fix first, and put your name on the readout</li>
+<li>Give PMs evidence they can trace back to the conversation, and tell Eng how we'll know a fix worked</li>
+<li>Set what your agent's evaluation can and can't claim: decide coverage and sampling, and move the team from discovery findings to scored trend lines before quality decisions depend on them</li>
+</ul>
+<p><strong>Build the evals data pipeline</strong></p>
+<ul>
+<li>Make human review compound. Treat human review, annotated datasets, judge calibration, and training signal as one instrumented loop, so expert judgment improves the system instead of disappearing into a report</li>
+<li>Partner with the AI Service Quality lead and other Embedded Evaluators on gold sets, labeled datasets, agreement thresholds, and a regular calibration cadence</li>
+<li>Pilot better ways to see what's happening in the logs, such as topic and pattern detection, clustering, and smarter sampling. Set baselines and success criteria up front, keep a random sample alongside any automated triage, and turn what works into repeatable practice</li>
+<li>Build the scorers for your agent yourself: write the judge prompt, rules, and pass/fail conditions, with one criterion per scorer</li>
+<li>Calibrate each scorer against human-labeled samples, tune it until it agrees with human graders at the threshold you set, and recalibrate when the agent's capabilities change</li>
+<li>Build and maintain the gold sets and labeled datasets your scorers are tested against</li>
+<li>Ship scorers into production with Eng and MLAI, and monitor their results so the team can trust them</li>
+</ul>
+<p><strong>Partner closely with Engineering</strong></p>
+<ul>
+<li>Work side by side with the engineers building your agent: pair on failures, walk through traces together, and agree on what a fix should change</li>
+<li>Write tickets Eng can act on without a follow-up meeting: where the failure comes from, which intents it affects, and how the scorer will show it's fixed</li>
+<li>Make changes yourself where you have access, such as prompt adjustments or evaluator updates, and bring in an engineer when a change touches agent behavior you're not yet comfortable with</li>
+<li>After each fix, confirm the scorer moves from failing to passing, then run the loop again</li>
+</ul>
+<p><strong>Run your own pipeline</strong></p>
+<ul>
+<li>Own your intake: track requests from PMs and Eng, set weekly priorities by customer impact and due dates, and keep stakeholders aligned on what's coming</li>
+<li>Say no or renegotiate early when capacity is short, instead of absorbing the overflow</li>
+<li>Maintain a productive bias for action, identify when additional subject matter expertise is required to achieve intended outcome and maintain integrity of signal (e.g. Legal, Compliance, Privacy, etc.)</li>
+<li>Stay connected to core Labs through shared calibration and the failure taxonomy</li>
+</ul>
+<p><strong>Hand off and roll forward</strong></p>
+<ul>
+<li>Turn what you learn into rubrics Analysts apply and scores that run online, so the agent can move to steady-state monitoring, and set the rules for how AI assists graders (it can search and summarize; the grade stays human)</li>
+<li>Roll off when online scores carry monitoring, no new failure modes are appearing, and the agent is not in active development. Roll back in for regressions or major launches</li>
+</ul>
+<p><strong>Here’s what we're looking for:</strong></p>
+<ul>
+<li><strong>Domain depth:</strong> 3+ years in a Gusto CX, Sales, Account Partner, or Onboarding role, or equivalent payroll, tax, or benefits work. You know what's correct and safe for the customer, drawing on compliance awareness, and explain why in a way others can check</li>
+<li><strong>Point of view:</strong> you hold a well-reasoned view of what an excellent customer experience looks like, drawn from Gusto's service principles, your domain expertise, and the customer's perspective. You bring it to the agent team instead of waiting to be told what good looks like, and adapt it to their goals without giving it up</li>
+<li><strong>A high bar:</strong> you know what the agent can do today and can picture what it should do. When a better experience is possible, you say so, even if no one asked. You defend a grade with evidence when a partner pushes back, and change it when the evidence changes</li>
+<li><strong>Detail:</strong> you read every line and catch what others skim past</li>
+<li><strong>Problem finding in ambiguity: </strong>you find problems before anyone hands them to you, take ""something's off with this agent"" and return with a defined, measured problem, and are comfortable working where no rubric or spec exists yet</li>
+<li><strong>Build literacy (ramped in your first 90 days):</strong> you understand how an agent is put together (prompt, tools, knowledge sources, orchestration) well enough to place a failure, and you can explain it back to an engineer in your own words</li>
+<li><strong>Scorer building and calibration (ramped in your first 90 days):</strong> you build judges from scratch, test them against human labels, and troubleshoot them until they hold. You understand agreement thresholds, fail rates, and inter-rater agreement</li>
+<li><strong>Engineering partnership:</strong> you're comfortable working with engineers every day. You learn their tools and systems, ask questions until you understand, and explain technical details back in your own words. You don't need to write production code. You shape the roadmap with evidence; you don't run sprint planning or own the agent team's roadmap</li>
+<li><strong>Ownership:</strong> your name follows your work. You've managed competing requests from several stakeholders, prioritize by impact, tell people early when something will slip, and welcome feedback on close calls</li>
+</ul>
+<p>Our cash compensation amount for this role is $91,800 to $108,000 for Toronto, $95,200 to $119,000 for Denver &amp; most major metro locations and $119,000 to $140,000 for San Francisco &amp; New York. Final offer amounts are determined by multiple factors including candidate location, experience and expertise and may vary from the amounts listed above.</p><div class=""content-conclusion""><hr>
+<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like ""Head of X"" instead of a rank word like ""Director"" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>
+<hr>
+<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>
+<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>
+<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>
+<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>
+<hr>
+<p><span style=""font-weight: 400;"">Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</span></p>
+<p><span style=""font-weight: 400;"">Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=""https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform"">this form</a> and a member of our team will get in touch with you.</span></p>
+<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=""https://gusto.com/about/careers/fraudulent-activity-disclaimer"">Fraudulent Activity Disclaimer</a>.</p>
+<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=""https://gusto.com/about/careers/applicant-privacy-notice"" target=""_blank"">Gusto's Applicant Privacy Notice</a>.</p></div>",https://job-boards.greenhouse.io/gusto/jobs/8244953,,91800,119000,CAD,yearly,false,false,30,published,2026-12-22,
+"Director, AI Adoption",fulltime,NBCUniversal,,,hybrid,"New York, NEW YORK, United States",,"<h3>Company Description</h3><p>NBCUniversal is one of the world's leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local Stations, Bravo, and Peacock, our premium ad-supported streaming service. We produce and distribute premier filmed entertainment and programming through our powerhouse film and television studios, including Universal Pictures, DreamWorks Animation, and Focus Features, and the four global television studios under the Universal Studio Group banner, and operate industry-leading theme parks and experiences around the world through Universal Destinations &amp; Experiences, including Universal Orlando Resort, home to Universal Epic Universe, and Universal Studios Hollywood. NBCUniversal is a subsidiary of Comcast Corporation. Visit www.nbcuniversal.com for more information.</p><p>Our impact is rooted in improving the communities where our employees, customers, and audiences live and work. We have a rich tradition of giving back and ensuring our employees have the opportunity to serve their communities. We champion an inclusive culture and strive to attract and develop a talented workforce to create and deliver a wide range of content reflecting our world.</p><h3>Job Description</h3><p>The Director, AI Adoption is accountable for an AI-ready workforce across NBCUniversal: the skills, tools and confidence employees need to use AI well. The Director leads the enterprise AI adoption strategy, building function- and role-specific programs that go deep where the work happens and show measurable gains in productivity and performance. The Director leads a team of adoption and enablement leads, sets the operating rhythm and measurement approach for adoption, and practices responsible AI throughout.</p><p><strong>Responsibilities:</strong></p><ul><li>Own the enterprise AI adoption strategy and roadmap, from broad activation to deep, function-specific enablement.</li><li>Define and engage business sponsors, cohort membership, target workflows, curriculum and success measures, then scale the model to other functions and business units.</li><li>Work hands-on with business teams to redesign workflows with approved AI tools, and turn proven use cases into repeatable playbooks.</li><li>Design and run adoption campaigns, communities of practice and an AI champions network across NBCUniversal.</li><li>Partner with internal learning org (Talent Lab) to build a sustainable enterprise AI literacy program, including role-based learning paths, executive enablement and self-service resource.</li><li>Own the learning and enablement programming of the Innovation Lab,, and work with AI Innovation on showcases and vendor days so that inspiration leads to adoption.</li><li>Turn vendor capabilities into business adoption by working with AI Strategy on market and vendor intelligence and with Product/Engineering on tool decisions.</li><li>Define and track adoption and value metrics (active usage, proficiency, confidence and workflow impact), and report progress through Prism operating rhythms.</li><li>Lead, coach and grow a team of adoption and enablement leads</li><li>Support business-wide teams with AI agent building, skill definition and output evaluations</li></ul><h3>Qualifications</h3><p><strong>Requirements:</strong></p><ul><li>Bachelor’s degree in Computer Science, Information Systems, Business Management or a related field preferred.</li><li>10+ years in enterprise technology adoption, digital transformation, enablement or change management, including leading enterprise-wide programs.</li><li>Deep, hands-on fluency with generative AI tools (e.g., Copilot, ChatGPT, Claude) and a track record of applying AI to redesign real business workflows is essential</li><li>Knowledge of agent-building platforms and frameworks, including use of skills, tools and evals</li><li>Proven experience designing and scaling employee activation, learning and change programs with measurable outcomes.</li><li>Experience defining adoption and value metrics and using data to refine programs.</li><li>Experience advising senior leaders and influencing stakeholders in a matrixed organization.</li><li>Experience working with technology vendors and translating product capabilities into business use.</li><li>Experience leading and developing high-performing teams.</li><li>Excellent written and oral communication, presentation and facilitation skills.</li><li>Ability to prioritize, think independently and deliver in a fast-moving, ambiguous environment.</li><li>A collaborative, one-team mindset across groups and functions.</li><li>Strong judgment and a demonstrated commitment to responsible AI.</li></ul><p><strong>Desired Characteristics:</strong></p><ul><li>Prior experience in, or exceptional passion for, the media and entertainment industries.</li><li>Experience running cohort-based or community-led learning programs.</li><li>Experience organizing innovation-focused events such as hackathons, showcases and seminars.</li><li>Experience with CMS tools (e.g., SharePoint), PowerPoint, newsletters and video-based communication.</li></ul><p><strong>Additional Requirements:</strong></p><ul><li><strong>Hybrid</strong>: This position currently has a hybrid schedule, which requires contributing from the office a minimum of four days per week. The Company reserves the right to change in-office requirements at any time.</li></ul><p>This position is eligible for company sponsored benefits, including medical, dental and vision insurance, 401(k), paid leave, tuition reimbursement, and a variety of other discounts and perks. Learn more about the benefits offered by NBCUniversal by visiting the Benefits page of the Careers website. Salary range: $150,000 - $200,000 (bonus and long-term incentive eligible)</p><h3>Additional Information</h3><p>As part of our selection process, external candidates may be required to attend an in-person interview with an NBCUniversal employee at one of our locations prior to a hiring decision. NBCUniversal's policy is to provide equal employment opportunities to all applicants and employees without regard to race, color, religion, creed, gender, gender identity or expression, age, national origin or ancestry, citizenship, disability, sexual orientation, marital status, pregnancy, veteran status, membership in the uniformed services, genetic information, or any other basis protected by applicable law.</p><p>If you are a qualified individual with a disability or a disabled veteran and require support throughout the application and/or recruitment process as a result of your disability, you have the right to request a reasonable accommodation. You can submit your request to AccessibilitySupport@nbcuni.com.</p>",https://jobs.smartrecruiters.com/NBCUniversal3/744000168592419-director-ai-adoption,,150000,200000,USD,yearly,false,false,30,published,2026-12-22,
+Senior Software Engineer - Search Ads,fulltime,Nextdoor,,,onsite,"New York, NY",,"<h4><strong>#Team</strong><strong>Nextdoor</strong></h4>
+<p>Nextdoor (NASDAQ:NXDR) is the essential neighborhood network. Neighbors, public agencies, and businesses use Nextdoor to connect around local information that matters in more than 350,000 neighborhoods across 11 countries. Nextdoor builds innovative technology to foster local community, share important news, and create neighborhood connections at scale. Download the app and join the neighborhood at&nbsp;<a href=""http://nextdoor.com/""><strong>nextdoor.com</strong></a>.</p>
+<h4><strong>Meet Your Future Neighbors</strong></h4>
+<p>As a Senior Engineer on the Search Advertising team at Nextdoor, you’ll design and build backend systems and machine learning architectures that power the discovery of local businesses and sponsored content for our neighbors. In this role, you’ll define and deliver scalable, high-performance ad-serving infrastructure, working cross-functionally to shape the monetization strategy and future of the Nextdoor product as we continue to grow.</p>
+<p>At Nextdoor, we operate in an AI-first environment and expect every team member to actively use AI tools as part of their workflow. We aren't looking for prompt engineers; we’re looking for people who use tools like Claude, Gemini, ChatGPT, and Glean to challenge their own thinking and take full ownership of AI-assisted outputs.</p>
+<p>We also offer a warm and inclusive work environment that embraces a hybrid employment model, blending an in-office presence and work-from-home experience for our valued employees. The hiring team will go over these expectations with you if you are being considered for a role near one of our offices in San Francisco, Los Angeles, Chicago, Dallas, New York, and London.</p>
+<h4><strong>The Impact You’ll Make</strong></h4>
+<p>Search is how neighbors find a plumber, a babysitter, or a place for dinner, and search ads are how local businesses get found at that moment. Search advertising is one of Nextdoor’s newest revenue lines, and much of the system is still being designed. You’ll make foundational decisions about retrieval, ranking, and serving that the team will build on for years.</p>
+<p>Your responsibilities will include:</p>
+<ul>
+<li>Architecting, developing, and shipping highly scalable, low latency backend systems and algorithms that power Nextdoor’s search and advertising platforms</li>
+<li>Owning end-to-end delivery of major search monetization features: from strategy, data pipeline design, and relevance ranking to performance optimization and final deployment</li>
+<li>Collaborating closely with product managers, data scientists, ML engineers, and other cross-functional teams to improve ad targeting, retrieval, and the overall search experience for neighbors and advertisers</li>
+<li>Improving ad relevance and marketplace performance through work on query understanding, candidate retrieval, auctions, pricing and budget pacing</li>
+<li>Running A/B experiments and using the results to balance revenue, advertiser value, and the neighbor search experience</li>
+<li>Owning the reliability of ad-serving systems, including monitoring, alerting, and on-call participation</li>
+<li>Mentoring other engineers, leading technical design reviews, and fostering engineering excellence within the team</li>
+<li>Building relationships with your team in person and taking part in Nextdoor events like off-sites, trainings, and volunteer days</li>
+</ul>
+<h4><strong>What You’ll Bring To The Team</strong></h4>
+<ul>
+<li>5+ years of demonstrated experience shipping large-scale, low-latency distributed backend systems, preferably including work in advertising technology, search engines, ranking, or recommendation systems</li>
+<li>Experience operating high-traffic production services, including monitoring, incident response, and on-call, and a track record of using A/B experiments and metrics to drive technical and product decisions</li>
+<li>Experience with machine learning integration, search platforms (like Elasticsearch), and high-throughput ad-serving infrastructure</li>
+<li>A deep understanding of complex system architectures and experience making tradeoffs between ad revenue, relevance, and user experience</li>
+<li>Comfort working across the full software development lifecycle: strategy, system design, data modeling, backend implementation, and production deployment</li>
+<li>Fluency in modern backend programming languages such as Java or Kotlin</li>
+<li>Strong experience with cloud infrastructure (AWS or GCP), data pipelines, and large-scale data processing tools (e.g., Spark, Kafka, Hadoop)</li>
+</ul>
+<h4><strong>Rewards</strong></h4>
+<p>Compensation, benefits, perks, and recognition programs at Nextdoor come together to create our total rewards package. Compensation will vary depending on your relevant skills, experience, and qualifications.</p>
+<p>The starting salary for this role is expected to range from $160,000 to $220,000 on an annualized basis, or potentially greater in the event that your 'level' of proficiency exceeds the level expected for the role. The salary range will be determined by the candidate’s geographic location.</p>
+<p>We expect to award a meaningful equity grant for this role. With quarterly vesting, your first vest date will take place within 3 months of your start date.</p>
+<p>When it comes to benefits, we have you covered! Nextdoor employees can choose between a variety of health plans, including a 100% covered employee only plan option, and we also provide a OneMedical membership for concierge care.</p>
+<p>At Nextdoor, we empower our employees to build stronger local communities. To create a platform where all feel welcome, we want our workforce to reflect the diversity of the neighbors we serve. We encourage everyone interested in our mission to apply. We do not discriminate on the basis of race, gender, religion, sexual orientation, age, or any other trait that unfairly targets a group of people. In accordance with the San Francisco Fair Chance Ordinance, we always consider qualified applicants with arrest and conviction records.</p>
+<p>For information about our collection and use of applicants’ personal information, please see Nextdoor's Personnel Privacy Notice, found <a href=""https://help.nextdoor.com/s/article/Personnel-Privacy-Policy?language=en_US"">here</a>.</p>
+<h6>#LI-Hybrid</h6>",https://about.nextdoor.com/careers-list/?gh_jid=8508287,,160000,220000,USD,yearly,false,false,30,published,2026-12-22,
+Senior Software Engineer - Security Products,fulltime,Fastly,,,onsite,"Denver, CO; New York City, NY; San Francisco, CA",,"<div class=""content-intro""><p>Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage of the modern internet, to be programmable, and to support agile software development. Fastly’s customers include many of the world’s most prominent companies, including GitHub, Yelp, Paramount, and JetBlue.</p>
+<p>We're building a more trustworthy Internet. Come join us.</p></div><p><strong>Posting Open Date:&nbsp; </strong>Dec 22, 2026</p>
+<p><strong>Anticipated Posting Close Date*:&nbsp; </strong>Jan 21, 2027</p>
+<p><em>*Job posting may close early due to the volume of applicants.</em></p>
+<h3><span style=""color: #000000;""><strong>Senior Software Engineer - Security Products</strong></span></h3>
+<p><span style=""color: #000000;"">The Security Products group is responsible for developing and maintaining a range of security related products at Fastly. We are made up of multifaceted teams that work together to build industry leading security products that our customers rely on to secure their infrastructure. We are looking for a full-time engineer with experience developing complex, data heavy web applications. This role is for a backend engineer developing primarily in Go, but experience with other languages (C, Rust etc.) is useful.</span></p>
+<p><span style=""color: #000000;""><strong>What You'll Do:</strong></span></p>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Work as part of a team developing backend systems for large scale web applications in Go</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Write clean, modular, robust code to implement the desired requirements</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Communicate seamlessly with the team members and across other technical and product teams</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Contribute to code reviews, documentation, and other team processes</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Code optimization and performance tuning</span></li>
+</ul>
+<p><span style=""color: #000000;""><strong>What We're Looking For:&nbsp;</strong></span></p>
+<ul>
+<li><span style=""color: #000000;"">Significant professional experience building enterprise software products</span>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Most Senior Engineers at Fastly have at least 5 years of related experience</span></li>
+</ul>
+</li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Proficiency in Go (golang) required. Experience with other systems languages is a plus (Rust, C, etc.)</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Knowledge of HTTP and related networking protocols (Varnish, H2O etc.)</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Strong interest in network security</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Hands on experience developing and operating backend systems for web applications</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Experience working in a collaborative, distributed team environment</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Linux, automation, and shell scripting skills</span></li>
+</ul>
+<p><span style=""color: #000000;""><strong>We’ll be super impressed if you have experience in any of these:&nbsp;</strong></span></p>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Prior experience building security solutions</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Expertise in building in Kubernetes&nbsp;</span></li>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">Experience managing hybrid cloud environments (data center + public cloud)</span></li>
+</ul>
+<p><span style=""color: #000000;""><strong>Work Hours:</strong>&nbsp;</span></p>
+<ul>
+<li style=""color: #000000 !important;""><span style=""color: #000000;"">This position will require you to be available during core US business hours as well as occasional nights and weekends to participate in an on call rotation</span></li>
+</ul>
+<p><span style=""color: #000000;""><strong>Work Location(s) &amp; Travel Requirements:</strong>&nbsp;</span></p>
+<p><span style=""color: #262626;"">The preferred locations for this position are:</span></p>
+<ul>
+<li style=""color: #262626 !important;""><span style=""color: #262626;"">San Francisco, CA, USA</span></li>
+<li style=""color: #262626 !important;""><span style=""color: #262626;"">Denver, CO, USA</span></li>
+<li style=""color: #262626 !important;""><span style=""color: #262626;"">New York, NY, USA</span></li>
+</ul>
+<p><span style=""color: #262626;"">Fastly currently embraces a largely hybrid model for most roles which allows employees flexibility to split their time between the office and home. There is a strong preference for Hybrid near a local office.&nbsp; However, we may be willing to consider remote candidates within the US.&nbsp;</span></p>
+<p><span style=""color: #262626;"">This position will require travel as required by your role or requested by your manager.</span></p>
+<p><span style=""color: #000000;"">Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</span></p>
+<p><span style=""color: #000000;""><strong>Salary:</strong></span></p>
+<p><span style=""color: #000000;"">The estimated salary range for this position in the US&nbsp; is </span><span style=""color: #262626;"">$181,220 to $217,464.</span></p>
+<p><span style=""color: #000000;"">Starting salary may vary based on permissible, non-discriminatory factors such as experience, skills, qualifications, and location.</span></p>
+<p><span style=""color: #000000;"">This role may be eligible to participate in Fastly’s equity and discretionary bonus programs.</span></p>
+<p><span style=""color: #000000;""><strong>Benefits:</strong></span></p>
+<p><span style=""color: #000000;"">We care about you. Fastly works hard to create a positive environment for our employees, and we think your life outside of work is important too. We support our teams with great benefits that start on the first day of your employment with Fastly. Curious about our offerings?&nbsp;</span></p>
+<p>We offer a comprehensive benefits package including medical, dental, and vision insurance. Family planning, mental health support along with Employee Assistance Program, Insurance (Life, Disability, and Accident), a Flexible Vacation policy and up to 18 days of accrued paid sick leave are there to help support our employees. We also offer 401(k) (including company match) and an Employee Stock Purchase Program. For 2027, we offer 13 paid local holidays, 9 paid company wellness days.</p>
+<p><strong>AI Statement</strong></p>
+<p>To ensure a fair and equitable interview process for everyone, the use of AI technologies—including real-time transcription tools, automated scripts, AI copilots, or external assistants—is strictly prohibited during the interview process unless explicitly authorized by the company in advance. Unauthorized use of AI tools may result in disqualification.</p><div class=""content-conclusion""><p><strong>Why Fastly?</strong></p>
+<ul>
+<li>
+<p><strong>We have a huge impact.</strong>&nbsp;Fastly is a small company with a big reach. Not only do<a class=""external-link"" href=""https://www.fastly.com/customers"" target=""_blank"">&nbsp;our customers</a>&nbsp;have a tremendous user base, but we also support a growing number of<a class=""external-link"" href=""https://www.fastly.com/open-source/"" target=""_blank"">&nbsp;open source projects and initiatives</a>.&nbsp;Outside of code, employees are encouraged to share causes close to their heart with others so we can help lend a supportive hand.</p>
+</li>
+<li>
+<p><strong>We value diversity.</strong>&nbsp;Growing and maintaining our inclusive and diverse team matters to us. We are committed to being a company where our employees feel comfortable bringing their authentic selves to work and have the ability to be successful -- every day.</p>
+</li>
+<li>
+<p><strong>We are passionate.</strong>&nbsp;Fastly is chock full of passionate people and we’re not ‘one size fits all’. Fastly employs authors, pilots, skiers, parents (of humans and animals), makeup geeks, coffee connoisseurs, and more. We love employees for who they are and what they are passionate about.</p>
+</li>
+</ul>
+<p><strong>We’re always looking for humble, sharp, and creative folks to join the Fastly team. If you think you might be a fit please apply!</strong><strong> A fully completed application and resume or CV are required when applying.</strong></p>
+<p><em>All job applications must be submitted through our official careers site at </em><a href=""http://www.fastly.com/careers""><em>www.fastly.com/about/careers</em></a><em>. We will never request sensitive information, such as your Social Security number, bank account or credit card information during the application process. All official communication will come from an @</em><a href=""http://fastly.com""><em>fastly.com</em></a><em> or @</em><a href=""http://recruiting.fastly.com""><em>recruiting.fastly.com</em></a><em> email address. </em></p>
+<p><em><span style=""font-weight: 400;"">Fastly is committed to ensuring equal employment opportunity and to providing employees with a safe and welcoming work environment free of discrimination and harassment. Our employment decisions are based on business needs, job requirements and individual qualifications.</span></em><em><span style=""font-weight: 400;""> All qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, family or parental status, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances.</span></em></p>
+<p><em><span style=""font-weight: 400;"">Consistent with the Americans with Disabilities Act (ADA) and federal or state disability laws, Fastly will provide reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact your Recruiter, or the Fastly Employee Relations team at </span></em><a href=""mailto:candidateaccommodations@fastly.com""><em><span style=""font-weight: 400;"">candidateaccommodations@fastly.com</span></em></a><em><span style=""font-weight: 400;""> or 501-287-4901.&nbsp; </span></em></p>
+<p><em>Fastly collects and processes personal data submitted by job applicants in accordance with our<a class=""external-link"" href=""https://www.fastly.com/privacy"" target=""_blank"">&nbsp;Privacy Policy</a>. Please see our<a class=""external-link"" href=""https://www.fastly.com/privacy-job-applicants"" target=""_blank"">&nbsp;privacy notice for job applicants</a>.</em></p></div>",https://www.fastly.com/about/jobs/apply?gh_jid=8509154,,181220,217464,USD,yearly,false,false,30,published,2026-12-22,
+"Founding Engineer (Staff level), Stealth AI Product",fulltime,Databricks,,,onsite,"New York City, New York",,"<p>P-1607</p>
+<p>At Databricks, we are passionate about enabling data teams to solve the world's toughest problems, from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. </p>
+<p>We are assembling a new team in NYC building&nbsp; a novel agentic product to take on a multibillion-dollar market, currently served by legacy SaaS vendors. The product is in stealth, and we’re looking for founding engineers to lead the effort on Databricks’ CustomerLake team in New York City.</p>
+<p>As a founding engineer, you’ll own product definition and execution. You’ll work directly with customers to understand how they use today’s tools, decide which problem to solve first, and build the first release. You’ll help recruit the engineers who build alongside you. If we get this right, you’ll have the opportunity to lead a product that customers rely on every day and that becomes a major business for Databricks.</p>
+<p><strong>The Impact You Will Have</strong></p>
+<ul>
+<li>Own product definition and technical execution for a new agentic product from concept through launch</li>
+<li>Work directly with customers to understand their workflows, identify the most impactful problems to solve, and validate product direction</li>
+<li>Design and build full-stack systems that deliver customer value quickly while establishing a foundation for long-term scale</li>
+<li>Make critical technical and product decisions that define the architecture and user experience</li>
+<li>Help recruit and build the founding engineering team</li>
+<li>Drive the product toward becoming a customer-relied-upon solution and a significant business for Databricks</li>
+</ul>
+<p><strong>What We Look For</strong></p>
+<ul>
+<li>8+ years of software engineering experience</li>
+<li>Experience building and shipping full-stack products from early stages through production</li>
+<li>Track record of working directly with customers to define product direction and validate solutions</li>
+<li>Strong technical judgment across the stack, with the ability to make pragmatic tradeoffs between speed and quality</li>
+<li>Experience leading complex technical projects with ambiguous requirements and evolving scope</li>
+<li>Ability to thrive in a fast-paced, high-ownership environment where you define both what to build and how to build it</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p>&nbsp;</p>
+<p><strong>Pay Range Transparency</strong></p>
+<p><span style=""font-weight: 400; font-size: 14px;"">Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=""https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf"">here</a>.<br></span></p>
+<p>&nbsp;</p></div><div class=""title"">Local Pay Range</div><div class=""pay-range""><span>$190,900</span><span class=""divider"">&mdash;</span><span>$253,750 USD</span></div></div></div><div class=""content-conclusion""><p><strong>About Databricks</strong></p>
+<p><span style=""font-family: arial, sans-serif;"">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=""https://www.linkedin.com/company/databricks"">LinkedIn</a>, <a href=""https://x.com/databricks"">X</a>, <a href=""https://www.youtube.com/@Databricks"">YouTube</a>, and <a href=""https://www.instagram.com/databricksinc/?hl=en"">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=""https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing"">here</a>.<br><br></p>
+<p><strong>Our Commitment to Diversity and Inclusion</strong></p>
+<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>
+<p><strong>Compliance</strong></p>
+<p><strong><span style=""font-weight: 400;"">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002,,190900,253750,USD,yearly,false,false,30,published,2026-12-22,
+"Senior Software Engineer, Deploy Platform",fulltime,DoorDash USA,,,onsite,"New York City, NY",,"<div class=""content-intro""><p><img style=""display: none; max-width: 100%;"" src=""https://click.appcast.io/greenhouse-te8/a31.png?ent=34&amp;e=22630&amp;t=1701374353806"" width=""1px""> <img style=""display: none; max-width: 100%;"" src=""https://track.jobadx.com/v1/i.gif?utm_pixel=224e990b-8ff4-4287-8d5d-2ff09647f181&amp;utm_ptz=EST&amp;utm_rqt=track"" alt="""" width=""1""></p></div><h2><strong>About the Team</strong></h2>
+<p>The Deploy Platform team is part of the Core Infrastructure organization that builds and operates reliable, scalable and repeatable cloud infrastructure for DoorDash developers to ship great products quickly and reliably.</p>
+<p>The Deploy Platform team focuses on how to get all the work of our development teams safely and quickly into our production environments. They have a wide skill set, including coding, systems design, architecture, integration, and overall understanding of scale and developer productivity. The systems and tools they build are used by all DoorDash developers!</p>
+<h2><strong>About the Role</strong></h2>
+<p>Your responsibilities include:</p>
+<ul>
+<li>Design, build, operate and maintain tools, services, and infrastructure for building, testing and deploying software into production</li>
+<li>Lead projects that make the process of shipping code to production a fast and enjoyable experience</li>
+<li>Protect our customer experience by automating all aspects of software deployment</li>
+</ul>
+<p>You will report into the Engineering Manager over the Deploy Platform team within our Infrastructure Org. This will be a hybrid position based in New York City.</p>
+<h2><strong>You're excited about this opportunity because you will…</strong></h2>
+<ul>
+<li>Make DoorDash the best place to develop services and applications</li>
+<li>Have the ability to improve all aspects of the software development lifecycle</li>
+<li>Enable all DoorDash developers to launch great products for our customers</li>
+<li>Work with stakeholders and infrastructure teams to keep us close to the cutting edge of technology</li>
+<li>Join a growing company and grow right along with us</li>
+</ul>
+<h2><strong>We're excited about you because…&nbsp;</strong></h2>
+<ul>
+<li>You have at least 5 years experience in a software engineering role, not including internships using Java, Kotlin, Python and/or GoLang</li>
+<li>You have professional experience using Kubernetes</li>
+<li>You have experience working on developer tools and infrastructure</li>
+<li>You love making other developers more productive</li>
+<li>You apply a product mindset to infrastructure</li>
+<li>You love systems and software and are competent in both</li>
+<li>Although not required, experience with Spinnaker, Helm, Docker, and AWS would be helpful for those in this role.</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><span style=""font-size: 32px;""><strong>Compensation</strong></span></p>
+<p>The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future.</p>
+<p>In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information.</p>
+<p>DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others.</p>
+<p>To learn more about our benefits, visit our careers page <a href=""https://careers.doordash.com/"">here</a>.</p>
+<p>See below for paid time off details:</p>
+<ul>
+<li><strong>For salaried roles:</strong> flexible paid time off/vacation, plus 80 hours of paid sick time per year.</li>
+<li><strong>For hourly roles:</strong> vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week).</li>
+</ul></div><div class=""title"">The national base pay range for this position within the United States, including Illinois and Colorado.</div><div class=""pay-range""><span>$159,800</span><span class=""divider"">&mdash;</span><span>$235,000 USD</span></div></div></div><div class=""content-conclusion""><h2>About DoorDash</h2>
+<p>At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods.<br><br>DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more.</p>
+<h2>Our Commitment to Diversity and Inclusion</h2>
+<p>We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel.</p>
+<p>Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination.</p>
+<p>Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation.</p>
+<p><strong>If you need any accommodations, please inform your recruiting contact upon initial connection.<br></strong></p>
+<p><strong>Notice Regarding Use of AI and Automated Tools: </strong>To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Metaview.</p>
+<p><strong>How it works:&nbsp;</strong>Metaview assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Metaview or other AI-enabled tool&nbsp; in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law.</p>
+<p data-renderer-start-pos=""1""><strong>Data Retention, Privacy &amp; Bias Audit:</strong> Data collected during this process is retained in accordance with our Candidate Privacy Policy <a href=""https://help.doordash.com/en-us/legal/article/ax-privacy-notice"">https://help.doordash.com/en-us/legal/article/ax-privacy-notice</a> and applicable state laws. In compliance with New York City Local Law 144, the independent bias audit summary for Metaview is publicly available for review at <a href=""https://trust.warden-ai.com/metaview/application-review"">https://trust.warden-ai.com/metaview/application-review</a>.</p></div>",https://job-boards.greenhouse.io/doordashusa/jobs/8506755,,159800,235000,USD,yearly,false,false,30,published,2026-12-22,
+"Director of Product Marketing, AI Solutions & Industries",fulltime,CoreWeave,,,onsite,"New York, NY",,"<div class=""content-intro""><div>
+<div>
+<div class=""gmail_quote"">
+<div>
+<div><span id=""m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b"">CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at&nbsp;<a href=""http://www.coreweave.com/"" target=""_blank"" data-saferedirecturl=""https://www.google.com/url?q=http://www.coreweave.com&amp;source=gmail&amp;ust=1762613132717000&amp;usg=AOvVaw3D-UOhNaqEvF5BEWxjYyAU"">www.coreweave.com</a>.</span></div>
+</div>
+</div>
+</div>
+</div></div><p><strong>About the Team</strong></p>
+<p>Platform Product Marketing owns positioning and messaging for CoreWeave Cloud. We work with product marketing teams to show how CoreWeave Forge, infrastructure, and shared capabilities such as security and governance work together to solve customer problems.</p>
+<p>You’ll lead Solutions and Industry Product Marketing, building solutions that span industries and tailoring them where buyers, workflows, or requirements differ. An early focus is helping enterprise teams move AI agents from pilot to production.</p>
+<p><strong>Key Responsibilities</strong></p>
+<ul>
+<li><strong>Set solutions and industry priorities. </strong>Use customer research, competitive insight, and pipeline data to decide which AI workloads and industries to pursue and where CoreWeave can deliver a measurable advantage.</li>
+<li><strong>Own solutions positioning. </strong>Define the target buyer, the problem worth solving, and why CoreWeave is the right fit. Write the messaging for technical and business buyers and adapt it where industry needs differ.</li>
+<li><strong>Build solution kits for priority use cases. </strong>Each kit brings together the buyer story, customer proof, and a repeatable sales play with discovery questions, qualification criteria, and an evaluation path. Work with technical teams on reference architectures and demos, and with Customer Marketing on customer proof.</li>
+<li><strong>Bring solutions to market. </strong>Partner with product marketing, campaigns, and sales enablement teams to take solutions to customers and equip sellers. Use field feedback, qualified evaluations, pipeline, and production adoption to improve the plays.</li>
+<li><strong>Lead and develop the team. </strong>Set priorities, coach product marketers, and stay hands-on with positioning and go-to-market strategy.</li>
+</ul>
+<p><strong>Qualifications</strong></p>
+<ul>
+<li>10+ years in product marketing, solutions marketing, or technical go-to-market roles in AI, cloud, data, developer platforms, or enterprise technology.</li>
+<li>Track record of positioning and bringing multi-product solutions to market, with evidence of customer adoption or commercial impact.</li>
+<li>AI/ML fluency to discuss how cloud infrastructure and software support AI workflows, the tradeoffs technical buyers weigh, and what customers need to validate before deploying to production.</li>
+<li>Experience using customer and industry insight to tailor positioning and sales plays to enterprise buyers.</li>
+<li>Experience managing and developing a team and aligning priorities across Product, Engineering, Sales, and Marketing.</li>
+</ul>
+<p><strong>Preferred Skills</strong></p>
+<ul>
+<li>Experience bringing agentic AI, LLM applications, or AI infrastructure to market.</li>
+<li>Experience building or scaling a solutions or industry product marketing function.</li>
+</ul>
+<p><strong>Why CoreWeave?</strong></p>
+<p>At CoreWeave, we work hard, have fun, and move fast!&nbsp; We’re in an exciting stage of hyper-growth that you will not want to miss out on. We’re not afraid of a little chaos, and we’re constantly learning. Our team cares deeply about how we build our product and how we work together, which is represented through our core values:&nbsp;</p>
+<ul>
+<li>Be Curious at Your Core</li>
+<li>Act Like an Owner</li>
+<li>Empower Employees</li>
+<li>Deliver Best-in-Class Client Experiences</li>
+<li>Achieve More Together</li>
+</ul>
+<p>We support and encourage an entrepreneurial outlook and independent thinking. We foster an environment that encourages collaboration and enables the development of innovative solutions to complex problems. As we get set for takeoff, the organization's growth opportunities are constantly expanding. You will be surrounded by some of the best talent in the industry, who will want to learn from you, too. Come join us!&nbsp;</p>
+<p><em data-stringify-type=""italic"">The base salary range for this role is $198,000 to $264,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility).</em></p>
+<p>&nbsp;</p><div class=""content-conclusion""><p><strong>What We Offer</strong></p>
+<p>In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include:</p>
+<ul>
+<li>Medical, dental, and vision insurance - 100% paid for by CoreWeave</li>
+<li>Company-paid Life Insurance&nbsp;</li>
+<li>Voluntary supplemental life insurance&nbsp;</li>
+<li>Short and long-term disability insurance&nbsp;</li>
+<li>Flexible Spending Account</li>
+<li>Health Savings Account</li>
+<li>Tuition Reimbursement&nbsp;</li>
+<li>Ability to Participate in Employee Stock Purchase Program (ESPP)</li>
+<li>Mental Wellness Benefits through Spring Health&nbsp;</li>
+<li>Family-Forming support provided by Carrot</li>
+<li>Paid Parental Leave&nbsp;</li>
+<li>Flexible, full-service childcare support with Kinside</li>
+<li>401(k) with a generous employer match</li>
+<li>Flexible PTO</li>
+<li>Catered lunch each day in our office and data center locations</li>
+<li>A casual work environment</li>
+<li>A work culture focused on innovative disruption</li>
+</ul>
+<p><strong>California Applicants</strong></p>
+<p><a href=""https://drive.google.com/file/d/1gPBRBhUNAMBmj7Yn4_M-hCugm7ZJD4hr/view?usp=sharing"" target=""_blank"">California Consumer Privacy Act&nbsp;</a></p>
+<p><strong>Equal Opportunity &amp; Accommodations</strong></p>
+<p><em>CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information.</em></p>
+<p><em>As part of this commitment and consistent with the </em><a href=""https://www.eeoc.gov/laws/guidance/fact-sheet-disability-discrimination"" target=""_blank""><em>Americans with Disabilities Act (ADA)</em></a><em>, CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: <a href=""mailto:careers@coreweave.com"">careers@coreweave.com</a>.</em></p>
+<p><strong>Export Control Compliance</strong></p>
+<p><em>This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.</em></p></div>",https://coreweave.com/careers/job?4737907006&board=coreweave&gh_jid=4737907006,,198000,264000,USD,yearly,false,false,30,published,2026-12-22,
+"Principal Product Manager, Infrastructure",fulltime,Squarespace,,,onsite,New York City,,"<p>The Squarespace Infrastructure team is looking for a&nbsp;<strong>Principal Product Manager,</strong> to define and drive the roadmap for the platform that Squarespace’s products run on. Our Infrastructure team designs, builds and manages a reliable, scalable, secure and cost-efficient foundation, so engineering teams can ship fast without worrying about what sits underneath, and our end customers get a reliable, performant product. We are a collaborative, technically deep team that values clear thinking, ownership and pragmatic engineering. You will work closely with Engineering, Site Reliability, Security, Data, Finance and Product leadership.</p>
+<p>This is an opportunity for you to own the product strategy for a core platform at the intersection of SaaS, cloud and AI workloads. You will translate application and business needs into infrastructure investments and shape how we deliver cloud and AI capabilities.</p>
+<p>This is a hybrid role working from our NYC office 3 days per week. You will report to the SVP of Infrastructure.&nbsp;</p>
+<h2>You’ll Get To…</h2>
+<ul>
+<li>Own the product strategy and roadmap for core infrastructure: compute, containers and orchestration, networking, storage, data platforms, observability, and AI/ML deployment and inference.</li>
+<li>Translate application, customer and business requirements into clear infrastructure requirements, priorities and trade-offs, working hand in hand with Engineering and SRE.</li>
+<li>Run technical discovery with application teams to understand scale, latency, reliability, security and cost needs, and turn them into well-scoped initiatives with measurable outcomes.</li>
+<li>Partner with Engineering, Security, Finance and Data to balance reliability, performance, developer experience and cost, including cloud spend, capacity planning and vendor strategy.</li>
+<li>Evaluate and guide build-vs-buy and cloud-provider decisions, including multi-region, resilience and migration strategy, and AI infrastructure such as GPU capacity and model serving.</li>
+<li>Define success metrics for the platform (availability, SLOs, deployment velocity, unit cost, developer satisfaction) and use them to steer investment.</li>
+<li>Communicate plans, risks and trade-offs clearly to engineers and executives, and align stakeholders across the organization on what gets executed and when.</li>
+<li>Treat internal engineering teams as customers: gather feedback, drive adoption of platform capabilities, and reduce friction in how teams build, deploy and operate services.</li>
+</ul>
+<h2>Who We’re Looking For</h2>
+<ul>
+<li><strong>Education:</strong> Bachelor’s degree in Computer Science, Engineering or a related technical field, or equivalent practical experience.</li>
+<li><strong>Experience:</strong> 12+ years in product management, technical program management or engineering roles, including 4+ years working directly with infrastructure or platform teams.</li>
+<li><strong>Industry background:</strong> Experience in SaaS companies, cloud providers or AI/ML deployment environments is strongly preferred.</li>
+<li><strong>Technical skills:</strong>
+<ul>
+<li>Strong working knowledge of cloud infrastructure (AWS, GCP or Azure), Kubernetes and containers, infrastructure as code (e.g., Terraform), CI/CD, networking, storage and observability.</li>
+<li>Familiarity with reliability practices (SLOs, incident response, capacity planning) and with security and compliance fundamentals.</li>
+<li>Exposure to AI/ML infrastructure such as GPU capacity, model serving and inference at scale is a strong plus.</li>
+<li>Comfortable reading architecture diagrams, discussing system design trade-offs, and using data and cost metrics (FinOps) to make decisions.</li>
+</ul>
+</li>
+<li><strong>Translating needs into infrastructure:</strong> Proven ability to turn business and application requirements into infrastructure roadmaps, requirements and prioritized trade-offs.</li>
+<li><strong>Cross-functional influence:</strong> Credible, substantive conversations with engineers, SREs, security, finance and executives, building alignment on what should be executed without relying on authority.</li>
+<li><strong>Communication:</strong> Clear written and verbal communication that makes complex technical topics accessible to non-technical audiences.</li>
+<li><strong>Execution and judgment:</strong> Strong prioritization, structured problem solving, and comfort with ambiguity across long-running, high-impact initiatives.</li>
+</ul>
+<h2><strong>Benefits &amp; Perks</strong></h2>
+<ul>
+<li>A choice between medical plans with an option for 100% covered premiums including medical, dental, and vision</li>
+<li>Supplemental Life and Disability Insurance plans</li>
+<li>Health Savings Account with Squarespace funding</li>
+<li>Fertility and adoption benefits</li>
+<li>Headspace mindfulness app subscription</li>
+<li>Global Employee Assistance Program</li>
+<li>Retirement benefits with employer match</li>
+<li>Flexible paid time off</li>
+<li>12 weeks paid parental leave and family care leave</li>
+<li>$750 Annual Lifestyle Stipend</li>
+<li>Pretax commuter benefit</li>
+<li>Education reimbursement</li>
+<li>Employee donation match to community organizations</li>
+<li>7 Global Employee Resource Groups (ERGs)</li>
+<li>Dog-friendly workplace</li>
+<li>Free lunch and snacks</li>
+<li>Private rooftop</li>
+<li>Hack week twice per year</li>
+</ul>
+<h3><strong>Cash Compensation Range: $255,500 - $411,700 USD</strong></h3>
+<p>The base salary for this position will vary based on job-related criteria including relevant skills, experience, and location, among other factors.</p>
+<p>In addition to the cash compensation above (which includes base salary and, where applicable for eligible roles, may include overtime pay), Squarespace employees are eligible to be granted an option to purchase our common stock. Sales positions generally offer a competitive On Target Earnings (OTE) incentive structure in addition to base salary.</p>
+<h2><strong>About Squarespace</strong></h2>
+<p>Squarespace is a design-driven platform helping entrepreneurs build brands and businesses online. We empower millions of customers in more than 200 countries and territories with all the tools they need to create an online presence, build an audience, monetize, and scale their business. Our suite of products range from websites, domains, ecommerce, and marketing tools, as well as tools for scheduling with Acuity and creating and managing social media presence with Bio Sites and Unfold. Our team of more than 1,700 is headquartered in New York City, with offices in Dublin, Ireland, and Aveiro, Portugal. For more information about our company, visit <a href=""https://www.squarespace.com/about/careers"">https://www.squarespace.com/about/careers</a>.&nbsp;</p>
+<h2><strong>Our Commitment&nbsp;</strong></h2>
+<p>Today, more than a million people around the globe use Squarespace to share different perspectives and experiences with the world. Not only do we embrace and celebrate the diversity of our customers, but we also work toward the same in our employees. At Squarespace, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, national origin, gender, sex, gender identity or expression, sexual orientation, age, citizenship, marital or parental status, disability, veteran status, or other class protected by applicable law. We are proud to be an equal opportunity workplace.</p>
+<p>#LI-Hybrid</p><div class=""content-conclusion""><p style=""text-align: center;""><strong>Thank you in advance for providing the following details about your work history from your resume! This helps us ensure that your candidate information is accurate and consistent during the hiring process.</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><strong>Squarespace will never solicit your personal banking information or ask you to transfer money in connection with a job offer or interview. We also will not reach out to you via phone or SMS without your permission or knowledge.</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><strong>If you plan to use AI in any capacity during your candidate journey, please review our <span><a href=""https://sqsp.link/Sxow3s"" target=""_blank"">Candidate AI Policy</a></span>.</strong></p></div>",http://www.squarespace.com/about/careers?gh_jid=8507518,,255500,411700,USD,yearly,false,false,30,published,2026-12-21,
+"Senior Director, Capacity Management and Infrastructure Cost",fulltime,Squarespace,,,onsite,New York City,,"<p>The Squarespace Infrastructure Engineering team is looking for a Sr. Director, Capacity Management and Infrastructure Cost to own how we plan, provision, and pay for the infrastructure that powers our platform. Our team makes sure every product and application has the capacity it needs to perform reliably, at the lowest sustainable unit cost, as we scale across websites, commerce, and AI-driven products. We are a collaborative, highly technical team that values data, ownership, and pragmatic engineering. You will work closely with Engineering, Product, Finance, and Procurement, and you will manage / build a team of capacity and FinOps analysts and engineers.</p>
+<p>This is an opportunity to define and lead the company's capacity and infrastructure cost strategy end to end: building the forecasting models, unit cost metrics, and FinOps systems that connect what our products need to what our infrastructure costs, while driving a culture of efficiency without trading away reliability or performance.</p>
+<p>This is a hybrid role working from our NYC office 3 days per week. You will report to the SVP of Infrastructure Engineering.</p>
+<h2>You’ll Get To…</h2>
+<ul>
+<li>Own the capacity management strategy across compute, storage, network, databases, and AI/ML workloads, ensuring we meet demand peaks without over-provisioning.</li>
+<li>Translate product roadmaps, application requirements, and business growth plans into concrete infrastructure capacity needs, and translate platform capabilities back into the capacity they can support</li>
+<li>Build and maintain demand forecasting and projection models, including trend, seasonal, and driver-based methods, and partner with Engineering and Product to validate assumptions</li>
+<li>Define and track unit cost metrics (for example cost per site, per transaction, per request, or per inference) and use them to guide architecture, pricing, and investment decisions</li>
+<li>Lead infrastructure cost optimization, including rightsizing, commitment and reserved capacity strategy, savings plans, workload placement, storage tiering, and licensing, and drive adoption of these practices across engineering teams</li>
+<li>Own cloud cost visibility and allocation: tagging standards, showback and chargeback, anomaly detection, and budget-to-actual reporting with Finance</li>
+<li>Design and integrate FinOps systems and tooling, connecting cloud billing, observability, capacity, and financial planning data into a trusted single source of truth</li>
+<li>Partner with teams to protect reliability and performance targets (SLOs, headroom, resiliency) while pursuing efficiency</li>
+<li>Influence senior stakeholders across Engineering, Product, Finance, and Procurement, and negotiate with cloud and infrastructure vendors alongside Procurement</li>
+<li>Build, mentor, and lead a high-performing team of capacity planners, FinOps practitioners, and analysts</li>
+</ul>
+<h2>Who We’re Looking For</h2>
+<p><strong>Experience</strong></p>
+<ul>
+<li>Bachelor’s degree in Computer Science, Engineering, Information Systems, or a related technical field, or equivalent practical experience</li>
+<li>12+ years of experience in infrastructure, capacity planning, performance engineering, or infrastructure finance, including 5+ years leading teams or programs at the senior manager level or above</li>
+<li>Years of hands-on experience managing capacity for high-traffic environments, with ecommerce strongly preferred</li>
+<li>Background in SaaS, cloud providers, or AI/ML deployment environments strongly preferred</li>
+</ul>
+<p><strong>Technical skills</strong></p>
+<ul>
+<li>Deep familiarity with infrastructure fundamentals: compute, storage, networking, databases, containers, and GPU/accelerator capacity</li>
+<li>Strong command of cloud cost components (compute, storage, data transfer and egress, managed services, support, and licensing) across AWS, GCP, and/or Azure</li>
+<li>Proven ability to translate capability into capacity, including load modeling, performance benchmarking, and headroom and utilization targets</li>
+<li>Expertise in forecasting and projection methods (trend, seasonality, and driver-based models) and in defining and measuring unit costs</li>
+<li>Track record applying cost optimization levers: rightsizing, commitments and savings plans, spot or preemptible usage, autoscaling, workload scheduling, Token efficiency, and architecture changes</li>
+<li>Experience selecting, integrating, and operating FinOps systems and data pipelines (cloud billing exports, cost allocation and tagging, observability, and financial planning tools)</li>
+</ul>
+<p><strong>Other competencies</strong></p>
+<ul>
+<li><strong>Business-to-infrastructure translation (expert):</strong> turns business and application needs into clear capacity requirements, and holds productive conversations with Engineering, Product, Finance, and executive stakeholders to define and deliver them</li>
+<li><strong>Influence and adoption (expert):</strong> drives engineering teams to adopt cost and efficiency practices without sacrificing reliability or performance</li>
+<li><strong>Reliability and performance mindset (advanced):</strong> understands SLOs, resiliency, and the tradeoffs between cost, risk, and headroom</li>
+<li><strong>Analytical rigor (advanced):</strong> comfortable with large datasets, SQL, and building models and dashboards that decision makers trust</li>
+<li><strong>Leadership (advanced):</strong> builds and develops teams, sets clear priorities, and communicates effectively with senior leaders</li>
+</ul>
+<h2><strong>Benefits &amp; Perks</strong></h2>
+<ul>
+<li>A choice between medical plans with an option for 100% covered premiums including medical, dental, and vision</li>
+<li>Supplemental Life and Disability Insurance plans</li>
+<li>Health Savings Account with Squarespace funding</li>
+<li>Fertility and adoption benefits</li>
+<li>Headspace mindfulness app subscription</li>
+<li>Global Employee Assistance Program</li>
+<li>Retirement benefits with employer match</li>
+<li>Flexible paid time off</li>
+<li>12 weeks paid parental leave and family care leave</li>
+<li>$750 Annual Lifestyle Stipend</li>
+<li>Pretax commuter benefit</li>
+<li>Education reimbursement</li>
+<li>Employee donation match to community organizations</li>
+<li>7 Global Employee Resource Groups (ERGs)</li>
+<li>Dog-friendly workplace</li>
+<li>Free lunch and snacks</li>
+<li>Private rooftop</li>
+<li>Hack week twice per year</li>
+</ul>
+<h3><strong>Cash Compensation Range: $270,500 - $435,850 USD</strong></h3>
+<p>The base salary for this position will vary based on job-related criteria including relevant skills, experience, and location, among other factors.</p>
+<p>In addition to the cash compensation above (which includes base salary and, where applicable for eligible roles, may include overtime pay), Squarespace employees are eligible to be granted an option to purchase our common stock. Sales positions generally offer a competitive On Target Earnings (OTE) incentive structure in addition to base salary.</p>
+<h2><strong>About Squarespace</strong></h2>
+<p>Squarespace is a design-driven platform helping entrepreneurs build brands and businesses online. We empower millions of customers in more than 200 countries and territories with all the tools they need to create an online presence, build an audience, monetize, and scale their business. Our suite of products range from websites, domains, ecommerce, and marketing tools, as well as tools for scheduling with Acuity and creating and managing social media presence with Bio Sites and Unfold. Our team of more than 1,700 is headquartered in New York City, with offices in Dublin, Ireland, and Aveiro, Portugal. For more information about our company, visit <a href=""https://www.squarespace.com/about/careers"">https://www.squarespace.com/about/careers</a>.</p>
+<h2><strong>Our Commitment&nbsp;</strong></h2>
+<p>Today, more than a million people around the globe use Squarespace to share different perspectives and experiences with the world. Not only do we embrace and celebrate the diversity of our customers, but we also work toward the same in our employees. At Squarespace, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, national origin, gender, sex, gender identity or expression, sexual orientation, age, citizenship, marital or parental status, disability, veteran status, or other class protected by applicable law. We are proud to be an equal opportunity workplace.</p>
+<p>#LI-Hybrid</p><div class=""content-conclusion""><p style=""text-align: center;""><strong>Thank you in advance for providing the following details about your work history from your resume! This helps us ensure that your candidate information is accurate and consistent during the hiring process.</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><strong>Squarespace will never solicit your personal banking information or ask you to transfer money in connection with a job offer or interview. We also will not reach out to you via phone or SMS without your permission or knowledge.</strong></p>
+<p style=""text-align: center;"">&nbsp;</p>
+<p style=""text-align: center;""><strong>If you plan to use AI in any capacity during your candidate journey, please review our <span><a href=""https://sqsp.link/Sxow3s"" target=""_blank"">Candidate AI Policy</a></span>.</strong></p></div>",http://www.squarespace.com/about/careers?gh_jid=8507492,,270500,435850,USD,yearly,false,false,30,published,2026-12-21,
