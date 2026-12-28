@@ -50,13 +50,6 @@
  },
  {
   "ats": "gh",
-  "token": "amwell",
-  "name": "Amwell",
-  "url": "",
-  "niche": "medical"
- },
- {
-  "ats": "gh",
   "token": "hellobackpack",
   "name": "Backpack Healthcare",
   "url": "",
@@ -2894,13 +2887,6 @@
   "ats": "ab",
   "token": "simspace-corporation",
   "name": "SimSpace Corporation",
-  "url": "",
-  "niche": "remote"
- },
- {
-  "ats": "ab",
-  "token": "skelar",
-  "name": "SKELAR",
   "url": "",
   "niche": "remote"
  },
