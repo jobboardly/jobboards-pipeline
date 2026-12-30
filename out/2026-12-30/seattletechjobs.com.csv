@@ -1,0 +1,355 @@
+Job title,Job type,Company name,Company URL,Company logo,Job location,Office location,Location limits,Description,Apply URL,Apply email,Salary min,Salary maximum,Salary currency,Salary schedule,Highlighted,Sticky,Post length,Post state,Date posted,Category name
+"Backend Software Engineer, Credit Cards & Banking",fulltime,Robinhood,,,onsite,"Bellevue, WA; Menlo Park, CA; New York, NY",,"<div class=""content-intro""><h2>Join us in building the future of finance.</h2>
+<p>Our mission is to democratize finance for all. <a href=""https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048"" target=""_blank"">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></div><h2><strong>About the team + role</strong></h2>
+<p><strong>The Robinhood Money team</strong> is reimagining everyday finance, from the Robinhood Gold Card to Robinhood Banking, and more.</p>
+<p>As a <strong>Backend Engineer</strong> on the Credit Cards &amp; Banking team, you'll design, build, and operate the systems that help customers spend, save, and move money safely and reliably. You'll own projects end to end, from technical design through launch and iteration, working closely with product, design, data science, risk, and operations. Your work could include growth experiences that help more customers discover and open our card and banking products, core banking capabilities such as money movement and direct deposit, or agentic products that use AI to help customers manage their money and our teams work more efficiently.</p>
+<p>This is a great role for an engineer who cares about correctness and reliability, enjoys solving ambiguous problems, and wants to ship products that make a real difference in customers' financial lives.</p>
+<p class=""p1""><strong>This role is based in our Bellevue, WA, Menlo Park, CA or New York, NY office(s), with in-person attendance expected at least 3 days per week.&nbsp;</strong></p>
+<p class=""p1"">At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>
+<h2><strong>What you’ll do</strong></h2>
+<p>Join a high-impact team that’s scaling to meet Robinhood’s growth and evolving product needs. In this role, you’ll:</p>
+<ul>
+<li>Design, build, and operate backend services and APIs that power Robinhood's credit card and banking products</li>
+<li>Build core banking capabilities, such as money movement and direct deposit, with a high bar for accuracy and reliability</li>
+<li>Launch and iterate on user experiences that help more customers discover, open, and use our products</li>
+<li>Build secure agentic products, including integrations with banking services, permission checks, and human approval for sensitive actions</li>
+<li>Own your services in production, including testing, monitoring, alerting, and incident response</li>
+<li>Partner with product, design, data science, risk, and operations to scope and ship features end to end,</li>
+</ul>
+<h2><strong>What you bring</strong></h2>
+<p>You’re a creative problem solver with a passion for building reliable, high-performance systems that scale. You thrive in fast-paced environments and are excited about taking on complex challenges. You have:</p>
+<ul>
+<li>2+ years of experience building and operating backend systems in production</li>
+<li>Proficiency in at least one backend language (e.g., Scala, Go, Python) and experience designing APIs and data models</li>
+<li>Working knowledge of distributed systems, and interest in building services that handle money reliably</li>
+<li>Experience delivering features end to end, from design through launch</li>
+<li>A high bar for correctness, security, testing and operational quality, because customers' money and data are at stake</li>
+<li>Clear communication with engineers and cross-functional partners, plus curiosity to learn a new domain and grow your ownership</li>
+<li>Bachelor's degree in Computer Science or a related field, or equivalent practical experience</li>
+</ul>
+<h2><strong>Nice to have</strong></h2>
+<ul>
+<li>Experience with payments, banking, credit cards, or other financial systems</li>
+<li>Experience with LLM or agent-based products, tool integrations such as MCP (Model Context Protocol), or, security or authorization systems</li>
+</ul>
+<h2><strong>What we offer</strong></h2>
+<ul>
+<li data-start=""2896"" data-end=""2947"">Challenging, high-impact work to grow your career</li>
+<li data-start=""2950"" data-end=""3075"">Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching</li>
+<li data-start=""3078"" data-end=""3205"">Best-in-class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents</li>
+<li data-start=""3208"" data-end=""3305"">Lifestyle wallet – a highly flexible benefits spending account for wellness, learning, and more</li>
+<li data-start=""3308"" data-end=""3399"">Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits</li>
+<li data-start=""3402"" data-end=""3503"">Time off to recharge including company holidays, paid time off, sick time, parental leave, and more</li>
+<li data-start=""3506"" data-end=""3592"">Exceptional office experience with catered meals, events, and comfortable workspaces</li>
+</ul><div class=""content-pay-transparency""><div class=""pay-input""><div class=""description""><p><strong>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits.</strong></p>
+<p>Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.</p>
+<p><span style=""text-decoration: underline;"">Base Pay Range:</span></p></div><div class=""title"">Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)</div><div class=""pay-range""><span>$166,000</span><span class=""divider"">&mdash;</span><span>$195,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 2 (Denver, CO; Westlake, TX; Chicago, IL)</div><div class=""pay-range""><span>$147,000</span><span class=""divider"">&mdash;</span><span>$172,000 USD</span></div></div><div class=""pay-input""><div class=""title"">Zone 3 (Lake Mary, FL; Clearwater, FL; Gainesville, FL)</div><div class=""pay-range""><span>$130,000</span><span class=""divider"">&mdash;</span><span>$152,000 USD</span></div></div></div><div class=""content-conclusion""><p>Click <a href=""https://careers.robinhood.com/benefits"" target=""_blank"">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>
+<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>
+<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>
+<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>
+<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=""https://careers.robinhood.com/applicantprivacypolicy"" target=""_blank"">Privacy Policy</a> for your country of application.</p></div>",https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080,,130000,195000,USD,yearly,false,false,30,published,2026-12-30,
+Data Scientist,fulltime,Lyft,,,onsite,"Seattle, WA",,"<p><em>Job ID: 111448</em></p>
+<p><em>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</em></p>
+<h2><strong>Responsibilities:</strong></h2>
+<ul>
+<li class=""li1"">Partner with Engineers, Product Managers, and Business Partners to frame problems, both mathematically and within the business context.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Perform exploratory data analysis to gain a deeper understanding of the problem. Construct and fit statistical, machine learning, or optimization models.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Write production modeling code; collaborate with Software Engineers to implement algorithms in production.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Design and run both simulated and live traffic experiments.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Analyze experimental and observational data; communicate findings; facilitate launch decisions.</li>
+</ul>
+<h2><strong>Experience:</strong></h2>
+<ul>
+<li class=""li1"">Master’s degree or foreign equivalent in Mathematics, Statistics, Economics, or related field.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Two (2) years of experience in job offered, Operations Research, or related occupation.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Experience with solving unstructured and non-standard mathematical problems.<span class=""Apple-converted-space"">&nbsp;</span></li>
+<li class=""li1"">Experience with end-to-end data including querying, aggregation, analysis, and visualization.</li>
+<li class=""li1"">Experience with Python and other programming languages such as R and MATLAB.</li>
+</ul>
+<h2><strong>Benefits:</strong></h2>
+<ul>
+<li>Great medical, dental, and vision insurance options with additional programs available when enrolled</li>
+<li>Mental health benefits</li>
+<li>Family building benefits</li>
+<li>Child care and pet benefits</li>
+<li>401(k) plan to help save for your future</li>
+<li>In addition to 12 observed holidays, salaried team members have discretionary paid time off, hourly team members have 15 days paid time off</li>
+<li>18 weeks of paid parental leave. Biological, adoptive, and foster parents are all eligible</li>
+<li>Subsidized commuter benefits</li>
+<li>Lyft Pink - Lyft team members get an exclusive opportunity to test new benefits of our Ridership Program</li>
+</ul>
+<p class=""p1""><em>Lyft is an equal opportunity employer committed to an inclusive workplace that fosters belonging. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, age, genetic information, or any other basis prohibited by law. We also consider qualified applicants with criminal histories consistent with applicable federal, state and local law.</em></p>
+<p class=""p1""><em>Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office 3 days per week on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid</em></p>
+<p class=""p1""><em>The expected base pay range for this position in the Seattle area is $130,000 to $172,000 per year. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Range is not inclusive of potential equity offering, bonus or benefits. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.&nbsp;</em></p>
+<p class=""p1""><span style=""color: rgb(241, 240, 236);""><em>#LI-DNI</em></span></p>",https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002,,130000,172000,USD,yearly,false,false,30,published,2026-12-29,
+Principal DevOps Engineer,fulltime,Echodyne Corp,,,hybrid,"Kirkland, WA – Hybrid",,"<div class=""content-intro""><hr>
+<h3>Radar Reinvented.</h3>
+<blockquote>
+<p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA® technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you’ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p>
+</blockquote>
+<hr></div><h4>Echodyne is seeking a Principal DevOps Engineer to lead the design and operation of secure CI/CD infrastructure across our firmware and software stack. In this hands-on role, you’ll support Firmware Test and Application Test, help project teams move their repositories and pipelines from Jenkins to GitLab, and work with the VP of Cybersecurity to define SecOps strategy.</h4>
+<h3><strong><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color="""">WHO YOU ARE</span></strong></h3>
+<p>You set technical direction for DevOps and stay hands-on with pipeline design, infrastructure, and troubleshooting. You understand what it takes to run reliable tests on physical radar hardware and in application environments that span web interfaces, APIs, backend services, and cloud services. You work with teams to understand their build, test, and release dependencies and help them adopt shared tooling on a schedule that fits their projects.</p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>RESPONSIBILITIES</strong></span></h3>
+<ul>
+<li>Own the shared GitLab CI/CD infrastructure that supports firmware and software development, testing, and releases. Maintain reliable runners, reusable pipeline templates, and artifact management. Mentor engineers on how to use and extend those tools.</li>
+<li>Support firmware and software teams as they move their codebases and project pipelines from Jenkins to GitLab on their own schedules. Build on the completed infrastructure migration by helping each team map dependencies, adapt CI/CD jobs, and verify that builds, tests, and releases work in GitLab before cutover.</li>
+<li>Partner with Firmware Test to integrate target-hardware verification and hardware-in-the-loop (HIL) regression suites into CI/CD. Enable reliable access to shared radar benches, repeatable firmware flashing, and collection of test logs and results.</li>
+<li>Partner with Application Test to integrate automated UI, API, and end-to-end regression suites into CI/CD. Support repeatable setup of test environments and data, including workflows that span radar hardware and cloud services.</li>
+<li>Work with the VP of Cybersecurity and engineering teams to integrate automated security testing into development workflows, improve identity and secrets management, and coordinate vulnerability remediation.</li>
+<li>Establish standards for infrastructure as code and software supply chain security, including artifact signing and software bills of materials (SBOMs). Maintain CI/CD controls and evidence that support applicable defense and commercial security requirements, including NIST SP 800-171 and CMMC.</li>
+</ul>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">REQUIRED SKILLS / EXPERIENCE</span></strong></h3>
+<ul>
+<li>Minimum 10 years of DevOps engineering experience, including at least 3 years operating autonomously in a Principal, Staff, or Lead architecture role.</li>
+<li>Bachelor of Science degree in electrical engineering, computer engineering, computer science, or equivalent military / industry experience.</li>
+<li>Experience designing and operating CI/CD infrastructure and supporting large-scale migrations from on-premises CI/CD to platforms such as GitLab. Proficiency with cloud architecture on AWS, Azure, or GCP and with container technologies such as Kubernetes and Docker.</li>
+<li>Strong scripting skills in Python, Go, or Bash. Experience integrating automated tests into CI/CD for both software applications and embedded systems, including tests that depend on physical hardware.</li>
+<li>Strong understanding of application, infrastructure, and embedded systems security, including the OWASP Top 10. Hands-on experience deploying automated security tools and controls at scale.</li>
+<li>Ability to communicate architectural tradeoffs, delivery risks, and security requirements to engineers and executive leadership</li>
+</ul>
+<h3><span style=""color: rgb(0, 92, 185);"" data-darkreader-inline-color=""""><strong>WHAT SETS YOU APART<br></strong></span></h3>
+<ul>
+<li>Experience supporting phased Jenkins-to-GitLab migrations across teams with different build, test, and release schedules.</li>
+<li>Experience operating CI/CD for shared HIL labs or integrating UI and API regression suites built with tools such as Playwright or Selenium.</li>
+<li>Experience implementing infrastructure as code with Terraform or CloudFormation, securing build artifacts, or producing CI/CD evidence for NIST SP 800-171 or CMMC assessments</li>
+</ul>
+<blockquote>
+<p><span style=""font-size: 12pt; color: #000000;"" data-darkreader-inline-color="""">Echodyne’s technology is export controlled by the U.S. Government and we must evaluate an applicant’s eligibility to handle export-controlled information or obtain required Government authorizations.  Therefore, we will ask you as part of the application process to identify whether you are a U.S. Citizen or green card holder, or have asylum/refugee status in the U.S.&nbsp;</span></p>
+</blockquote>
+<hr>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">WHAT WE OFFER</span></strong></h3>
+<h3>This is an exempt role.</h3><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The expected annual salary range for this role is</div><div class=""pay-range""><span>$164,594</span><span class=""divider"">&mdash;</span><span>$246,788 USD</span></div></div></div><div class=""content-conclusion""><p><strong>If your skills generally align but not perfectly, please apply anyway. There may be another role that’s a great fit for you!</strong></p>
+<p><strong>We offer competitive compensation and benefits to our full-time, US-based employees, including:</strong></p>
+<ul>
+<li>RSU (Restricted Stock Units)</li>
+<li>Generous Benefits:</li>
+<ul>
+<li>Fully-paid medical, dental, and vision insurance premiums for you&nbsp;</li>
+<ul>
+<li>Choice of PPO or HDHP/HSA</li>
+<li>Virtual Care – 98Point6</li>
+<li>Employee Assistance Program</li>
+</ul>
+</ul>
+<li>Mental Health coverage through Springhealth &amp; Talkspace (Premera)</li>
+<li>Travel Assistance Insurance</li>
+<li>Company Paid Life Insurance</li>
+<li>Company Paid Short &amp; Long Term Disability</li>
+<li>Flexible PTO (exempt) / 15 days per year (non-exempt)</li>
+<li>401(k) match</li>
+<li>Pet Insurance</li>
+<li>Prepaid Legal Program</li>
+<li>Commuter Benefits</li>
+<li>Paid Company Holidays</li>
+</ul>
+<hr>
+<p>&nbsp;</p>
+<p><span style=""color: #005cb9;""><strong>All qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, status as a protected veteran or any other characteristic protected by law.</strong></span></p>
+<hr>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/echodynecorp/jobs/4739206006,,164594,246788,USD,yearly,false,false,30,published,2026-12-29,
+Principal Firmware Test Engineer,fulltime,Echodyne Corp,,,onsite,"Kirkland, WA",,"<div class=""content-intro""><hr>
+<h3>Radar Reinvented.</h3>
+<blockquote>
+<p>Echodyne designs and manufactures high-performance short- and medium-range radars that help machines make sense of the world around them. Airspace awareness is our core mission, and our radars also serve as a primary sensor on advanced crewed and uncrewed platforms on land, at sea, and in the air. Our patented MESA® technology uses a patented physics-design approach (metamaterials) that delivers exceptional radar performance to enhance safety and security missions around the globe. With customers in more than 40 countries, Echodyne is a global leader in radar systems and is positioned for dynamic growth in new markets and technologies. At Echodyne, you’ll be a key partner in building market-leading, world-class hardware and software systems that bring next-generation radar to market. Come join us!</p>
+</blockquote>
+<hr></div><p>We’re seeking a Principal Firmware Test Engineer to lead the technical design and execution of embedded firmware verification across our radar products. In this hands-on individual contributor role, you’ll report to the Sr. Software Engineering Manager, Firmware Test, and help engineering teams make release decisions based on clear, reproducible evidence.</p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>WHO YOU ARE</strong></span></h3>
+<p>You lead technically across projects and stay hands-on with test design, automation, and debugging on target hardware. You turn complex requirements and failure risks into practical verification plans and make sound tradeoffs between near-term release needs and long-term investment in test infrastructure. You mentor engineers, guide technical decisions, and work across teams to resolve issues that span firmware, hardware, and the test environment.</p>
+<p></p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>RESPONSIBILITIES</strong></span></h3>
+<p></p>
+<ul>
+<li>Translate the firmware verification roadmap into test strategies and plans for multiple radar products. Define measurable coverage goals and recommend release criteria based on product requirements and failure risks.</li>
+<li>Lead the design and implementation of shared test infrastructure, including automated regression suites, bench setups, hardware-in-the-loop (HIL) systems, and continuous integration (CI) pipelines.</li>
+<li>Define and execute feature-level and end-to-end verification across firmware versions and supported hardware revisions. Cover startup, interfaces, device commands, SDK interactions, updates, recovery, timing, and fault handling.</li>
+<li>Partner with Firmware, Hardware, Systems Engineering, Product, and Quality to improve testability early, resolve cross-team dependencies, and agree on release criteria.</li>
+<li>Lead the technical investigation of complex defects, from reproduction on target hardware through root-cause analysis with development teams. Present coverage gaps, test reliability, and unresolved risks during release-readiness reviews.</li>
+<li>Mentor firmware test engineers through design and code reviews. Establish shared practices for test design, automation, and defect investigation.</li>
+</ul>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">REQUIRED SKILLS / EXPERIENCE</span></strong></h3>
+<ul>
+<li>Minimum 10 years of experience in firmware verification, embedded systems test engineering, or a related field, including technical leadership on complex verification efforts.</li>
+<li>Bachelor of Science degree in electrical engineering, computer engineering, computer science, or equivalent military / industry experience.</li>
+<li>Experience building or scaling firmware verification and test automation for embedded products, including work where requirements and hardware were still evolving.</li>
+<li>Practical experience with embedded systems debugging and verification on target hardware. Ability to assess failures that may originate in firmware, hardware, or the test environment.</li>
+<li>Experience with Python and other test orchestration tools. Experience designing and implementing automated regression frameworks, integrating them into CI, and keeping shared test systems reliable for other teams.</li>
+<li>Experience defining risk-based coverage and release criteria, using test evidence to identify gaps, and communicating residual risk to technical and program stakeholders</li>
+</ul>
+<p></p>
+<h3 style=""line-height: normal;""><span style=""color: #005cb9;"" data-darkreader-inline-color=""""><strong>WHAT SETS YOU APART</strong></span></h3>
+<ul>
+<li>Experience testing real-time or timing-sensitive embedded systems. Experience with radar or other programmable radio-frequency (RF) hardware is preferred.</li>
+<li>Experience with embedded C or C++ debugging or lab instrumentation for automated bench testing.</li>
+<li>Experience scaling shared test labs and managing configurations across hardware revisions, firmware builds, and product variants.</li>
+<li>Experience improving traceability from requirements to tests, defects, and release evidence.</li>
+</ul>
+<p></p>
+<blockquote>
+<p><span style=""font-size: 12pt; color: #000000;"" data-darkreader-inline-color="""">Echodyne’s technology is export controlled by the U.S. Government and we must evaluate an applicant’s eligibility to handle export-controlled information or obtain required Government authorizations.  Therefore, we will ask you as part of the application process to identify whether you are a U.S. Citizen or green card holder, or have asylum/refugee status in the U.S.&nbsp;</span></p>
+</blockquote>
+<hr>
+<h3><strong><span style=""color: #005cb9;"" data-darkreader-inline-color="""">WHAT WE OFFER</span></strong></h3>
+<h3>This is an exempt role.</h3><div class=""content-pay-transparency""><div class=""pay-input""><div class=""title"">The expected annual salary range for this role is</div><div class=""pay-range""><span>$164,594</span><span class=""divider"">&mdash;</span><span>$246,788 USD</span></div></div></div><div class=""content-conclusion""><p><strong>If your skills generally align but not perfectly, please apply anyway. There may be another role that’s a great fit for you!</strong></p>
+<p><strong>We offer competitive compensation and benefits to our full-time, US-based employees, including:</strong></p>
+<ul>
+<li>RSU (Restricted Stock Units)</li>
+<li>Generous Benefits:</li>
+<ul>
+<li>Fully-paid medical, dental, and vision insurance premiums for you&nbsp;</li>
+<ul>
+<li>Choice of PPO or HDHP/HSA</li>
+<li>Virtual Care – 98Point6</li>
+<li>Employee Assistance Program</li>
+</ul>
+</ul>
+<li>Mental Health coverage through Springhealth &amp; Talkspace (Premera)</li>
+<li>Travel Assistance Insurance</li>
+<li>Company Paid Life Insurance</li>
+<li>Company Paid Short &amp; Long Term Disability</li>
+<li>Flexible PTO (exempt) / 15 days per year (non-exempt)</li>
+<li>401(k) match</li>
+<li>Pet Insurance</li>
+<li>Prepaid Legal Program</li>
+<li>Commuter Benefits</li>
+<li>Paid Company Holidays</li>
+</ul>
+<hr>
+<p>&nbsp;</p>
+<p><span style=""color: #005cb9;""><strong>All qualified applicants receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, status as a protected veteran or any other characteristic protected by law.</strong></span></p>
+<hr>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div>",https://job-boards.greenhouse.io/echodynecorp/jobs/4739205006,,164594,246788,USD,yearly,false,false,30,published,2026-12-29,
+Sr. Partnerships Managers (Starlink Mobile),fulltime,SpaceX,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p>SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars.</p></div><p><strong>SR. PARTNERSHIP MANAGER (STARLINK MOBILE)</strong></p>
+<p>SpaceX is developing a new satellite-to-mobile network to bring ubiquitous cellular connectivity worldwide via the Starlink constellation. We are partnering with telecommunication companies around the world to bring this service directly from satellites to mobile phones, with the goal of providing coverage anywhere a phone can see the sky.</p>
+<p>More than 20% of the United States and 90% of the Earth remain uncovered by existing wireless networks. Starlink was designed to connect the disconnected, and this new product will greatly expand that mission by extending coverage to billions of existing cellular devices. Applications include connecting hikers in national parks, emergency responders, rural communities, remote sensors, and people in emergency situations.</p>
+<p>In this role, you will work together with the sales and technical teams in meeting our teams' overall revenue goals while collaborating with stakeholders across engineering, business, and regulatory teams. The Senior Partnerships Manager requires strong analytical skills to help drive customer adoption, contribute to new business models, and support accurate deployment forecasting. Success will require systems thinking, creativity, and excellent communication skills. This is an excellent opportunity to work at the cutting edge of satellite connectivity with a world-class team.</p>
+<p><strong>Responsibilities</strong></p>
+<ul>
+<li>Support, develop, and drive technical and business partnerships for Starlink Mobile. Partnership responsibilities include system interoperability management, commercial agreements, regulatory compliance, and marketing activities.</li>
+<li>Hold our partners accountable to their contractual obligations, and internally, ensure that we are holding our services to the highest standards to meet these contractual obligations</li>
+<li>Ensure that</li>
+<li>Produce system documentation and roadmaps for both internal and external consumption, reaching executive levels at partner organizations.</li>
+<li>Coordinate with internal engineering, sales, and regulatory teams to ensure partner products meet all conformance requirements.</li>
+<li>Track and report integration status, monthly commercial standing, and key metrics to senior leadership and cross-functional stakeholders.</li>
+<li>Support the team with establishing automation for the long term operations of the accounts</li>
+<li>Establish a trust based relationship with the key stakeholders at the mobile operators</li>
+</ul>
+<p><strong>Basic Qualifications</strong></p>
+<ul>
+<li>Bachelor’s degree in a technical field (e.g., engineering, physics, math, computer science, or information technology); OR 5+ years of professional experience in; partnership management, technical account management or sales/pre-sales engineering</li>
+<li>7+ years of experience in partnership management, technical account management or pre-sales engineering</li>
+<li>5+ years of experience working in the telecommunications industry</li>
+</ul>
+<p><strong>Preferred Skills and Experience</strong></p>
+<ul>
+<li>3+ years of experience in technical partnerships, technical sales, or technical engineering roles.</li>
+<li>Desire to be customer-facing and build strong, long-term partner relationships.</li>
+<li>Experience with NTN and satellite-based telecommunications is highly desirable.</li>
+<li>Experience in assessing market trends and identifying future business opportunities.</li>
+<li>Understanding of 3GPP specifications and conformance requirements (NR and NR-NTN).</li>
+<li>Experience at a fast-growing technology startup is a plus.</li>
+</ul>
+<p><strong>ADDITIONAL REQUIREMENTS:</strong>&nbsp;</p>
+<ul>
+<li>Ability to work extended hours and weekends when needed.</li>
+<li>Willingness to travel to other SpaceX offices, vendors, and customers (up to 40% travel).&nbsp;</li>
+</ul>
+<p><strong>COMPENSATION AND BENEFITS:</strong><br><br>Pay Range:<br>Level 3: $160,000.00 - $205,000.00<br><br></p>
+<p>Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.</p>
+<p>Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday.</p><div class=""content-conclusion""><p><strong>ITAR REQUIREMENTS:</strong></p>
+<ul>
+<li>To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR <a href=""https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;sys_id=24d528fddbfc930044f9ff621f961987"">here</a>. &nbsp;</li>
+</ul>
+<p>SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.</p>
+<p>Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp;<a href=""mailto:EEOCompliance@spacex.com"">EEOCompliance@spacex.com</a><em>.&nbsp;</em></p></div>",https://boards.greenhouse.io/spacex/jobs/8995483002?gh_jid=8995483002,,160000,205000,USD,yearly,false,false,30,published,2026-12-29,
+"Senior Product Manager, Special Growth Initiatives",fulltime,Tin Can,,,onsite,"Seattle, United States",,"<h2><strong>About Tin Can</strong></h2><p style=""min-height:1.5em"">We’re bringing the landline back. Not because we miss busy signals or getting kicked off the internet, but because we think kids deserve a little more connection and a little less screen time. Meet Tin Can: the new-school landline for friends. A screen-free, app-free (for kids, anyway), spam-free phone that gives kids the freedom to call their favorite people, build independence, and do a little more of what childhood is all about. No scrolling. No algorithms. No nonsense. Just good old-fashioned conversation, with a few new-school tricks.</p><p style=""min-height:1.5em"">We’re a team of big thinkers, makers, parents and former kids who believe technology can do a whole lot more good. We’re here to make connection fun again. And yes, we have opinions about phone cords.</p><p style=""min-height:1.5em""></p><h2><strong>The Role</strong></h2><p style=""min-height:1.5em"">We're looking for a Senior Product Manager to own how Tin Can reaches families through outside partners: distribution partners, brand collaborations, and new markets. You’ll help usher in lots of ways for a family to meet Tin Can, and it’s crucial each one feels like us.</p><p style=""min-height:1.5em"">This role is part doing and part systems thinking. One day you'll map out everything a partner's checkout, packaging, and tracking need to work together, and the next you'll help turn a big brand moment into a story that ends in families bringing a Tin Can home. You don't have to be the most creative person in the room, but you have great taste, you know something's right the moment you see it, and you're a doer who makes things happen no matter what it takes. You'll report to the Head of Product and work closely with the Growth team, Brand, Growth Marketing, and Engineering. You say yes more than no, but when you say no, it comes with a better idea.</p><p style=""min-height:1.5em""></p><h2><strong>What You'll Do</strong></h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Own the products and programs that bring families to Tin Can through outside partners, from first idea to launch</p></li><li><p style=""min-height:1.5em"">Bring brand campaigns and experiences to life with partners, on and off the screen, from concept through execution</p></li><li><p style=""min-height:1.5em"">Build the systems and tools that make each new partner faster to set up than the last</p></li><li><p style=""min-height:1.5em"">Be a partner to Brand and Growth, shaping ambitious ideas with them, not just executing on their behalf</p></li><li><p style=""min-height:1.5em"">Set up the measurement to see which efforts are working and what’s worth doing again</p></li><li><p style=""min-height:1.5em"">Align Creative, Growth, and Engineering on what's next, stitching dreams into reality</p></li><li><p style=""min-height:1.5em"">Get scrappy when the job calls for it — whatever it takes to make something real</p></li></ul><h2><strong>What We're Looking For</strong></h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">5+ years of product management experience, ideally in growth or partnerships; bonus points for work with a brand that gets it</p></li><li><p style=""min-height:1.5em"">You get ish done, rallying diverse groups, finding resources, keeping everyone on track</p></li><li><p style=""min-height:1.5em"">Crystal clear communication, from prank call campaigns to attribution pipelines</p></li><li><p style=""min-height:1.5em"">A systems thinker with technical and data fluency; you get numbers and understand scaling</p></li><li><p style=""min-height:1.5em"">Experience collaborating with designers, creatives, supply chain, and outside partners</p></li><li><p style=""min-height:1.5em"">Excellent visual taste; you know something's great the moment you see it (we call it razzle-dazzle) (jk, nobody actually calls it that)</p></li><li><p style=""min-height:1.5em"">Fluency using AI as a multiplier in your work; this is how we work, not a nice-to-have</p></li><li><p style=""min-height:1.5em"">Ownership mindset — you're a PM, but also a ""call everywhere in Seattle to estimate sticker cost""-er when it counts</p></li><li><p style=""min-height:1.5em"">Low ego, high enthusiasm — you cheer as loud for someone else's idea as your own</p></li></ul><h2><strong>Why Join Tin Can</strong></h2><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em""><strong>We're building tech that protects childhood:</strong> We're on a quest to give kids a more analog childhood — one with real conversations, real connection, and way less screen time. This is a rare opportunity to build something that truly matters.</p></li><li><p style=""min-height:1.5em""><strong>You'll turn pie-in-the-sky into real life:</strong> Brand and partnerships are where some of our wildest ideas get made real, and you'll be the one making it happen, with real ownership over how you get there.</p></li><li><p style=""min-height:1.5em""><strong>Small, high-trust team:</strong> Every company says ""team,"" but at Tin Can it means something different. We're a small, mission-driven group that genuinely has each other's backs — professionally and personally. You'll be joining a tight-knit crew where your ideas and instincts matter from day one.</p></li><li><p style=""min-height:1.5em""><strong>Room to explore, not just execute:</strong> You'll have the space to explore new ideas, challenge assumptions, and shape a product experience that reflects our values of trust, simplicity, and care</p></li></ul><p style=""min-height:1.5em"">If you're excited by the idea of turning a wild idea into something kids actually beg for, please reach out. We can't wait to meet someone who's ready to jump in, make things happen, and help us grow.</p><p style=""min-height:1.5em""></p><h2><strong>What to Expect from Us</strong></h2><p style=""min-height:1.5em""><strong>Interview Process:</strong></p><ul style=""min-height:1.5em""><li><p style=""min-height:1.5em"">Initial screen with a recruiter</p></li><li><p style=""min-height:1.5em"">Virtual interview with our Head of Product</p></li><li><p style=""min-height:1.5em"">On-site interview loop consisting of two 30-minute interviews and one 45-minute interview with the folks you’ll be working most closely with, including a face-to-face with the Head of Product</p></li></ul>",https://jobs.ashbyhq.com/tin-can/2dcec8c0-d4da-4240-89f6-dc08b7990221,,150000,200000,USD,yearly,false,false,30,published,2026-12-29,
+Senior Machine Learning Engineer,fulltime,Compass,,,onsite,Bellevue; Boca Raton; Boston; New York City,,"<div class=""content-intro""><p><span style=""font-weight: 400;"">At Compass, our mission is to help everyone find their place in the world. Founded in 2012, we’re revolutionizing the real estate industry with our end-to-end platform that empowers residential real estate agents to deliver exceptional service to seller and buyer clients.</span></p></div><p><strong>About the Role</strong></p>
+<p>We are seeking a motivated&nbsp;<strong>Machine Learning Engineer</strong> to join our machine learning team. In this role, you will sit at the boundary between research and production, taking the models our data scientists prototype and turning them into services that run reliably, fast, and within cost. You will own the refactoring, serving, and deployment automation that lets a validated model reach agents in their daily workflow. You will partner closely with data scientists on propensity, recommendation, and valuation models, and keep them healthy once they are live.</p>
+<p><strong>Responsibilities</strong></p>
+<ul>
+<li>Refactor research-grade model code from data scientists into clean, tested, production-ready services, using AI coding assistants daily while verifying correctness and preserving model behavior.</li>
+<li>Build and operate real-time model serving architectures and APIs that deliver predictions to agent-facing surfaces within strict latency, throughput, and cost budgets.</li>
+<li>Establish CI/CD pipelines and deployment automation that let data scientists ship and iterate on models independently, shortening the path from validated experiment to live service.</li>
+<li>Build monitoring and alerting that give real-time visibility into prediction quality, data sparsity, drift, and model decay, catching silent failures before they reach agents.</li>
+<li>Collaborate with data scientists and data engineers on training pipelines, feature availability, and point-in-time correctness, ensuring models behave in production as they did in development.</li>
+</ul>
+<p><strong>Qualifications</strong></p>
+<ul>
+<li>Bachelor's degree in Computer Science, Engineering, or a related technical field; a Master's degree or equivalent practical experience is a plus.</li>
+<li>4+ years of professional machine learning engineering experience, with hands-on experience deploying and maintaining models in real-time production environments.</li>
+<li>Strong software engineering fundamentals in Python and comfort picking up new languages, including testing, version control, and refactoring exploratory code into maintainable systems.</li>
+<li>Hands-on experience with containerization and orchestration using Docker and Kubernetes, and with building and operating production APIs or microservices (REST or gRPC).</li>
+<li>Working knowledge of ML frameworks such as PyTorch, scikit-learn, or XGBoost, sufficient to understand and safely productionize a model you did not build.</li>
+<li>Experience with ML lifecycle tooling such as MLflow, Kubeflow, Airflow, or Databricks for training orchestration, model registry, and versioning.</li>
+<li>Practical experience building observability for ML systems, including drift detection and retraining triggers, with the statistical grounding to reason distributional about production signals.</li>
+<li>Daily working proficiency with AI coding assistants such as Claude Code, or Gemini Code Assist, paired with disciplined verification of generated code.</li>
+<li>Proficiency using Claude, GPT, or Gemini to accelerate training data preparation — labeling, cleaning, and synthetic data generation — with validation against human-labelled ground truth.</li>
+<li>Demonstrated ability to make and communicate design decisions and tradeoffs across data science, engineering, and product stakeholders in a fast-paced environment.</li>
+</ul>
+<p>Compensation: The base pay range for this position is $166,700-$185,200; however, base pay offered may vary depending on job-related knowledge, skills, and experience. Bonuses and restricted stock units may be provided as part of the compensation package, in addition to a full range of benefits. Base pay is based on market location. Minimum wage for the position will always be met.</p><div class=""content-conclusion""><div>
+<p><strong>Perks that You Need to Know About:</strong></p>
+<p><span style=""font-weight: 400;"">Participation in our incentive programs (which may include eligible cash, equity, or commissions). Plus paid vacation, holidays, sick time, parental leave, and recharge leave; medical, tele-health, dental and vision benefits; 401(k) plan; flexible spending accounts (FSAs); commuter program; life and disability insurance; Maven (a support system for new parents); Carrot (fertility benefits); UrbanSitter (caregiver referral network); Employee Assistance Program; and pet insurance.</span></p>
+</div>
+<div>&nbsp;</div>
+<div><strong>Do your best work, be your authentic self.</strong></div>
+<div>At Compass, we believe that everyone deserves to find their place in the world — a place where they feel like they belong, where they can be their authentic selves, where they can thrive.&nbsp; Our collaborative, energetic culture is grounded in our<span style=""font-family: arial, sans-serif;""> Compass Entrepreneurship Principles</span>&nbsp;and our commitment to <a href=""https://www.compass.com/diversity-inclusion/"" target=""_blank"">diversity, equity, inclusion,</a> growth and mobility. As an equal opportunity employer, we offer competitive compensation packages, robust benefits and professional growth opportunities aimed at helping to improve our employees' lives and careers.</div>
+<p><a href=""https://www.compass.com/ucfe-assets/consumer-footer/5/YCPR-Jan-2019.pdf"" target=""_blank"">Notice for California Applicants</a></p>
+<p><a href=""https://www.compass.com/ucfe-assets/consumer-footer/5/Background%20Check%20LA%20County.pdf"" target=""_blank"">Los Angeles County Fair Chance Notice</a></p></div>",https://www.compass.com/careers?gh_jid=8521367,,166700,185200,USD,yearly,false,false,30,published,2026-12-29,
+Power Apps Developer,fulltime,Blueprint Technologies,,,onsite,"Redmond, WA",,"<div class=""content-intro""><p><span style=""color: rgb(57, 116, 216);""><strong><span style=""font-size: 24pt;"">About Blueprint</span></strong></span></p>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Blueprint is a technology solutions firm headquartered in Bellevue, Washington, with teams across the United States. We help organizations turn complex challenges into meaningful outcomes by connecting strategy and execution across AI, cloud, data, product development, and emerging technology.</span></p>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Our culture is built by people who care deeply about doing exceptional work. We set high standards, take ownership, and continually challenge ourselves and one another to be better. We work hard, support each other, and take genuine pride in what we deliver for our clients, partners, and teams.</span></p>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">At Blueprint, you’ll work alongside talented people with different experiences, expertise, and perspectives. You’ll have opportunities to take on meaningful challenges, expand your skills, and see the impact of what you build.</span></p>
+<p><strong><span style=""font-size: 18pt; color: rgb(57, 116, 216);"">Bring your perspective. Raise the standard. Build what matters.</span></strong></p></div><h3 data-start=""215"" data-end=""235"">&nbsp;</h3>
+<h2><strong>I<span style=""font-size: 14pt;"">n This Role</span></strong></h2>
+<p><span style=""font-size: 14pt;"">You will design, develop, and maintain Microsoft Power Platform solutions that support business processes and improve operational efficiency. You will build and enhance Canvas Power Apps applications, develop Power Automate workflows, and create SQL database objects to support application functionality, system integrations, and reporting needs. Working closely with business stakeholders, you will translate operational requirements into scalable, user-friendly solutions while ensuring application performance, security, and maintainability. You will also contribute to reporting and analytics through Power BI dashboards, troubleshoot existing applications and workflows, and identify opportunities to streamline processes through automation and technology.</span></p>
+<h2><span style=""font-size: 14pt;""><strong>Responsibilities</strong></span></h2>
+<ul>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Design, develop, and maintain Canvas Power Apps solutions to support business processes and operational workflows.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Build, enhance, and maintain Power Automate workflows to automate business processes and enable system integrations.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Develop, optimize, and maintain Azure SQL database objects, including views, stored procedures, and queries to support application functionality and reporting.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Integrate Power Platform solutions with Azure SQL databases and other enterprise systems.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Collaborate with business stakeholders to gather requirements, understand operational needs, and translate them into scalable, user-friendly applications.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Develop dashboards and reports using Power BI to deliver actionable business insights.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Troubleshoot, enhance, and provide ongoing support for existing Power Platform applications, workflows, and integrations.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Apply application lifecycle management, security, and governance best practices across Power Platform solutions.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Monitor solution performance and identify opportunities to improve functionality, reliability, and process efficiency.</span></li>
+</ul>
+<h2><span style=""font-size: 14pt;""><strong>Qualifications</strong></span></h2>
+<ul>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">At least 2 years of hands-on experience developing and maintaining Microsoft Canvas Power Apps.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">At least 2 years of SQL programming experience, including writing and optimizing queries.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Hands-on experience developing Power Automate workflows and implementing business process automation.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Experience integrating Power Platform solutions with Azure SQL databases and other enterprise systems.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Knowledge of application lifecycle management (ALM), security, and governance within the Power Platform.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Experience developing and supporting business applications and operational workflow solutions.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Ability to gather technical and business requirements and translate them into functional application solutions.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Strong troubleshooting, analytical, and problem-solving skills.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Ability to collaborate with cross-functional stakeholders and deliver solutions according to established milestones.</span></li>
+</ul>
+<h2><span style=""font-size: 14pt;""><strong>Preferred Qualifications</strong></span></h2>
+<ul>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">At least 2 years of experience working with Power BI, including dashboard and report development.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Experience with Microsoft Fabric and related data and analytics capabilities.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">At least 2 years of Python development or scripting experience.</span></li>
+<li style=""font-size: 14pt;""><span style=""font-size: 14pt;"">Experience working with Azure-based environments and enterprise application integrations.</span></li>
+</ul>
+<p><span style=""font-size: 14pt;"">Location: Hybrid 2-3 days/week at Redmond, WA</span></p>
+<p>&nbsp;</p><div class=""content-conclusion""><p><span style=""color: rgb(57, 116, 216);""><strong><span style=""font-size: 24pt;"">Benefits</span></strong></span></p>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Blueprint believes that healthy, supported employees do their best work. Eligible employees have access to a comprehensive benefits package that may include:</span></p>
+<ul>
+<li><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Medical, dental, and vision coverage</span></li>
+<li><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Flexible Spending Account (FSA)</span></li>
+<li><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">401(k) retirement plan</span></li>
+<li><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Competitive paid time off</span></li>
+<li><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Parental leave</span></li>
+<li><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Professional growth and development opportunities</span></li>
+</ul>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Benefits and eligibility may vary based on role, employment status, and location.</span></p>
+<p><span style=""color: rgb(57, 116, 216);""><strong><span style=""font-size: 24pt;"">Equal Employment Opportunity</span></strong></span></p>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">Blueprint Technologies, LLC is an equal opportunity employer. We consider qualified applicants without regard to race, color, religion, sex, pregnancy, childbirth or related medical conditions, sexual orientation, gender identity or expression, national origin, ancestry, age, disability, genetic information, marital or familial status, military or veteran status, citizenship status, or any other characteristic protected by applicable law.</span></p>
+<p><span style=""color: rgb(57, 116, 216);""><strong><span style=""font-size: 24pt;"">Applicant Accommodations</span></strong></span></p>
+<p><span style=""font-size: 14pt; color: rgb(32, 33, 36);"">If you need a reasonable accommodation to participate in any part of the application or interview process, please contact <a href=""mailto:recruiting@bpcs.com"">recruiting@bpcs.com.</a></span></p></div>",https://job-boards.greenhouse.io/bpcs/jobs/8521291,,,,,,false,false,30,published,2026-12-29,
+Stata SE Expert - Data Analyst - AI Trainer,fulltime,Mercor,,,onsite,"Seattle, WA",,"<p><strong>About the job</strong></p> <p><strong>Mercor</strong> connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include <strong>Benchmark</strong>, <strong>General Catalyst</strong>, <strong>Peter Thiel</strong>, <strong>Adam D'Angelo</strong>, <strong>Larry Summers</strong>, and <strong>Jack Dorsey</strong>.</p> <p><strong>Position:</strong> Application Users - Stata SE on Windows - STEM<br/> <strong>Type:</strong> <strong>Contract</strong><br/> <strong>Compensation:</strong> <strong>$45–$55/hour</strong><br/> <strong>Location:</strong> <strong>Remote</strong></p> <p><strong>Role Responsibilities</strong></p> <ul> <li>Evaluate the accuracy and depth of <strong>statistical analysis</strong> using <strong>Stata SE</strong> on <strong>Windows</strong>.</li> <li>Develop and improve <strong>data analysis</strong> methodologies to enhance <strong>model outputs</strong>.</li> <li>Collaborate with <strong>biostatisticians</strong>, <strong>epidemiologists</strong>, and <strong>economists</strong> to ensure data relevance and coverage.</li> <li>Work <strong>independently and asynchronously</strong> to meet deadlines while improving <strong>AI model performance</strong>.</li> <li>Capture high-resolution screenshots with <strong>2.5+ megapixels</strong> using a qualified monitor setup.</li> </ul> <p><strong>Qualifications</strong></p> <p><strong>Must-Have</strong></p> <ul> <li><strong>Stata SE</strong> installed on a <strong>PC running Windows</strong>.</li> <li>Ability to capture screenshots with more than <strong>2.5 megapixels</strong>.</li> <li>Experience in <strong>statistics</strong>, <strong>econometrics</strong>, or <strong>data analysis</strong>.</li> </ul> <p><strong>Application Process (Takes 20–30 mins to complete)</strong></p> <ul> <li>Upload resume</li> <li>AI interview based on your resume</li> <li>Submit form</li> </ul> <p><strong>Resources & Support</strong></p> <ul> <li>For details about the interview process and platform information, please check: https://talent.docs.mercor.com/welcome</li> <li>For any help or support, reach out to: support@mercor.com</li> </ul> <p><em>PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.</em></p><br><br>#hiringmercor",https://www.whatjobs.com/pub_api__cpl__3068162172__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,45,55,USD,hourly,true,false,14,published,2026-09-17,
+AI Session Reviewer - English Expert - AI Trainer,fulltime,Mercor,,,onsite,"Seattle, WA",,"<p><strong>About the job</strong></p> <p><strong>Mercor</strong> connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include <strong>Benchmark</strong>, <strong>General Catalyst</strong>, <strong>Peter Thiel</strong>, <strong>Adam D'Angelo</strong>, <strong>Larry Summers</strong>, and <strong>Jack Dorsey</strong>.</p> <p><strong>Position:</strong> AI Session Annotator (English)<br/> <strong>Type:</strong> <strong>Contract</strong><br/> <strong>Compensation:</strong> <strong>$24–$30/hour</strong><br/> <strong>Location:</strong> <strong>Remote</strong> </p> <p><strong>Role Responsibilities</strong></p> <ul> <li>Review recorded sessions where users interact with an AI assistant via voice and camera.</li> <li>Compare the assistant's responses to visible video content. Identify hallucinated or fabricated visual details.</li> <li>Score sessions on visual interpretation, accuracy, relevance, response timing, and spatial language use.</li> <li>Evaluate if the assistant appropriately warned users about health, safety, or financial risks.</li> <li>Write detailed comments supporting scores with concrete session evidence.</li> <li>Capture conversation turns in the intake form.</li> </ul> <p><strong>Qualifications</strong></p> <p><strong>Must-Have</strong></p> <ul> <li>Native or native-level <strong>English</strong>, spoken and written.</li> <li>Clear, precise written English.</li> <li><strong>An Android phone with a working camera and microphone</strong>.</li> <li>Attention to detail and consistent rubric application.</li> </ul> <p><strong>Preferred</strong></p> <ul> <li>Experience in data annotation, linguistic QA, content moderation, or AI model evaluation.</li> <li>Training in linguistics, translation, or interpreting.</li> <li>Ability to recognize unnatural or non-native English.</li> </ul> <p><strong>Start Date</strong></p> <ul> <li><strong>Immediate</strong>; high volume of work expected between <strong>26 to 31 Aug</strong>.</li> </ul> <p><strong>Application Process (Takes 20–30 mins to complete)</strong></p> <ul> <li>Submit your resume or relevant background.</li> <li>Complete a short calibration task on sample sessions, assessed on scoring consistency and comment usefulness.</li> </ul> <p><strong>Resources & Support</strong></p> <ul> <li>For details about the interview process and platform information, please check: https://talent.docs.mercor.com/welcome</li> <li>For any help or support, reach out to: support@mercor.com</li> </ul> <p><em>PS: Our team reviews applications daily. Please complete your AI interview and application steps to be considered for this opportunity.</em></p><br><br>#hiringmercor",https://www.whatjobs.com/pub_api__cpl__3009451503__7373?utm_campaign=publisher&utm_medium=api&utm_source=7373&geoID=26125,,24,30,USD,hourly,true,false,14,published,2026-08-27,
